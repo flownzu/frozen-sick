@@ -1,0 +1,45 @@
+# Frozen Sick – Kampagnen-README
+
+> Ehemals `04 – Frozen Sick – README`. Stabile Kurzprämisse und Dokumentnavigation – keine aktuelle Plot- oder Planungswahrheit.
+
+## Was ist diese Kampagne?
+
+Diese Kampagne setzt das Abenteuer Frozen Sick in Exandria fort. Aus der lokalen Seuche Frigid Woe ist eine langfristige politische und metaphysische Kampagne entstanden, in deren Zentrum Projekt VESTRIS, die Cerberus Assembly, die Kryn Dynasty und die persönlichen Verbindungen der Spielercharaktere stehen.
+
+## Kernprämisse
+
+Die Cerberus Assembly hat Rhigorrha crystallis nicht nur als Krankheit, sondern als metaphysisch reagiblen Sporenkomplex erkannt. Projekt VESTRIS versucht daraus eine selektiv aktivierbare Waffe zu entwickeln. Die Endstufe Divine Echo zielt darauf, nicht bloß Körper zu treffen, sondern die Verbindung zwischen Sterblichen und göttlicher Macht zu stören.
+
+## Der Hauptkonflikt
+
+Der Konflikt ist kein einfaches „Empire gegen Dynasty“. Beide Seiten besitzen Interessen, Geheimnisse und Akteure, die Wahrheit kontrollieren oder instrumentalisieren wollen. Die Spielercharaktere bewegen sich zwischen politischer Intrige, metaphysischer Mystery und persönlichen Konsequenzen.
+
+## Zentrale Themen
+
+- Erinnerung vs. Vergessen
+- Glaube vs. Kontrolle
+- Instrumentalisierung vs. Autonomie
+- Wahrheit vs. politische Macht
+- Freiheit vs. Sicherheit
+
+## Kanon-Baseline
+
+Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon ist die bevorzugte Ausgangsbasis für NPCs, Orte, Fraktionen und Weltwissen, solange unser eigener Kampagnenkanon ihn nicht bewusst überschreibt. Ab Kampagnenbeginn bildet Frozen Sick eine eigene Continuity; späterer offizieller Kanon wird nicht automatisch rückwirkend übernommen. Externe Recherche folgt den Regeln in `CAMPAIGN_WORKFLOW.md`.
+
+## Wissensbasis – wohin gehört was?
+
+| Inhalt | Datei |
+|---|---|
+| Aktueller Kampagnenzustand / HEAD | [`00-Kampagnenstatus.md`](00-Kampagnenstatus.md) |
+| Laufende Planung | [`CURRENT_WORK.md`](CURRENT_WORK.md) |
+| Langfristige Roadmap, Fronten und Endgame | [`01-Kampagnen-Masterplan.md`](01-Kampagnen-Masterplan.md) |
+| Tatsächlich gespielte Historie | [`02-Recap.md`](02-Recap.md) |
+| Projektlogik und DM-Wahrheit zu VESTRIS | [`10-Projekt-VESTRIS-Dossier.md`](10-Projekt-VESTRIS-Dossier.md) |
+| Spielercharaktere | `12`–`18` SC-Dossiers |
+| Folker Lighttrapper | [`19-Folker-Lighttrapper-Backstory.md`](19-Folker-Lighttrapper-Backstory.md) |
+| Kampagnenrelevante NPCs | [`20-NPC-Dossier.md`](20-NPC-Dossier.md) |
+| Spielbare Session-Prep | [`sessions/`](sessions/) |
+| Arbeitsregeln | [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) |
+| Dauerhafte kreative DM-Präferenzen | [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) |
+
+Dieses README ist bewusst stabil und knapp. Es ist kein Ort für aktuellen Plotstand, offene Planung oder detaillierte Figurenwahrheit.

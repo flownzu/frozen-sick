@@ -1,0 +1,128 @@
+# Faith
+
+| | |
+|---|---|
+| **Status** | Aktiver Spielercharakter; göttlich geprägter, hoch emotionaler Druckpunkt innerhalb des VESTRIS-Plots. |
+| **Rolle im Plot** | Faith verbindet infernale Indoktrination, eine später selbst gewählte göttliche Bindung und sichtbare Andersartigkeit. Dadurch berührt ihr persönlicher Konflikt unmittelbar die Themen Dogma, Selbstbestimmung und Divine Echo. |
+| **Kernkonflikt** | Vorgezeichnetes Schicksal und auferlegte Bestimmung versus selbst gewählte Moral, Schutzinstinkt und persönlicher Glaube. |
+| **Latenter Plot-Hebel** | Izzy – die erste Person, die Faiths Weltbild ernsthaft erschüttert hat – kann später als Verbündete, Spiegel, Warnung oder emotionale Sollbruchstelle wiederkehren. |
+
+# Kurzprofil
+
+Faith ist eine geflügelte Tiefling-Cleric, die in einem infernal geprägten Kollektiv aufwuchs. Das Kollektiv verehrte den Lord of the Hells und behandelte Faith wegen ihrer seltenen Flügel früh als besondere religiöse Figur. Ihr Wert wurde eng an Gehorsam, Funktion und die Erwartungen des Kults gebunden.
+
+Auf einer Mission an der Ostküste Tal'Doreis begegnete Faith der Tiefling-Cleric Izzy. In ihren Gesprächen stellte Izzy offen infrage, ob Faiths religiöse Erziehung tatsächlich Berufung oder vor allem Manipulation und Zweckbindung gewesen war. Damit begann Faiths Bruch mit dem Kollektiv.
+
+Nachdem Izzy weiterzog und Faith nicht in das Kollektiv zurückkehrte, wandte sie sich an die Matron of Ravens. Von ihr erhielt Faith neue göttliche Macht. Seitdem steht ihre religiöse Identität zwischen einer auferlegten infernalen Herkunft und einer später selbst gewählten Bindung.
+
+# Vorgeschichte vor Kampagnenstart
+
+- **Aufwachsen im Kult** – Faith wächst in einem kollektiv organisierten, infernal geprägten Kult auf, in dem Gehorsam, Funktion und ideologische Reinheit ihren Alltag bestimmen.
+- **Flügel und Sonderrolle** – Ihre Flügel machen Faith innerhalb des Kults zu einer Ausnahmeerscheinung und führen zu stärkerer Beobachtung und höheren Erwartungen.
+- **Herald of the Lord** – Faith wird darauf vorbereitet, als religiöse Repräsentantin Macht zu empfangen, Missionen zu erfüllen und das angebliche „Birthright“ des Kollektivs voranzubringen.
+- **Begegnung mit Izzy** – Auf einer Mission an der Ostküste Tal'Doreis trifft Faith die Tiefling-Cleric Izzy. Ihre Gespräche über Glaube und Selbstbestimmung bringen Faith erstmals dazu, die Lehren des Kults grundlegend infrage zu stellen.
+- **Bruch mit dem Kollektiv** – Izzy spricht offen aus, dass Faith manipuliert und als Werkzeug benutzt wurde. Faith akzeptiert die bisherige Deutung ihres Lebens nicht länger.
+- **Matron of Ravens** – Nach Izzys Aufbruch wendet Faith sich an die Matron of Ravens und erhält von ihr göttliche Macht.
+
+# Was bisher in der Kampagne geschehen ist
+
+Bereits zu Beginn der Kampagne fiel Faith durch ihre kompromisslose Haltung gegenüber Untoten und ihre raue, fast instinktive Form religiöser Entschlossenheit auf. In Salsvault kulminierte das besonders deutlich: Dort tötete sie den untoten Forscher Ferol Sal, obwohl grundsätzlich noch Raum für Verhandlung bestanden hätte. Diese Szene ist wichtig, weil sie zeigt, wie schnell Faith moralische Klarheit in unmittelbare Handlung übersetzt, wenn sie Blasphemie, Verderbnis oder entwürdigte Existenz vor sich sieht. Die Kampagnenzusammenfassung hält genau diesen Moment als frühen Charaktermarker fest.
+
+Unmittelbar danach blieb Faith alleine in Salsvault zurück, um weiter Untote zu vernichten. Genau in dieser Konstellation tauchten zwei Agenten der Cerberus Assembly auf. Die Gruppe konnte sie zwar letztlich stellen und töten, doch eine Nachricht wurde noch über das Shadow Network abgesetzt. Darin wurde die Sichtung eines „Subjekts mit Flügeln“ gemeldet. Seit diesem Augenblick ist Faith nicht nur Teil einer verfolgten Gruppe, sondern selbst eine markierte Auffälligkeit in den Augen der Assembly.
+
+Später auf See wird diese Jagd weiter bestätigt: Ein Angriffstrupp der Assembly suchte explizit nach einem Winged Tiefling, den man lebend in seine Gewalt bringen wollte. Damit ist Faith seit den frühen Kampagnenphasen nicht bloß zufällig in den Konflikt geraten, sondern als identifizierbares Ziel im Netz der Assembly erfasst worden. Gleichzeitig macht der Masterplan sie zur idealen Trägerin eines personalisierten Dilemmas: nicht nur Glaube als Kosmetik, sondern Glaube als Kampfplatz zwischen alter Prägung, neuer Bindung und eigener Moral.
+
+---
+
+# DESIGN / PROPOSAL – mögliche VESTRIS-Verknüpfung
+
+Faith ist für VESTRIS nicht deshalb interessant, weil sie einfach „eine Cleric“ ist. Interessant ist sie, weil sich in ihr mehrere Ebenen überlagern, die für das Projekt hoch relevant sind: eine durch Kollektdogma geprägte Vorgeschichte, eine seltene physische Ausprägung in Form ihrer Flügel, eine biografisch gewaltsame Loslösung von infernaler Bestimmung und eine anschließend bewusst eingegangene Bindung an eine andere göttliche Macht.
+
+Gerade die Projektlogik von VESTRIS – vom reaktiven Sporenstoff über Divine Echo bis hin zum Angriff auf die Verbindung zwischen Sterblichen und göttlicher Antwort – macht Faith zu einem nahezu idealen dramatischen Prüfstein. Wenn VESTRIS spürbar machen soll, wie sich „Stille“ anfühlt, also das Ausbleiben einer zuvor verlässlichen Antwort, dann ist Faith eine der Figuren, an denen diese Idee am stärksten emotional erfahrbar wird. Bei ihr steht nicht nur ein Zauberstillstand auf dem Spiel, sondern die Frage, ob sie jemals wirklich frei gewählt hat oder nur von einem System in das nächste gefallen ist.
+
+Für die laufende Kampagne muss das nicht bedeuten, dass an Faith bereits ähnlich direkt experimentiert wurde wie an Nym. Aber aus DM-Sicht ist sehr gut begründbar, dass die Assembly nach der Markierung als „Subjekt mit Flügeln“ begonnen hat, sie als potenziell wertvolle Anomalie zu betrachten: seltene Blutlinie, sichtbare Andersartigkeit, religiöse Aufladung, Bindungswechsel zwischen infernalem Anspruch und rabenköniglicher Macht. Ob daraus nur Beobachtung, operative Priorisierung oder später ein echter Zugriff wird, bleibt eine Stellschraube für kommende Akte.
+
+Dramaturgische Designaussage: Sie ist nicht bloß moralisches Gegengewicht oder kämpferische Klerikerin, sondern ein personifizierter Testfall für die Frage, ob Glaube Erlösung, Instrument oder beides zugleich sein kann. Deshalb ist sie im VESTRIS-Plot nicht nur thematisch passend, sondern strukturell wertvoll.
+
+# Izzy als latenter Plot-Hebel
+
+Sie ist die erste Person, die Faiths altes Weltbild nicht nur in Frage stellte, sondern ihr eine echte Alternative eröffnete. Dadurch ist sie weit mehr als eine Figur aus der Vorgeschichte: Sie ist Faiths frühester Spiegel für Selbstbestimmung.
+
+Für spätere Sessions kann Izzy auf mehrere Arten funktionieren, ohne dass ihre genaue heutige Rolle schon festgelegt sein muss:
+
+- **Als Verbündete:** Izzy kann Faith mit Informationen, Schutz oder unangenehm ehrlicher Perspektive helfen und damit ein Gegenpol zu dogmatischen Fraktionen sein.
+- **Als Spiegel:** Eine wiederkehrende Izzy zeigt, wie sich jemand entwickelt hat, der ähnliche Wurzeln hatte, aber einen anderen Weg gegangen ist.
+- **Als Warnung:** Izzy kann bereits tiefer in Konflikte um göttliche Stille, kultische Jagd oder Assembly-Interesse geraten sein und Faith dadurch vorwegnehmen, was ihr selbst droht.
+- **Als emotionale Sollbruchstelle:** Wenn Izzy in Gefahr gerät, verschwindet oder kompromittiert wird, lässt sich Faiths Prioritätensystem sofort auf die Probe stellen.
+- **Als theologische Versuchung:** Izzy könnte Faiths Bindung zur Matron bestätigen, hinterfragen oder einen dritten Weg aufzeigen, der Faith erneut zwingt, zwischen Macht und Wahrheit zu wählen.
+
+Wichtig ist: Izzy sollte bei einer späteren Einführung nicht bloß „Fanservice aus der Backstory“ sein. Sie funktioniert am besten, wenn ihre Rückkehr Faith in eine reale Entscheidung zwingt – etwa Loyalität gegen Mission, Nähe gegen Misstrauen oder Glauben gegen Selbstbestimmung.
+
+---
+
+# Triggerblatt
+
+## Kernwunde
+
+Faiths tiefste Wunde ist die Erfahrung, nie einfach nur als Person betrachtet worden zu sein. Im Kult war sie Funktion, Hoffnungsträgerin, Projektionsfläche und Instrument. Die Angst darunter lautet: Vielleicht war selbst ihre spätere Macht nicht völlig frei gewählt, sondern nur eine andere Form der Bindung.
+
+## Primäre Trigger
+
+- Dogma, das Gehorsam über Gewissen stellt.
+- Autoritäten, die andere Menschen als Mittel zum Zweck behandeln.
+- Missbrauch von Glauben, Kultlogik, religiöse Erpressung.
+- Entwürdigte Untote, blasphemische Forschung oder entheiligte Orte.
+- Alles, was ihre Flügel als Besitzmerkmal, Zeichen einer Bestimmung oder verwertbare Besonderheit behandelt.
+
+## Womit man Faith ködern kann
+
+- Hinweise auf Izzy oder auf Menschen, die aus ähnlichen Strukturen zu entkommen versuchen.
+- Gelegenheiten, Schutzbedürftige vor Vereinnahmung, Kulten oder Missbrauch zu bewahren.
+- Beweise dafür, dass VESTRIS nicht nur Körper, sondern göttliche Bindungen angreift.
+- Moralisch klare Situationen, in denen entschlossenes Handeln andere rettet.
+- Zeichen, dass eine göttliche Macht schweigt, wo sie eigentlich antworten müsste.
+
+## Womit man Faith verletzt
+
+- Ihr zu sagen, sie sei immer noch nur ein Werkzeug – nur eben für eine andere Macht.
+- Ihre Flügel als Eigentum, Omen oder experimentelle Besonderheit zu behandeln.
+- Den Gedanken zu säen, dass ihre Entscheidung für die Matron nur aus Angst und Schwäche geboren wurde.
+- Izzy zu kompromittieren, zu bedrohen oder als Köder zu benutzen.
+- Unschuldige durch ideologische Kälte oder „notwendige“ Grausamkeit zu opfern.
+
+## Was Faith am härtesten trifft
+
+- Die Vorstellung, dass ausgerechnet ihr gewählter Glaube ebenfalls verstummen könnte.
+- Die Möglichkeit, dass sie seit ihrer Kindheit nur von Anspruch zu Anspruch weitergereicht wurde.
+- Menschen, die sie nicht als Person, sondern als Symbol lesen.
+- Die Erkenntnis, dass sie in Momenten gerechter Wut manchmal der Grausamkeit ähnlicher wird, die sie eigentlich verachtet.
+
+# Spotlight-Szenen und Eskalationspunkte
+
+## Sehr gute Spotlight-Szenen
+
+- Ein Tempel oder geheiligter Ort, an dem Gebete plötzlich unbeantwortet bleiben.
+- Ein Gespräch mit einer Figur, die ähnlich indoktriniert wurde wie Faith es war.
+- Eine Begegnung mit Izzy unter Bedingungen, in denen beide nicht einfach nur Zeit für Nähe, sondern für Entscheidungen haben.
+- Eine Konfrontation mit jemandem, der Faiths Flügel als Zeichen eines Besitzanspruchs oder einer Bestimmung deutet.
+- Ein Fall, in dem Mercy und entschlossene Gewalt gleichermaßen moralische Kosten haben.
+
+## Typische Dilemmata
+
+- Dogma versus eigenes Gewissen.
+- Rettung Einzelner versus größeres strategisches Ziel.
+- Heiliger Zorn versus Barmherzigkeit.
+- Gewählte Bindung versus radikale Selbstbestimmung.
+- Izzy schützen versus den eigentlichen Auftrag priorisieren.
+
+## So eskaliert Faith wahrscheinlich
+
+Faith eskaliert eher geradlinig als hintergründig. Unter Druck wird sie in der Regel nicht kühl-manipulativ, sondern schneidend klar. Wenn ein innerer Grenzwert überschritten ist, entscheidet sie schnell und handelt entschlossen. Das macht sie als SC stark, aber auch gefährlich: In den falschen Momenten kann moralische Klarheit in verhärtete Unnachgiebigkeit kippen.
+
+# OPEN QUESTIONS – Offene Fäden für spätere Sessions
+
+- Taucht Izzy wieder auf – und wenn ja, als was: Verbündete, Warnung, Zielscheibe oder unbequemer Spiegel?
+- Wie reagiert Faith, wenn Divine Echo nicht abstrakt erklärt, sondern an ihr selbst spürbar wird – etwa durch Schweigen, Ausbleiben von Magie oder einen verstörend verzerrten Kontakt zur Matron?
+- Ist das Interesse der Assembly am „Subjekt mit Flügeln“ bloß operative Beutelogik – oder steckt bereits ein tieferes Resonanzprofil dahinter?
+- Wird Faith in zukünftigen Akten eher Schutzfigur für andere Aussteiger und Opfer – oder selbst zum Brennpunkt theologischer und metaphysischer Eskalation?
+- Falls Izzy zurückkehrt: Ist sie noch die Person, die Faith einst den Weg aus der Indoktrination gewiesen hat, oder hat auch sie inzwischen einen Preis bezahlt?

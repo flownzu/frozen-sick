@@ -1,0 +1,25 @@
+# Frozen Sick – DM Creative Memory
+
+Diese Datei enthält ausschließlich **ausdrücklich bestätigte, dauerhafte kreative Präferenzen des Dungeonmasters**.
+
+Arbeitsregeln, Beispiele, Lore, Plotpunkte, Figurenfakten und offene Fragen gehören nicht hierher; die Zuordnungsregeln stehen in `CAMPAIGN_WORKFLOW.md`.
+
+## Bestätigte kreative Präferenzen
+
+### Figuren- und Backstory-Prosa
+
+- **Konkrete Biografie vor Meta-Dramaturgie.** Figuren- und Backstory-Texte sollen zuerst klar festhalten, was tatsächlich passiert ist, welche Entscheidungen getroffen wurden und welche kausalen Folgen daraus entstanden.
+- **Weniger bedeutungsschwere AI-Prosa.** Vermeide künstlich dramatische Kurzsätze, Trailer-Rhythmus, übermäßige Metaphern und Formulierungen, die dem DM erklären, warum eine Figur oder Szene „stark“, „wertvoll“, „ideal“ oder „dramaturgisch interessant“ sei.
+- **Interpretation klar von Fakten trennen.** Spieler-Backstory, CANON und DM TRUTH bleiben als konkrete Fakten lesbar; dramaturgische Deutung, mögliche Nutzung und zukünftige Hooks gehören in ausdrücklich gekennzeichnete DESIGN-/INTERPRETATION-/PROPOSAL-Abschnitte.
+- **Kausal statt ornamental schreiben.** Bevorzugt werden nachvollziehbare Entwicklungsketten wie „Ereignis → Reaktion → Entscheidung → Konsequenz“ statt abstrakter Charakteressays.
+- **Persönlichkeit durch Verhalten zeigen.** Wo möglich, sollen konkrete Handlungen, Entscheidungen, Beziehungen und gespielte Referenzmomente die Persönlichkeit tragen, statt sie nur mit Adjektiven oder Meta-Kommentaren zu beschreiben.
+
+### Session-Planung und Szenentexte
+
+- **Planungstext ist funktional.** Bei Events, Entwicklungen, Fraktionsreaktionen, Konsequenzen, Übergängen und möglichen Spielerentscheidungen soll die Session-Prep knapp und konkret beschreiben, **was passiert, wodurch es ausgelöst wird und welche unmittelbaren Folgen entstehen**.
+- **Keine erzwungene Bedeutungsschwere in der Planung.** Vermeide auch in Session-Plänen Trailer-Rhythmus, metaphorische Überhöhung und Absätze, die dem DM erklären, warum ein Moment emotional, symbolisch oder dramaturgisch wichtig sei. Wenn die Bedeutung nicht offensichtlich ist, kann sie auf Nachfrage erläutert werden.
+- **Auswirkung statt Interpretation.** Bevorzugt werden Angaben wie „Wenn X passiert, reagiert Y mit Z; dadurch verändert sich A“ statt abstrakter Deutung des Moments.
+- **Szenenbeschreibung darf immersiv sein.** Texte, die der DM zur Beschreibung eines Ortes, einer Situation oder eines unmittelbaren Eindrucks am Tisch verwenden kann, dürfen bewusst detaillierter, atmosphärischer und sinnlicher geschrieben sein.
+- **Immersion durch konkrete Wahrnehmung.** Bei Szenenbeschreibungen sind räumliche Details, Licht, Geräusche, Gerüche, Temperatur, Bewegung, sichtbare Magie, Architektur und auffällige Personen willkommen, damit die Spieler sich tatsächlich vor Ort fühlen können.
+- **Klare Trennung der Textsorten.** Operative DM-Information und Vorlese-/Szenenbeschreibung sollen nicht ineinanderlaufen: erst klar, was spielmechanisch bzw. narrativ passiert; atmosphärische Beschreibung dort, wo sie den Spielern hilft, die Szene zu erleben.
+- **Konkrete NPC-Dialoghilfe direkt in der Szene.** Session-Dokumente sollen bei relevanten NPCs nicht nur Haltung, Motivation und operative Stichpunkte enthalten, sondern mehrere situationsabhängige Gesprächsschnipsel, die am Tisch direkt verwendet oder angepasst werden können. An diesen Stellen darf die Prep bewusst ausführlicher sein.

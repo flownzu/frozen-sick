@@ -1,0 +1,188 @@
+# Nym Lueltar
+
+Fokus: persönliche Antagonistenlinie, Assembly-Experimente, Luxon-Resonanz, Identitätsbruch und die Verbindung zu Projekt VESTRIS.
+
+| | |
+|---|---|
+| **Status** | Aktiver Spielercharakter; zentral für die personalisierte Nasim-/VESTRIS-Linie. |
+| **Plotrolle** | Nym ist der emotional direkteste Zugang zu Assembly-Gewalt, Luxon-Resonanz und der Frage, ob VESTRIS nicht nur Körper, sondern Identität und metaphysische Bindung deformiert. |
+| **Kernwunde** | Nicht nur Tod und Gedächtnisverlust, sondern die Möglichkeit, bereits vor diesem Tod als instabiles Subjekt untersucht, benutzt und aussortiert worden zu sein. |
+| **Primärantagonist** | Nasim Wisetree – Mörder, Handler und Vollstrecker für instabile Versuchssubjekte. |
+| **Resonanzanker** | Luxon-Resonanzorte, der schwarzmetallische Assembly-Dolch, das Motiv von Salz, Stahl, schwarzem Wasser und kalt formulierter Zwecklogik. |
+| **Leitdilemma** | Rache oder Wahrheit; Selbstbestimmung oder die Angst, nie mehr gewesen zu sein. |
+
+# Charakterkern
+
+Nym Lueltar ist der Sohn einer drowischen Luxon-Gläubigen und eines menschlichen Spions aus dem Dwendalian Empire. Er wuchs im Einflussbereich Rosohnas und der Kryn Dynasty auf. Seine Herkunft verband zwei politische Welten, ohne ihm in einer davon automatisch einen sicheren Platz zu geben.
+
+Nym hatte keine Erinnerungen an ein früheres Leben. Innerhalb der Luxon-geprägten Kryn-Gesellschaft war das ungewöhnlich und erschwerte seine eigene Einordnung in Vorstellungen von Erinnerung, Kontinuität und Wiederkehr.
+
+Nym entwickelte früh eine starke Neugier auf alte Artefakte, geheime Informationen und seine eigene Herkunft. Diese Suche führte ihn schließlich in eine Expedition nach Eiselcross. Dort brachte Nasim Wisetrees Verrat ihn in den Zugriff der Cerberus Assembly.
+
+# Vorgeschichte vor Kampagnenstart
+
+- **Mischherkunft** – Nym ist das Kind einer drowischen Luxon-Gläubigen und eines menschlichen Spions aus dem Dwendalian Empire.
+- **Fehlende Erinnerung** – Nym besitzt keine Erinnerungen an ein früheres Leben und kann sich deshalb nicht selbstverständlich in die Luxon-geprägte Vorstellung von Wiederkehr einordnen.
+- **Suche nach Antworten** – Nym beschäftigt sich aktiv mit alten Artefakten, verborgenen Informationen und Fragen zu seiner eigenen Herkunft.
+- **Eiselcross-Expedition** – Nym wird Teil einer Forschungsdelegation nach Eiselcross.
+- **Verrat durch Nasim Wisetree** – Nasim liefert die Mission an die Cerberus Assembly aus; Nym gerät dadurch in deren Gewalt.
+
+# Bereits geschehen in der Kampagne
+
+Für Nym ist der laufende Kampagnenverlauf keine bloße Enthüllung seiner Vergangenheit, sondern die schrittweise Rekonstruktion eines persönlichen Vernichtungs- und Experimentkomplexes.
+
+## Salsvault: der erste Riss
+
+In Salsvault tauchen die ersten ungreifbaren Fragmente auf. Nym stößt auf Hinweise zur Cerberus Assembly, erlebt kurze verstörende Bruchstücke seiner Vergangenheit und reagiert auf den Assembly-Dolch, ohne dessen Bedeutung schon erfassen zu können. Auch der Begriff „Vollstrucker“ tritt als unförmiges Echo auf – zu früh, zu roh, zu zerstört, um sich bereits in eine saubere Erinnerung zu verwandeln.
+
+- Wichtige Funktion dieser Phase: Nicht Aufklärung, sondern Irritation. Nym spürt, dass der Dolch, die Assembly und seine eigene Leere miteinander verbunden sind.
+- Emotionaler Effekt: Unruhe statt Erkenntnis. Das macht spätere Visionen umso härter, weil sie etwas bestätigen, das längst in ihm gearbeitet hat.
+
+## Luxon-Resonanzort: die Konkretisierung
+
+An einem alten Luxon-Resonanzort in Xhorhas kippt das diffuse Unbehagen in eine deutlichere, persönliche Erinnerungsschneise. Die Vision ordnet nicht alles ein, aber sie liefert klare Anker: Schiffsdeck, Blut, Salz, Schreie, Metall im Rücken, schwarzes Wasser, ein emotionsloses Gesicht mit silbernem Haar, Assembly-Symbole, Stimmen über Instabilität und Luxon-Einfluss, der pulsierende schwarzmetallische Dolch und schließlich der Name seines Mörders: Nasim.
+
+- **Visionsanker** – Salz, Stahl, schwarzes Meer, der Stich in den Rücken, kalte Beobachtung statt Wut.
+- **Assembly-Raum** – Nym sieht nicht nur den Tod, sondern auch die Sprache kalter Auswertung: Man spricht über ihn, nicht mit ihm.
+- **Instabilität als Urteil** – Die Vision etabliert, dass Nym intern nicht als Person, sondern als Problemkategorie behandelt wurde.
+- **Nasims Name** – Ab hier wird die Vergangenheit nicht mehr nur symbolisch, sondern personell.
+
+## Halls of Erudition: die persönliche Konfrontation
+
+In Zadash wird die Linie endgültig physisch. Im Resonatorraum der Halls of Erudition wartet Nasim bereits und erkennt Nym sofort. Damit wird aus einem inneren Schatten eine gegenwärtige Front. Nym steht seinem Mörder nicht in einer neutralen Kampfsituation gegenüber, sondern an einem Ort, der selbst durch VESTRIS, Luxon-Missbrauch und phasenverschobene Experimentlogik aufgeladen ist. Das ist für seine Figur entscheidend: Die Konfrontation findet nicht nur mit einer Person statt, sondern im Herzen der Maschine, die ihn definieren wollte.
+
+- Nyms Linie wird dadurch offiziell zur personalisierten Antagonistenachse innerhalb der Kampagne.
+- Die Halls verbinden seinen persönlichen Faden direkt mit Quorra, dem Beacon-Missbrauch und der technischen Seite von VESTRIS.
+
+---
+
+# Hinter dem Vorhang
+
+**DM TRUTH:** An Nym wurde experimentiert – in einem frühen, unvollkommenen Resonanz-/Vorläufer-Setting, das in Logik und Zielsetzung klar an das spätere Phasenlabor Quorras erinnert, ohne bereits dessen technische Reife erreicht zu haben.
+
+## DESIGN / PROPOSAL – Warum Nym für die Assembly interessant war
+
+Nym vereint mehrere Merkmale, die ihn für VESTRIS-nahe Forschung außergewöhnlich attraktiv machen: eine heikle Mischherkunft, Nähe zur Luxon-Sphäre, fehlende oder gestörte Einordnung in die Kryn-Wiederkehrlogik, magische Auffälligkeit und eine Identitätsstruktur, die von außen als instabil gelesen werden kann. Für eine Organisation wie die Cerberus Assembly – und speziell für Akteure wie Nasim oder Lighttrapper – ist ein solches Subjekt nicht bloß verdächtig, sondern wissenschaftlich und strategisch interessant.
+
+Er ist damit weder ein Zufallsopfer noch nur ein Zeuge, der zur falschen Zeit am falschen Ort war. Er war vielmehr genau die Art von Grenzfigur, an der sich untersuchen ließ, wie VESTRIS auf Resonanz, Erinnerung, Tod und metaphysische Bindung wirkt, wenn all diese Ebenen nicht sauber stabil sind.
+
+## DESIGN / PROPOSAL – mögliche Ausgestaltung der Experimente
+
+Gesetzte DM-Wahrheit ist nur der Kern oben. Die folgenden konkreten Ausgestaltungen des frühen Versuchssettings bleiben DESIGN / PROPOSAL:
+
+- kontrollierte Resonanzkammer statt gewöhnlicher Haft- oder Verhörsituation
+- chronurgisch oder dunamatisch instabile Umgebung, um Reaktionen zu verlängern oder zu isolieren
+- gezielte Beobachtung von Erinnerung, Identitätsbruch und metaphysischer Fehlkopplung
+- Überlagerung von Tod, Luxon-Nähe und VESTRIS-naher Resonanz als absichtliches Versuchsfeld
+- kalte Protokollsprache und operative Bewertung, ob das Subjekt verwertbar, instabil oder zu beseitigen ist
+
+Wichtig ist dabei: Nym war nicht einfach krank. Er war ein Resonanz-Subjekt. Die Experimente zielten darauf, herauszufinden, wie ein luxon-nahes, aber nicht sauber eingebettetes Wesen auf jene Art von Eingriff reagiert, aus der später Divine Echo, Reaktivierung und bindungszerstörende VESTRIS-Anwendung hervorgehen sollen.
+
+## DESIGN / PROPOSAL – Deutung der Vision
+
+Die Vision am Resonanzort zeigt deshalb nicht nur den Mord auf See. Sie zeigt Fragmente eines Übergangs von Beobachtung zu Bewertung. Die Stimmen sprechen über Luxon-Einfluss, Instabilität und Eignung. Das ist aus DM-Sicht keine zufällige halluzinatorische Bildsprache, sondern der zersplitterte Rest realer Einschätzungen, die im Rahmen der Experimente über Nym getroffen wurden.
+
+- „Wir wissen nicht, was der Luxon-Einfluss mit ihm gemacht hat.“ → Nym war nicht bloß Ziel, sondern bereits analysiertes Problem.
+- „Er war schon damals instabil. Vielleicht war er nie geeignet.“ → Irgendwann fiel intern ein Urteil über seine Verwertbarkeit.
+- Der Dolch im Licht → Mord, Marker und experimenteller Fokus verschmelzen in einem einzigen Symbol.
+
+## DESIGN / PROPOSAL – Rolle des Dolchs
+
+Der schwarzmetallische, pulsierende Assembly-Dolch ist für Nym deshalb von überproportionaler Bedeutung. Er ist nicht nur die Waffe, mit der Nasim ihn auf See tötet. In der operativen Deutung ist er zugleich Anker, Fokus oder Markierungsinstrument innerhalb der Experimente. Dadurch erklärt sich, warum er schon in Salsvault als undeutbare Erinnerung aufflammt und später in der Resonanzvision so dominant wiederkehrt. Der Dolch ist das Objekt, an dem Mord, Laborlogik und Identitätsbruch zusammenlaufen.
+
+## DESIGN / PROPOSAL – Rolle von Nasim
+
+Nasim ist in dieser Fassung nicht nur Nyms Mörder, sondern die Personifikation des ganzen Prozesses: Beobachtung, Bewertung, Nutzung, Aussortierung. Im NPC-Dossier wird er als Beseitiger von Instabilen und Verrätern beschrieben; genau das passt hier. Für Nym bedeutet Nasim deshalb weit mehr als persönliche Rache. Er ist das Gesicht einer Ordnung, die Menschen nur nach Verwertbarkeit einstuft.
+
+Aus DM-Sicht ist diese Unterscheidung wichtig: Wenn Nym Nasim hasst, dann nicht bloß, weil dieser ihn getötet hat, sondern weil Nasim ihm die Möglichkeit aufzwingt, dass sein Leben im Blick der Assembly nie etwas anderes war als Material.
+
+## OPEN QUESTION – Was absichtlich offen bleiben darf
+
+Nicht jede Frage muss bereits entschieden oder benannt sein. Einige Punkte dürfen bewusst offen bleiben, um spätere Enthüllungen zu tragen:
+
+- Wo genau fand das proto-phasenlaborartige Setting statt – unter Rosohna, in einem mobilen Resonanzraum oder in einer frühen Zwischenanlage?
+- Wie lange war Nym tatsächlich in dieser Versuchsumgebung, und welche Erinnerungslücken sind natürlich, welche erzwungen?
+- War seine Rückkehr am Strand ein Nebeneffekt, ein gescheiterter Abschluss oder ein unvollständig beendeter Prozess?
+- Wurde Nym als untauglich eingestuft – oder als zu gefährlich, um weiter leben zu dürfen?
+
+---
+
+# Triggerblatt
+
+Die folgenden Punkte sind nicht als Fluff zu lesen, sondern als unmittelbare Spielhilfe für Szenenführung, Dialogdruck und Spotlight-Planung.
+
+## Kernwunde
+
+Nyms tiefste Wunde ist nicht nur sein Tod. Es ist die Möglichkeit, dass er davor bereits entmenschlicht, untersucht und nach kalter Zwecklogik bewertet wurde – und dass seine Rückkehr nicht Rettung, sondern ein fehlerhafter Nachhall dieses Prozesses ist.
+
+## Primäre Trigger
+
+- **Kontrollverlust über Identität** – Alles, was andeutet, dass Nym nicht sicher sagen kann, wer oder was er einmal war.
+- **Institutionelle Zwecklogik** – Menschen, die in Kategorien wie Eignung, Instabilität, Sicherheit oder Notwendigkeit sprechen.
+- **Luxon-Resonanz** – Orte, Rituale und Figuren, die Erinnerung, Wiederkehr oder metaphysische Wahrheit berühren.
+- **Dolch und Metallanker** – Schwarzmetall, pulsierende Klingen, Rückenverletzungen, Salz-/Stahl-Motive.
+- **Nasim** – Nicht nur der Name selbst, sondern kalte Effizienz, operative Sprache und emotionslose Gewalt.
+
+## Womit man Nym ködern kann
+
+- Hinweise auf seine verlorene Vergangenheit oder auf die Eiselcross-Delegation.
+- Informationen über Nasim, den Dolch oder die Stimmen aus der Vision.
+- Beweise dafür, dass an ihm experimentiert wurde.
+- Aussicht auf Wahrheit darüber, warum er überlebt hat.
+- Luxon-nahe Orte oder Relikte, die auf echte Resonanz reagieren.
+
+## Womit man Nym verletzt
+
+- Ihm zu sagen, dass er vielleicht nie vollständig „er selbst“ war.
+- Seine Rückkehr nicht als Wunder, sondern als Versuchsergebnis zu deuten.
+- Seine Instabilität als Makel oder Unbrauchbarkeit zu behandeln.
+- Über ihn zu sprechen, statt mit ihm.
+- Erinnerungslücken auszunutzen oder sie paternalistisch kleinzureden.
+
+## Was ihn am härtesten trifft
+
+- Die Wahrheit, dass Nasim ihn nicht aus persönlichem Hass, sondern aus Routine oder Protokoll beseitigte.
+- Die Möglichkeit, dass die Assembly ihn zeitweise wertvoller lebend als tot fand.
+- Die Frage, ob seine Wiederkehr Freiheit war – oder nur ein nicht vollständig abgeschlossener Prozess.
+- Die Angst, dass bestimmte Teile seiner Erinnerung absichtlich gebrochen oder überschrieben wurden.
+
+# Spotlight-Szenen und Dilemmata
+
+Nym funktioniert am stärksten, wenn seine Szenen Wahrheit nicht nur liefern, sondern einen Preis dafür verlangen.
+
+- **Resonanzszene** – Ein Ort zeigt ihm mehr, als er wissen wollte, und macht Erkenntnis zur Belastung statt zur Belohnung.
+- **Zeugenszene** – Jemand erkennt ihn nicht als Person, sondern als ehemaliges Subjekt wieder.
+- **Archivszene** – Ein Protokoll beschreibt ihn in nüchterner Terminologie und zwingt die Gruppe, zwischen Schonung und Offenlegung zu wählen.
+- **Antagonistenszene** – Eine Person spricht mit derselben kalten Funktionalität wie Nasim und triggert so nicht nur Erinnerung, sondern Mustererkennung.
+- **Moralische Zwickmühle** – Rache an Nasim, Schutz von Beweisen und psychische Stabilität lassen sich nicht gleichzeitig vollständig sichern.
+
+## Typische Dilemmata für Nym
+
+- Rache vs. Wahrheit
+- Selbstschutz vs. vollständige Aufklärung
+- Luxon-Wahrheit vs. Angst vor ihrer tatsächlichen Konsequenz
+- Selbstbestimmung vs. die Versuchung, experimentelle Macht gegen die Feinde zu wenden
+- Vertrauen in die Gruppe vs. Rückzug in Misstrauen und Tunnelblick
+
+## Eskalationsmuster
+
+Nym eskaliert eher in Richtung fokussierter, innerlich hochgespannter Zielgerichtetheit als in offenen theatrale Kontrollverluste. Unter Druck wird er stiller, schärfer und enger auf ein Motiv fixiert. Gerade deshalb wirkt er gefährlich: Nicht laut, sondern präzise. Für den Tisch heißt das, dass man seine Szenen nicht über Lautstärke, sondern über Verdichtung, Symbole und operative Sprache zuspitzen sollte.
+
+# OPEN QUESTIONS – Aktuelle offene Fäden
+
+- Wie genau sah die Versuchsumgebung aus, in der an Nym experimentiert wurde?
+- Welche Rolle spielte der Dolch innerhalb dieser Experimente tatsächlich?
+- Was wusste Nasim – und was führte er nur für andere aus?
+- Gibt es Protokolle, Sequenzen oder Residuen, die Nym als Subjekt eindeutig identifizieren?
+- Ist seine Rückkehr nach Palebank ein Ausreißer, ein geplanter Nebeneffekt oder ein Hinweis auf eine tiefere VESTRIS-/Luxon-Fehlkopplung?
+- Was würde mit Nym passieren, wenn Phase V oder ein ähnlicher Reaktivierungsmechanismus ihn erneut trifft?
+
+# Einsatznotizen für den Tisch
+
+Wenn Nym im Mittelpunkt einer Szene stehen soll, funktionieren drei Dinge besonders gut:
+
+- **Konkrete sensorische Anker** – Salz, kaltes Metall, schwarzes Wasser, das Gefühl eines Stiches, sterile Steinräume, ruhige Stimmen.
+- **Kalte Sprache statt melodramatischer Bosheit** – Nym reagiert am stärksten auf Menschen, die sachlich, korrekt und entmenschlichend sprechen.
+- **Wahrheit mit Preis** – Jede echte Enthüllung sollte zugleich Verlust, Stress oder eine neue Form von Unsicherheit erzeugen.
+
+Für Improvisation reicht oft schon die Leitfrage: „Wird Nym in diesem Moment wie eine Person behandelt – oder wie ein Problem?“ Sobald Letzteres spürbar wird, ist man auf seiner stärksten emotionalen Achse.

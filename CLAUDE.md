@@ -1,0 +1,44 @@
+# Arbeitsanweisung für Claude
+
+Dieses Repository ist die Wissensbasis einer laufenden D&D-Kampagne (Frozen Sick / Projekt VESTRIS, Exandria). Es enthält keinen Code.
+
+## Bootstrap – zu Beginn jeder Session in dieser Reihenfolge lesen
+
+1. [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) – die verbindliche Arbeitsanweisung
+2. [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) – dauerhafte kreative Präferenzen des DM
+3. [`00-Kampagnenstatus.md`](00-Kampagnenstatus.md) – der aktuelle operative HEAD
+4. [`CURRENT_WORK.md`](CURRENT_WORK.md) – der aktive Planungsstrang
+
+Danach nur die für die konkrete Aufgabe relevanten Fachquellen laden, nicht das ganze Repository.
+
+`CAMPAIGN_WORKFLOW.md` hat Vorrang vor allem, was hier steht. Diese Datei ist nur der Einstieg.
+
+## Die wichtigsten Regeln in Kurzform
+
+- **Planung ist nicht automatisch Kanon.** Session-Prep und `CURRENT_WORK.md` sind `NOT CANON`, bis der DM sie ausdrücklich committet.
+- **Epistemische Typen trennen:** CANON, DM TRUTH, DESIGN / PROPOSAL, IDEA, OPEN QUESTION. Im Zweifel schwächer typisieren, nie stärker. Eine offene Frage wird nicht durch Plausibilität beantwortet.
+- **Zuständigkeiten respektieren:** Jedes Dokument hat eine eigene Source-of-Truth-Verantwortung (Tabelle „Authority by Domain“ im Workflow). Keine Information in zwei Dokumente duplizieren.
+- **Nur auf Freigabe persistieren.** Ein fachlicher Commit erfolgt bei eindeutiger Ansage („Committe das“, „Das ist gesetzt“, „Übernimm das“) oder wenn der DM konkret an einem Eintrag arbeitet und endgültige Änderungen vorgibt.
+- **Nach dem Spiel nur den bestätigten Verlauf übernehmen.** Ungespielte Prep wird niemals nachträglich als geschehen deklariert.
+- **Sprache:** Die Wissensbasis ist auf Deutsch. Neue Inhalte ebenfalls auf Deutsch schreiben.
+
+## Git
+
+Jeder fachliche Commit wird auch als Git-Commit festgeschrieben. Die Commit-Message benennt, was geändert wurde und warum, z. B. `Session-Commit: Esseks Besuch – Recap + HEAD aktualisiert`.
+
+Ein Git-Commit allein macht eine Information nicht zu Kanon – die Regeln oben gelten unverändert.
+
+## Stil
+
+`CAMPAIGN_MEMORY.md` ist verbindlich für den Schreibstil. Vor allem:
+
+- Konkrete Fakten und Kausalketten statt bedeutungsschwerer Prosa.
+- Keine Meta-Kommentare darüber, warum etwas dramaturgisch „stark“ sei.
+- Operative DM-Information und Vorlesetext klar getrennt halten; Szenenbeschreibungen dürfen immersiv und sinnlich sein.
+- Bei relevanten NPCs mehrere konkrete, situationsabhängige Gesprächsschnipsel direkt in der Szene anbieten.
+
+## Herkunft
+
+Diese Wissensbasis lag bis zum 07.10.2026 als Google Docs in Drive und wurde mit ChatGPT bearbeitet. Die Migration war ein reiner Formatwechsel: Dateinamen und Markdown-Struktur sind neu, Architektur und Verantwortlichkeiten der Dokumente sind unverändert. Der Google-Drive-Ordner bleibt als Archiv bestehen, ist aber **keine aktive Quelle mehr**.
+
+Nicht migriert: das Spielerhandout „Liora – VESTRIS Forschungsakte“. Siehe [`sessions/HANDOUT-Liora-VESTRIS-Forschungsakte.md`](sessions/HANDOUT-Liora-VESTRIS-Forschungsakte.md) für den Verweis und die Kurzfassung.

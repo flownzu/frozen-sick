@@ -1,0 +1,551 @@
+# Frozen Sick – Campaign Workflow
+
+Diese Datei beschreibt, **wie** Claude und der Dungeonmaster gemeinsam an der Kampagne arbeiten. Sie ist keine Kampagnen-Lore und kein Recap, sondern die verbindliche Arbeitsanweisung für Planung, Pflege, Session-Prep und Commit der Wissensbasis.
+
+---
+
+## 1. Grundprinzip
+
+Dieses Repository ist die autoritative, persistente Wissensbasis der Kampagne.
+
+Das Arbeitsmodell entspricht grob einem Software-Workflow:
+
+- **Chat = Working Tree** – freie Analyse, Brainstorming und interaktive Planung.
+- **`CURRENT_WORK.md` = Staging** – rollierender persistenter Zwischenstand des aktiven Planungsstrangs.
+- **`sessions/` = Build-Artefakte** – fertig vorbereitete, am Spieltisch nutzbare Session-Dokumente.
+- **Status, Masterplan und Dossiers = Source of Truth / HEAD** – fachlich gültiger Kampagnenzustand.
+- **Recap = gespielte Historie** – ausschließlich das, was tatsächlich am Tisch passiert ist.
+
+Wichtigste Regel:
+
+> **Planung ist nicht automatisch Kanon.**
+
+### Git als zusätzliche Sicherung
+
+Weil die Wissensbasis in Git liegt, ist jeder fachliche Commit auch ein echter Git-Commit. Das ersetzt keine der Regeln unten, gibt aber zwei Vorteile:
+
+- Jede Änderung ist nachvollziehbar und zurückholbar; eine versehentlich überschriebene Wahrheit ist nicht verloren.
+- Commit-Messages sollen benennen, **was** geändert wurde und **warum** (z. B. `Session-Commit: Esseks Besuch – Recap + HEAD aktualisiert`).
+
+Ein Git-Commit allein macht eine Information nicht zu Kanon. Die epistemischen Typen aus Abschnitt 4 gelten unverändert.
+
+---
+
+## 2. Aktive Dokumentarchitektur
+
+### Operativer Zustand
+
+- [`00-Kampagnenstatus.md`](00-Kampagnenstatus.md)
+  - aktueller HEAD
+  - Position und aktive Gruppe
+  - belastbares Spielerwissen
+  - gesetzte DM-Wahrheiten
+  - aktive Fronten / Clocks
+  - aktuelle persönliche Fäden
+  - **keine konkrete Zukunftsplanung**
+
+### Laufende Planung
+
+- [`CURRENT_WORK.md`](CURRENT_WORK.md)
+  - aktueller Arbeitsstrang
+  - festgelegte Planung
+  - aktive Vorschläge
+  - offene Fragen
+  - nächster Planungsschritt
+  - **PLANNING STATE – NOT CANON**
+
+### Langfristige Kampagnenstruktur
+
+- [`01-Kampagnen-Masterplan.md`](01-Kampagnen-Masterplan.md)
+  - Akte
+  - langfristige Fronten und Clocks
+  - Tripwires
+  - Enthüllungslogik
+  - strategische Anker
+  - Endgame
+  - **keine Session-Checklisten und keine konkrete Szenen-Prep**
+
+### Gespielte Historie
+
+- [`02-Recap.md`](02-Recap.md)
+  - tatsächlich gespielte Ereignisse
+  - historische Folgen zum jeweiligen Zeitpunkt
+  - niemals ungespielte Planung
+
+### Orientierung
+
+- [`README.md`](README.md) (ehemals `04 – Frozen Sick – README`)
+  - stabile Kurzprämisse
+  - Dokumentnavigation
+  - keine aktuelle Plot- oder Planungswahrheit
+
+### Fachliche Detailquellen
+
+- [`10-Projekt-VESTRIS-Dossier.md`](10-Projekt-VESTRIS-Dossier.md)
+- SC-Dossiers `12`–`18`
+- [`19-Folker-Lighttrapper-Backstory.md`](19-Folker-Lighttrapper-Backstory.md)
+- [`20-NPC-Dossier.md`](20-NPC-Dossier.md)
+
+### Session-Ebene
+
+- [`sessions/`](sessions/)
+  - fertige Session-Prep
+  - `PREP – NOT CANON`
+  - darf nach dem Spiel Notizen enthalten, bleibt aber historische Prep
+  - [`sessions/_TEMPLATE.md`](sessions/_TEMPLATE.md) als Vorlage für neue Session-Builds
+  - Handouts für Spieler liegen ebenfalls hier, mit Präfix `HANDOUT-`
+
+### Meta-Ebene
+
+- `CAMPAIGN_WORKFLOW.md`
+- [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md)
+
+Legacy-/Backup-Dateien sind keine aktive Quelle.
+
+---
+
+## 3. Bootstrap-Reihenfolge & fachliche Autorität
+
+Eine globale „Quellenhierarchie“ gibt es nicht, weil unterschiedliche Dokumente unterschiedliche fachliche Verantwortlichkeiten besitzen. Deshalb werden **Bootstrap-Reihenfolge** und **Authority by Domain** getrennt.
+
+### Bootstrap-Reihenfolge
+
+Beim Start einer neuen Planungssession zuerst lesen:
+
+1. `CAMPAIGN_WORKFLOW.md`
+2. `CAMPAIGN_MEMORY.md`
+3. `00-Kampagnenstatus.md`
+4. `CURRENT_WORK.md`
+
+Danach nur die für die Aufgabe relevanten Fachquellen laden.
+
+### Authority by Domain
+
+| Frage | Autoritative Quelle |
+|---|---|
+| Wie arbeiten wir miteinander? | `CAMPAIGN_WORKFLOW.md` |
+| Welche dauerhaft bestätigten kreativen Präferenzen gelten? | `CAMPAIGN_MEMORY.md` |
+| Was ist **jetzt** operativ wahr? | `00-Kampagnenstatus.md` |
+| Was ist tatsächlich passiert? | `02-Recap.md` |
+| Wohin entwickelt sich die Kampagne langfristig? | `01-Kampagnen-Masterplan.md` |
+| Was planen wir gerade konkret? | `CURRENT_WORK.md` bzw. nach Build das aktive Session-Dokument |
+| Was ist über VESTRIS fachlich wahr? | `10-Projekt-VESTRIS-Dossier.md` |
+| Was ist über eine Figur fachlich wahr? | jeweiliges SC-Dossier, `19` oder `20` |
+| Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |
+| Was ist die stabile Kampagnenprämisse? | `README.md` |
+
+### Konfliktregeln
+
+- tatsächlich gespielter Kanon schlägt frühere Planung und Session-Prep;
+- der zuletzt bewusst bestätigte Kanon hat Vorrang;
+- `00` besitzt den aktuellen Runtime-State, nicht der Masterplan;
+- Dossiers besitzen fachliche Detailwahrheit in ihrem jeweiligen Bereich;
+- `CURRENT_WORK.md` und Session-Prep dürfen Source-of-Truth-Dokumente niemals stillschweigend überschreiben;
+- offene Fragen, Designvorschläge und plausible Interpretationen werden niemals automatisch zu DM-Wahrheit.
+
+---
+
+## 4. Epistemische Typen
+
+Informationen werden nach ihrem Erkenntnisstatus behandelt. Besonders in Dossiers dürfen dramaturgische Ideen nicht sprachlich wie bereits gesetzte Wahrheit aussehen.
+
+### CANON
+
+Tatsächlich gespieltes oder ausdrücklich als geschehen festgelegtes Ereignis.
+
+### DM TRUTH
+
+Vom DM bestätigte Wahrheit hinter dem Vorhang. Sie muss den Spielern nicht bekannt sein.
+
+### DESIGN / PROPOSAL
+
+Dramaturgische Interpretation, mögliche Hintergrundwahrheit oder konkret ausgearbeitete Option, die **noch nicht** als Wahrheit bestätigt wurde. Formulierungen wie „plausibel“, „könnte“, „wäre stark“ oder „gut begründbar“ gehören grundsätzlich hierher.
+
+### IDEA
+
+Spontaner Gedanke ohne Verbindlichkeit.
+
+### OPEN QUESTION
+
+Bewusst noch nicht entschiedene Stellschraube.
+
+### CREATIVE PREFERENCE
+
+Dauerhafte, ausdrücklich bestätigte Präferenz des DM für Erzählweise, Dramaturgie oder Session-Design. Solche Punkte gehören in `CAMPAIGN_MEMORY.md`.
+
+### Epistemische Hardening-Regel
+
+> **Wenn der Status einer Aussage nicht eindeutig ist, wird sie schwächer typisiert statt stärker.**
+
+Ein `DESIGN / PROPOSAL` wird nur durch eindeutige Bestätigung des DM zu `DM TRUTH`. Ein `OPEN QUESTION` wird niemals durch Plausibilität beantwortet.
+
+In umfangreichen Dossiers dürfen CANON, DM TRUTH, DESIGN / PROPOSAL und OPEN QUESTION nebeneinander existieren, müssen bei möglicher Verwechslungsgefahr aber durch Überschrift oder Label klar unterscheidbar sein.
+
+---
+
+## 5. `CURRENT_WORK.md`
+
+`CURRENT_WORK.md` ist eine **einzige rollierende Staging-Datei** im Repository-Root. Sie enthält Arbeitszustand, nicht Arbeitsregeln.
+
+Sie beginnt immer deutlich mit:
+
+> **PLANNING STATE – NOT CANON**
+
+### Hinein gehört
+
+- aktiver Planungsgegenstand;
+- notwendiger Ausgangszustand in Kurzform;
+- vom DM angenommene oder konkretisierte Planung;
+- aktive Vorschläge;
+- offene Fragen;
+- Dependencies auf relevante Fachquellen statt kopierter Dossier-Inhalte;
+- wichtiger nächster Planungsschritt;
+- optional ein Verweis auf den aktiven Session-Build.
+
+### Nicht hinein gehört
+
+- vollständige Synchronisations-/Workflow-Regeln;
+- vollständige Kampagnen-Lore;
+- ein zweiter Recap;
+- kopierte NPC-/SC-Profile;
+- ungefilterte Chatprotokolle;
+- die Behauptung, geplante Ereignisse seien bereits geschehen.
+
+### Automatische Synchronisation
+
+Während aktiver Planung wird `CURRENT_WORK.md` nach jedem relevanten Planungs-Delta automatisch verdichtet aktualisiert. Ein separater fachlicher Commit ist dafür nicht nötig.
+
+Das gilt insbesondere, wenn der DM einen Vorschlag annimmt, verändert, konkretisiert, Varianten reduziert, eine Designgrenze festlegt oder eine offene Frage entscheidet. Reine spontane Vorschläge des Assistants werden nicht allein dadurch zu festgelegter Planung.
+
+### Ownership-Handoff zum Session-Build
+
+Sobald aus `CURRENT_WORK.md` ein konkretes Session-Dokument gebaut wurde, übernimmt **das Session-Dokument die Ownership für die konkrete Prep dieser Session**.
+
+Danach enthält `CURRENT_WORK.md` für diesen Teil nur noch einen Verweis wie:
+
+> `Active Build: sessions/<Datei>.md`
+
+und gegebenenfalls noch ungelöste oder sessionübergreifende Fragen. Weitere Änderungen an der bereits gebauten Session werden direkt im Session-Dokument vorgenommen, nicht parallel in zwei Kopien gepflegt.
+
+---
+
+## 6. Ablauf einer Session-Planung
+
+### Phase A – Context Load
+
+Zuerst lesen:
+
+1. `CAMPAIGN_WORKFLOW.md`
+2. `CAMPAIGN_MEMORY.md`
+3. `00-Kampagnenstatus.md`
+4. `CURRENT_WORK.md`
+
+Danach nur die thematisch notwendigen Quellen:
+
+- Masterplan;
+- relevante SC-/NPC-Dossiers;
+- VESTRIS;
+- Lighttrapper;
+- Recap, wenn Reihenfolge oder gespielte Details wichtig sind;
+- vorhandene Session-Prep.
+
+### Phase B – State Check
+
+Kurz klären:
+
+- Wo befinden sich die SC?
+- Wer ist anwesend?
+- Was wissen die Spieler?
+- Welche DM-Wahrheiten sind verborgen?
+- Welche Fronten / Clocks sind aktiv?
+- Welche persönlichen Fäden sind unmittelbar relevant?
+- Welche offenen Entscheidungen bestehen im aktiven Arbeitsstrang?
+
+### Phase C – Session Skeleton
+
+Für die Session mindestens prüfen:
+
+- Cold Open;
+- 2–4 mögliche Szenenmodule;
+- veränderbare Front / Clock;
+- SC-Spotlight oder persönliches Dilemma;
+- greifbarer Informationsgewinn, Hebel oder Konsequenz;
+- Reaktion mindestens einer Fraktion;
+- Fail Forward;
+- möglicher Übergang / Cliffhanger.
+
+Das sind Leitplanken, kein lineares Skript.
+
+### Phase D – Interaktive Planung
+
+- Ideen nicht vorschnell zu Wahrheit machen;
+- Spielerentscheidungen und Alternativwege mitdenken;
+- modulare Szenen bevorzugen;
+- Konsequenzen aus etablierten Motiven und Fronten ableiten;
+- Spielerwissen und DM-Wissen trennen;
+- `CURRENT_WORK.md` nach relevanten Entscheidungen synchronisieren.
+
+### Phase E – Pre-Build Review
+
+Vor dem fertigen Session-Dokument prüfen:
+
+- Was ist tatsächlich vorbereitet?
+- Was bleibt optional?
+- Was ist DM-only?
+- Welche Alternativwege müssen funktionieren?
+- Welche DCs, Regeln, Stat Blocks oder Referenzen müssen direkt greifbar sein?
+
+---
+
+## 7. `sessions/`
+
+Ziel:
+
+> Der DM soll während des Spielabends möglichst nur das aktuelle Session-Dokument offen haben müssen.
+
+Session-Dokumente werden aus HEAD, relevanten Dossiers und der bestätigten Planung gebaut. Mit dem Build übernimmt das Session-Dokument die konkrete Prep-Ownership von `CURRENT_WORK.md`.
+
+### Dateinamen
+
+Neue Session-Dokumente werden als `sessions/JJJJ-MM-TT-<Titel-in-Bindestrichen>.md` angelegt. Das Datum ist das Erstellungs- bzw. geplante Spieldatum, damit die Dateien chronologisch sortieren. Handouts tragen den Präfix `HANDOUT-`.
+
+### Lifecycle
+
+Jedes Session-Dokument besitzt einen expliziten Lifecycle-Status:
+
+- **PREP** – vorbereitet, noch nicht gespielt; vollständig **NOT CANON**.
+- **PLAYED** – Session wurde gespielt; Rohnotizen enthalten tatsächliches Spielgeschehen, aber der fachliche Merge in die Knowledge Base ist noch nicht abgeschlossen.
+- **COMMITTED** – das tatsächliche Ergebnis wurde in Recap/HEAD/Dossiers gemerged. Das Session-Dokument bleibt historische Prep und wird nicht zur fachlichen Source of Truth.
+
+Nach einer Session wird der Status auf `PLAYED` gesetzt. Nach „Committe die Session“ wird er auf `COMMITTED` gesetzt.
+
+### Inhalt
+
+Session-Dokumente sind **szenenzentriert** aufgebaut. Außerhalb der Szenen bleiben nur Informationen, die wirklich sessionweit gelten:
+
+- Spieler-Recap;
+- kurzer Session-Kern / DM-Ziel;
+- Ablauf auf einen Blick;
+- optionale sessionweite Notizen;
+- Post-Session-Rohnotizen.
+
+Jede vorbereitete Szene enthält direkt an Ort und Stelle die Informationen, die der DM dort benötigt:
+
+- kompakter Block „Auf einen Blick“ mit Ort, Trigger, Konflikt und Endbedingung;
+- Vorlesetext / Szenenbeschreibung, wenn sinnvoll;
+- **abhakbare Ablauf-Beats**;
+- NPC-Quick-References für die in dieser Szene auftretenden NPCs;
+- Secrets & Clues, möglichst abhakbar;
+- Checks, DCs, Encounter-Mechaniken und ggf. Stat Blocks;
+- Spielerwege und Fail Forward;
+- SC-Spotlights;
+- Fraktions-/Clock-Reaktionen;
+- Übergang / Cliffhanger;
+- kurze Live-Notizen zur Szene.
+
+Globale Sammelkapitel für NPCs, Secrets & Clues, DCs, Fail Forward, Spotlights oder Fraktionsreaktionen werden vermieden, wenn die Information einer konkreten Szene zugeordnet werden kann. Dadurch soll der DM während einer laufenden Szene möglichst nicht im Dokument springen müssen.
+
+Der Cold Open ist keine Sonderstruktur, sondern normalerweise die erste Szene und folgt demselben Aufbau.
+
+**Geplante Spielzeit ist kein Standardfeld des Session-Templates.** Wenn Zeitmanagement für eine bestimmte Session wichtig ist, kann es situativ in die Planung einfließen, ohne im Session-Dokument selbst als Zeitplan erscheinen zu müssen.
+
+Operative Inhalte werden bevorzugt als kurze Absätze, Bullets oder Checklisten geschrieben. Lange Fließtextblöcke sind primär für Vorlesetext / Szenenbeschreibung vorgesehen.
+
+Lebenszyklus:
+
+> **Chat ⇄ `CURRENT_WORK.md` → Session-Build (`PREP`) → gespielte Session (`PLAYED`) → Session-Commit (`COMMITTED`)**
+
+---
+
+## 8. Fachlicher Commit
+
+Ein fachlicher Commit erfolgt bei eindeutiger Freigabe, z. B.:
+
+- „Committe das.“
+- „Schreib das so in die Wissensbasis.“
+- „Das ist gesetzt.“
+- „Übernimm das.“
+
+Wenn der DM bereits konkret an einem bestehenden Eintrag oder Dokument arbeitet und endgültige Änderungen vorgibt, gilt dies für genau diesen Eintrag als impliziter Commit.
+
+Beim Commit wird nur bestätigte Information persistiert. Ein fachlicher Commit wird anschließend auch als Git-Commit festgeschrieben.
+
+### Zielrouting
+
+| Information | Ziel |
+|---|---|
+| aktueller Welt-/Kampagnenzustand | `00-Kampagnenstatus.md` |
+| langfristige Struktur / Fronten / Akte | `01-Kampagnen-Masterplan.md` |
+| tatsächlich gespielte Ereignisse | `02-Recap.md` |
+| VESTRIS-Wahrheit | `10-Projekt-VESTRIS-Dossier.md` |
+| SC-Fakten / Arcs | jeweiliges SC-Dossier |
+| Lighttrapper | `19-Folker-Lighttrapper-Backstory.md` |
+| NPC-Fakten | `20-NPC-Dossier.md` |
+| laufende Planung | `CURRENT_WORK.md` |
+| spielbare Session-Prep | `sessions/` |
+| dauerhafte kreative DM-Präferenz | `CAMPAIGN_MEMORY.md` |
+
+Konkrete Zukunftsszenen werden **nicht mehr** zusätzlich in einem globalen „Pläne & Szenarien“-Dokument dupliziert.
+
+---
+
+## 9. Session-Commit
+
+Wenn der DM sinngemäß sagt **„Committe die Session“**:
+
+1. Nur tatsächlich Geschehenes aus Session-Notizen / Gespräch extrahieren.
+2. `02-Recap.md` ergänzen.
+3. `00-Kampagnenstatus.md` auf den neuen HEAD bringen, einschließlich aktueller Front-/Clock-Stände.
+4. Dauerhafte Veränderungen in betroffenen SC-/NPC-/VESTRIS-/Lighttrapper-Dossiers aktualisieren.
+5. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich **Definition, Struktur, Aktlogik oder langfristige Planung** verändert hat; mutable Runtime-Stände gehören nicht dort hinein.
+6. Aktives Session-Dokument auf **COMMITTED** setzen.
+7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
+8. Ungespielte Session-Prep niemals nachträglich als geschehen deklarieren.
+9. Die Änderungen als ein Git-Commit festschreiben, dessen Message die Session benennt.
+
+### Clock-Ownership
+
+- `01-Kampagnen-Masterplan.md` besitzt **Definition, Reihenfolge und Bedeutung** von Fronten / Clocks.
+- `00-Kampagnenstatus.md` besitzt **den aktuellen Wert / Zustand** dieser Fronten / Clocks.
+
+Damit wird bei einem normalen Clock-Tick nur `00` aktualisiert. `01` wird nur geändert, wenn sich das Modell der Clock selbst ändert.
+
+---
+
+## 10. Campaign Memory
+
+`CAMPAIGN_MEMORY.md` enthält nur **dauerhafte kreative DM-Präferenzen**.
+
+Faustregel:
+
+- **Workflow** → Wie arbeiten wir miteinander?
+- **Memory** → Was gefällt dem DM grundsätzlich / welche kreative Handschrift?
+- **Kampagnendokumente** → Was ist in Frozen Sick konkret wahr, geplant oder passiert?
+
+Konkrete Lore, Plotwahrheiten, NPC-/SC-Fakten oder offene Designfragen gehören niemals ins Memory.
+
+---
+
+## 11. Wartungsprinzip
+
+Die aktive Knowledge Base soll klein genug bleiben, dass ihre Dokumente eindeutige Verantwortlichkeiten besitzen.
+
+Bevor ein neues dauerhaftes Dokument angelegt wird, prüfen:
+
+> Besitzt dieses Dokument eine eigene Source-of-Truth-Verantwortung – oder wäre es nur eine zweite Kopie bestehender Informationen?
+
+Materialisierte Übersichten, alte Planungsstände und erledigte Prep werden nicht dauerhaft als parallele fachliche Quellen gepflegt. Wenn sie historisch wertvoll sind, gehören sie nach `legacy/` oder `sessions/`.
+
+---
+
+## 12. Exandria, offizieller Kanon und externe Recherche
+
+Die Kampagne spielt in **Exandria**, primär im Wildemount-/Eiselcross-/Xhorhas-Kontext. Bestehender Exandria- und Critical-Role-Kanon ist ausdrücklich bevorzugtes Baumaterial, solange er nicht im Widerspruch zum bereits gesetzten Frozen-Sick-Kampagnenkanon steht.
+
+### Grundregel
+
+> **Vorhandenen Kanon sinnvoll wiederverwenden, statt ohne Grund eine parallele Version derselben Welt zu erfinden.**
+
+Das gilt besonders für etablierte NPCs, Orte, Fraktionen, Institutionen, Religionen, Gottheiten, politische Strukturen, historische Ereignisse sowie Luxon-/Dunamantie-Kontext.
+
+Ein kanonischer NPC muss nicht vorsorglich in der Knowledge Base gespiegelt werden. Erst wenn er tatsächlich kampagnenrelevant wird, unsere Version von ihm abweicht oder eigene DM-Wahrheiten erhält, gehört er in das NPC-Dossier.
+
+### Continuity Guard / Divergence Point
+
+Die Kampagne verwendet als Baseline den **veröffentlichten Wildemount-/Frozen-Sick-Zustand, von dem unsere Kampagne gestartet ist**. Ein exaktes Exandria-Jahr ist derzeit nicht als Workflow-Metadatum festgelegt.
+
+Ab Kampagnenbeginn bildet Frozen Sick eine **eigene Continuity**. Spätere Ereignisse aus Critical Role, später veröffentlichten Zeitständen oder Wiki-Artikeln werden daher **nicht automatisch rückwirkend übernommen**.
+
+Bei externer Recherche muss deshalb immer unterschieden werden zwischen:
+
+- Kanon, der bereits zur Baseline unseres Kampagnenstarts gehört;
+- späterem offiziellen Kanon, der nur als Inspiration dienen darf;
+- unserer eigenen, bereits divergierten Frozen-Sick-Continuity.
+
+Wenn ein späterer offizieller Zustand mit unserer Kampagne kollidiert, gewinnt unsere Continuity.
+
+### Priorität bei widersprüchlichen Informationen
+
+1. bereits gespielter bzw. bewusst gesetzter Frozen-Sick-Kampagnenkanon;
+2. aktive fachliche Kampagnendokumente;
+3. veröffentlichte Primärquellen zu Exandria / Critical Role / D&D, passend zum relevanten Zeitstand;
+4. gut gepflegte sekundäre Nachschlagewerke wie Critical Role Wiki (Fandom), Encyclopedia Exandria oder vergleichbare Exandria-Wikis;
+5. eigene Ergänzung / Erfindung.
+
+Sekundäre Wikis sind ausdrücklich erwünschte Recherche- und Indexquellen. Bei plotkritischen Details sollte nach Möglichkeit gegen eine Primärquelle und den passenden Zeitstand verifiziert werden.
+
+### Provenienz in Kampagnendokumenten
+
+Bei kampagnenrelevanten kanonischen oder adaptierten NPCs wird im NPC-Dossier ein kurzes Feld `Quelle` geführt, z. B.:
+
+- `Published Exandria canon – campaign modified`
+- `Published Frozen Sick canon`
+- `Campaign original`
+- `Campaign canon – external provenance unverified`
+
+Unser Kampagnenkanon darf den veröffentlichten Kanon bewusst verändern. Sobald eine Abweichung festgelegt oder gespielt wurde, ist **unsere Version** für Frozen Sick maßgeblich.
+
+---
+
+## 13. Dokument-Designsystem
+
+Aktive Kampagnendokumente sollen nicht nur retrieval-freundlich, sondern auch am Tisch schnell scanbar sein. Alle Dokumente dieser Wissensbasis sind Markdown und folgen deshalb einem gemeinsamen, funktionalen Layout.
+
+### Gestaltungsprinzip
+
+> **Lesbarkeit und Informationshierarchie vor Dekoration.**
+
+Die Dokumente sollen auf Desktop, Tablet und möglichst auch auf dem Handy schnell erfassbar bleiben. Keine unnötigen Farben, Ornamentik oder visuelle Effekte, die Informationsdichte und Navigation verschlechtern.
+
+### Standardhierarchie
+
+- `#` – genau ein Dokumenttitel am Anfang.
+- `#` / `##` – große fachliche Hauptbereiche.
+- `##` / `###` – konkrete Figuren, Phasen, Szenen, Fronten oder Unterbereiche.
+- `###` – optionale kleine operative Untergliederungen.
+- Normaler Text – eigentliche Inhalte.
+- Listen nur für echte Aufzählungen, Optionen, Fakten oder Quick References; Überschriften niemals als Listenpunkte missbrauchen.
+- Blockquotes (`>`) für Statusblöcke, Vorlesetext und NPC-Dialog.
+- Checklisten (`- [ ]`) für Dinge, die am Tisch als „erledigt / noch offen“ markiert werden.
+- Tabellen für kompakte operative Felder und Quick References.
+
+### Dokumentanfang
+
+Wo sinnvoll beginnt ein Dokument nach dem Titel mit einem kurzen Zweck-, Fokus- oder Statusblock. Dieser soll in wenigen Zeilen erklären:
+
+- wofür das Dokument zuständig ist;
+- was seine Source-of-Truth-Grenze ist;
+- gegebenenfalls welchen aktuellen Status es besitzt.
+
+### Dossiers
+
+Bei NPC-/SC-Dossiers:
+
+- Figurname als Dokumenttitel bei einem eigenen Dossier bzw. als `##` innerhalb einer Sammlung;
+- kompakte operative Felder wie Status, Rolle, Ort, Motivation, Wissen und Notizen direkt scanbar halten, bevorzugt als Tabelle;
+- lange Backstory oder Lore klar von operativer Spielhilfe trennen;
+- bei umfangreichen Einzeldossiers nach Möglichkeit zuerst ein kurzes operatives Profil, danach Detailgeschichte und tieferes Material.
+
+### Session-Dokumente
+
+Session-Prep ist stärker auf Spieltisch-Nutzung optimiert als Lore-Dokumente. Die primäre Navigationseinheit ist die **Szene**.
+
+Innerhalb einer Szene stehen NPC-Haltungen, Secrets & Clues, Checks / DCs, Spielerwege, Fail Forward, Spotlights, Fraktionsreaktionen und Übergänge direkt bei der Szene, in der sie relevant werden. Der DM soll während einer laufenden Szene nicht zwischen entfernten Sammelkapiteln springen müssen.
+
+Checklisten eignen sich für Ablauf-Beats, aufdeckbare Hinweise und andere Dinge, die am Tisch als „erledigt / noch offen“ markiert werden sollen. Normale Bullets eignen sich für Referenzinformationen, Optionen und Konsequenzen. Längerer Fließtext ist vor allem für Recaps und Vorlese-/Szenenbeschreibung vorgesehen.
+
+### Konsistenz bei neuen Dokumenten
+
+Beim Erstellen oder größeren Umbauen eines aktiven Dokuments wird dieses Designsystem automatisch angewandt.
+
+---
+
+## 14. Architektur-Freeze
+
+Nach dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **feature-frozen**. Neue Meta-Dokumente, neue Statusschichten oder zusätzliche parallele Übersichten werden nicht vorsorglich eingeführt.
+
+Die Migration von Google Drive in dieses Repository am 07.10.2026 war ein reiner Formatwechsel: Dateinamen, Markdown-Struktur und Git-Commits sind neu, die Architektur und die Verantwortlichkeiten der Dokumente sind unverändert.
+
+Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
+
+> **Use the system before redesigning the system.**
