@@ -13,6 +13,21 @@ Danach nur die für die konkrete Aufgabe relevanten Fachquellen laden, nicht das
 
 `CAMPAIGN_WORKFLOW.md` hat Vorrang vor allem, was hier steht. Diese Datei ist nur der Einstieg.
 
+## Slash-Commands
+
+Die wiederkehrenden Rituale des Workflows liegen in `.claude/commands/`:
+
+| Command | Wofür |
+|---|---|
+| `/bootstrap` | Kontext laden, Stand zusammenfassen |
+| `/session-prep` | interaktive Session-Planung |
+| `/session-build` | spielbares Session-Dokument bauen |
+| `/session-commit` | gespielte Session in Recap, HEAD und Dossiers mergen |
+| `/commit` | eine bestätigte Einzelinformation setzen |
+| `/spieler-recap` | vorlesbaren Recap für den Tisch erzeugen |
+
+Die Commands sind Einstiegspunkte, keine eigene Regelquelle. Stößt der DM denselben Ablauf in eigenen Worten an („Committe die Session“), gilt er unverändert.
+
 ## Die wichtigsten Regeln in Kurzform
 
 - **Planung ist nicht automatisch Kanon.** Session-Prep und `CURRENT_WORK.md` sind `NOT CANON`, bis der DM sie ausdrücklich committet.

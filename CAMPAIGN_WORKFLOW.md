@@ -29,6 +29,21 @@ Weil die Wissensbasis in Git liegt, ist jeder fachliche Commit auch ein echter G
 
 Ein Git-Commit allein macht eine Information nicht zu Kanon. Die epistemischen Typen aus Abschnitt 4 gelten unverändert.
 
+### Einstiegspunkte in Claude Code
+
+Die wiederkehrenden Rituale dieses Workflows liegen als Slash-Commands in `.claude/commands/`. Sie sind nur Einstiegspunkte: Die verbindlichen Regeln stehen in diesem Dokument, nicht in den Commands.
+
+| Command | Was es tut | Abschnitt |
+|---|---|---|
+| `/bootstrap` | Kontext laden und Stand zusammenfassen | 6, Phase A + B |
+| `/session-prep` | interaktive Session-Planung | 6, Phase C + D |
+| `/session-build` | spielbares Session-Dokument bauen | 6 Phase E, 7 |
+| `/session-commit` | gespielte Session mergen | 9 |
+| `/commit` | eine bestätigte Einzelinformation setzen | 8 |
+| `/spieler-recap` | vorlesbaren Recap für den Tisch erzeugen | – |
+
+Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, wenn der DM ihn in eigenen Worten anstößt – „Committe die Session“ bleibt gleichwertig zu `/session-commit`.
+
 ---
 
 ## 2. Aktive Dokumentarchitektur
@@ -231,6 +246,8 @@ und gegebenenfalls noch ungelöste oder sessionübergreifende Fragen. Weitere Ä
 
 ## 6. Ablauf einer Session-Planung
 
+> Phase A und B: `/bootstrap`. Phase C und D: `/session-prep`. Phase E und der Build: `/session-build`.
+
 ### Phase A – Context Load
 
 Zuerst lesen:
@@ -299,6 +316,8 @@ Vor dem fertigen Session-Dokument prüfen:
 
 ## 7. `sessions/`
 
+> Command: `/session-build`
+
 Ziel:
 
 > Der DM soll während des Spielabends möglichst nur das aktuelle Session-Dokument offen haben müssen.
@@ -359,6 +378,8 @@ Lebenszyklus:
 
 ## 8. Fachlicher Commit
 
+> Command: `/commit`
+
 Ein fachlicher Commit erfolgt bei eindeutiger Freigabe, z. B.:
 
 - „Committe das.“
@@ -390,6 +411,8 @@ Konkrete Zukunftsszenen werden **nicht mehr** zusätzlich in einem globalen „P
 ---
 
 ## 9. Session-Commit
+
+> Command: `/session-commit`
 
 Wenn der DM sinngemäß sagt **„Committe die Session“**:
 

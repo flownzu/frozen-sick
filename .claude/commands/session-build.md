@@ -1,0 +1,30 @@
+---
+description: Aus der bestätigten Planung ein spielbares Session-Dokument bauen
+argument-hint: "[Titel der Session]"
+---
+
+Baue aus dem aktuellen Planungsstand ein spielbares Session-Dokument nach `CAMPAIGN_WORKFLOW.md` Abschnitt 7.
+
+Titel, falls angegeben: $ARGUMENTS
+
+**Vor dem Build – Phase E, Pre-Build Review.** Kläre mit mir:
+
+- Was ist tatsächlich vorbereitet, was bleibt optional?
+- Was ist DM-only?
+- Welche Alternativwege müssen funktionieren?
+- Welche DCs, Regeln, Stat Blocks oder Referenzen müssen direkt greifbar sein?
+
+**Build.**
+
+- Lege die Datei als `sessions/JJJJ-MM-TT-<Titel-in-Bindestrichen>.md` an. Datum ist das geplante Spieldatum.
+- Nutze `sessions/_TEMPLATE.md` als Struktur.
+- Lifecycle-Block oben: `PREP – NOT CANON`.
+- Baue aus HEAD, den relevanten Dossiers und der bestätigten Planung – nicht aus unbestätigten Ideen dieses Gesprächs.
+- Szenenzentriert: NPC-Haltungen, Secrets & Clues, Checks / DCs, Spielerwege, Fail Forward, Spotlights, Fraktionsreaktionen und Übergänge stehen direkt bei der Szene, in der sie gebraucht werden. Keine globalen Sammelkapitel, wenn die Information zu einer Szene gehört.
+- Ablauf-Beats und aufdeckbare Hinweise als Checklisten (`- [ ]`), Vorlesetext und NPC-Dialog als Blockquote.
+- Bei relevanten NPCs mehrere konkrete, situationsabhängige Gesprächsschnipsel – hier darf die Prep ausführlich sein.
+- Markiere klar, was Prep-Grenze ist: was bewusst offen bleibt und an welcher Stelle eine Planungspause nötig wird, statt zu improvisieren.
+
+**Ownership-Handoff.** Nach dem Build übernimmt das Session-Dokument die Prep-Ownership. Reduziere `CURRENT_WORK.md` für diesen Teil auf einen Verweis `Active Build: sessions/<Datei>.md` plus Lifecycle und noch ungelöste sessionübergreifende Fragen. Pflege die Session danach nicht parallel in zwei Dateien.
+
+Schreibe zum Schluss einen Git-Commit, dessen Message den Build benennt.

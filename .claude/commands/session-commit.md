@@ -1,0 +1,25 @@
+---
+description: Gespielte Session in Recap, HEAD und Dossiers mergen
+---
+
+Führe den Session-Commit nach `CAMPAIGN_WORKFLOW.md` Abschnitt 9 aus.
+
+**Erst extrahieren, dann schreiben.** Sammle aus den Post-Session-Notizen des aktiven Session-Dokuments und aus unserem Gespräch ausschließlich das, was tatsächlich am Tisch passiert ist. Zeige mir diese Liste und lass sie bestätigen, bevor du Dateien änderst. Frage bei allem nach, was unklar bleibt – rate nicht.
+
+**Dann in dieser Reihenfolge:**
+
+1. `02-Recap.md` um den gespielten Abschnitt ergänzen, im Stil der bestehenden Einträge (Kurzfassung, Wichtige Szenen, Neue Erkenntnisse, Folgen zu diesem Zeitpunkt).
+2. `00-Kampagnenstatus.md` auf den neuen HEAD bringen, einschließlich aktueller Front-/Clock-Stände, Spielerwissen und persönlicher Fäden.
+3. Dauerhafte Veränderungen in den betroffenen SC-/NPC-/VESTRIS-/Lighttrapper-Dossiers aktualisieren.
+4. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich Definition, Struktur, Aktlogik oder langfristige Planung verändert hat. Mutable Runtime-Stände gehören nicht dorthin.
+5. Lifecycle des Session-Dokuments auf `COMMITTED` setzen und den Post-Session-Abschnitt mit dem bestätigten Verlauf füllen.
+6. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
+
+**Harte Grenzen.**
+
+- Ungespielte Prep wird niemals nachträglich als geschehen deklariert. Halte ausdrücklich fest, was aus der Prep *nicht* passiert ist.
+- Eine Information aus dem Spiel wird nur dort eingetragen, wo sie nach der Zielrouting-Tabelle hingehört – keine Duplikate.
+- Was im Spiel bloß angedeutet oder vermutet wurde, bleibt `OPEN QUESTION` und wird nicht zu DM TRUTH aufgewertet.
+- Spielerwissen und DM-Wahrheit getrennt eintragen.
+
+Schreibe zum Schluss einen Git-Commit, dessen Message die Session benennt, z. B. `Session-Commit: <Titel> – Recap + HEAD aktualisiert`. Fasse mir danach in wenigen Zeilen zusammen, welche Dateien sich geändert haben und welche Fäden jetzt offen sind.
