@@ -16,10 +16,11 @@ Alle weiteren Änderungen dieser Session erfolgen direkt im aktiven Build. Die b
 
 ## Fortsetzungspunkt
 
-Gruppe mit Quorra in Taz’nas Haus, nach Esseks Abgang und Ryxxars verzögerter Warnung. Laut ergänztem Spielbericht ist Taz’na nach Esseks Besuch ebenfalls aufgebrochen, um die Audienz bei der Bright Queen zu organisieren. Die Charaktere sind müde und wollen schlafen; eine bereits absolvierte Rast ist nicht bestätigt. Audienz und Übergabe der Suchberichte haben noch nicht stattgefunden. Essek kennt den Beacon-Fund und Ryxxars Kontakt zu Beginn nicht. Der aktive Build wurde auf diesen Einstieg korrigiert; er bereitet die Nachtruhe und anschließend Taz’nas Rückkehr vor.
+Gruppe mit Quorra in Taz’nas Haus, nach Esseks Abgang und Ryxxars verzögerter Warnung. Laut ergänztem Spielbericht ist Taz’na nach Esseks Besuch ebenfalls aufgebrochen, um die Audienz bei der Bright Queen zu organisieren (**Status unklar**, siehe offene Fragen). Die Charaktere sind müde und wollen schlafen; eine bereits absolvierte Rast ist nicht bestätigt. Audienz und Übergabe der Suchberichte haben noch nicht stattgefunden. Essek kennt den Beacon-Fund und Ryxxars Kontakt zu Beginn nicht. Der aktive Build wurde auf diesen Einstieg korrigiert; er bereitet die Nachtruhe und anschließend Taz’nas Rückkehr vor.
 
 ## Offene sessionübergreifende Fragen
 
+- **OPEN QUESTION – Taz’nas Aufbruch:** Dass Taz’na nach Esseks Besuch aufgebrochen ist, um die Audienz zu organisieren, steht nur hier und beruft sich auf einen „ergänzten Spielbericht“. In `00-Kampagnenstatus.md` und `02-Recap.md` fehlt es. Damit trägt die Staging-Datei gespieltes Geschehen, das der HEAD nicht kennt – nach Abschnitt 3 des Workflows unzulässig. Zu entscheiden: Ist es gespielter Kanon (dann per `/commit` in Status und Recap) oder war es Planung (dann hier als solche kennzeichnen)? Bis dahin baut der aktive Build darauf auf, ohne dass es gesichert ist.
 - Ryxxars genaue Entdeckung, physischer Aufenthaltsort innerhalb der Phasenanlage, Ablauf der Gefangensetzung und konkrete Befreiungsmechanik.
 - **IDEA:** Bei der späteren Suche/Rettung Ryxxars kann Teclis’ Fractured Eye of Ioun auf das Phasenfeld reagieren. Kein direktes „Ryxxar-GPS“: Das Auge macht die temporale Anomalie bzw. Überlagerung wahrnehmbar und liefert der Gruppe einen Ansatz, sie zu verfolgen oder zu öffnen.
 - Bei weiterer Verfolgung Esseks: genaue Lage des vorbereiteten Rückzugsorts, Route an die Menagerie Coast und mögliche neue Identität oder Kontakte. Nicodranas bleibt mögliches späteres Ziel, kein erreichter Aufenthaltsort.
