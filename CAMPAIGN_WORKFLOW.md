@@ -459,6 +459,16 @@ Bevor ein neues dauerhaftes Dokument angelegt wird, prüfen:
 
 Materialisierte Übersichten, alte Planungsstände und erledigte Prep werden nicht dauerhaft als parallele fachliche Quellen gepflegt. Wenn sie historisch wertvoll sind, gehören sie nach `legacy/` oder `sessions/`.
 
+### Google Drive – eingefrorenes Archiv
+
+Der Google-Drive-Ordner, in dem diese Wissensbasis bis zur Migration lag, ist ein eingefrorenes Archiv. Vom DM am 07.10.2026 ausdrücklich bestätigt.
+
+Daraus folgt:
+
+- Dieses Repository ist die einzige Source of Truth. Bei einem Widerspruch zwischen Repo und Drive gewinnt das Repo ohne Prüfung des Drive-Stands.
+- Die Drive-Dokumente werden nicht weiter gepflegt. Änderungen dort sind wirkungslos und müssen nicht nachgezogen werden.
+- Drive wird nicht als Quelle gelesen, auch nicht ergänzend. Einzige Ausnahme ist das nicht migrierte Spielerhandout, auf das `sessions/HANDOUT-Liora-VESTRIS-Forschungsakte.md` ausdrücklich verweist.
+
 ---
 
 ## 12. Exandria, offizieller Kanon und externe Recherche

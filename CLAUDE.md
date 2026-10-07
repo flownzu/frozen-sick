@@ -54,6 +54,8 @@ Ein Git-Commit allein macht eine Information nicht zu Kanon – die Regeln oben 
 
 ## Herkunft
 
-Diese Wissensbasis lag bis zum 07.10.2026 als Google Docs in Drive und wurde mit ChatGPT bearbeitet. Die Migration war ein reiner Formatwechsel: Dateinamen und Markdown-Struktur sind neu, Architektur und Verantwortlichkeiten der Dokumente sind unverändert. Der Google-Drive-Ordner bleibt als Archiv bestehen, ist aber **keine aktive Quelle mehr**.
+Diese Wissensbasis lag bis zum 07.10.2026 als Google Docs in Drive und wurde mit ChatGPT bearbeitet. Die Migration war ein reiner Formatwechsel: Dateinamen und Markdown-Struktur sind neu, Architektur und Verantwortlichkeiten der Dokumente sind unverändert.
+
+Drive ist ein eingefrorenes Archiv und keine Quelle. Die verbindliche Regel dazu steht in `CAMPAIGN_WORKFLOW.md` Abschnitt 11.
 
 Nicht migriert: das Spielerhandout „Liora – VESTRIS Forschungsakte“. Siehe [`sessions/HANDOUT-Liora-VESTRIS-Forschungsakte.md`](sessions/HANDOUT-Liora-VESTRIS-Forschungsakte.md) für den Verweis und die Kurzfassung.
