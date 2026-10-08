@@ -33,7 +33,7 @@ Für Nym ist der laufende Kampagnenverlauf keine bloße Enthüllung seiner Verga
 
 ## Salsvault: der erste Riss
 
-In [Salsvault](orte/Eiselcross.md) tauchen die ersten ungreifbaren Fragmente auf. Nym stößt auf Hinweise zur [Cerberus Assembly](fraktionen/Cerberus-Assembly.md), erlebt kurze verstörende Bruchstücke seiner Vergangenheit und reagiert auf den Assembly-Dolch, ohne dessen Bedeutung schon erfassen zu können. Auch der Begriff „Vollstrucker“ tritt als unförmiges Echo auf – zu früh, zu roh, zu zerstört, um sich bereits in eine saubere Erinnerung zu verwandeln.
+In [Salsvault](orte/Eiselcross.md) tauchen die ersten ungreifbaren Fragmente auf. Nym stößt auf Hinweise zur [Cerberus Assembly](fraktionen/Cerberus-Assembly.md), erlebt kurze verstörende Bruchstücke seiner Vergangenheit und reagiert auf den Assembly-Dolch, ohne dessen Bedeutung schon erfassen zu können. Auch der Begriff „[Vollstrucker](fraktionen/Volstrucker.md)“ tritt als unförmiges Echo auf – zu früh, zu roh, zu zerstört, um sich bereits in eine saubere Erinnerung zu verwandeln.
 
 - Wichtige Funktion dieser Phase: Nicht Aufklärung, sondern Irritation. Nym spürt, dass der Dolch, die Assembly und seine eigene Leere miteinander verbunden sind.
 - Emotionaler Effekt: Unruhe statt Erkenntnis. Das macht spätere Visionen umso härter, weil sie etwas bestätigen, das längst in ihm gearbeitet hat.

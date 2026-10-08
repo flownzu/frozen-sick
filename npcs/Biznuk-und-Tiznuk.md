@@ -7,7 +7,7 @@
 | **Quelle** | Campaign original – am Tisch improvisiert |
 | **Spezies/Geschlecht** | in der aktiven Wissensbasis nicht festgelegt |
 | **Ort** | [Rosohna](../orte/Rosohna.md) |
-| **Fraktion** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md), Aurora Watch |
+| **Fraktion** | [Aurora Watch](../fraktionen/Aurora-Watch.md) ([Kryn Dynasty](../fraktionen/Kryn-Dynasty.md)) |
 | **Rolle** | Zwei Wachen der Aurora Watch, die [Taz’na](Tazna-Bel-Vereth.md) gegenüber loyal sind. |
 
 ## Notizen

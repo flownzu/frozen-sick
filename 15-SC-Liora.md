@@ -6,19 +6,19 @@ Fokus: Verlust der Eltern, verdeckte Archivarbeit, [Quorra](npcs/Vaeril-Quorra.m
 
 Liora wuchs in einer kleinen Hütte nahe Blumenthal unweit von Rexxentrum bei ihren zurückgezogen lebenden Eltern auf. Beide waren Historiker und beschäftigten sich unter anderem mit Blutlinien, Genealogien und magischem Erbe. Liora lernte dadurch früh den Umgang mit Dokumenten, Archiven und sorgfältiger schriftlicher Arbeit.
 
-[Vollstrucker](fraktionen/Cerberus-Assembly.md) drangen in das Haus ein und verschleppten Lioras Eltern. Liora überlebte, weil sie verborgen wurde und in der Extremsituation ihr drakonisches Erbe erwachte. Beim anschließenden Packen fand sie einen verkohlten Zettel mit [Quorras](npcs/Vaeril-Quorra.md) Unterschrift und einem stilisierten Augensiegel.
+[Vollstrucker](fraktionen/Volstrucker.md) drangen in das Haus ein und verschleppten Lioras Eltern. Liora überlebte, weil sie verborgen wurde und in der Extremsituation ihr drakonisches Erbe erwachte. Beim anschließenden Packen fand sie einen verkohlten Zettel mit [Quorras](npcs/Vaeril-Quorra.md) Unterschrift und einem stilisierten Augensiegel.
 
-Liora floh nach [Zadash](orte/Zadash.md) und arbeitete dort als Schreiberin. Später verschaffte sie sich eine Position in den Halls of Erudition, um die Cerberus Assembly von innen zu beobachten und nach Spuren ihrer Eltern und Quorras zu suchen. Ihre Stärke liegt dabei vor allem in Verwaltung, Archivarbeit und dem Erkennen von Unstimmigkeiten in Dokumenten und Abläufen.
+Liora floh nach [Zadash](orte/Zadash.md) und arbeitete dort als Schreiberin. Später verschaffte sie sich eine Position in den Halls of Erudition, um die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) von innen zu beobachten und nach Spuren ihrer Eltern und Quorras zu suchen. Ihre Stärke liegt dabei vor allem in Verwaltung, Archivarbeit und dem Erkennen von Unstimmigkeiten in Dokumenten und Abläufen.
 
 # Vorgeschichte vor Kampagnenstart
 
 - **Familie bei Blumenthal** – Liora wächst bei ihren Historiker-Eltern in einer abgelegenen Hütte nahe Blumenthal auf. Ihre Eltern forschen zu Blutlinien, Genealogien und magischem Erbe.
 - **Drakonisches Erbe** – In Lioras Blutlinie liegt drakonische Magie, die vor der Entführung ihrer Eltern noch nicht offen hervorgetreten ist.
-- **Entführung** – [Vollstrucker](fraktionen/Cerberus-Assembly.md) dringen in das Haus ein. Liora wird unter den Dielen verborgen und hört Teile des Verhörs ihres Vaters, während ihre Eltern als Subjekte eingeordnet und abgeführt werden.
+- **Entführung** – [Vollstrucker](fraktionen/Volstrucker.md) dringen in das Haus ein. Liora wird unter den Dielen verborgen und hört Teile des Verhörs ihres Vaters, während ihre Eltern als Subjekte eingeordnet und abgeführt werden.
 - **Erwachen des Erbes** – Während der Entführungssituation bricht Lioras drakonische Magie erstmals hervor und trägt zu ihrem Überleben bei.
 - **[Quorras](npcs/Vaeril-Quorra.md) erste Spur** – Beim Packen findet Liora einen verkohlten Zettel mit Quorras Unterschrift und einem stilisierten Augensiegel.
 - **[Zadash](orte/Zadash.md)** – Liora flieht nach Zadash und arbeitet dort als Schreiberin. Dabei lernt sie die Verwaltungs- und Archivstrukturen kennen, die sie später für ihre Nachforschungen nutzt.
-- **Halls of Erudition** – Liora verschafft sich bewusst eine unauffällige Position innerhalb der Halls und nutzt ihre Arbeit, um Informationen über die Assembly, ihre Eltern und Quorra zu sammeln.
+- **Halls of Erudition** – Liora verschafft sich bewusst eine unauffällige Position innerhalb der Halls und nutzt ihre Arbeit, um Informationen über die [Assembly](fraktionen/Cerberus-Assembly.md), ihre Eltern und Quorra zu sammeln.
 
 # Bereits geschehen in der Kampagne
 

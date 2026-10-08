@@ -59,7 +59,7 @@ Comeback-Session nach längerer Pause. Fokus: Wiedereinstieg, [Quorras](../npcs/
 
 - **Priorität:** CORE
 - **Ort:** äußerer Kontrollpunkt / Zugang nach [Rosohna](../orte/Rosohna.md).
-- **Start / Trigger:** Die [Aurora Watch](../fraktionen/Kryn-Dynasty.md) stoppt die Gruppe und verlangt [Quorra](../npcs/Vaeril-Quorra.md) in dynastische Sicherungsverwahrung.
+- **Start / Trigger:** Die [Aurora Watch](../fraktionen/Aurora-Watch.md) stoppt die Gruppe und verlangt [Quorra](../npcs/Vaeril-Quorra.md) in dynastische Sicherungsverwahrung.
 - **Ziel / Konflikt:** Die Gruppe entscheidet, ob sie Quorra übergibt, die Zuständigkeit politisch anficht oder eskaliert.
 - **Szene endet,** wenn Quorras Status am Tor geklärt ist und die Gruppe Rosohna bzw. einen kontrollierten dynastischen Bereich betritt.
 
@@ -227,7 +227,7 @@ Lies abhängig vom Ausgang der Tor-Szene genau **eine** Variante vor.
 
 ### Fraktion / Clock
 
-- **Kryn Dynasty / Rosohna:** Quorra wird vom zurückgebrachten Zeugen zum Gegenstand konkurrierender Zuständigkeit.
+- **[Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) / Rosohna:** Quorra wird vom zurückgebrachten Zeugen zum Gegenstand konkurrierender Zuständigkeit.
 - **Essek:** Einreise Quorras außerhalb eines sofort isolierten Zugriffs erhöht seinen Handlungsdruck.
 
 ### Übergang
@@ -333,7 +333,7 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 - **Haltung / Verhalten:** echtes Vertrauen, aber kein Blankoscheck. Ruhig, klar, entschlossen. Am Tor noch souverän; auf dem Weg merklich vorsichtiger.
 - **Weiß:** den ursprünglichen Auftrag der Bright Queen und die bisherige Verlässlichkeit der Gruppe.
 - Vor der Tor-Szene wusste sie **NICHT**, dass Essek persönlich hinter dem Sicherstellungsbefehl steht.
-- **Was verändert die Haltung:** unnötige Gewalt gegen die Aurora Watch belastet ihr Vertrauen; nachvollziehbare Argumentation stärkt es.
+- **Was verändert die Haltung:** unnötige Gewalt gegen die [Aurora Watch](../fraktionen/Aurora-Watch.md) belastet ihr Vertrauen; nachvollziehbare Argumentation stärkt es.
 
 ### Gesprächsschnipsel – direkt nach dem Tor
 
@@ -640,7 +640,7 @@ Nur für Dinge, die keiner einzelnen Szene sinnvoll zugeordnet werden können.
 
 ## Tatsächliche Ereignisse
 
-Die Gruppe erreichte [Rosohna](../orte/Rosohna.md) mit [Quorra](../npcs/Vaeril-Quorra.md). Am Tor überzeugte [Kharne](../17-SC-Kharne.md) die [Aurora Watch](../fraktionen/Kryn-Dynasty.md), einen Boten zur [Bright Queen](../npcs/Leylas-Kryn.md) zu schicken und um eine unmittelbare Audienz zu bitten. Eine sofortige Audienz war nicht möglich; die Gruppe durfte mit Quorra unter Begleitung der Aurora Watch eintreten. Kurz innerhalb der Stadt übernahm [Taz’na](../npcs/Tazna-Bel-Vereth.md) die Verantwortung, führte die Gruppe in ein geschütztes Haus und versuchte auf dem Weg mögliche Verfolger abzuschütteln. Dort sprach die Gruppe mit ihr über den im Zadash-Labor verwendeten Luxon Beacon. Taz’na kündigte an, noch am selben Tag eine Audienz bei der Bright Queen zu organisieren. Sie berichtete außerdem, dass [Essek](../npcs/Essek-Thelyss.md) die Tunneluntersuchungen unter Rosohna anführt, [Ryxxar](../18-SC-Ryxxar.md) dort faktisch seine rechte Hand war und Ryxxar vor ein bis zwei Wochen verschwand. Mehrere Suchversuche blieben erfolglos. Als Taz’na das Haus verlassen wollte, klopfte es an der Tür.
+Die Gruppe erreichte [Rosohna](../orte/Rosohna.md) mit [Quorra](../npcs/Vaeril-Quorra.md). Am Tor überzeugte [Kharne](../17-SC-Kharne.md) die [Aurora Watch](../fraktionen/Aurora-Watch.md), einen Boten zur [Bright Queen](../npcs/Leylas-Kryn.md) zu schicken und um eine unmittelbare Audienz zu bitten. Eine sofortige Audienz war nicht möglich; die Gruppe durfte mit Quorra unter Begleitung der Aurora Watch eintreten. Kurz innerhalb der Stadt übernahm [Taz’na](../npcs/Tazna-Bel-Vereth.md) die Verantwortung, führte die Gruppe in ein geschütztes Haus und versuchte auf dem Weg mögliche Verfolger abzuschütteln. Dort sprach die Gruppe mit ihr über den im Zadash-Labor verwendeten Luxon Beacon. Taz’na kündigte an, noch am selben Tag eine Audienz bei der Bright Queen zu organisieren. Sie berichtete außerdem, dass [Essek](../npcs/Essek-Thelyss.md) die Tunneluntersuchungen unter Rosohna anführt, [Ryxxar](../18-SC-Ryxxar.md) dort faktisch seine rechte Hand war und Ryxxar vor ein bis zwei Wochen verschwand. Mehrere Suchversuche blieben erfolglos. Als Taz’na das Haus verlassen wollte, klopfte es an der Tür.
 
 ## Neue Spielerinformationen
 
@@ -652,7 +652,7 @@ Durch das Spiel wurden keine neuen verborgenen DM-Wahrheiten festgelegt.
 
 ## NPC-/SC-Veränderungen
 
-[Taz’na](../npcs/Tazna-Bel-Vereth.md) ist wieder aktiv in [Rosohna](../orte/Rosohna.md) und hat gegenüber der [Aurora Watch](../fraktionen/Kryn-Dynasty.md) Verantwortung für Gruppe und [Quorra](../npcs/Vaeril-Quorra.md) übernommen. [Ryxxars](../18-SC-Ryxxar.md) Status ist nun offen bekannt: seit ein bis zwei Wochen vermisst.
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) ist wieder aktiv in [Rosohna](../orte/Rosohna.md) und hat gegenüber der [Aurora Watch](../fraktionen/Aurora-Watch.md) Verantwortung für Gruppe und [Quorra](../npcs/Vaeril-Quorra.md) übernommen. [Ryxxars](../18-SC-Ryxxar.md) Status ist nun offen bekannt: seit ein bis zwei Wochen vermisst.
 
 ## Clocks / Fronten
 

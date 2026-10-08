@@ -107,7 +107,7 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
 - SC-Dossiers `12`–`18`
 - [`19-Folker-Lighttrapper-Backstory.md`](19-Folker-Lighttrapper-Backstory.md)
 - NPC-Dossiers unter [`npcs/`](npcs/), eine Datei pro Figur; Übersicht in [`20-NPCs.md`](20-NPCs.md)
-- Fraktionsdossiers unter [`fraktionen/`](fraktionen/), eine Datei pro Fraktion oder Institution; Übersicht in [`21-Fraktionen.md`](21-Fraktionen.md)
+- Fraktionsdossiers unter [`fraktionen/`](fraktionen/), eine Datei pro Fraktion oder Institution, auch für kleinere Gruppierungen wie Wachen oder Netzwerke (mit Feld `Übergeordnet`); Übersicht in [`21-Fraktionen.md`](21-Fraktionen.md)
 - Ortsdossiers unter [`orte/`](orte/), eine Datei pro Stadt oder Region; Übersicht in [`22-Orte.md`](22-Orte.md)
 
 Die Übersichten `20`–`22` sind reine Navigation. Sie listen die Dossiers ihres Ordners und tragen selbst keine fachliche Wahrheit.

@@ -13,7 +13,7 @@
 
 ### Tor und Aurora Watch
 
-Bei der Rückkehr mit [Quorra](../npcs/Vaeril-Quorra.md) hielt die [Aurora Watch](../fraktionen/Kryn-Dynasty.md) die Gruppe am Tor an. [Kharne](../17-SC-Kharne.md) erreichte, dass die Frage nach einer Audienz nach oben weitergegeben wurde. Die Gruppe durfte mit Quorra eintreten, begleitet und überwacht von der Aurora Watch.
+Bei der Rückkehr mit [Quorra](../npcs/Vaeril-Quorra.md) hielt die [Aurora Watch](../fraktionen/Aurora-Watch.md) die Gruppe am Tor an. [Kharne](../17-SC-Kharne.md) erreichte, dass die Frage nach einer Audienz nach oben weitergegeben wurde. Die Gruppe durfte mit Quorra eintreten, begleitet und überwacht von der Aurora Watch.
 
 ### Lucid Bastion
 

@@ -65,13 +65,13 @@ Das ist für Alia enorm wichtig: Ihre Vergangenheit bleibt damit nicht etwas, da
 
 # Hinter dem Vorhang – DESIGN / PROPOSAL
 
-Für die operative DM-Fassung sollte Alias Geschichte nicht bei „sie bekam einmal einen Auftrag“ stehen bleiben. Ihre Linie wird stärker, wenn man sie als Beispiel dafür liest, wie die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) Menschen außerhalb ihrer offiziellen Strukturen benutzt: nicht als eingeweihte Magister oder Volstrucker, sondern als nützliche, plausible, austauschbare Werkzeuge.
+Für die operative DM-Fassung sollte Alias Geschichte nicht bei „sie bekam einmal einen Auftrag“ stehen bleiben. Ihre Linie wird stärker, wenn man sie als Beispiel dafür liest, wie die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) Menschen außerhalb ihrer offiziellen Strukturen benutzt: nicht als eingeweihte Magister oder [Volstrucker](fraktionen/Volstrucker.md), sondern als nützliche, plausible, austauschbare Werkzeuge.
 
 ## DESIGN / PROPOSAL – Warum Alia für die Assembly interessant war
 
 Alia vereint mehrere Eigenschaften, die sie für eine solche Schattenlinie ideal machen: Sie ist sozial randständig, beweglich, schwer nachverfolgbar, an Heimlichkeit gewöhnt, mit Gewalt vertraut und nicht institutionell geschützt. Gleichzeitig besitzt sie mit ihren Flügeln und ihrer Erscheinung eine Präsenz, die sie gesellschaftlich angreifbar, aber operativ unberechenbar macht.
 
-Für eine Organisation wie die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) ist genau das attraktiv. Nicht jede Aufgabe erfordert einen Volstrucker. Manche Aufgaben brauchen jemanden, der abgestritten werden kann.
+Für eine Organisation wie die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) ist genau das attraktiv. Nicht jede Aufgabe erfordert einen [Volstrucker](fraktionen/Volstrucker.md). Manche Aufgaben brauchen jemanden, der abgestritten werden kann.
 
 ## DESIGN / PROPOSAL – Art der Rekrutierung
 

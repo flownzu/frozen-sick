@@ -16,8 +16,8 @@ Verlassene, von Untoten und Fallen gesicherte Forschungsanlage. Die Gruppe errei
 
 - Die Gruppe fand dort das Heilmittel gegen Frozen Sick und rettete [Ryxxar](../18-SC-Ryxxar.md).
 - [Faith](../14-SC-Faith.md) tötete den untoten Forscher [Ferol Sal](../npcs/Ferol-Sal.md), obwohl noch Raum für Verhandlungen bestand.
-- [Nym](../12-SC-Nym-Lueltar.md) erlebte Fragmente seiner Vergangenheit; ein Dolch mit Assembly-Symbolik und der Begriff „[Vollstrucker](../fraktionen/Cerberus-Assembly.md)“ tauchten auf.
-- Zwei Agenten der Cerberus Assembly tauchten auf, als Faith allein zurückblieb. Die Gruppe tötete sie, doch eine Nachricht über ein „Subjekt mit Flügeln“ ging noch über das Shadow Network hinaus.
+- [Nym](../12-SC-Nym-Lueltar.md) erlebte Fragmente seiner Vergangenheit; ein Dolch mit Assembly-Symbolik und der Begriff „[Vollstrucker](../fraktionen/Volstrucker.md)“ tauchten auf.
+- Zwei Agenten der [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) tauchten auf, als Faith allein zurückblieb. Die Gruppe tötete sie, doch eine Nachricht über ein „Subjekt mit Flügeln“ ging noch über das [Shadow Network](../fraktionen/Shadow-Network.md) hinaus.
 - Der Ursprung des Sporenkomplexes Rhigorrha crystallis ist mit Salsvault verknüpft; siehe [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md), Phase I.
 
 ### Syrinlya

@@ -12,9 +12,9 @@
 ## Struktur und Mittel
 
 - **Magister** – Folker Lighttrapper ist Magister und Leiter von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md). [Trent Ikithon](../npcs/Trent-Ikithon.md) ist Führungsfigur der Assembly und verfügt über Gewaltmittel und Volstrucker; andere Magister über Schulen, Titel und eigene Forschungsbereiche.
-- **Volstrucker** – operative Gewalt- und Sicherheitskräfte. [Nasim Wisetree](../npcs/Nasim-Wisetree.md) war Volstrucker und Sicherheitsfigur der VESTRIS-Phase IV. Volstrucker verschleppten [Lioras](../15-SC-Liora.md) Eltern. In [Nyms](../12-SC-Nym-Lueltar.md) Visionen und im Recap erscheint der Begriff als „Vollstrucker“.
-- **Shadow Network** – verdeckter Nachrichtenkanal. Die Agenten in [Salsvault](../orte/Eiselcross.md) meldeten darüber ein „Subjekt mit Flügeln“; das Pergamentfragment aus dem Beobachtungslager bei [Graukiel](../orte/Graukiel.md) war Teil einer Shadow-Network-Kommunikation.
-- **Agenten und Angriffstrupps** – zwei Agenten in Salsvault; auf See ein Divination Wizard mit mehreren Agenten, die die Gruppe lebend in ihre Gewalt bringen wollten.
+- **[Volstrucker](Volstrucker.md)** – operative Gewalt- und Sicherheitskräfte der Assembly; eigenes Dossier.
+- **[Shadow Network](Shadow-Network.md)** – verdeckter Nachrichtenkanal der Assembly; eigenes Dossier.
+- **Agenten und Angriffstrupps** – zwei Agenten in [Salsvault](../orte/Eiselcross.md); auf See ein Divination Wizard mit mehreren Agenten, die die Gruppe lebend in ihre Gewalt bringen wollten.
 - **Abstreitbare Werkzeuge** – Die Assembly setzt auch Personen außerhalb ihrer Strukturen ein. Ein namenloser Kontakt aus der Assembly oder ihrem direkten Umfeld rekrutierte [Alia](../13-SC-Alia.md) für einzelne Aufträge, ohne sie in die Organisation aufzunehmen.
 - **Folkers Infrastruktur** – Ein wachsender Teil der sensiblen Arbeit der Assembly läuft über Beschaffung, Sicherheitsfreigaben und Datensysteme, die Folker kontrolliert. Details in [`19-Folker-Lighttrapper-Backstory.md`](../19-Folker-Lighttrapper-Backstory.md).
 
@@ -28,7 +28,7 @@
 
 - [Folker Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) – Magister, Architekt von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md)
 - [Trent Ikithon](../npcs/Trent-Ikithon.md) – Führungsfigur, Erster Königlicher Berater
-- [Nasim Wisetree](../npcs/Nasim-Wisetree.md) – Volstrucker
+- [Nasim Wisetree](../npcs/Nasim-Wisetree.md) – [Volstrucker](Volstrucker.md)
 - [Vaeril Quorra](../npcs/Vaeril-Quorra.md) – ehemaliger leitender Arkanist, de facto Gefangener; inzwischen bei der Gruppe
 
 ## Verhältnis zur Gruppe
@@ -43,8 +43,8 @@ Einzelheiten stehen in den SC-Dossiers.
 
 - [Nym](../12-SC-Nym-Lueltar.md) – [Nasim](../npcs/Nasim-Wisetree.md) lieferte ihn der Assembly aus. DM-Wahrheit: An ihm wurde experimentiert.
 - [Alia](../13-SC-Alia.md) – frühere abstreitbare Asset-Linie; Nasim legte sie offen.
-- [Faith](../14-SC-Faith.md) – über das Shadow Network als „Subjekt mit Flügeln“ gemeldet.
-- [Liora](../15-SC-Liora.md) – Eltern von Volstruckern verschleppt; arbeitete verdeckt in den [Halls of Erudition](../orte/Zadash.md).
+- [Faith](../14-SC-Faith.md) – über das [Shadow Network](Shadow-Network.md) als „Subjekt mit Flügeln“ gemeldet.
+- [Liora](../15-SC-Liora.md) – Eltern von [Volstruckern](Volstrucker.md) verschleppt; arbeitete verdeckt in den [Halls of Erudition](../orte/Zadash.md).
 - [Teclis](../16-SC-Teclis-Aenerion.md) – Ausbildung bei einem Assembly-nahen Lehrer.
 - [Kharne](../17-SC-Kharne.md) – Assembly-/Imperiumsvergangenheit gesetzt, Details offen.
 

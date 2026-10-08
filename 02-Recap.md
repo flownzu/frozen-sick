@@ -48,8 +48,8 @@
 - Ankunft in [Salsvault](orte/Eiselcross.md) und Erkundung der alten, von Untoten und Fallen gesicherten Einrichtung.
 - Fund des Heilmittels gegen Frozen Sick und erfolgreiche Behandlung von [Ryxxar](18-SC-Ryxxar.md).
 - [Faith](14-SC-Faith.md) tötet den untoten Forscher [Ferol Sal](npcs/Ferol-Sal.md), obwohl noch Raum für Verhandlungen bestand.
-- [Nyms](12-SC-Nym-Lueltar.md) Visionen, der Dolch mit Assembly-Symbolik und der Begriff „[Vollstrucker](fraktionen/Cerberus-Assembly.md)“ vertiefen das Mysterium um seine Vergangenheit.
-- Faith bleibt später allein zurück, woraufhin zwei Agenten der Cerberus Assembly auftauchen; die Gruppe stellt und tötet sie, doch eine Nachricht wird noch über das Shadow Network gesendet.
+- [Nyms](12-SC-Nym-Lueltar.md) Visionen, der Dolch mit Assembly-Symbolik und der Begriff „[Vollstrucker](fraktionen/Volstrucker.md)“ vertiefen das Mysterium um seine Vergangenheit.
+- Faith bleibt später allein zurück, woraufhin zwei Agenten der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) auftauchen; die Gruppe stellt und tötet sie, doch eine Nachricht wird noch über das [Shadow Network](fraktionen/Shadow-Network.md) gesendet.
 
 ## Neue Erkenntnisse
 
@@ -402,14 +402,14 @@
 
 ## Kurzfassung
 
-- Die Gruppe erreicht [Rosohna](orte/Rosohna.md) mit [Vaeril Quorra](npcs/Vaeril-Quorra.md) und wird am Tor von der [Aurora Watch](fraktionen/Kryn-Dynasty.md) abgefangen.
+- Die Gruppe erreicht [Rosohna](orte/Rosohna.md) mit [Vaeril Quorra](npcs/Vaeril-Quorra.md) und wird am Tor von der [Aurora Watch](fraktionen/Aurora-Watch.md) abgefangen.
 - [Kharne](17-SC-Kharne.md) überzeugt die Wachen, einen Boten zur [Bright Queen](npcs/Leylas-Kryn.md) zu schicken und um eine unmittelbare Audienz zu bitten, damit die Gruppe Quorra direkt vorführen kann.
 - Eine sofortige Audienz ist nicht möglich; die Gruppe darf Rosohna dennoch mit Quorra betreten, begleitet und überwacht von der Aurora Watch.
 - Wenige Meter innerhalb der Stadt trifft die Gruppe auf [Taz’na Bel’Vereth](npcs/Tazna-Bel-Vereth.md), die die Verantwortung für sie übernimmt und sie an einen geschützten Ort führt.
 
 ## Wichtige Szenen
 
-- Die [Aurora Watch](fraktionen/Kryn-Dynasty.md) hält die Gruppe am Zugang nach [Rosohna](orte/Rosohna.md) an und stellt [Quorras](npcs/Vaeril-Quorra.md) Status erneut zur Disposition.
+- Die [Aurora Watch](fraktionen/Aurora-Watch.md) hält die Gruppe am Zugang nach [Rosohna](orte/Rosohna.md) an und stellt [Quorras](npcs/Vaeril-Quorra.md) Status erneut zur Disposition.
 - [Kharne](17-SC-Kharne.md) erreicht mit seiner Argumentation, dass die Frage nach einer direkten Audienz bei der [Bright Queen](npcs/Leylas-Kryn.md) nach oben weitergegeben wird.
 - Die Audienz ist zu diesem Zeitpunkt nicht möglich; Quorra bleibt bei der Gruppe, während die Aurora Watch sie beim Eintritt begleitet.
 - [Taz’na](npcs/Tazna-Bel-Vereth.md) begegnet der Gruppe kurz nach dem Tor, übernimmt offiziell die Verantwortung und führt sie zu einem Haus innerhalb Rosohnas; auf dem Weg versucht sie mögliche Verfolger abzuschütteln.
@@ -466,7 +466,7 @@
 
 ## Kurzfassung
 
-[Taz’na](npcs/Tazna-Bel-Vereth.md) ging kurz nach [Esseks](npcs/Essek-Thelyss.md) Besuch, um die Audienz zu organisieren. Die Gruppe blieb mit [Quorra](npcs/Vaeril-Quorra.md) im Haus. In der Nacht kam Taz’na mit der Zusage der [Bright Queen](npcs/Leylas-Kryn.md) zurück. Essek hatte sich bei Leylas selbst als Teilnehmer vorgeschlagen, und sie hatte zugestimmt. Am nächsten Tag beschloss die Gruppe, Essek bei der Audienz zu beobachten statt ihn auszuschließen. Begleitet von Taz’na, Quorra und zwei Wachen der [Aurora Watch](fraktionen/Kryn-Dynasty.md) brach sie zur [Lucid Bastion](orte/Rosohna.md) auf und trat ein.
+[Taz’na](npcs/Tazna-Bel-Vereth.md) ging kurz nach [Esseks](npcs/Essek-Thelyss.md) Besuch, um die Audienz zu organisieren. Die Gruppe blieb mit [Quorra](npcs/Vaeril-Quorra.md) im Haus. In der Nacht kam Taz’na mit der Zusage der [Bright Queen](npcs/Leylas-Kryn.md) zurück. Essek hatte sich bei Leylas selbst als Teilnehmer vorgeschlagen, und sie hatte zugestimmt. Am nächsten Tag beschloss die Gruppe, Essek bei der Audienz zu beobachten statt ihn auszuschließen. Begleitet von Taz’na, Quorra und zwei Wachen der [Aurora Watch](fraktionen/Aurora-Watch.md) brach sie zur [Lucid Bastion](orte/Rosohna.md) auf und trat ein.
 
 ## Wichtige Szenen
 
@@ -477,7 +477,7 @@
 - Von der Kontaktaufnahme mit [Ryxxar](18-SC-Ryxxar.md) und seiner Warnung erzählte die Gruppe Taz’na nichts.
 - Alle Charaktere hielten eine volle Rast.
 - Am nächsten Morgen erhielt jedes Gruppenmitglied eine eigene Kopie der Akten. Die Gruppe beschloss, dass Esseks Anwesenheit ihr nützt: Sie will beobachten, wie er handelt und reagiert, insbesondere auf die Frage, warum er nie per Message Kontakt zu Ryxxar aufgenommen hat, während das der Gruppe gelang. Ohne handfeste Beweise will sie Essek nicht beschuldigen, da ihr seine Stellung in der [Dynastie](fraktionen/Kryn-Dynasty.md) bewusst ist. Ihre Entscheidung, Esseks Teilnahme mitzutragen, teilte sie Taz’na mit.
-- Die Gruppe brach mit Taz’na, Quorra und den beiden Taz’na gegenüber loyalen Wachen der Aurora Watch, [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk, zur [Lucid Bastion](orte/Rosohna.md) auf. Essek war seit seinem Besuch nicht mehr bei der Gruppe und ging nicht mit.
+- Die Gruppe brach mit Taz’na, Quorra und den beiden Taz’na gegenüber loyalen Wachen der [Aurora Watch](fraktionen/Aurora-Watch.md), [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk, zur [Lucid Bastion](orte/Rosohna.md) auf. Essek war seit seinem Besuch nicht mehr bei der Gruppe und ging nicht mit.
 - Vor dem Betreten der Bastion wirkte Teclis Gift of Alacrity auf Liora. Außerdem wirkte er Detect Magic, um eine mögliche magische Manipulation durch Essek zu bemerken.
 - Vor dem Gebäude drehte Taz’na sich noch einmal um und fragte, ob alle wirklich bereit seien. Dann traten sie ein.
 

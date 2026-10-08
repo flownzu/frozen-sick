@@ -14,7 +14,7 @@
 
 - **[Bright Queen](../npcs/Leylas-Kryn.md)** – Leylas Kryn herrscht über die Dynasty.
 - **Dunamantie und Tunneluntersuchung** – [Essek Thelyss](../npcs/Essek-Thelyss.md) ist hochrangiger Dunamantie-Experte und leitet die Untersuchung der Tunnelanlagen unter [Rosohna](../orte/Rosohna.md) bzw. die Spurensicherung dort.
-- **Aurora Watch** – Wache in Rosohna. Sie hielt die Gruppe bei der Rückkehr am Tor an und begleitete sie in die Stadt. [Biz’nuk](../npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk gehören dazu.
+- **[Aurora Watch](Aurora-Watch.md)** – Wache in Rosohna; eigenes Dossier.
 - **Luxon-Glaube** – Der Tempel des Luxon in [Jigow](../orte/Jigow.md) ist Ort von Ritual und Prüfung; [Vurelis Xol’Daeth](../npcs/Vurelis-Xol-Daeth.md) ist dort Ansprechpartner der Dynasty.
 - **Beacons** – Bei der ersten Audienz sprach Leylas über die verstummten Beacons. Im Resonator der [Halls of Erudition](../orte/Zadash.md) war ein Luxon Beacon gefangen. Nach dem VESTRIS-Dossier erklärt die Resonator-Struktur die Störungen im Kryn-Netzwerk.
 - **Militär** – Kryn-Krieger griffen auf See zugunsten der Gruppe ein; in den [Tiefpfaden](../orte/Xhorhas.md) unter der Penumbra traf die Gruppe auf einen verletzten Reitwurm der Dynasty.
@@ -25,7 +25,7 @@
 - [Leylas Kryn – die Bright Queen](../npcs/Leylas-Kryn.md)
 - [Essek Thelyss](../npcs/Essek-Thelyss.md)
 - [Taz’na Bel’Vereth](../npcs/Tazna-Bel-Vereth.md) – aus einer angesehenen Familie
-- [Biz’nuk und Tiz’nuk](../npcs/Biznuk-und-Tiznuk.md) – Aurora Watch
+- [Biz’nuk und Tiz’nuk](../npcs/Biznuk-und-Tiznuk.md) – [Aurora Watch](Aurora-Watch.md)
 - [Vurelis Xol’Daeth](../npcs/Vurelis-Xol-Daeth.md) – Luxon-Ansprechpartner in [Jigow](../orte/Jigow.md)
 - [Vaeril Quorra](../npcs/Vaeril-Quorra.md) – Kryn-Abtrünniger
 

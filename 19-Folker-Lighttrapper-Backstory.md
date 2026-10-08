@@ -154,7 +154,7 @@ Politisch verkaufte er das Projekt nie als persönlichen Krieg gegen die Götter
 
 Folker gewann dadurch nicht nur Geld und Labore, sondern Ausnahmen, Sondervollmachten und Zugriff auf Menschen, die seine Arbeit ermöglichten. Er lernte, dass politische Zustimmung häufig nicht aus echter Überzeugung bestand. Es genügte, mehreren Beteiligten jeweils einen anderen Grund zu geben, warum dieselbe Entscheidung in ihrem Interesse lag.
 
-Auch innerhalb der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) arbeitete er so. [Trent Ikithon](npcs/Trent-Ikithon.md) verfügte über Gewaltmittel und Volstrucker; andere Magister über Schulen, Titel und eigene Forschungsbereiche. Folker stellte ihnen Informationen, Ziele, Zugänge und Projekte zur Verfügung. Gleichzeitig sorgte er dafür, dass keine dieser Beziehungen völlig unabhängig von seinem Netzwerk funktionierte. Er musste die Assembly nicht beherrschen, solange ein wachsender Teil ihrer sensiblen Arbeit seine Infrastruktur benutzte.
+Auch innerhalb der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) arbeitete er so. [Trent Ikithon](npcs/Trent-Ikithon.md) verfügte über Gewaltmittel und [Volstrucker](fraktionen/Volstrucker.md); andere Magister über Schulen, Titel und eigene Forschungsbereiche. Folker stellte ihnen Informationen, Ziele, Zugänge und Projekte zur Verfügung. Gleichzeitig sorgte er dafür, dass keine dieser Beziehungen völlig unabhängig von seinem Netzwerk funktionierte. Er musste die Assembly nicht beherrschen, solange ein wachsender Teil ihrer sensiblen Arbeit seine Infrastruktur benutzte.
 
 ## Folkers heutige Macht
 

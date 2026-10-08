@@ -12,7 +12,7 @@ Konkrete Zukunftsplanung und offene Designentscheidungen gehören nicht hierher,
 
 ## Position
 
-Die Gruppe hat in [Rosohna](orte/Rosohna.md) die Lucid Bastion betreten, um vor der [Bright Queen](npcs/Leylas-Kryn.md) angehört zu werden. Bei ihr sind [Vaeril Quorra](npcs/Vaeril-Quorra.md), [Taz’na Bel’Vereth](npcs/Tazna-Bel-Vereth.md) und die beiden Taz’na gegenüber loyalen Wachen der [Aurora Watch](fraktionen/Kryn-Dynasty.md), [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk. Die Audienz hat noch nicht begonnen.
+Die Gruppe hat in [Rosohna](orte/Rosohna.md) die Lucid Bastion betreten, um vor der [Bright Queen](npcs/Leylas-Kryn.md) angehört zu werden. Bei ihr sind [Vaeril Quorra](npcs/Vaeril-Quorra.md), [Taz’na Bel’Vereth](npcs/Tazna-Bel-Vereth.md) und die beiden Taz’na gegenüber loyalen Wachen der [Aurora Watch](fraktionen/Aurora-Watch.md), [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk. Die Audienz hat noch nicht begonnen.
 
 ## Aktueller Akt
 
@@ -136,7 +136,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 ## Kryn Dynasty / Rosohna
 
-**Status:** [Leylas](npcs/Leylas-Kryn.md) hat die Audienz gewährt. Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Vereth.md) und zwei Wachen der [Aurora Watch](fraktionen/Kryn-Dynasty.md) die [Lucid Bastion](orte/Rosohna.md) betreten; die Audienz hat noch nicht begonnen.
+**Status:** [Leylas](npcs/Leylas-Kryn.md) hat die Audienz gewährt. Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Vereth.md) und zwei Wachen der [Aurora Watch](fraktionen/Aurora-Watch.md) die [Lucid Bastion](orte/Rosohna.md) betreten; die Audienz hat noch nicht begonnen.
 
 **Druck:** [Essek](npcs/Essek-Thelyss.md) nimmt mit Leylas’ Erlaubnis teil. Die Gruppe will ihn beobachten und ihn ohne handfeste Beweise nicht beschuldigen.
 
