@@ -163,7 +163,8 @@ Offizielle Exandria-NPCs ohne konkrete Kampagnenrelevanz werden nicht vorsorglic
 - **Ort:** Dwendalian Empire
 - **Rolle:** König des Dwendalian Empire vor der aktuellen Regimekrise.
 - **Öffentlicher Status:** Tot bzw. dauerhaft handlungsunfähig.
-- **DM-Wahrheit:** Dwendal hat den von der Cerberus Assembly organisierten Anschlag überlebt.
+- **DM-Wahrheit:** Dwendal hat den von der Cerberus Assembly organisierten Anschlag überlebt. Er misstraute der Assembly und stellte Nachforschungen über ihre Projekte an. Er rechnete mit einem Attentat und nutzte es, um sich tot zu stellen. Sein öffentlicher Tod ist damit von ihm selbst inszeniert.
+- **Offen:** wie genau er überlebt hat, wo er sich aufhält, wer eingeweiht ist, ob Eidys davon weiß und welches Ziel Dwendal gegenüber VESTRIS verfolgt (beenden oder selbst nutzen).
 
 ## Prinz Eidys
 
