@@ -54,6 +54,8 @@ Es wird direkt auf `main` gearbeitet, committet und nach `origin/main` gepusht. 
 
 Jeder fachliche Commit wird auch als Git-Commit festgeschrieben. Die Commit-Message benennt, was geändert wurde und warum, z. B. `Session-Commit: Esseks Besuch – Recap + HEAD aktualisiert`.
 
+Planungsänderungen an `CURRENT_WORK.md` werden während eines laufenden Planungsgesprächs nur in der Datei gesammelt, nicht nach jedem Delta committet. Ein gemeinsamer Git-Commit folgt, wenn der Planungsstrang vorerst abgeschlossen ist oder der DM es sagt.
+
 Ein Git-Commit allein macht eine Information nicht zu Kanon – die Regeln oben gelten unverändert.
 
 ## Stil
