@@ -30,6 +30,23 @@ Das aktuelle Gruppenlevel gehört als Runtime-Stand nach `00-Kampagnenstatus.md`
 
 Die DCs in der bestehenden Session-Prep sind eine gewachsene Hausbasis. Sie sind nicht am Regelwerk nachgerechnet und dürfen abweichen; maßgeblich ist, was am Tisch funktioniert.
 
+## Charakterbögen (D&D Beyond)
+
+Die Spielwerte der SC liegen auf D&D Beyond. Die Bögen sind öffentlich und werden bei Bedarf live abgerufen, nicht ins Repository kopiert.
+
+| SC | Spieler (DDB) | Bogen |
+|---|---|---|
+| Nym Lueltar | Crash1337 | [118694866](https://www.dndbeyond.com/characters/118694866) |
+| Alia | Salwinja | [119073484](https://www.dndbeyond.com/characters/119073484) |
+| Faith | Opuculus | [118695739](https://www.dndbeyond.com/characters/118695739) |
+| Liora | Sarah31435 | [157851571](https://www.dndbeyond.com/characters/157851571) |
+| Teclis Aenerion | Counvirter | [145089950](https://www.dndbeyond.com/characters/145089950) |
+| Kharne | Christophulus | [144978380](https://www.dndbeyond.com/characters/144978380) |
+
+Abruf als JSON ohne Login: `https://character-service.dndbeyond.com/character/v5/character/<ID>`. Werte wie AC, Saves und Zauber stehen dort nicht fertig berechnet, sondern als Basiswerte plus `modifiers`; Endwerte müssen daraus abgeleitet werden.
+
+Der Bogen ist maßgeblich für Spielwerte (Stats, Klasse, Zauber, Inventar, Ressourcen). Für Herkunft, Plot und Beziehungen bleibt das SC-Dossier maßgeblich. Weicht der Bogen vom Dossier ab, wird das gemeldet, nicht stillschweigend angeglichen.
+
 ## Kanon-Baseline
 
 Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon ist die bevorzugte Ausgangsbasis für NPCs, Orte, Fraktionen und Weltwissen, solange unser eigener Kampagnenkanon ihn nicht bewusst überschreibt. Ab Kampagnenbeginn bildet Frozen Sick eine eigene Continuity; späterer offizieller Kanon wird nicht automatisch rückwirkend übernommen. Externe Recherche folgt den Regeln in `CAMPAIGN_WORKFLOW.md`.

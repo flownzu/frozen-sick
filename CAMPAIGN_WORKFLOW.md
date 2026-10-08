@@ -153,6 +153,7 @@ Danach nur die für die Aufgabe relevanten Fachquellen laden.
 | Was planen wir gerade konkret? | `CURRENT_WORK.md` bzw. nach Build das aktive Session-Dokument |
 | Was ist über VESTRIS fachlich wahr? | `10-Projekt-VESTRIS-Dossier.md` |
 | Was ist über eine Figur fachlich wahr? | jeweiliges SC-Dossier, `19` oder `20` |
+| Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | D&D-Beyond-Bogen, live abgerufen (IDs in `README.md`) |
 | Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |
 | Was ist die stabile Kampagnenprämisse? | `README.md` |
 

@@ -43,6 +43,7 @@ Die Commands sind Einstiegspunkte, keine eigene Regelquelle. Stößt der DM dens
 - **Nur auf Freigabe persistieren.** Ein fachlicher Commit erfolgt bei eindeutiger Ansage („Committe das“, „Das ist gesetzt“, „Übernimm das“) oder wenn der DM konkret an einem Eintrag arbeitet und endgültige Änderungen vorgibt.
 - **Nach dem Spiel nur den bestätigten Verlauf übernehmen.** Ungespielte Prep wird niemals nachträglich als geschehen deklariert.
 - **Sprache:** Die Wissensbasis ist auf Deutsch. Neue Inhalte ebenfalls auf Deutsch schreiben.
+- **Spielwerte der SC** kommen live von D&D Beyond. Bogen-IDs und Abrufweg stehen in `README.md`, Abschnitt „Charakterbögen“.
 - **Während des Spiels wird nichts committet.** Im Live-Modus (Abschnitt 14) gehen Tischnotizen ausschließlich in die Live-Notizen des aktiven Session-Dokuments.
 
 ## Git
