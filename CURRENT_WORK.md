@@ -37,6 +37,15 @@ Die Gruppe hat mit Quorra, Taz’na und den Wachen Biz’nuk und Tiz’nuk die L
 - **Offen:** Welche weiteren Gegenstände außer den Shackles aus der Waffenkammer stammen, weiß der DM nicht sicher (vermutlich eines der Arcane Grimoires sowie Wand of the War Mage +1 oder Cloak of Protection).
 - **Abhängigkeit:** Wie großzügig Leylas ist, hängt vom Verlauf der Audienz ab, etwa davon, ob Quorra vollständig übergeben und Essek offen belastet wird.
 
+## Angenommene Planung – Malriks Kontakt (Dwendal-Linie)
+
+Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „Dwendals Comeback“.
+
+- **Message von Malrik an Teclis** (Sending, 25 Wörter, Teclis kann mit bis zu 25 Wörtern antworten):
+  > „Lebe noch. Untergetaucht. Jemand, der tot sein sollte, will eure Beweise sehen. Sagt niemandem davon. Antwort nur über diesen Weg.“
+- Malrik nennt weder Dwendal noch einen Ort, weil er nicht weiß, wer mithört. Die Gruppe soll selbst darauf kommen, wer gemeint ist; eine Verwechslung mit Ryxxar ist möglich.
+- **Offen:** Zeitpunkt bzw. Auslöser der Nachricht und was Malrik auf Teclis' Antwort erwidert.
+
 ## Offene sessionübergreifende Fragen
 
 - Ryxxars genaue Entdeckung, physischer Aufenthaltsort innerhalb der Phasenanlage, Ablauf der Gefangensetzung und konkrete Befreiungsmechanik.
