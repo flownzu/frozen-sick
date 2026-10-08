@@ -22,6 +22,12 @@ Der Konflikt ist kein einfaches „Empire gegen Dynasty“. Beide Seiten besitze
 - Wahrheit vs. politische Macht
 - Freiheit vs. Sicherheit
 
+## Spielsystem
+
+**Noch nicht hinterlegt.** System und Regelstand (etwa D&D 5e 2014 oder 2024) sind in der Wissensbasis nicht festgehalten. Die DCs in der bestehenden Session-Prep sind eine gewachsene Hausbasis, keine am Regelwerk geprüften Werte. Vor levelabhängigen oder regelkritischen Vorschlägen beim DM nachfragen.
+
+Das aktuelle Gruppenlevel gehört als Runtime-Stand nach `00-Kampagnenstatus.md`, nicht hierher.
+
 ## Kanon-Baseline
 
 Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon ist die bevorzugte Ausgangsbasis für NPCs, Orte, Fraktionen und Weltwissen, solange unser eigener Kampagnenkanon ihn nicht bewusst überschreibt. Ab Kampagnenbeginn bildet Frozen Sick eine eigene Continuity; späterer offizieller Kanon wird nicht automatisch rückwirkend übernommen. Externe Recherche folgt den Regeln in `CAMPAIGN_WORKFLOW.md`.

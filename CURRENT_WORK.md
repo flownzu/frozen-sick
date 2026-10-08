@@ -6,6 +6,8 @@
 >
 > **Lifecycle:** PREP
 >
+> **Nächster Build, Review ausstehend:** [SESSION – Die Rettung aus der Phasenkapsel](sessions/2026-10-08-Die-Rettung-aus-der-Phasenkapsel.md) · PREP
+>
 > **Last committed session:** [SESSION – Esseks Auftritt und die Audienz bei der Bright Queen](sessions/2026-09-23-Esseks-Auftritt-und-die-Audienz.md)
 
 ## Aktueller Arbeitsstand
@@ -28,4 +30,4 @@ Gruppe mit Quorra in Taz’nas Haus, nach Esseks Abgang und Ryxxars verzögerter
 
 ## Nächster Schritt
 
-Mit dem aktiven Build spielen oder gezielt die Rettung aus der Phasenkapsel weiterplanen. Nach dem Spiel ausschließlich den bestätigten Verlauf committen.
+Mit dem aktiven Build spielen. Die Rettung aus der Phasenkapsel ist als Folgebuild vorbereitet, aber noch nicht freigegeben – die sechs Prep-Grenzen dort sind vor dem Spiel zu entscheiden. Nach dem Spiel ausschließlich den bestätigten Verlauf committen.
