@@ -26,6 +26,8 @@ Akt V – Rückkehr nach Rosohna / Wahrheit unter Druck.
 - Essek bedankte sich zum Abschied für die heldenhaften Taten in Zadash und ging. Vom dort verwendeten Luxon Beacon erfuhr er nichts.
 - Nach seinem Weggang kontaktierte die Gruppe Ryxxar mit Message. Seine Antwort erreichte sie durch das Phasenfeld eine Minute verzögert und warnte vor Essek. Die Session endete bei der Beratung, ob und wie diese Warnung ohne handfeste Beweise vorgebracht werden soll. Die Audienz hat noch nicht stattgefunden.
 
+> **OPEN QUESTION – Taz'nas Aufbruch.** `CURRENT_WORK.md` hält unter Berufung auf einen „ergänzten Spielbericht" fest, dass Taz'na nach Esseks Besuch aufgebrochen ist, um die Audienz zu organisieren, und der aktive Build setzt darauf auf. Hier im HEAD ist es nicht eingetragen, weil der DM noch nicht bestätigt hat, ob es gespielt wurde oder Planung ist. Bis dahin gilt dieser Punkt als **ungesichert** – nicht als widerlegt. Siehe `CURRENT_WORK.md`.
+
 ## Aktive Gruppe
 
 **Gruppenlevel 6** (sechs Charaktere). System und Regelstand: siehe `README.md`.
