@@ -41,6 +41,7 @@ Die wiederkehrenden Rituale dieses Workflows liegen als Slash-Commands in `.clau
 | `/session-commit` | gespielte Session mergen | 9 |
 | `/commit` | eine bestätigte Einzelinformation setzen | 8 |
 | `/spieler-recap` | vorlesbaren Recap für den Tisch erzeugen | – |
+| `/live` | Co-DM während des Spielabends | 14 |
 
 Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, wenn der DM ihn in eigenen Worten anstößt – „Committe die Session“ bleibt gleichwertig zu `/session-commit`.
 
@@ -573,7 +574,43 @@ Beim Erstellen oder größeren Umbauen eines aktiven Dokuments wird dieses Desig
 
 ---
 
-## 14. Architektur-Freeze
+## 14. Live am Spieltisch – Co-DM-Modus
+
+Neben der Prep zwischen den Sessions wird Claude auch während des Spiels als Co-DM genutzt. Dafür gelten eigene Regeln, weil am Tisch keine Zeit für die üblichen Zwischenschritte ist.
+
+> Command: `/live`
+
+### Grundregel
+
+> **Während des Spiels wird nichts committet.**
+
+Alles, was am Tisch entsteht, geht ausschließlich in die **Live-Notizen der laufenden Szene** im aktiven Session-Dokument. Recap, Kampagnenstatus, Masterplan und Dossiers werden während einer Session nicht angefasst – auch nicht „schnell zwischendurch". Der Merge erfolgt später über Abschnitt 9.
+
+Begründung: Am Tisch ist nicht entscheidbar, was gespielter Kanon wird und was eine Volte nimmt. Ein Eintrag in `00-Kampagnenstatus.md` mitten in der Session behauptet eine Wahrheit, die zwanzig Minuten später überholt sein kann.
+
+### Was im Live-Modus gebraucht wird
+
+- **Schnelle Regelauskunft** nach dem in `README.md` hinterlegten Regelstand. Kurz, ohne Herleitung, mit Seiten- oder Quellenangabe nur auf Nachfrage.
+- **Stat Blocks und DCs** auf Abruf, passend zum Gruppenlevel aus `00-Kampagnenstatus.md`.
+- **NPC-Stimme** im Rahmen des jeweiligen Dossiers. Keine neuen Motive erfinden; wo das Dossier schweigt, improvisiert der DM, nicht Claude.
+- **Namen und Kleinigkeiten** für ungeplante NPCs, Orte, Gegenstände.
+- **Mitschrift**: was tatsächlich passiert ist, in die Live-Notizen der Szene.
+- **Konsequenzvorschläge** aus etablierten Motiven und Fronten, ausdrücklich als Vorschlag markiert.
+
+### Harte Grenzen im Live-Modus
+
+- Keine Änderung an Source-of-Truth-Dokumenten. Auch kein Git-Commit, außer der DM verlangt ihn ausdrücklich.
+- Keine neue DM-Wahrheit setzen. Wenn der DM am Tisch etwas festlegt, wandert es in die Live-Notizen mit dem Vermerk `am Tisch gesetzt`, nicht in die Dossiers.
+- Improvisierte Fakten werden als improvisiert gekennzeichnet, damit beim Session-Commit erkennbar ist, was bewusst entschieden und was nur schnell erfunden wurde.
+- Antworten kurz halten. Am Tisch zählt Tempo; ausführliche Analyse gehört in die Prep.
+
+### Übergang zum Commit
+
+Nach der Session wird der Lifecycle auf `PLAYED` gesetzt. Die Live-Notizen sind dann das Rohmaterial für `/session-commit`. Was dort nicht steht, ist nicht passiert.
+
+---
+
+## 15. Architektur-Freeze
 
 Nach dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **feature-frozen**. Neue Meta-Dokumente, neue Statusschichten oder zusätzliche parallele Übersichten werden nicht vorsorglich eingeführt.
 

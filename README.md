@@ -24,9 +24,11 @@ Der Konflikt ist kein einfaches „Empire gegen Dynasty“. Beide Seiten besitze
 
 ## Spielsystem
 
-**Noch nicht hinterlegt.** System und Regelstand (etwa D&D 5e 2014 oder 2024) sind in der Wissensbasis nicht festgehalten. Die DCs in der bestehenden Session-Prep sind eine gewachsene Hausbasis, keine am Regelwerk geprüften Werte. Vor levelabhängigen oder regelkritischen Vorschlägen beim DM nachfragen.
+**D&D 5e, Regelstand 2014.** Nicht die 2024er Revision – bei Regelfragen, Zaubern, Stat Blocks und Encounter-Budgets gilt durchgehend die 2014er Fassung.
 
 Das aktuelle Gruppenlevel gehört als Runtime-Stand nach `00-Kampagnenstatus.md`, nicht hierher.
+
+Die DCs in der bestehenden Session-Prep sind eine gewachsene Hausbasis. Sie sind nicht am Regelwerk nachgerechnet und dürfen abweichen; maßgeblich ist, was am Tisch funktioniert.
 
 ## Kanon-Baseline
 

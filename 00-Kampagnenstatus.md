@@ -28,7 +28,7 @@ Akt V – Rückkehr nach Rosohna / Wahrheit unter Druck.
 
 ## Aktive Gruppe
 
-**Gruppenlevel:** noch nicht in der Wissensbasis hinterlegt. Bis zur Angabe durch den DM keine levelabhängigen Encounter-Stärken oder DCs vorschlagen, sondern nachfragen.
+**Gruppenlevel 6** (sechs Charaktere). System und Regelstand: siehe `README.md`.
 
 - Nym Lueltar
 - Alia
