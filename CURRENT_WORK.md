@@ -2,32 +2,33 @@
 
 > **PLANNING STATE – NOT CANON**
 >
-> **Active Build:** [SESSION – Die Audienz und Ryxxars Spur](sessions/2026-10-01-Die-Audienz-und-Ryxxars-Spur.md)
+> **Active Build:** keiner – neuer Build für die Audienz steht aus
 >
-> **Lifecycle:** PREP
+> **Lifecycle:** –
 >
 > **Nächster Build, Review ausstehend:** [SESSION – Die Rettung aus der Phasenkapsel](sessions/2026-10-08-Die-Rettung-aus-der-Phasenkapsel.md) · PREP
 >
-> **Last committed session:** [SESSION – Esseks Auftritt und die Audienz bei der Bright Queen](sessions/2026-09-23-Esseks-Auftritt-und-die-Audienz.md)
+> **Last committed session:** [SESSION – Die Audienz und Ryxxars Spur](sessions/2026-10-01-Die-Audienz-und-Ryxxars-Spur.md) (Recap: „Die Nacht vor der Audienz“)
 
 ## Aktueller Arbeitsstand
 
-Der DM hat den Vorschlag für die Fortsetzung angenommen und den Session-Build beauftragt. Das aktive Session-Dokument übernimmt die konkrete Prep-Ownership: Beratung nach Ryxxars Warnung, Audienz, unabhängige Suchspur, Esseks reaktive Fluchtvorbereitung und optionaler Einstieg am Wartungszugang.
+Die Session vom 01.10.2026 ist nachgetragen. Gespielt wurde nur der Weg bis in die Lucid Bastion. Die ungespielten Szenen 2 bis 4 des Builds (Audienz, Suchberichte, Wartungszugang) sind historische Prep und können als Material für den neuen Build dienen. Sie setzen aber teils Dinge voraus, die so nicht gespielt wurden. Insbesondere weiß Taz’na nichts von Ryxxars Warnung, und Esseks Teilnahme ist bereits von Leylas entschieden.
 
-Alle weiteren Änderungen dieser Session erfolgen direkt im aktiven Build. Die bisherigen ungespielten Audienz-Szenen im abgeschlossenen Vorgängerdokument sind historische Prep; für die Fortsetzung gilt der neue Build. Recap und operativer Kampagnenstatus bleiben beim zuletzt gespielten Stand.
+Nächster Strang: neuen Build für die Audienz über `/session-prep` erstellen.
 
 ## Fortsetzungspunkt
 
-Gruppe mit Quorra in Taz’nas Haus, nach Esseks Abgang und Ryxxars verzögerter Warnung. Laut ergänztem Spielbericht ist Taz’na nach Esseks Besuch ebenfalls aufgebrochen, um die Audienz bei der Bright Queen zu organisieren (**Status unklar**, siehe offene Fragen). Die Charaktere sind müde und wollen schlafen; eine bereits absolvierte Rast ist nicht bestätigt. Audienz und Übergabe der Suchberichte haben noch nicht stattgefunden. Essek kennt den Beacon-Fund und Ryxxars Kontakt zu Beginn nicht. Der aktive Build wurde auf diesen Einstieg korrigiert; er bereitet die Nachtruhe und anschließend Taz’nas Rückkehr vor.
+Die Gruppe hat mit Quorra, Taz’na und den Wachen Biz’nuk und Tiz’nuk die Lucid Bastion betreten; die Audienz hat noch nicht begonnen. Essek nimmt auf eigenen Vorschlag mit Leylas’ Erlaubnis teil; er war seit seinem Besuch nicht mehr bei der Gruppe. Die Gruppe will ihn beobachten und fragen, warum er Ryxxar nie per Message kontaktiert hat, ihn aber ohne handfeste Beweise nicht beschuldigen. Ryxxars Warnung kennt nur die Gruppe. Alle haben eine volle Rast hinter sich und eine eigene Kopie von Lioras Unterlagen. Esseks Suchberichte stehen aus.
 
 ## Offene sessionübergreifende Fragen
 
-- **OPEN QUESTION – Taz’nas Aufbruch:** Dass Taz’na nach Esseks Besuch aufgebrochen ist, um die Audienz zu organisieren, steht nur hier und beruft sich auf einen „ergänzten Spielbericht“. In `00-Kampagnenstatus.md` und `02-Recap.md` fehlt es. Damit trägt die Staging-Datei gespieltes Geschehen, das der HEAD nicht kennt – nach Abschnitt 3 des Workflows unzulässig. Zu entscheiden: Ist es gespielter Kanon (dann per `/commit` in Status und Recap) oder war es Planung (dann hier als solche kennzeichnen)? Bis dahin baut der aktive Build darauf auf, ohne dass es gesichert ist.
 - Ryxxars genaue Entdeckung, physischer Aufenthaltsort innerhalb der Phasenanlage, Ablauf der Gefangensetzung und konkrete Befreiungsmechanik.
 - **IDEA:** Bei der späteren Suche/Rettung Ryxxars kann Teclis’ Fractured Eye of Ioun auf das Phasenfeld reagieren. Kein direktes „Ryxxar-GPS“: Das Auge macht die temporale Anomalie bzw. Überlagerung wahrnehmbar und liefert der Gruppe einen Ansatz, sie zu verfolgen oder zu öffnen.
 - Bei weiterer Verfolgung Esseks: genaue Lage des vorbereiteten Rückzugsorts, Route an die Menagerie Coast und mögliche neue Identität oder Kontakte. Nicodranas bleibt mögliches späteres Ziel, kein erreichter Aufenthaltsort.
+- Leylas’ Haltung zu Essek: Nach DM-Einschätzung hat sie bisher keinen Grund, ihm die Teilnahme zu verwehren. Das ist nicht als DM-Wahrheit gesetzt.
+- Der Rettungs-Build setzt eine am Wartungszugang bestätigte Anomalie voraus. Das wurde nicht gespielt; vor einer Freigabe ist seine Einstiegsprämisse zu prüfen.
 - Folgen der tatsächlichen Entscheidungen bei Leylas und Esseks tatsächlicher weiterer Wissensstand entstehen erst im Spiel.
 
 ## Nächster Schritt
 
-Mit dem aktiven Build spielen. Die Rettung aus der Phasenkapsel ist als Folgebuild vorbereitet, aber noch nicht freigegeben – die sechs Prep-Grenzen dort sind vor dem Spiel zu entscheiden. Nach dem Spiel ausschließlich den bestätigten Verlauf committen.
+`/session-prep` für die Audienz in der Lucid Bastion starten. Erst danach den Rettungs-Build gegen den neuen Stand prüfen.

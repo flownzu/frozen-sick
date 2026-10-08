@@ -2,7 +2,9 @@
 
 > **PREP – NOT CANON**
 >
-> **Lifecycle:** PREP
+> **Lifecycle:** COMMITTED
+>
+> **Canonical outcome:** am 01.10.2026 gespielt, mündlich nachgetragen als „Die Nacht vor der Audienz“ in Recap / HEAD / Dossiers. Gespielt wurde Szene 1 bis zum Eintritt in die Lucid Bastion, abweichend von der Prep: Taz’na kam bereits in der Nacht zurück, das Gespräch über Ryxxars Warnung fand nicht statt. Die Szenen 2 bis 4 (Audienz, Suchberichte, Wartungszugang) blieben ungespielt und sind historische Prep.
 >
 > Frozen Sick · Session-Prep
 

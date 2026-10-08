@@ -69,7 +69,7 @@ Offizielle Exandria-NPCs ohne konkrete Kampagnenrelevanz werden nicht vorsorglic
 - **Ort:** Rosohna
 - **Rolle:** Hochrangiger Dunamantie-Experte und politischer Akteur der Dynasty.
 - **Wesen:** Kühl, hochintelligent, geheimniskrämerisch.
-- **Spielerwissen:** Essek hat die Sicherstellung Quorras angeordnet und führt die Untersuchungen der Tunnelanlagen unter Rosohna an. Ryxxar arbeitete dort eng an seiner Seite und gilt seit ein bis zwei Wochen als vermisst; mehrere Suchversuche blieben erfolglos.
+- **Spielerwissen:** Essek hat die Sicherstellung Quorras angeordnet und führt die Untersuchungen der Tunnelanlagen unter Rosohna an. Ryxxar arbeitete dort eng an seiner Seite und gilt seit ein bis zwei Wochen als vermisst; mehrere Suchversuche blieben erfolglos. Nach seinem Besuch bei der Gruppe schlug er sich als Leiter der Spurensicherung in den Tunnelanlagen selbst bei Leylas für die Audienz vor und erhielt ihre Erlaubnis.
 - **DM-Wahrheit:** Essek war ein zentraler Ermöglicher von VESTRIS Phase III unter Rosohna. Er lieferte Zugang, Wissen, Orte und Zeitfenster, ohne Lighttrappers vollständiges Endziel zu kennen.
 - **Motivation:** Hybris, wissenschaftliche Neugier und der Wunsch, Luxon-Resonanz zu verstehen bzw. zu entmythologisieren; nicht Loyalität zu Lighttrapper.
 - **Langfristige Ryxxar-/Essek-Planung:** siehe `01-Kampagnen-Masterplan.md`.
@@ -81,7 +81,15 @@ Offizielle Exandria-NPCs ohne konkrete Kampagnenrelevanz werden nicht vorsorglic
 - **Ort:** Rosohna
 - **Rolle:** Kryn-Verbündete der Gruppe aus einer angesehenen Familie. Ihre Herkunft verschafft ihr gesellschaftliches Gewicht innerhalb der Dynasty.
 - **Wesen:** Entschlossen, mutig und loyal; tief im Glauben an den Luxon verwurzelt und grundsätzlich der Dynasty verpflichtet, ohne deshalb blind gegenüber deren Fehlern zu sein.
-- **Notizen:** Griff auf See gemeinsam mit Kryn-Kriegern in den Kampf gegen die Cerberus Assembly ein, überbrachte eine Botschaft der Bright Queen und brachte die Gruppe auf den Weg nach Rosohna. Bei der jüngsten Rückkehr der Gruppe übernahm sie gegenüber der Aurora Watch die Verantwortung für Gruppe und Quorra, führte sie an einen geschützten Ort und erfuhr vom im Zadash-Labor missbrauchten Luxon Beacon. Sie versucht noch am selben Tag eine Audienz bei der Bright Queen zu organisieren. Ihr Bruder gilt als verschollen; sein Tod ist nicht belegt. Taz’na vertraut der Gruppe ausdrücklich.
+- **Notizen:** Griff auf See gemeinsam mit Kryn-Kriegern in den Kampf gegen die Cerberus Assembly ein, überbrachte eine Botschaft der Bright Queen und brachte die Gruppe auf den Weg nach Rosohna. Bei der jüngsten Rückkehr der Gruppe übernahm sie gegenüber der Aurora Watch die Verantwortung für Gruppe und Quorra, führte sie an einen geschützten Ort und erfuhr vom im Zadash-Labor missbrauchten Luxon Beacon. Sie erwirkte noch in derselben Nacht die Audienz bei der Bright Queen und führte die Gruppe mit Quorra zur Lucid Bastion. Von Ryxxars Warnung vor Essek weiß sie nichts. Ihr Bruder gilt als verschollen; sein Tod ist nicht belegt. Taz’na vertraut der Gruppe ausdrücklich.
+
+## Biz’nuk und Tiz’nuk
+
+- **Quelle:** Campaign original – am Tisch improvisiert
+- **Spezies/Geschlecht:** in der aktiven Wissensbasis nicht festgelegt
+- **Ort:** Rosohna
+- **Rolle:** Zwei Wachen der Aurora Watch, die Taz’na gegenüber loyal sind.
+- **Notizen:** Begleiteten die Gruppe, Taz’na und Quorra als Leibwache zur Lucid Bastion. Weitere Eigenschaften sind nicht festgelegt.
 
 ## Vurelis Xol’Daeth
 

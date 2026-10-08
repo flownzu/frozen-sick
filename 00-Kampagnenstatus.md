@@ -12,7 +12,7 @@ Konkrete Zukunftsplanung und offene Designentscheidungen gehören nicht hierher,
 
 ## Position
 
-Die Gruppe befindet sich in Rosohna in einem von Taz’na Bel’Vereth kontrollierten Haus. Vaeril Quorra ist weiterhin bei der Gruppe; Taz’na hat gegenüber der Aurora Watch die Verantwortung für Gruppe und Quorra übernommen.
+Die Gruppe hat in Rosohna die Lucid Bastion betreten, um vor der Bright Queen angehört zu werden. Bei ihr sind Vaeril Quorra, Taz’na Bel’Vereth und die beiden Taz’na gegenüber loyalen Wachen der Aurora Watch, Biz’nuk und Tiz’nuk. Die Audienz hat noch nicht begonnen.
 
 ## Aktueller Akt
 
@@ -20,13 +20,11 @@ Akt V – Rückkehr nach Rosohna / Wahrheit unter Druck.
 
 ## Unmittelbar letzter gespielter Stand
 
-- Liora teilte ihre Rekonstruktion der VESTRIS-Forschungsunterlagen aus Zadash mit der Gruppe, einschließlich der Feldakten zu Graukiel.
-- Kurz darauf erschien Essek im geschützten Haus. Die Charaktere stellten ihn deutlich zur Rede; das Gespräch verlief nicht so, wie er es sich erhofft hatte.
-- Essek wollte an der Anhörung vor der Bright Queen teilnehmen. Die Gruppe verwies die Entscheidung an Leylas. Er versprach Unterstützung bei Ryxxars Suche und die bisherigen Suchberichte; eine Übergabe ist noch nicht erfolgt.
-- Essek bedankte sich zum Abschied für die heldenhaften Taten in Zadash und ging. Vom dort verwendeten Luxon Beacon erfuhr er nichts.
-- Nach seinem Weggang kontaktierte die Gruppe Ryxxar mit Message. Seine Antwort erreichte sie durch das Phasenfeld eine Minute verzögert und warnte vor Essek. Die Session endete bei der Beratung, ob und wie diese Warnung ohne handfeste Beweise vorgebracht werden soll. Die Audienz hat noch nicht stattgefunden.
-
-> **OPEN QUESTION – Taz'nas Aufbruch.** `CURRENT_WORK.md` hält unter Berufung auf einen „ergänzten Spielbericht" fest, dass Taz'na nach Esseks Besuch aufgebrochen ist, um die Audienz zu organisieren, und der aktive Build setzt darauf auf. Hier im HEAD ist es nicht eingetragen, weil der DM noch nicht bestätigt hat, ob es gespielt wurde oder Planung ist. Bis dahin gilt dieser Punkt als **ungesichert** – nicht als widerlegt. Siehe `CURRENT_WORK.md`.
+- Taz’na brach kurz nach Esseks Besuch auf, um die Audienz zu organisieren, und kehrte in der Nacht mit der Zusage zurück: Leylas empfängt die Gruppe und Quorra.
+- Essek hatte sich als Leiter der Spurensicherung in den Tunnelanlagen selbst bei Leylas für die Audienz vorgeschlagen; sie hat seine Teilnahme gestattet. Die Gruppe weiß das.
+- Liora und Teclis fertigten Abschriften von Lioras Unterlagen an; jedes Gruppenmitglied besitzt eine eigene Kopie. Alle Charaktere hielten eine volle Rast.
+- Die Gruppe beschloss, Esseks Teilnahme mitzutragen und ihn bei der Audienz zu beobachten, insbesondere bei der Frage, warum er Ryxxar nie per Message kontaktiert hat. Ohne handfeste Beweise will sie ihn nicht beschuldigen. Den Beschluss teilte sie Taz’na mit; von Ryxxars Warnung erzählte sie ihr nichts.
+- Mit Taz’na, Quorra, Biz’nuk und Tiz’nuk ging die Gruppe zur Lucid Bastion und trat ein. Essek ging nicht mit; seit seinem Besuch hat die Gruppe ihn nicht gesehen. Die Session endete beim Eintritt.
 
 ## Aktive Gruppe
 
@@ -45,18 +43,21 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 | SC | Letztes Spotlight | Wie lange her |
 |---|---|---|
-| Liora | Teilte ihre VESTRIS-Rekonstruktion mit der Gruppe | letzte Session |
+| Liora | Abschriften ihrer Unterlagen für alle (schwach gewichtet); davor VESTRIS-Rekonstruktion | letzte Session |
+| Teclis | Abschriften von Lioras Unterlagen (schwach gewichtet) | letzte Session |
 | Kharne | Erreichte am Tor, dass die Audienzfrage nach oben ging | Rückkehr nach Rosohna |
-| Teclis | Fractured Eye of Ioun im Resonatorraum | Zadash |
 | Nym | Konfrontation mit Nasim | Zadash |
 | Alia | Nasim legte ihre Assembly-Vergangenheit offen | Zadash |
 | Faith | Tötung Ferol Sals in Salsvault | **lange her** |
 
+> „Die Nacht vor der Audienz“ hatte laut DM keine echten Spotlights; Liora und Teclis am ehesten.
+>
 > **Erste Einschätzung**, aus `02-Recap.md` abgeleitet und vom DM nicht bestätigt. Faith ist nach diesem Stand am längsten ohne eigene Szene; ihre Divine-Echo-Achse liegt thematisch bereit. Korrigieren, wo die Einschätzung nicht stimmt.
 
 ## Unmittelbar relevante Figuren
 
 - Vaeril Quorra – lebender Zeuge, belasteter Forscher und Schlüssel zu VESTRIS / Divine Echo.
+- Essek Thelyss – nimmt auf eigenen Vorschlag mit Leylas’ Erlaubnis an der Audienz teil.
 - Ryxxar – ehemaliger SC; nach der Zusammenarbeit mit Essek in den Tunneln weiterhin vermisst. Die Gruppe erreichte ihn mit Message und erhielt eine um eine Minute verzögerte Warnung vor Essek. Sein Aufenthaltsort ist der Gruppe nicht bekannt.
 
 ---
@@ -84,7 +85,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 - Die Spieler wissen konkret, dass Essek die Sicherstellung Quorras befohlen hat.
 - Ryxxars Warnung belastet Essek in den Augen der Gruppe. Seine Beteiligung an VESTRIS oder Ryxxars Verschwinden ist damit noch nicht unabhängig bewiesen.
-- Essek wurde persönlich zur Rede gestellt und versprach Suchberichte. Seine tatsächliche Rolle in Phase III bleibt DM-Wahrheit. Er weiß weiterhin nichts vom Luxon Beacon in Zadash.
+- Essek wurde persönlich zur Rede gestellt und versprach Suchberichte, die bisher nicht übergeben wurden. Er hat sich selbst bei Leylas für die Audienz vorgeschlagen und nimmt mit ihrer Erlaubnis teil. Seine tatsächliche Rolle in Phase III bleibt DM-Wahrheit. Er weiß weiterhin nichts vom Luxon Beacon in Zadash.
 
 ---
 
@@ -133,15 +134,15 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 ## Kryn Dynasty / Rosohna
 
-**Status:** Die Gruppe ist mit Quorra und den Beweisen in Rosohna angekommen. Quorra bleibt bei ihr; Taz’na hat gegenüber der Aurora Watch die Verantwortung übernommen.
+**Status:** Leylas hat die Audienz gewährt. Die Gruppe hat mit Quorra, Taz’na und zwei Wachen der Aurora Watch die Lucid Bastion betreten; die Audienz hat noch nicht begonnen.
 
-**Druck:** Die Anhörung steht weiterhin aus. Die Gruppe überlegt, ob und wie sie Ryxxars Warnung ohne handfeste Beweise gegen Essek vorbringen soll. Seine gewünschte Teilnahme ist nicht zugesagt; die Entscheidung liegt bei Leylas.
+**Druck:** Essek nimmt mit Leylas’ Erlaubnis teil. Die Gruppe will ihn beobachten und ihn ohne handfeste Beweise nicht beschuldigen.
 
 ## Essek Thelyss
 
-**Status:** Essek hat die Gruppe besucht und wurde deutlich zur Rede gestellt. Das Gespräch verlief nicht nach seinen Vorstellungen. Er hat Suchberichte zugesagt und möchte bei der Anhörung anwesend sein; beides ist noch nicht eingelöst bzw. entschieden.
+**Status:** Essek hat die Gruppe besucht und wurde deutlich zur Rede gestellt. Danach wandte er sich als Leiter der Spurensicherung in den Tunnelanlagen direkt an Leylas und erhielt die Erlaubnis, der Audienz beizuwohnen. Die zugesagten Suchberichte stehen weiter aus. Seit seinem Besuch hat die Gruppe ihn nicht gesehen.
 
-**Druck:** Die Gruppe hat nach seinem Abgang Ryxxars Warnung erhalten. Zusammen mit Quorra und den Forschungsakten erhöht dies den Verdacht gegen Essek, ohne seine konkrete Beteiligung bereits zu beweisen. Essek kennt den Beacon-Fund weiterhin nicht.
+**Druck:** Die Gruppe will bei der Audienz beobachten, wie er reagiert, insbesondere auf die Frage, warum er Ryxxar nie per Message kontaktiert hat. Sie hat nach seinem Abgang Ryxxars Warnung erhalten. Zusammen mit Quorra und den Forschungsakten erhöht dies den Verdacht gegen Essek, ohne seine konkrete Beteiligung bereits zu beweisen. Essek kennt den Beacon-Fund weiterhin nicht.
 
 ## Imperiale Machtordnung
 
@@ -151,7 +152,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 ## Informationskrieg
 
-**Status:** Quorra und die Forschungsunterlagen sind bei der Gruppe; Liora hat ihre Rekonstruktion intern geteilt. Taz’na weiß vom Luxon Beacon, Essek nicht. Ryxxars Warnung ist der Gruppe bekannt; eine Weitergabe an Leylas ist noch nicht erfolgt.
+**Status:** Quorra und die Forschungsunterlagen sind bei der Gruppe; Liora hat ihre Rekonstruktion intern geteilt; jedes Gruppenmitglied besitzt eine eigene Kopie. Taz’na weiß vom Luxon Beacon, Essek nicht. Ryxxars Warnung ist nur der Gruppe bekannt; weder Taz’na noch Leylas wissen davon.
 
 **Druck:** Wer die Beweise kontrolliert, entscheidet mit darüber, wer VESTRIS entlarven, vertuschen oder instrumentalisieren kann.
 
@@ -173,7 +174,7 @@ Faiths gewählte göttliche Bindung ist durch die bekannte Divine-Echo-Logik unm
 
 ## Liora
 
-Liora hat ihre aufbereiteten Forschungsunterlagen mit der Gruppe geteilt. Quorra bleibt physisch erreichbar; ihr Konflikt zwischen persönlicher Abrechnung und seinem Wert als Zeuge besteht fort.
+Liora hat ihre aufbereiteten Forschungsunterlagen mit der Gruppe geteilt und mit Teclis Kopien für alle angefertigt. Quorra bleibt physisch erreichbar; ihr Konflikt zwischen persönlicher Abrechnung und seinem Wert als Zeuge besteht fort.
 
 ## Teclis
 
@@ -185,7 +186,7 @@ Kharnes Assembly-/Imperiumsvergangenheit ist als relevanter persönlicher Faden 
 
 ## Ryxxar
 
-Ryxxar bleibt nach seinem Verschwinden vor ein bis zwei Wochen unauffindbar, konnte aber mit Message erreicht werden. Seine Antwort kam durch das Phasenfeld eine Minute verzögert und warnte vor Essek. Die Gruppe berät, wie sie mit dieser Warnung umgehen soll; handfeste Beweise für eine konkrete Tat Esseks fehlen.
+Ryxxar bleibt nach seinem Verschwinden vor ein bis zwei Wochen unauffindbar, konnte aber mit Message erreicht werden. Seine Antwort kam durch das Phasenfeld eine Minute verzögert und warnte vor Essek. Die Gruppe hat die Warnung bisher für sich behalten, auch gegenüber Taz’na; handfeste Beweise für eine konkrete Tat Esseks fehlen.
 
 ---
 
