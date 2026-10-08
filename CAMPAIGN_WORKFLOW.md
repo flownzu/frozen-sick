@@ -106,7 +106,11 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
 - [`10-Projekt-VESTRIS-Dossier.md`](10-Projekt-VESTRIS-Dossier.md)
 - SC-Dossiers `12`–`18`
 - [`19-Folker-Lighttrapper-Backstory.md`](19-Folker-Lighttrapper-Backstory.md)
-- [`20-NPC-Dossier.md`](20-NPC-Dossier.md)
+- NPC-Dossiers unter [`npcs/`](npcs/), eine Datei pro Figur; Übersicht in [`20-NPCs.md`](20-NPCs.md)
+- Fraktionsdossiers unter [`fraktionen/`](fraktionen/), eine Datei pro Fraktion oder Institution; Übersicht in [`21-Fraktionen.md`](21-Fraktionen.md)
+- Ortsdossiers unter [`orte/`](orte/), eine Datei pro Stadt oder Region; Übersicht in [`22-Orte.md`](22-Orte.md)
+
+Die Übersichten `20`–`22` sind reine Navigation. Sie listen die Dossiers ihres Ordners und tragen selbst keine fachliche Wahrheit.
 
 ### Session-Ebene
 
@@ -166,7 +170,9 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Wohin entwickelt sich die Kampagne langfristig? | `01-Kampagnen-Masterplan.md` |
 | Was planen wir gerade konkret? | `CURRENT_WORK.md` bzw. nach Build das aktive Session-Dokument |
 | Was ist über VESTRIS fachlich wahr? | `10-Projekt-VESTRIS-Dossier.md` |
-| Was ist über eine Figur fachlich wahr? | jeweiliges SC-Dossier, `19` oder `20` |
+| Was ist über eine Figur fachlich wahr? | jeweiliges SC-Dossier, `19` oder das Dossier unter `npcs/` |
+| Was ist über eine Fraktion oder Institution fachlich wahr (Struktur, Mittel, Mitglieder, Verhältnis zur Gruppe)? | Dossier unter `fraktionen/` |
+| Was ist über einen Ort fachlich wahr (Lage, Schauplätze, was dort geschah)? | Dossier unter `orte/` |
 | Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | D&D-Beyond-Bogen, live abgerufen (IDs in `README.md`) |
 | Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |
 | Was ist die stabile Kampagnenprämisse? | `README.md` |
@@ -177,6 +183,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 - der zuletzt bewusst bestätigte Kanon hat Vorrang;
 - `00` besitzt den aktuellen Runtime-State, nicht der Masterplan;
 - Dossiers besitzen fachliche Detailwahrheit in ihrem jeweiligen Bereich;
+- eine Fraktion ist nicht dasselbe wie eine Front: Das Fraktionsdossier beschreibt die Institution, `01` definiert die Front und ihre Clock-Logik, `00` führt ihren aktuellen Stand;
 - `CURRENT_WORK.md` und Session-Prep dürfen Source-of-Truth-Dokumente niemals stillschweigend überschreiben;
 - offene Fragen, Designvorschläge und plausible Interpretationen werden niemals automatisch zu DM-Wahrheit.
 
@@ -283,6 +290,7 @@ Danach nur die thematisch notwendigen Quellen:
 
 - Masterplan;
 - relevante SC-/NPC-Dossiers;
+- relevante Fraktions- und Ortsdossiers;
 - VESTRIS;
 - Lighttrapper;
 - Recap, wenn Reihenfolge oder gespielte Details wichtig sind;
@@ -423,12 +431,16 @@ Beim Commit wird nur bestätigte Information persistiert. Ein fachlicher Commit 
 | VESTRIS-Wahrheit | `10-Projekt-VESTRIS-Dossier.md` |
 | SC-Fakten / Arcs | jeweiliges SC-Dossier |
 | Lighttrapper | `19-Folker-Lighttrapper-Backstory.md` |
-| NPC-Fakten | `20-NPC-Dossier.md` |
+| NPC-Fakten | Dossier der Figur unter `npcs/` |
+| Fakten zu Fraktion oder Institution | Dossier unter `fraktionen/` |
+| Fakten zu einem Ort | Dossier unter `orte/` |
 | laufende Planung | `CURRENT_WORK.md` |
 | spielbare Session-Prep | `sessions/` |
 | dauerhafte kreative DM-Präferenz | `CAMPAIGN_MEMORY.md` |
 
 Konkrete Zukunftsszenen werden **nicht mehr** zusätzlich in einem globalen „Pläne & Szenarien“-Dokument dupliziert.
+
+Wird ein NPC, eine Fraktion oder ein Ort erstmals dossierwürdig (Abschnitt 12), entsteht eine neue Datei im zuständigen Ordner und ein Eintrag in der passenden Übersicht `20`–`22`. Kleinere Schauplätze bekommen keine eigene Datei, sondern einen Abschnitt im Dossier ihrer Stadt oder Region.
 
 ---
 
@@ -441,7 +453,7 @@ Wenn der DM sinngemäß sagt **„Committe die Session“**:
 1. Nur tatsächlich Geschehenes aus Session-Notizen / Gespräch extrahieren.
 2. `02-Recap.md` ergänzen.
 3. `00-Kampagnenstatus.md` auf den neuen HEAD bringen, einschließlich aktueller Front-/Clock-Stände.
-4. Dauerhafte Veränderungen in betroffenen SC-/NPC-/VESTRIS-/Lighttrapper-Dossiers aktualisieren.
+4. Dauerhafte Veränderungen in betroffenen SC-/NPC-/Fraktions-/Orts-/VESTRIS-/Lighttrapper-Dossiers aktualisieren.
 5. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich **Definition, Struktur, Aktlogik oder langfristige Planung** verändert hat; mutable Runtime-Stände gehören nicht dort hinein.
 6. Aktives Session-Dokument auf **COMMITTED** setzen.
 7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
@@ -512,7 +524,7 @@ Die Kampagne spielt in **Exandria**, primär im Wildemount-/Eiselcross-/Xhorhas-
 
 Das gilt besonders für etablierte NPCs, Orte, Fraktionen, Institutionen, Religionen, Gottheiten, politische Strukturen, historische Ereignisse sowie Luxon-/Dunamantie-Kontext.
 
-Ein kanonischer NPC muss nicht vorsorglich in der Knowledge Base gespiegelt werden. Erst wenn er tatsächlich kampagnenrelevant wird, unsere Version von ihm abweicht oder eigene DM-Wahrheiten erhält, gehört er in das NPC-Dossier.
+Ein kanonischer NPC, Ort oder eine kanonische Fraktion muss nicht vorsorglich in der Knowledge Base gespiegelt werden. Erst wenn er tatsächlich kampagnenrelevant wird, unsere Version von ihm abweicht oder eigene DM-Wahrheiten erhält, bekommt er ein eigenes Dossier unter `npcs/`, `fraktionen/` oder `orte/`.
 
 ### Continuity Guard / Divergence Point
 
@@ -540,7 +552,7 @@ Sekundäre Wikis sind ausdrücklich erwünschte Recherche- und Indexquellen. Bei
 
 ### Provenienz in Kampagnendokumenten
 
-Bei kampagnenrelevanten kanonischen oder adaptierten NPCs wird im NPC-Dossier ein kurzes Feld `Quelle` geführt, z. B.:
+In jedem NPC-, Fraktions- und Ortsdossier wird ein kurzes Feld `Quelle` geführt, z. B.:
 
 - `Published Exandria canon – campaign modified`
 - `Published Frozen Sick canon`
@@ -583,18 +595,32 @@ Wo sinnvoll beginnt ein Dokument nach dem Titel mit einem kurzen Zweck-, Fokus- 
 
 ### Dossiers
 
-Bei NPC-/SC-Dossiers:
+Bei NPC-/SC-/Fraktions-/Ortsdossiers:
 
-- Figurname als Dokumenttitel bei einem eigenen Dossier bzw. als `##` innerhalb einer Sammlung;
-- kompakte operative Felder wie Status, Rolle, Ort, Motivation, Wissen und Notizen direkt scanbar halten, bevorzugt als Tabelle;
+- Name als Dokumenttitel;
+- direkt darunter ein einzeiliger Statusblock mit Zuständigkeit und Verweis auf `00` und die passende Übersicht;
+- kompakte operative Felder wie Quelle, Status, Rolle, Ort, Fraktion und Wesen direkt scanbar halten, als Tabelle;
+- längere Einträge wie Notizen, Spielerwissen, DM-Wahrheit und Offenes als eigene `##`-Abschnitte, damit die epistemischen Typen per Überschrift getrennt bleiben;
 - lange Backstory oder Lore klar von operativer Spielhilfe trennen;
 - bei umfangreichen Einzeldossiers nach Möglichkeit zuerst ein kurzes operatives Profil, danach Detailgeschichte und tieferes Material.
+
+### Verlinkung
+
+Die Wissensbasis ist so verlinkt, dass sie sich in Obsidian und auf GitHub gleichermaßen durchklicken lässt.
+
+- Nur Standard-Markdown-Links mit relativem Pfad, z. B. `[Essek](npcs/Essek-Thelyss.md)`. Keine Wikilinks (`[[…]]`); GitHub stellt sie nicht als Link dar.
+- Links zeigen auf Dateien, nicht auf Überschriften. Anker wie `#abschnitt` werden von Obsidian und GitHub unterschiedlich gebildet und brechen bei jeder Umbenennung.
+- Verlinkt werden NPCs, SC, Fraktionen, Orte und VESTRIS, jeweils bei der **ersten Erwähnung pro Abschnitt** (`#`/`##`), nicht bei jeder. Ein Dokument verlinkt nicht auf sich selbst.
+- Nicht verlinkt wird in Überschriften, in Blockquotes (Vorlesetext, NPC-Dialog, Statusblöcke außer Verweisblöcken) und in Code.
+- Neue Inhalte werden beim Schreiben gleich verlinkt; das gilt auch für Session-Builds und Session-Commits.
 
 ### Session-Dokumente
 
 Session-Prep ist stärker auf Spieltisch-Nutzung optimiert als Lore-Dokumente. Die primäre Navigationseinheit ist die **Szene**.
 
 Innerhalb einer Szene stehen NPC-Haltungen, Secrets & Clues, Checks / DCs, Spielerwege, Fail Forward, Spotlights, Fraktionsreaktionen und Übergänge direkt bei der Szene, in der sie relevant werden. Der DM soll während einer laufenden Szene nicht zwischen entfernten Sammelkapiteln springen müssen.
+
+NPCs, Orte und Fraktionen einer Szene sind auf ihr Dossier verlinkt. Die Szene enthält trotzdem alles, was am Tisch gebraucht wird; der Link ist Rückgriff auf das Dossier, kein Ersatz für die Quick Reference.
 
 Checklisten eignen sich für Ablauf-Beats, aufdeckbare Hinweise und andere Dinge, die am Tisch als „erledigt / noch offen“ markiert werden sollen. Normale Bullets eignen sich für Referenzinformationen, Optionen und Konsequenzen. Längerer Fließtext ist vor allem für Recaps und Vorlese-/Szenenbeschreibung vorgesehen.
 
@@ -646,6 +672,8 @@ Nach der Session wird der Lifecycle auf `PLAYED` gesetzt. Die Live-Notizen sind 
 Nach dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **feature-frozen**. Neue Meta-Dokumente, neue Statusschichten oder zusätzliche parallele Übersichten werden nicht vorsorglich eingeführt.
 
 Die Migration von Google Drive in dieses Repository am 07.10.2026 war ein reiner Formatwechsel: Dateinamen, Markdown-Struktur und Git-Commits sind neu, die Architektur und die Verantwortlichkeiten der Dokumente sind unverändert.
+
+Am 08.10.2026 hat der DM eine Architekturänderung ausdrücklich beschlossen: Das NPC-Dossier wurde in Einzeldossiers unter `npcs/` aufgeteilt, Fraktions- und Ortsdossiers kamen als eigene Fachquellen hinzu, und die Wissensbasis wurde durchgängig verlinkt. Anlass war die Nutzung als lokaler Obsidian-Vault am Spieltisch, in dem man sich von Szene zu Figur, Fraktion und Ort durchklicken können soll. Die Verantwortungen der übrigen Dokumente sind unverändert.
 
 Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
 

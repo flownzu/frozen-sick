@@ -10,10 +10,11 @@ Prüfe die Wissensbasis auf Widersprüche. Eingrenzung, falls angegeben: $ARGUME
 1. **Gespieltes nur in der Staging-Datei.** Etwas steht in `CURRENT_WORK.md` oder einem Session-Dokument als geschehen, fehlt aber in `00-Kampagnenstatus.md` und `02-Recap.md`. Nach Abschnitt 3 darf Staging den HEAD nicht stillschweigend ergänzen.
 2. **DM-Wahrheit im Spielerwissen.** Etwas aus „DM-WAHRHEIT" taucht in „SPIELERWISSEN" auf oder umgekehrt.
 3. **Duplikate über Dokumentgrenzen.** Dieselbe Aussage in zwei Dateien, wo nach Zielrouting nur eine zuständig ist. Prüfe besonders Status gegen Dossiers und `CLAUDE.md` gegen `CAMPAIGN_WORKFLOW.md`.
-4. **Dossier widerspricht HEAD.** Ein SC-/NPC-Dossier behauptet einen Zustand, den `00-Kampagnenstatus.md` anders führt.
+4. **Dossier widerspricht HEAD.** Ein SC-/NPC-/Fraktions-/Ortsdossier behauptet einen Zustand, den `00-Kampagnenstatus.md` anders führt.
 5. **Lifecycle-Inkonsistenzen.** Ein Dokument auf `PREP` wird als letzte committete Session geführt; ein `COMMITTED`-Dokument hat leere Post-Session-Felder; `CURRENT_WORK.md` verweist auf einen Build, der nicht existiert.
-6. **Tote Verweise.** Markdown-Links auf nicht existierende Dateien, Verweise auf Workflow-Abschnitte mit falscher Nummer, Command-Tabellen die nicht zu `.claude/commands/` passen.
+6. **Tote Verweise.** Markdown-Links auf nicht existierende Dateien, Verweise auf Workflow-Abschnitte mit falscher Nummer, Command-Tabellen die nicht zu `.claude/commands/` passen, Dossiers unter `npcs/`, `fraktionen/` oder `orte/` ohne Eintrag in ihrer Übersicht `20`–`22` und umgekehrt.
 7. **Typisierungsdrift.** Etwas, das als `DESIGN / PROPOSAL` oder `OPEN QUESTION` eingeführt wurde, wird an anderer Stelle als gesetzt behandelt.
+8. **Linkregeln verletzt.** Wikilinks, Links auf Überschriften-Anker oder Links in Überschriften und Vorlesetext (Abschnitt 13, „Verlinkung“).
 
 Für mechanische Prüfungen (Links, Abschnittsnummern, Command-Tabellen, Lifecycle-Felder) nutze `grep` und kleine Shell-Schleifen statt alles zu lesen. Für inhaltliche Widersprüche musst lesen — dann gezielt, nicht das ganze Repo.
 

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Status** | Aktiver Spielercharakter; göttlich geprägter, hoch emotionaler Druckpunkt innerhalb des VESTRIS-Plots. |
-| **Rolle im Plot** | Faith verbindet infernale Indoktrination, eine später selbst gewählte göttliche Bindung und sichtbare Andersartigkeit. Dadurch berührt ihr persönlicher Konflikt unmittelbar die Themen Dogma, Selbstbestimmung und Divine Echo. |
+| **Rolle im Plot** | Faith verbindet infernale Indoktrination, eine später selbst gewählte göttliche Bindung und sichtbare Andersartigkeit. Dadurch berührt ihr persönlicher Konflikt unmittelbar die Themen Dogma, Selbstbestimmung und [Divine Echo](10-Projekt-VESTRIS-Dossier.md). |
 | **Kernkonflikt** | Vorgezeichnetes Schicksal und auferlegte Bestimmung versus selbst gewählte Moral, Schutzinstinkt und persönlicher Glaube. |
 | **Latenter Plot-Hebel** | Izzy – die erste Person, die Faiths Weltbild ernsthaft erschüttert hat – kann später als Verbündete, Spiegel, Warnung oder emotionale Sollbruchstelle wiederkehren. |
 
@@ -28,9 +28,9 @@ Ihre Domäne ist die Blood Domain (laut D&D-Beyond-Bogen).
 
 # Was bisher in der Kampagne geschehen ist
 
-Bereits zu Beginn der Kampagne fiel Faith durch ihre kompromisslose Haltung gegenüber Untoten und ihre raue, fast instinktive Form religiöser Entschlossenheit auf. In Salsvault kulminierte das besonders deutlich: Dort tötete sie den untoten Forscher Ferol Sal, obwohl grundsätzlich noch Raum für Verhandlung bestanden hätte. Diese Szene ist wichtig, weil sie zeigt, wie schnell Faith moralische Klarheit in unmittelbare Handlung übersetzt, wenn sie Blasphemie, Verderbnis oder entwürdigte Existenz vor sich sieht. Die Kampagnenzusammenfassung hält genau diesen Moment als frühen Charaktermarker fest.
+Bereits zu Beginn der Kampagne fiel Faith durch ihre kompromisslose Haltung gegenüber Untoten und ihre raue, fast instinktive Form religiöser Entschlossenheit auf. In [Salsvault](orte/Eiselcross.md) kulminierte das besonders deutlich: Dort tötete sie den untoten Forscher [Ferol Sal](npcs/Ferol-Sal.md), obwohl grundsätzlich noch Raum für Verhandlung bestanden hätte. Diese Szene ist wichtig, weil sie zeigt, wie schnell Faith moralische Klarheit in unmittelbare Handlung übersetzt, wenn sie Blasphemie, Verderbnis oder entwürdigte Existenz vor sich sieht. Die Kampagnenzusammenfassung hält genau diesen Moment als frühen Charaktermarker fest.
 
-Unmittelbar danach blieb Faith alleine in Salsvault zurück, um weiter Untote zu vernichten. Genau in dieser Konstellation tauchten zwei Agenten der Cerberus Assembly auf. Die Gruppe konnte sie zwar letztlich stellen und töten, doch eine Nachricht wurde noch über das Shadow Network abgesetzt. Darin wurde die Sichtung eines „Subjekts mit Flügeln“ gemeldet. Seit diesem Augenblick ist Faith nicht nur Teil einer verfolgten Gruppe, sondern selbst eine markierte Auffälligkeit in den Augen der Assembly.
+Unmittelbar danach blieb Faith alleine in Salsvault zurück, um weiter Untote zu vernichten. Genau in dieser Konstellation tauchten zwei Agenten der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) auf. Die Gruppe konnte sie zwar letztlich stellen und töten, doch eine Nachricht wurde noch über das Shadow Network abgesetzt. Darin wurde die Sichtung eines „Subjekts mit Flügeln“ gemeldet. Seit diesem Augenblick ist Faith nicht nur Teil einer verfolgten Gruppe, sondern selbst eine markierte Auffälligkeit in den Augen der Assembly.
 
 Später auf See wird diese Jagd weiter bestätigt: Ein Angriffstrupp der Assembly suchte explizit nach einem Winged Tiefling, den man lebend in seine Gewalt bringen wollte. Damit ist Faith seit den frühen Kampagnenphasen nicht bloß zufällig in den Konflikt geraten, sondern als identifizierbares Ziel im Netz der Assembly erfasst worden. Gleichzeitig macht der Masterplan sie zur idealen Trägerin eines personalisierten Dilemmas: nicht nur Glaube als Kosmetik, sondern Glaube als Kampfplatz zwischen alter Prägung, neuer Bindung und eigener Moral.
 
@@ -38,11 +38,11 @@ Später auf See wird diese Jagd weiter bestätigt: Ein Angriffstrupp der Assembl
 
 # DESIGN / PROPOSAL – mögliche VESTRIS-Verknüpfung
 
-Faith ist für VESTRIS nicht deshalb interessant, weil sie einfach „eine Cleric“ ist. Interessant ist sie, weil sich in ihr mehrere Ebenen überlagern, die für das Projekt hoch relevant sind: eine durch Kollektdogma geprägte Vorgeschichte, eine seltene physische Ausprägung in Form ihrer Flügel, eine biografisch gewaltsame Loslösung von infernaler Bestimmung und eine anschließend bewusst eingegangene Bindung an eine andere göttliche Macht.
+Faith ist für [VESTRIS](10-Projekt-VESTRIS-Dossier.md) nicht deshalb interessant, weil sie einfach „eine Cleric“ ist. Interessant ist sie, weil sich in ihr mehrere Ebenen überlagern, die für das Projekt hoch relevant sind: eine durch Kollektdogma geprägte Vorgeschichte, eine seltene physische Ausprägung in Form ihrer Flügel, eine biografisch gewaltsame Loslösung von infernaler Bestimmung und eine anschließend bewusst eingegangene Bindung an eine andere göttliche Macht.
 
 Gerade die Projektlogik von VESTRIS – vom reaktiven Sporenstoff über Divine Echo bis hin zum Angriff auf die Verbindung zwischen Sterblichen und göttlicher Antwort – macht Faith zu einem nahezu idealen dramatischen Prüfstein. Wenn VESTRIS spürbar machen soll, wie sich „Stille“ anfühlt, also das Ausbleiben einer zuvor verlässlichen Antwort, dann ist Faith eine der Figuren, an denen diese Idee am stärksten emotional erfahrbar wird. Bei ihr steht nicht nur ein Zauberstillstand auf dem Spiel, sondern die Frage, ob sie jemals wirklich frei gewählt hat oder nur von einem System in das nächste gefallen ist.
 
-Für die laufende Kampagne muss das nicht bedeuten, dass an Faith bereits ähnlich direkt experimentiert wurde wie an Nym. Aber aus DM-Sicht ist sehr gut begründbar, dass die Assembly nach der Markierung als „Subjekt mit Flügeln“ begonnen hat, sie als potenziell wertvolle Anomalie zu betrachten: seltene Blutlinie, sichtbare Andersartigkeit, religiöse Aufladung, Bindungswechsel zwischen infernalem Anspruch und rabenköniglicher Macht. Ob daraus nur Beobachtung, operative Priorisierung oder später ein echter Zugriff wird, bleibt eine Stellschraube für kommende Akte.
+Für die laufende Kampagne muss das nicht bedeuten, dass an Faith bereits ähnlich direkt experimentiert wurde wie an [Nym](12-SC-Nym-Lueltar.md). Aber aus DM-Sicht ist sehr gut begründbar, dass die [Assembly](fraktionen/Cerberus-Assembly.md) nach der Markierung als „Subjekt mit Flügeln“ begonnen hat, sie als potenziell wertvolle Anomalie zu betrachten: seltene Blutlinie, sichtbare Andersartigkeit, religiöse Aufladung, Bindungswechsel zwischen infernalem Anspruch und rabenköniglicher Macht. Ob daraus nur Beobachtung, operative Priorisierung oder später ein echter Zugriff wird, bleibt eine Stellschraube für kommende Akte.
 
 Dramaturgische Designaussage: Sie ist nicht bloß moralisches Gegengewicht oder kämpferische Klerikerin, sondern ein personifizierter Testfall für die Frage, ob Glaube Erlösung, Instrument oder beides zugleich sein kann. Deshalb ist sie im VESTRIS-Plot nicht nur thematisch passend, sondern strukturell wertvoll.
 
@@ -80,7 +80,7 @@ Faiths tiefste Wunde ist die Erfahrung, nie einfach nur als Person betrachtet wo
 
 - Hinweise auf Izzy oder auf Menschen, die aus ähnlichen Strukturen zu entkommen versuchen.
 - Gelegenheiten, Schutzbedürftige vor Vereinnahmung, Kulten oder Missbrauch zu bewahren.
-- Beweise dafür, dass VESTRIS nicht nur Körper, sondern göttliche Bindungen angreift.
+- Beweise dafür, dass [VESTRIS](10-Projekt-VESTRIS-Dossier.md) nicht nur Körper, sondern göttliche Bindungen angreift.
 - Moralisch klare Situationen, in denen entschlossenes Handeln andere rettet.
 - Zeichen, dass eine göttliche Macht schweigt, wo sie eigentlich antworten müsste.
 
@@ -124,7 +124,7 @@ Faith eskaliert eher geradlinig als hintergründig. Unter Druck wird sie in der 
 # OPEN QUESTIONS – Offene Fäden für spätere Sessions
 
 - Taucht Izzy wieder auf – und wenn ja, als was: Verbündete, Warnung, Zielscheibe oder unbequemer Spiegel?
-- Wie reagiert Faith, wenn Divine Echo nicht abstrakt erklärt, sondern an ihr selbst spürbar wird – etwa durch Schweigen, Ausbleiben von Magie oder einen verstörend verzerrten Kontakt zur Matron?
-- Ist das Interesse der Assembly am „Subjekt mit Flügeln“ bloß operative Beutelogik – oder steckt bereits ein tieferes Resonanzprofil dahinter?
+- Wie reagiert Faith, wenn [Divine Echo](10-Projekt-VESTRIS-Dossier.md) nicht abstrakt erklärt, sondern an ihr selbst spürbar wird – etwa durch Schweigen, Ausbleiben von Magie oder einen verstörend verzerrten Kontakt zur Matron?
+- Ist das Interesse der [Assembly](fraktionen/Cerberus-Assembly.md) am „Subjekt mit Flügeln“ bloß operative Beutelogik – oder steckt bereits ein tieferes Resonanzprofil dahinter?
 - Wird Faith in zukünftigen Akten eher Schutzfigur für andere Aussteiger und Opfer – oder selbst zum Brennpunkt theologischer und metaphysischer Eskalation?
 - Falls Izzy zurückkehrt: Ist sie noch die Person, die Faith einst den Weg aus der Indoktrination gewiesen hat, oder hat auch sie inzwischen einen Preis bezahlt?

@@ -1,10 +1,21 @@
 # Folker Lighttrapper
 
+> NPC-Dossier des Hauptantagonisten. Vollständige Charakterwahrheit zu Folker. Aktueller Kampagnenstand: [`00-Kampagnenstatus.md`](00-Kampagnenstatus.md). Alle NPCs: [`20-NPCs.md`](20-NPCs.md).
+
+| | |
+|---|---|
+| **Quelle** | Campaign original |
+| **Spezies/Geschlecht** | Mensch (männlich) |
+| **Ort** | primär Rexxentrum / Assembly-Netzwerk |
+| **Fraktion** | [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) |
+| **Rolle** | Magister der Cerberus Assembly, Leiter und ideologischer Architekt von [Projekt VESTRIS](10-Projekt-VESTRIS-Dossier.md). |
+| **Wesen** | Präzise, höflich, kontrolliert; instrumentalisiert Menschen, Institutionen und Verträge eher als Werkzeuge denn als persönliche Feinde. |
+
 # Operatives Profil
 
 ## Rolle im Plot
 
-Folker Lighttrapper ist der zentrale ideologische und operative Architekt von Projekt VESTRIS. Er ist kein Frontkämpfer-Antagonist, sondern ein Systembauer: Er schafft Abhängigkeiten, Verträge, institutionelle Hebel und Forschungsstrukturen, in denen andere Menschen seine Ziele ausführen.
+Folker Lighttrapper ist der zentrale ideologische und operative Architekt von [Projekt VESTRIS](10-Projekt-VESTRIS-Dossier.md). Er ist kein Frontkämpfer-Antagonist, sondern ein Systembauer: Er schafft Abhängigkeiten, Verträge, institutionelle Hebel und Forschungsstrukturen, in denen andere Menschen seine Ziele ausführen.
 
 ## Kernmotivation
 
@@ -20,7 +31,7 @@ Folker akzeptiert göttliche Macht nicht als unerklärbare oder unkontrollierbar
 
 ## Ziel
 
-VESTRIS und Divine Echo sollen die Verbindung zwischen Sterblichen und göttlicher Macht gezielt unterbrechbar machen. Langfristig will Folker die bestehende göttliche Ordnung destabilisieren und den entstehenden Ordnungsraum selbst kontrollieren bzw. für seinen eigenen Aufstieg nutzen.
+[VESTRIS](10-Projekt-VESTRIS-Dossier.md) und Divine Echo sollen die Verbindung zwischen Sterblichen und göttlicher Macht gezielt unterbrechbar machen. Langfristig will Folker die bestehende göttliche Ordnung destabilisieren und den entstehenden Ordnungsraum selbst kontrollieren bzw. für seinen eigenen Aufstieg nutzen.
 
 ## Methoden
 
@@ -67,7 +78,7 @@ Folker wirkt nicht wie ein Mann, der sich selbst für einen Schurken hält. Er h
 
 ## Gespielter Referenzmoment – Die Stimme im Stein
 
-Nach der Flucht aus Zadash kontaktierte Folker die Gruppe über einen von Nasim zurückgebliebenen Kommunikationsfokus. Zu diesem Zeitpunkt kannte er ihre Namen und Biografien noch nicht persönlich. Er erkannte ihren Erfolg gegen Nasim und bei der Sicherung Quorras ausdrücklich an, behandelte ihn aber als interessanten Datenpunkt statt als persönliche Kränkung. Er forderte Quorra und die gestohlenen Aufzeichnungen nicht zurück, betonte den Unterschied zwischen Erfolg und Verständnis und machte deutlich, dass die Gruppe nun sein Interesse geweckt hatte. Der Monolog ist die wichtigste gespielte Referenz für Folkers Stimme: ruhig, kontrolliert, intellektuell arrogant, aufrichtig neugierig und ohne das Bedürfnis, seine Überlegenheit durch Lautstärke oder unmittelbare Drohungen zu beweisen.
+Nach der Flucht aus [Zadash](orte/Zadash.md) kontaktierte Folker die Gruppe über einen von [Nasim](npcs/Nasim-Wisetree.md) zurückgebliebenen Kommunikationsfokus. Zu diesem Zeitpunkt kannte er ihre Namen und Biografien noch nicht persönlich. Er erkannte ihren Erfolg gegen Nasim und bei der Sicherung [Quorras](npcs/Vaeril-Quorra.md) ausdrücklich an, behandelte ihn aber als interessanten Datenpunkt statt als persönliche Kränkung. Er forderte Quorra und die gestohlenen Aufzeichnungen nicht zurück, betonte den Unterschied zwischen Erfolg und Verständnis und machte deutlich, dass die Gruppe nun sein Interesse geweckt hatte. Der Monolog ist die wichtigste gespielte Referenz für Folkers Stimme: ruhig, kontrolliert, intellektuell arrogant, aufrichtig neugierig und ohne das Bedürfnis, seine Überlegenheit durch Lautstärke oder unmittelbare Drohungen zu beweisen.
 
 ## Leitfrage für Szenen mit Folker
 
@@ -109,15 +120,15 @@ Für Folker war das keine Widerlegung des Luxon und auch kein Beweis, dass Kryn-
 
 Daraus entstand seine zentrale Hypothese. Göttliche Bindung musste nicht unangreifbar sein. Wenn Gebet, Segen, Weihe und Wiederkehr Spuren und Resonanzen erzeugten, dann musste es prinzipiell möglich sein, diese Verbindung zu überlagern oder zu unterbrechen. Nicht den Gott zu töten, sondern die Leitung zu stören.
 
-Diese Idee wurde zum intellektuellen Vorläufer von Divine Echo. VESTRIS gab Folker später das Material, um sie praktisch zu verfolgen.
+Diese Idee wurde zum intellektuellen Vorläufer von [Divine Echo](10-Projekt-VESTRIS-Dossier.md). VESTRIS gab Folker später das Material, um sie praktisch zu verfolgen.
 
 ## Der Pakt mit Asmodeus
 
-Folker suchte Asmodeus nicht aus Verehrung auf. Er suchte ihn, weil infernale Magie genau jene Bereiche systematisiert, die ihn interessierten: Bindung, Verpflichtung, Zugriff und die präzise Definition dessen, was eine Vereinbarung erlaubt. Für Folker war ein Pakt deshalb kein Glaubensakt, sondern der Versuch, auf Wissen zuzugreifen, das die Cerberus Assembly allein nicht besaß.
+Folker suchte Asmodeus nicht aus Verehrung auf. Er suchte ihn, weil infernale Magie genau jene Bereiche systematisiert, die ihn interessierten: Bindung, Verpflichtung, Zugriff und die präzise Definition dessen, was eine Vereinbarung erlaubt. Für Folker war ein Pakt deshalb kein Glaubensakt, sondern der Versuch, auf Wissen zuzugreifen, das die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) allein nicht besaß.
 
 Die Vereinbarung entstand nach längerer Beschäftigung mit versiegelten infernalen Texten und Ritualformen. Als Asmodeus schließlich antwortete, behandelte Folker die Begegnung nicht wie eine Audienz bei einer Gottheit. Er stellte Fragen, verlangte Definitionen und verhandelte Grenzen. Asmodeus ließ ihn gewähren. Nicht weil Folker ihm ebenbürtig gewesen wäre, sondern weil dessen Vorhaben für die Hells einen eigenen Wert besaß.
 
-Folker erhielt drei Dinge. Erstens Zugang zu einer infernalen Formelsprache, mit der sich metaphysische Resonanz nicht erzeugen, aber überlagern und stören ließ. Diese Syntax wurde später zu einem entscheidenden Werkzeug für seine Arbeit an Divine Echo. Zweitens erhielt er Schutzmechanismen gegen Divination und geistigen Zugriff, damit seine Forschung und seine Absichten schwerer von außen lesbar blieben. Drittens bekam er Zugang zu diskreten infernalen Kontakten und bestehenden Abhängigkeiten, die ihm Informationen, Transporte oder bürokratische Zugänge verschaffen konnten, ohne dass er offen einen Kultapparat aufbauen musste.
+Folker erhielt drei Dinge. Erstens Zugang zu einer infernalen Formelsprache, mit der sich metaphysische Resonanz nicht erzeugen, aber überlagern und stören ließ. Diese Syntax wurde später zu einem entscheidenden Werkzeug für seine Arbeit an [Divine Echo](10-Projekt-VESTRIS-Dossier.md). Zweitens erhielt er Schutzmechanismen gegen Divination und geistigen Zugriff, damit seine Forschung und seine Absichten schwerer von außen lesbar blieben. Drittens bekam er Zugang zu diskreten infernalen Kontakten und bestehenden Abhängigkeiten, die ihm Informationen, Transporte oder bürokratische Zugänge verschaffen konnten, ohne dass er offen einen Kultapparat aufbauen musste.
 
 Der Preis war bewusst aufgeschoben. Sollte Folkers Arbeit eines Tages die bestehende göttliche Ordnung weit genug schwächen, würde eine Gelegenheit entstehen, die Asmodeus als „Tür“ bezeichnete. Folker verpflichtete sich nicht, diese Tür selbst zu öffnen. Er verpflichtete sich, ihre Öffnung in einem klar begrenzten Moment nicht zu verhindern.
 
@@ -131,19 +142,19 @@ Folker setzte die Erkenntnisse aus dem Pakt zunächst nicht als spektakuläre ne
 
 Seinen eigentlichen Durchbruch erreichte er, als er demonstrieren konnte, dass göttliche Magie unter kontrollierten Bedingungen nicht nur geblockt, sondern gezielt überlagert werden konnte. Die Vorführung war klein gehalten: kein Angriff auf einen Tempel, sondern ein reproduzierbarer Versuchsaufbau, bei dem eine erwartete göttliche Wirkung ausblieb. Für Folker war entscheidend, dass der Effekt wiederholbar war. Für die anwesenden Magister war entscheidend, was sich daraus machen ließ.
 
-Von diesem Punkt an erhielt er eigene Ressourcen, Personal und Forschungsspielraum. Folker nutzte diese Freiheiten nicht, um sich eine sichtbare Fraktion innerhalb der Assembly aufzubauen. Stattdessen machte er andere Projekte von seinen Verfahren abhängig. Bestimmte Reagenzien liefen über seine Beschaffung, Sicherheitsfreigaben über seine Signaturen, sensible Datensätze über Systeme, die seine Leute kontrollierten. Wer mit ihm konkurrieren wollte, stellte irgendwann fest, dass ein Teil der eigenen Arbeit bereits durch seine Infrastruktur lief.
+Von diesem Punkt an erhielt er eigene Ressourcen, Personal und Forschungsspielraum. Folker nutzte diese Freiheiten nicht, um sich eine sichtbare Fraktion innerhalb der [Assembly](fraktionen/Cerberus-Assembly.md) aufzubauen. Stattdessen machte er andere Projekte von seinen Verfahren abhängig. Bestimmte Reagenzien liefen über seine Beschaffung, Sicherheitsfreigaben über seine Signaturen, sensible Datensätze über Systeme, die seine Leute kontrollierten. Wer mit ihm konkurrieren wollte, stellte irgendwann fest, dass ein Teil der eigenen Arbeit bereits durch seine Infrastruktur lief.
 
 ## VESTRIS und die Krone
 
 Mit Rhigorrha crystallis bekam Folker schließlich das fehlende Bindeglied zwischen seinen theoretischen Arbeiten und einer praktisch einsetzbaren Technologie. Der Stoff reagierte nicht nur biologisch, sondern auf magische und metaphysische Bedingungen. Für andere war das eine gefährliche Anomalie. Für Folker war es ein Träger, der Unterschiede erkennen konnte.
 
-Unter seiner Führung entwickelte sich daraus Projekt VESTRIS. Die Forschung verlagerte sich von Krankheit zu Selektion, von Selektion zu Resonanz und schließlich zur Frage, ob sich die Verbindung zwischen Sterblichen und göttlicher Macht gezielt stören ließ. Divine Echo war damit keine spontane Spätidee, sondern die konsequente Fortsetzung einer Frage, die Folker seit dem Tod seines Bruders verfolgte.
+Unter seiner Führung entwickelte sich daraus [Projekt VESTRIS](10-Projekt-VESTRIS-Dossier.md). Die Forschung verlagerte sich von Krankheit zu Selektion, von Selektion zu Resonanz und schließlich zur Frage, ob sich die Verbindung zwischen Sterblichen und göttlicher Macht gezielt stören ließ. Divine Echo war damit keine spontane Spätidee, sondern die konsequente Fortsetzung einer Frage, die Folker seit dem Tod seines Bruders verfolgte.
 
-Politisch verkaufte er das Projekt nie als persönlichen Krieg gegen die Götter. Gegenüber imperialen Entscheidungsträgern sprach er über Abschreckung, Sicherheit und asymmetrische Kriegsführung. Eine Waffe, die bestimmte Signaturen oder metaphysische Bindungen treffen konnte, versprach dem Empire einen Vorteil gegenüber Feinden, ohne offene Schlachten führen zu müssen. In einem Staat, der Krieg, Verrat und Kontrollverlust fürchtete, war das ein überzeugendes Argument.
+Politisch verkaufte er das Projekt nie als persönlichen Krieg gegen die Götter. Gegenüber imperialen Entscheidungsträgern sprach er über Abschreckung, Sicherheit und asymmetrische Kriegsführung. Eine Waffe, die bestimmte Signaturen oder metaphysische Bindungen treffen konnte, versprach dem [Empire](fraktionen/Dwendalian-Empire.md) einen Vorteil gegenüber Feinden, ohne offene Schlachten führen zu müssen. In einem Staat, der Krieg, Verrat und Kontrollverlust fürchtete, war das ein überzeugendes Argument.
 
 Folker gewann dadurch nicht nur Geld und Labore, sondern Ausnahmen, Sondervollmachten und Zugriff auf Menschen, die seine Arbeit ermöglichten. Er lernte, dass politische Zustimmung häufig nicht aus echter Überzeugung bestand. Es genügte, mehreren Beteiligten jeweils einen anderen Grund zu geben, warum dieselbe Entscheidung in ihrem Interesse lag.
 
-Auch innerhalb der Cerberus Assembly arbeitete er so. Trent Ikithon verfügte über Gewaltmittel und Volstrucker; andere Magister über Schulen, Titel und eigene Forschungsbereiche. Folker stellte ihnen Informationen, Ziele, Zugänge und Projekte zur Verfügung. Gleichzeitig sorgte er dafür, dass keine dieser Beziehungen völlig unabhängig von seinem Netzwerk funktionierte. Er musste die Assembly nicht beherrschen, solange ein wachsender Teil ihrer sensiblen Arbeit seine Infrastruktur benutzte.
+Auch innerhalb der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) arbeitete er so. [Trent Ikithon](npcs/Trent-Ikithon.md) verfügte über Gewaltmittel und Volstrucker; andere Magister über Schulen, Titel und eigene Forschungsbereiche. Folker stellte ihnen Informationen, Ziele, Zugänge und Projekte zur Verfügung. Gleichzeitig sorgte er dafür, dass keine dieser Beziehungen völlig unabhängig von seinem Netzwerk funktionierte. Er musste die Assembly nicht beherrschen, solange ein wachsender Teil ihrer sensiblen Arbeit seine Infrastruktur benutzte.
 
 ## Folkers heutige Macht
 
@@ -151,8 +162,8 @@ Folkers Einfluss beruht deshalb weniger auf Rang als auf Abhängigkeiten. Er wei
 
 Das erklärt auch sein Verhalten gegenüber Menschen, die seine Pläne durchkreuzen. Folker reagiert nicht automatisch mit persönlicher Wut. Eine unerwartete Niederlage ist für ihn zunächst Information. Wer seine Annahmen widerlegt, wird interessant. Wer mehrfach erfolgreich stört, wird zu einer Variable, die er verstehen, einordnen und schließlich in seine Planung aufnehmen muss.
 
-Sein erster direkter Kontakt mit der Gruppe nach Zadash zeigt diesen Charakter besonders deutlich. Nasim war verloren, Quorra befreit und ein wichtiges Labor beschädigt worden. Folker reagierte nicht mit einem Wutanfall oder einer sofortigen Forderung nach Rückgabe der Beweise. Er erkannte den Erfolg an, stellte aber zugleich klar, dass Erfolg für ihn nicht dasselbe wie Verständnis ist. Die Gruppe hatte seinen Plan getroffen; sie hatte damit noch nicht bewiesen, dass sie seine Logik durchschaut.
+Sein erster direkter Kontakt mit der Gruppe nach [Zadash](orte/Zadash.md) zeigt diesen Charakter besonders deutlich. [Nasim](npcs/Nasim-Wisetree.md) war verloren, [Quorra](npcs/Vaeril-Quorra.md) befreit und ein wichtiges Labor beschädigt worden. Folker reagierte nicht mit einem Wutanfall oder einer sofortigen Forderung nach Rückgabe der Beweise. Er erkannte den Erfolg an, stellte aber zugleich klar, dass Erfolg für ihn nicht dasselbe wie Verständnis ist. Die Gruppe hatte seinen Plan getroffen; sie hatte damit noch nicht bewiesen, dass sie seine Logik durchschaut.
 
 Genau darin liegt Folkers Arroganz. Er glaubt nicht, unfehlbar zu sein. Er glaubt, dass Fehler korrigierbar sind, solange er sie versteht. Seine eigentliche Hybris besteht darin, anzunehmen, dass am Ende jedes Verhalten, jede Institution und selbst göttliche Bindung in ein ausreichend gutes Modell passen werden.
 
-Projekt VESTRIS ist der Versuch, diese Überzeugung zur Realität zu machen. Wenn Divine Echo funktioniert, hätte Folker nicht einfach eine neue Waffe geschaffen. Er hätte den Beweis erbracht, dass selbst das Verhältnis zwischen Sterblichen und Göttern unterbrechbar, messbar und damit politisch kontrollierbar ist. Für ihn wäre das keine Zerstörung der Ordnung. Es wäre die Ablösung einer Ordnung, die niemals um Zustimmung gebeten hat.
+[Projekt VESTRIS](10-Projekt-VESTRIS-Dossier.md) ist der Versuch, diese Überzeugung zur Realität zu machen. Wenn Divine Echo funktioniert, hätte Folker nicht einfach eine neue Waffe geschaffen. Er hätte den Beweis erbracht, dass selbst das Verhältnis zwischen Sterblichen und Göttern unterbrechbar, messbar und damit politisch kontrollierbar ist. Für ihn wäre das keine Zerstörung der Ordnung. Es wäre die Ablösung einer Ordnung, die niemals um Zustimmung gebeten hat.

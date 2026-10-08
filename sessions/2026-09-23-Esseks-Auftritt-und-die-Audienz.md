@@ -6,7 +6,7 @@
 >
 > **Hinweis:** Für die Fortsetzung gilt der neue Build [`2026-10-01-Die-Audienz-und-Ryxxars-Spur.md`](2026-10-01-Die-Audienz-und-Ryxxars-Spur.md). Die ungespielten Audienz-Szenen hier sind historische Prep, keine aktive Planung.
 
-Stand am Tisch zu Beginn: Taz’na will das geschützte Haus verlassen. Es klopft. Gruppe und Quorra sind noch im Raum; wer vor der Tür steht, wurde nicht gezeigt.
+Stand am Tisch zu Beginn: [Taz’na](../npcs/Tazna-Bel-Vereth.md) will das geschützte Haus verlassen. Es klopft. Gruppe und [Quorra](../npcs/Vaeril-Quorra.md) sind noch im Raum; wer vor der Tür steht, wurde nicht gezeigt.
 
 # Spieler-Recap
 
@@ -14,18 +14,18 @@ Stand am Tisch zu Beginn: Taz’na will das geschützte Haus verlassen. Es klopf
 
 # Session-Kern
 
-Die Gruppe spricht zum ersten Mal direkt mit Essek über seinen Befehl, Quorra und Ryxxar. Taz’na erwirkt eine kurze Audienz bei Leylas. Dort werden Quorras Schutz, die Befragung und der Umgang mit den Beweisen geklärt. Zu Ryxxar gibt Essek Einblick in die Arbeit, ohne eine brauchbare Spur zu liefern. Die Gruppe entscheidet selbst, wem sie welche Unterlagen und Aussagen zugänglich macht.
+Die Gruppe spricht zum ersten Mal direkt mit [Essek](../npcs/Essek-Thelyss.md) über seinen Befehl, [Quorra](../npcs/Vaeril-Quorra.md) und [Ryxxar](../18-SC-Ryxxar.md). [Taz’na](../npcs/Tazna-Bel-Vereth.md) erwirkt eine kurze Audienz bei [Leylas](../npcs/Leylas-Kryn.md). Dort werden Quorras Schutz, die Befragung und der Umgang mit den Beweisen geklärt. Zu Ryxxar gibt Essek Einblick in die Arbeit, ohne eine brauchbare Spur zu liefern. Die Gruppe entscheidet selbst, wem sie welche Unterlagen und Aussagen zugänglich macht.
 
-**DM-Wahrheit:** Essek ermöglichte VESTRIS Phase III unter Rosohna durch Zugänge, Wissen und Zeitfenster. Er handelte aus Wissbegier und Selbstüberschätzung. Jetzt will er die Folgen seiner Beteiligung um jeden Preis von sich fernhalten. Dass die Assembly einen Beacon besitzt und in Zadash einsetzt, wusste er nicht. Ryxxar kam seiner Rolle gefährlich nahe; sein Verschwinden hängt damit zusammen. Methode, Aufenthaltsort und konkrete Entdeckung bleiben offen. Esseks heutige Aussagen legen diese Einzelheiten nicht fest. Quorra kennt weder Esseks Namen noch sein Gesicht als das des Helfers: Er weiß lediglich von einer hochgestellten Person mit den nötigen Befugnissen.
+**DM-Wahrheit:** Essek ermöglichte [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) Phase III unter [Rosohna](../orte/Rosohna.md) durch Zugänge, Wissen und Zeitfenster. Er handelte aus Wissbegier und Selbstüberschätzung. Jetzt will er die Folgen seiner Beteiligung um jeden Preis von sich fernhalten. Dass die [Assembly](../fraktionen/Cerberus-Assembly.md) einen Beacon besitzt und in [Zadash](../orte/Zadash.md) einsetzt, wusste er nicht. Ryxxar kam seiner Rolle gefährlich nahe; sein Verschwinden hängt damit zusammen. Methode, Aufenthaltsort und konkrete Entdeckung bleiben offen. Esseks heutige Aussagen legen diese Einzelheiten nicht fest. Quorra kennt weder Esseks Namen noch sein Gesicht als das des Helfers: Er weiß lediglich von einer hochgestellten Person mit den nötigen Befugnissen.
 
 **Spielerwissen:** Ryxxar ist seit ein bis zwei Wochen vermisst; Taz’na hat das bereits gesagt. Essek kann diese Nachricht nicht noch einmal als Enthüllung präsentieren. Ebenso weiß die Gruppe von seinem Sicherstellungsbefehl, aber sie hat keinen Beweis für seine Beteiligung an Phase III oder Ryxxars Verschwinden.
 
 # Ablauf auf einen Blick
 
-- Essek steht vor der Tür; Taz’na bleibt und schickt einen vertrauten Boten zur Bastion.
-- Offenes Gespräch über Quorra, den Befehl am Tor, Zadash und Ryxxar. Essek erfährt nur, was die Gruppe preisgibt.
-- Einladung zur kurzen Anhörung; gemeinsamer Weg durch das im Krieg angespannte Rosohna zur Lucid Bastion.
-- Leylas hört Gruppe, Taz’na, Quorra und Essek. Sie trifft eine vorläufige Entscheidung zu Zeugenschutz, Befragung und Beweissicherung.
+- [Essek](../npcs/Essek-Thelyss.md) steht vor der Tür; [Taz’na](../npcs/Tazna-Bel-Vereth.md) bleibt und schickt einen vertrauten Boten zur Bastion.
+- Offenes Gespräch über [Quorra](../npcs/Vaeril-Quorra.md), den Befehl am Tor, [Zadash](../orte/Zadash.md) und [Ryxxar](../18-SC-Ryxxar.md). Essek erfährt nur, was die Gruppe preisgibt.
+- Einladung zur kurzen Anhörung; gemeinsamer Weg durch das im Krieg angespannte [Rosohna](../orte/Rosohna.md) zur Lucid Bastion.
+- [Leylas](../npcs/Leylas-Kryn.md) hört Gruppe, Taz’na, Quorra und Essek. Sie trifft eine vorläufige Entscheidung zu Zeugenschutz, Befragung und Beweissicherung.
 - Die Gruppe kann eine unabhängige Prüfung und Einsicht in die Suchakten erwirken. Eine konkrete Spur zu Ryxxars Aufenthaltsort ist für diese Session noch nicht festgelegt.
 
 ---
@@ -34,9 +34,9 @@ Die Gruppe spricht zum ersten Mal direkt mit Essek über seinen Befehl, Quorra u
 
 ## Auf einen Blick
 
-- **Ort:** Taz’nas geschütztes Haus.
+- **Ort:** [Taz’nas](../npcs/Tazna-Bel-Vereth.md) geschütztes Haus.
 - **Trigger:** das Klopfen vom Ende der letzten Session.
-- **Konflikt:** Essek will die Deutung seines Befehls und seinen Zugriff auf Quorra retten; Taz’na will niemanden mit Quorra allein lassen.
+- **Konflikt:** [Essek](../npcs/Essek-Thelyss.md) will die Deutung seines Befehls und seinen Zugriff auf [Quorra](../npcs/Vaeril-Quorra.md) retten; Taz’na will niemanden mit Quorra allein lassen.
 - **Ende:** Essek geht oder das Gespräch wird an einem anderen Ort fortgesetzt; Taz’nas Nachricht an den Hof ist unterwegs.
 
 ## VORLESEN – Essek tritt ein
@@ -49,27 +49,27 @@ Die Gruppe spricht zum ersten Mal direkt mit Essek über seinen Befehl, Quorra u
 
 ## SPIELEN – Taz’na bleibt bei der Gruppe
 
-Taz’na schiebt den Riegel vor und bleibt an der Tür stehen. „Quorra ist hier bewacht. Ich lasse der Königin ausrichten, dass wir auf ihre Entscheidung warten.“ Zu euch sagt sie: „Ihr entscheidet, was Ihr Thelyss bis dahin erzählen möchtet.“ Dann hält sie sich zurück. Jetzt hat die Gruppe das Wort. Bei einer Unterbrechung während Esseks Ansprache diesen Austausch entsprechend vorziehen oder kürzen.
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) schiebt den Riegel vor und bleibt an der Tür stehen. „[Quorra](../npcs/Vaeril-Quorra.md) ist hier bewacht. Ich lasse der Königin ausrichten, dass wir auf ihre Entscheidung warten.“ Zu euch sagt sie: „Ihr entscheidet, was Ihr Thelyss bis dahin erzählen möchtet.“ Dann hält sie sich zurück. Jetzt hat die Gruppe das Wort. Bei einer Unterbrechung während [Esseks](../npcs/Essek-Thelyss.md) Ansprache diesen Austausch entsprechend vorziehen oder kürzen.
 
 ## DM – Was Essek mit der Ansprache versucht
 
-Er nennt Ryxxar, um Vertrautheit herzustellen und die Reaktion der Gruppe zu sehen. Den Sicherstellungsbefehl räumt er ein; den Konflikt am Tor stellt er als unnötige Folge dar. Indem er Taz’nas Schutz anerkennt, nimmt er ihr den Anlass, ihn sofort hinauszuwerfen. Anschließend bietet er sein Fachwissen an und lenkt das Gespräch auf Quorras bisherige Aussagen. Den Beacon oder konkrete Unterlagen erwähnt er erst, wenn die Gruppe sie ins Gespräch bringt.
+Er nennt [Ryxxar](../18-SC-Ryxxar.md), um Vertrautheit herzustellen und die Reaktion der Gruppe zu sehen. Den Sicherstellungsbefehl räumt er ein; den Konflikt am Tor stellt er als unnötige Folge dar. Indem er [Taz’nas](../npcs/Tazna-Bel-Vereth.md) Schutz anerkennt, nimmt er ihr den Anlass, ihn sofort hinauszuwerfen. Anschließend bietet er sein Fachwissen an und lenkt das Gespräch auf [Quorras](../npcs/Vaeril-Quorra.md) bisherige Aussagen. Den Beacon oder konkrete Unterlagen erwähnt er erst, wenn die Gruppe sie ins Gespräch bringt.
 
 ## Ablauf und Figuren
 
-Taz’na bleibt während Esseks Besuch bei der Gruppe. Nach dem Gespräch schickt sie eine vertraute Wache mit einer versiegelten Nachricht zum Hof: Quorra ist zurück; die Gruppe berichtet vom Beacon in Zadash; sie bittet um eine Entscheidung der Königin, bevor er in andere Hände übergeht.
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) bleibt während [Esseks](../npcs/Essek-Thelyss.md) Besuch bei der Gruppe. Nach dem Gespräch schickt sie eine vertraute Wache mit einer versiegelten Nachricht zum Hof: [Quorra](../npcs/Vaeril-Quorra.md) ist zurück; die Gruppe berichtet vom Beacon in [Zadash](../orte/Zadash.md); sie bittet um eine Entscheidung der Königin, bevor er in andere Hände übergeht.
 
 Essek bietet Hilfe bei der Einordnung der Funde an. Er will hören, was Quorra schon erzählt hat, ob die SC ihm glauben und welche Beweise sie zusätzlich besitzen. Über seine eigene Rolle spricht er nur so weit, wie konkrete Fragen ihn dazu zwingen.
 
-Sobald Ryxxars Suche besprochen wird, verlangt Taz’na die ursprünglichen Berichte. Wie viel die SC Essek erzählen, überlässt sie ihnen.
+Sobald [Ryxxars](../18-SC-Ryxxar.md) Suche besprochen wird, verlangt Taz’na die ursprünglichen Berichte. Wie viel die SC Essek erzählen, überlässt sie ihnen.
 
-Wenn die Gruppe Essek fortschickt, geht er nach kurzer Nachfrage. Er kann seine Vorschläge später schriftlich bei Leylas einreichen; sein Erscheinen erzwingt kein Gespräch.
+Wenn die Gruppe Essek fortschickt, geht er nach kurzer Nachfrage. Er kann seine Vorschläge später schriftlich bei [Leylas](../npcs/Leylas-Kryn.md) einreichen; sein Erscheinen erzwingt kein Gespräch.
 
 Essek hört aufmerksam zu und fragt bei Einzelheiten nach. Unterbrechen die SC ihn oder widersprechen ihm, lässt er sie ausreden. Er möchte erfahren, worauf sie ihren Verdacht stützen. Bei Ryxxar spricht er ausführlich über die Untersuchung, vermeidet aber genaue Orte, letzte Begegnungen und angebliche Entdeckungen.
 
 ## DIALOG – Essek im Haus
 
-Die folgenden Antworten nach Bedarf verwenden. Wird Essek während der Ansprache unterbrochen, lässt er die Gruppe sprechen. Auch eine wütende Korrektur verrät ihm, was sie weiß. Die Ansprache muss nicht zu Ende kommen.
+Die folgenden Antworten nach Bedarf verwenden. Wird [Essek](../npcs/Essek-Thelyss.md) während der Ansprache unterbrochen, lässt er die Gruppe sprechen. Auch eine wütende Korrektur verrät ihm, was sie weiß. Die Ansprache muss nicht zu Ende kommen.
 
 **Wie hat er das Haus gefunden?**
 
@@ -79,7 +79,7 @@ Auf den Vorwurf, er habe sie verfolgen lassen:
 
 > „Ja. Ihr kamt mit einem Mann durch das Tor, den ich in Gewahrsam nehmen lassen wollte. Natürlich wollte ich wissen, wohin Ihr ihn bringt.“
 
-*DM:* Seine Kontakte und Beobachter haben ihn zum Haus geführt. Taz’nas Vorsicht erschwerte das Verfolgen, machte es aber nicht unmöglich. Essek kennt dadurch den Aufenthaltsort, nicht automatisch die Gespräche im Haus oder den Inhalt der mitgebrachten Unterlagen. Taz’na begrüßt ihn kühl und bleibt bei der Gruppe; sie verlangt keine Erklärung, die sie als erfahrene Kontaktperson selbst kennt.
+*DM:* Seine Kontakte und Beobachter haben ihn zum Haus geführt. [Taz’nas](../npcs/Tazna-Bel-Vereth.md) Vorsicht erschwerte das Verfolgen, machte es aber nicht unmöglich. Essek kennt dadurch den Aufenthaltsort, nicht automatisch die Gespräche im Haus oder den Inhalt der mitgebrachten Unterlagen. Taz’na begrüßt ihn kühl und bleibt bei der Gruppe; sie verlangt keine Erklärung, die sie als erfahrene Kontaktperson selbst kennt.
 
 **Wenn niemand auf seine Frage eingeht**
 
@@ -93,7 +93,7 @@ Auf den Vorwurf, er habe sie verfolgen lassen:
 
 > „Der Befehl war meiner. Wenn Ihr Euch darüber beschweren wollt, werde ich Euch nicht an einen Wachoffizier verweisen. Was hätte ich Eurer Ansicht nach anordnen sollen?“
 
-**Soll Quorra jetzt mit ihm kommen?**
+**Soll [Quorra](../npcs/Vaeril-Quorra.md) jetzt mit ihm kommen?**
 
 > „Taz’na hat die Verantwortung für ihn übernommen. Solange die Königin nichts anderes anordnet, sehe ich keinen Grund, ihn jetzt durch die Stadt zu führen.“
 
@@ -103,7 +103,7 @@ Auf den Vorwurf, er habe sie verfolgen lassen:
 
 *DM:* Er weiß erst von mitgebrachten Unterlagen, wenn die SC davon erzählen oder sie offen zeigen. Er verlangt zunächst Einsicht und fragt nach einzelnen Passagen. So erfährt er, welche Beweise die Gruppe besitzt, auch wenn sie ihm nichts überlässt.
 
-**Was hat Ryxxar dort gemacht – und wo ist er geblieben?**
+**Was hat [Ryxxar](../18-SC-Ryxxar.md) dort gemacht – und wo ist er geblieben?**
 
 > „Ryxxar hat sich vor allem mit dem Aufbau der Anlagen beschäftigt. Welche Teile zusammengehörten, was verändert worden war und was sich aus den Überresten noch rekonstruieren ließ. Man findet dort unten selten etwas, das für sich allein viel erklärt. Er hat Beobachtungen verglichen, Vermutungen geprüft und manches wieder verworfen. Das war gründliche Arbeit. Nur lässt sich daraus leider nicht ablesen, wo er jetzt ist.“
 
@@ -131,7 +131,7 @@ Auf den Hinweis auf magische Nachrichten:
 
 > „Solange wir ihn nicht gefunden haben, gebe ich die Hoffnung nicht auf.“
 
-**Wusste er von VESTRIS unter Rosohna?**
+**Wusste er von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) unter [Rosohna](../orte/Rosohna.md)?**
 
 > „Ich kenne die Anlagen, ja. Deshalb leite ich die Untersuchung. Welche Verbindung habt Ihr in Zadash gefunden?“
 
@@ -141,13 +141,13 @@ Wenn die Gruppe nachhakt, ob er an der Forschung beteiligt war:
 
 *DM:* Er vermeidet eine klare Antwort und versucht, den Anlass des Verdachts herauszubekommen. Ein gutes Nachhaken darf diesen Ausweichversuch sichtbar machen.
 
-**Wusste er vom Beacon in Zadash?**
+**Wusste er vom Beacon in [Zadash](../orte/Zadash.md)?**
 
 Essek hält einen Moment inne.
 
 > „Einen Beacon? In Zadash?“ Er sieht die Person an, die es gesagt hat. „Habt Ihr ihn selbst gesehen? Wo genau war er? War er an die Anlage angeschlossen?“
 
-*DM:* Die Überraschung ist echt. Bis zu dieser Nachricht wusste Essek nichts vom Beacon im Besitz der Assembly. Danach setzt seine Wissbegier ein: Er möchte Aufbau, Verbindung und Wirkung verstehen. Zugleich muss er neu einschätzen, was Quorra und die Gruppe über die Zusammenarbeit wissen. Seine Beteiligung an Phase III bleibt davon unberührt. Er erfährt es hier nur, wenn die Gruppe davon erzählt; andernfalls trifft ihn die Nachricht bei Leylas’ Eröffnung. Die Reaktion nur einmal spielen.
+*DM:* Die Überraschung ist echt. Bis zu dieser Nachricht wusste Essek nichts vom Beacon im Besitz der [Assembly](../fraktionen/Cerberus-Assembly.md). Danach setzt seine Wissbegier ein: Er möchte Aufbau, Verbindung und Wirkung verstehen. Zugleich muss er neu einschätzen, was Quorra und die Gruppe über die Zusammenarbeit wissen. Seine Beteiligung an Phase III bleibt davon unberührt. Er erfährt es hier nur, wenn die Gruppe davon erzählt; andernfalls trifft ihn die Nachricht bei [Leylas’](../npcs/Leylas-Kryn.md) Eröffnung. Die Reaktion nur einmal spielen.
 
 **Soll er sich einer Zone of Truth stellen?**
 
@@ -169,11 +169,11 @@ Essek hält einen Moment inne.
 
 ## DIALOG – Taz’na und Quorra im Haus
 
-Taz’na fordert die ursprünglichen Suchberichte an, sobald Ryxxars Verschwinden besprochen wird:
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) fordert die ursprünglichen Suchberichte an, sobald [Ryxxars](../18-SC-Ryxxar.md) Verschwinden besprochen wird:
 
 > „Ich möchte auch die Berichte der einzelnen Trupps sehen. Vielleicht ist etwas dabei, das sie wiedererkennen.“
 
-Taz’nas Grenze steht für dieses Gespräch fest: Quorra bleibt im Raum, und sie bleibt dabei. Essek testet zunächst über die Gruppe, welche Informationen er erhält; einen Versuch, Quorra abzuführen, plant er hier nicht.
+Taz’nas Grenze steht für dieses Gespräch fest: [Quorra](../npcs/Vaeril-Quorra.md) bleibt im Raum, und sie bleibt dabei. [Essek](../npcs/Essek-Thelyss.md) testet zunächst über die Gruppe, welche Informationen er erhält; einen Versuch, Quorra abzuführen, plant er hier nicht.
 
 Taz’na unter vier Augen mit der Gruppe:
 
@@ -183,24 +183,24 @@ Quorra über seine Arbeit:
 
 > „Ich habe das Phasenfeld stabilisiert. Dafür musste ich die Werte kennen, die man mir gab. Woher die Energie kam, hat man mir nicht vollständig erklärt.“
 
-Quorra zu Essek: Er erkennt in ihm keinen früheren Kontakt. Auf die Frage, ob er ihn kennt: „Nein. Mit ihm habe ich nicht gearbeitet.“ Wird nach Hilfe in Rosohna gefragt, folgt der Wortwechsel „Quorra über den Helfer in Rosohna“ bei der Audienz. Diesen bei Bedarf schon hier spielen; bei Leylas anschließend nur darauf zurückkommen.
+Quorra zu Essek: Er erkennt in ihm keinen früheren Kontakt. Auf die Frage, ob er ihn kennt: „Nein. Mit ihm habe ich nicht gearbeitet.“ Wird nach Hilfe in [Rosohna](../orte/Rosohna.md) gefragt, folgt der Wortwechsel „Quorra über den Helfer in Rosohna“ bei der Audienz. Diesen bei Bedarf schon hier spielen; bei [Leylas](../npcs/Leylas-Kryn.md) anschließend nur darauf zurückkommen.
 
 ## Spielerwege und Folgen
 
-- **Die SC zeigen Daten oder nennen konkrete Kennzeichen des Beacons:** Essek kann fachlich reagieren und erfährt zugleich, was sie besitzen. Taz’na hört mit und kann dieselben Details an Leylas melden.
+- **Die SC zeigen Daten oder nennen konkrete Kennzeichen des Beacons:** [Essek](../npcs/Essek-Thelyss.md) kann fachlich reagieren und erfährt zugleich, was sie besitzen. [Taz’na](../npcs/Tazna-Bel-Vereth.md) hört mit und kann dieselben Details an [Leylas](../npcs/Leylas-Kryn.md) melden.
 - **Die SC verschweigen ihre Beweise:** Essek kann weniger gezielt nach ihnen fragen; bei der Königin muss die Gruppe entscheiden, wie sie ihre Behauptung stützt.
-- **Die SC fordern sofortigen Zugriff auf Ryxxars Einsatzberichte:** Essek sagt die Herausgabe der vorhandenen Berichte zu; Taz’na verlangt die ursprünglichen Wachprotokolle zusätzlich. Falls Essek zurückrudert, ist das für die Gruppe selbst ein Ansatzpunkt.
+- **Die SC fordern sofortigen Zugriff auf [Ryxxars](../18-SC-Ryxxar.md) Einsatzberichte:** Essek sagt die Herausgabe der vorhandenen Berichte zu; Taz’na verlangt die ursprünglichen Wachprotokolle zusätzlich. Falls Essek zurückrudert, ist das für die Gruppe selbst ein Ansatzpunkt.
 - **Die SC wollen Essek festsetzen oder angreifen:** Taz’na verlangt einen konkreten Grund und ruft gegebenenfalls die Watch. Die Audienz kann trotzdem stattfinden; Leylas hört dann auch Esseks Beschwerde über den Zwischenfall.
 
 ## Proben und Hinweise
 
-Keine Probe, um Essek zu Wort kommen zu lassen oder Ryxxars Vermissen zu bestätigen. Insight (Wisdom) DC 13: Bei Ryxxar erklärt er die Arbeit bereitwillig, wird aber unbestimmt, sobald es um letzte Begegnungen, Orte oder Verantwortung geht. Das zeigt sein Ausweichen, nicht den tatsächlichen Ablauf. Ein guter Wurf erzeugt keine noch unvorbereitete Spur. Zugang zu vorhandenen Berichten hängt nicht von einer Investigation-Probe ab.
+Keine Probe, um [Essek](../npcs/Essek-Thelyss.md) zu Wort kommen zu lassen oder [Ryxxars](../18-SC-Ryxxar.md) Vermissen zu bestätigen. Insight (Wisdom) DC 13: Bei Ryxxar erklärt er die Arbeit bereitwillig, wird aber unbestimmt, sobald es um letzte Begegnungen, Orte oder Verantwortung geht. Das zeigt sein Ausweichen, nicht den tatsächlichen Ablauf. Ein guter Wurf erzeugt keine noch unvorbereitete Spur. Zugang zu vorhandenen Berichten hängt nicht von einer Investigation-Probe ab.
 
 ## Live-Notizen
 
-- Was hat die Gruppe Essek über Zadash gezeigt?
-- Welche Frage zu Ryxxar blieb offen?
-- Hat Taz’na eine Antwort des Hofes erhalten?
+- Was hat die Gruppe [Essek](../npcs/Essek-Thelyss.md) über [Zadash](../orte/Zadash.md) gezeigt?
+- Welche Frage zu [Ryxxar](../18-SC-Ryxxar.md) blieb offen?
+- Hat [Taz’na](../npcs/Tazna-Bel-Vereth.md) eine Antwort des Hofes erhalten?
 
 ---
 
@@ -208,12 +208,12 @@ Keine Probe, um Essek zu Wort kommen zu lassen oder Ryxxars Vermissen zu bestät
 
 ## Auf einen Blick
 
-- **Trigger:** Eine Antwort aus der Lucid Bastion trifft ein.
+- **Trigger:** Eine Antwort aus der [Lucid Bastion](../orte/Rosohna.md) trifft ein.
 - **Ort:** vom geschützten Haus durch bewohnte Straßen zu den Zugängen der Bastion.
-- **Konflikt:** Wer begleitet Quorra, und was will die Gruppe vor Leylas offenlegen?
+- **Konflikt:** Wer begleitet [Quorra](../npcs/Vaeril-Quorra.md), und was will die Gruppe vor [Leylas](../npcs/Leylas-Kryn.md) offenlegen?
 - **Ende:** die Gruppe wird eingelassen oder entscheidet sich bewusst gegen die Audienz.
 
-Planung für diesen Entwurf: Die Nachricht nennt einen Termin noch am selben Tag für eine kurze, geschlossene Anhörung. Die sofortige Audienz vom Stadttor bleibt trotzdem ausgefallen. Wenn das Gespräch mit Essek länger dauert oder die SC andere Wege einschlagen, kann Leylas die Anhörung auch auf später verschieben; Taz’na hat ihre Nachricht dann dennoch überbracht.
+Planung für diesen Entwurf: Die Nachricht nennt einen Termin noch am selben Tag für eine kurze, geschlossene Anhörung. Die sofortige Audienz vom Stadttor bleibt trotzdem ausgefallen. Wenn das Gespräch mit [Essek](../npcs/Essek-Thelyss.md) länger dauert oder die SC andere Wege einschlagen, kann Leylas die Anhörung auch auf später verschieben; [Taz’na](../npcs/Tazna-Bel-Vereth.md) hat ihre Nachricht dann dennoch überbracht.
 
 ## VORLESEN – Die Straßen von Rosohna
 
@@ -231,7 +231,7 @@ Planung für diesen Entwurf: Die Nachricht nennt einen Termin noch am selben Tag
 
 ## Ablauf und Gespräche unterwegs
 
-Taz’na begleitet die Gruppe und Quorra zur Bastion. Zwei Wachen sichern den Weg und bleiben bei ihnen bis zur Anmeldung am Hof.
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) begleitet die Gruppe und [Quorra](../npcs/Vaeril-Quorra.md) zur Bastion. Zwei Wachen sichern den Weg und bleiben bei ihnen bis zur Anmeldung am Hof.
 
 Vor dem Aufbruch fragt Taz’na die Gruppe:
 
@@ -239,22 +239,22 @@ Vor dem Aufbruch fragt Taz’na die Gruppe:
 
 Danach hat die Gruppe Zeit, ihren Bericht abzustimmen.
 
-Essek bricht nach seinem Besuch gesondert zur Bastion auf. Bei der Anhörung ist er zunächst anwesend. Die SC können auf dem Weg mit Taz’na besprechen, ob sie ihn von Quorras Befragung ausschließen lassen wollen.
+[Essek](../npcs/Essek-Thelyss.md) bricht nach seinem Besuch gesondert zur Bastion auf. Bei der Anhörung ist er zunächst anwesend. Die SC können auf dem Weg mit Taz’na besprechen, ob sie ihn von Quorras Befragung ausschließen lassen wollen.
 
-Am äußeren Zugang werden Einladung und Identität geprüft; Quorras Name führt zu kurzer Rückfrage. Nach einem Wartebereich werden sie in die bekannten Räume der Lucid Bastion geführt. Waffen bleiben sichtbar und friedlich verstaut. Falls der Hof Sicherheitsmaßnahmen verlangt, erst ausspielen und den SC Gelegenheit zu Bedingungen geben; keine heimliche Entwaffnung.
+Am äußeren Zugang werden Einladung und Identität geprüft; Quorras Name führt zu kurzer Rückfrage. Nach einem Wartebereich werden sie in die bekannten Räume der [Lucid Bastion](../orte/Rosohna.md) geführt. Waffen bleiben sichtbar und friedlich verstaut. Falls der Hof Sicherheitsmaßnahmen verlangt, erst ausspielen und den SC Gelegenheit zu Bedingungen geben; keine heimliche Entwaffnung.
 
 ## Hinweise, Spotlights und Übergang
 
 Der Zustand der Stadt ist eine Folge des Kriegs, keine Probe und keine neue geheime Front. Wer sich nach der Lage erkundigt, hört von verlegten Wachtrupps, dringenden Lieferungen und Sorgen um Angehörige. Einzelne Bürger können der Gruppe danken oder skeptisch sein; sie kennen den Inhalt der Zadash-Mission nicht.
 
-Kharne kennt, wie militärische Wege und Ausweise funktionieren; Teclis kann vor dem Hof die technischen Beweise ordnen. Liora entscheidet, ob sie Quorras Mitverantwortung selbst anspricht. Andere SC können eigene Schwerpunkte setzen.
+[Kharne](../17-SC-Kharne.md) kennt, wie militärische Wege und Ausweise funktionieren; [Teclis](../16-SC-Teclis-Aenerion.md) kann vor dem Hof die technischen Beweise ordnen. [Liora](../15-SC-Liora.md) entscheidet, ob sie [Quorras](../npcs/Vaeril-Quorra.md) Mitverantwortung selbst anspricht. Andere SC können eigene Schwerpunkte setzen.
 
-**Übergang:** Eine Hofwache bittet die Gruppe einzutreten. Wenn die SC lieber erst unabhängige Informationen zu Ryxxar suchen, notiere die verschobene Anhörung und nutze die Szene als Ausgangspunkt dieser Nachforschungen.
+**Übergang:** Eine Hofwache bittet die Gruppe einzutreten. Wenn die SC lieber erst unabhängige Informationen zu [Ryxxar](../18-SC-Ryxxar.md) suchen, notiere die verschobene Anhörung und nutze die Szene als Ausgangspunkt dieser Nachforschungen.
 
 ## Live-Notizen
 
-- Was will die Gruppe der Bright Queen mitteilen?
-- Wer begleitet Quorra?
+- Was will die Gruppe der [Bright Queen](../npcs/Leylas-Kryn.md) mitteilen?
+- Wer begleitet [Quorra](../npcs/Vaeril-Quorra.md)?
 - Welche Bedingungen nennen sie noch vor dem Saal?
 
 ---
@@ -263,10 +263,10 @@ Kharne kennt, wie militärische Wege und Ausweise funktionieren; Teclis kann vor
 
 ## Auf einen Blick
 
-- **Ort:** die Lucid Bastion, nach Möglichkeit derselbe Audienzbereich, den die SC von ihrem früheren Besuch kennen.
-- **Trigger:** Taz’nas Nachricht und Leylas’ Einladung.
-- **Konflikt:** Quorra und die Beweise sollen gesichert werden; die Gruppe will verhindern, dass Essek Aussagen und Unterlagen kontrolliert.
-- **Ende:** eine vorläufige, überprüfbare Anordnung. Eine vollständige Anklage gegen Essek oder die ganze Geschichte von VESTRIS werden hier nicht entschieden.
+- **Ort:** die [Lucid Bastion](../orte/Rosohna.md), nach Möglichkeit derselbe Audienzbereich, den die SC von ihrem früheren Besuch kennen.
+- **Trigger:** [Taz’nas](../npcs/Tazna-Bel-Vereth.md) Nachricht und [Leylas’](../npcs/Leylas-Kryn.md) Einladung.
+- **Konflikt:** [Quorra](../npcs/Vaeril-Quorra.md) und die Beweise sollen gesichert werden; die Gruppe will verhindern, dass [Essek](../npcs/Essek-Thelyss.md) Aussagen und Unterlagen kontrolliert.
+- **Ende:** eine vorläufige, überprüfbare Anordnung. Eine vollständige Anklage gegen Essek oder die ganze Geschichte von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) werden hier nicht entschieden.
 
 ## VORLESEN – Der Audienzsaal
 
@@ -278,11 +278,11 @@ Kharne kennt, wie militärische Wege und Ausweise funktionieren; Teclis kann vor
 
 ## Beats und Spielraum
 
-Die Gruppe bestimmt ihre Darstellung. Leylas fragt nach eigener Beobachtung, gesicherten Unterlagen und Quorras Aussage getrennt. Sie weiß aus Taz’nas Nachricht von der Beacon-Behauptung, aber noch nicht, wie sie belegt wird.
+Die Gruppe bestimmt ihre Darstellung. [Leylas](../npcs/Leylas-Kryn.md) fragt nach eigener Beobachtung, gesicherten Unterlagen und [Quorras](../npcs/Vaeril-Quorra.md) Aussage getrennt. Sie weiß aus [Taz’nas](../npcs/Tazna-Bel-Vereth.md) Nachricht von der Beacon-Behauptung, aber noch nicht, wie sie belegt wird.
 
-Leylas hört zunächst den Bericht der Gruppe. Danach fordert sie von Essek eine Erklärung seines Sicherstellungsbefehls. Er nutzt seine Antwort, um eine getrennte Befragung Quorras vorzuschlagen.
+Leylas hört zunächst den Bericht der Gruppe. Danach fordert sie von [Essek](../npcs/Essek-Thelyss.md) eine Erklärung seines Sicherstellungsbefehls. Er nutzt seine Antwort, um eine getrennte Befragung Quorras vorzuschlagen.
 
-Quorra kann technische Fragen zu Phase IV beantworten und seine Mitwirkung nicht wegreden. Sein unvollständiges Wissen über die Energiequelle ist von seinem Wissen über die Helfer in Rosohna zu trennen: Er weiß von einer hochgestellten Person mit Befugnissen, die den Betrieb in den Tunneln ermöglichte. Er kennt weder deren Namen noch deren Identität. Essek kann er deshalb nicht identifizieren. Den folgenden Wortwechsel nach dem Bericht der Gruppe spielen, sofern er nicht schon im Haus stattgefunden hat.
+Quorra kann technische Fragen zu Phase IV beantworten und seine Mitwirkung nicht wegreden. Sein unvollständiges Wissen über die Energiequelle ist von seinem Wissen über die Helfer in [Rosohna](../orte/Rosohna.md) zu trennen: Er weiß von einer hochgestellten Person mit Befugnissen, die den Betrieb in den Tunneln ermöglichte. Er kennt weder deren Namen noch deren Identität. Essek kann er deshalb nicht identifizieren. Den folgenden Wortwechsel nach dem Bericht der Gruppe spielen, sofern er nicht schon im Haus stattgefunden hat.
 
 ## Quorra über den Helfer in Rosohna
 
@@ -298,15 +298,15 @@ Quorra kann technische Fragen zu Phase IV beantworten und seine Mitwirkung nicht
 >
 > **Leylas:** „Dann prüft beides. Und haltet auseinander, was Quorra weiß und was Ihr vermutet.“ Sie sieht zur Gruppe. „Was hat er euch darüber erzählt?“
 
-*DM:* Essek greift den Hinweis sofort auf, um die Untersuchung selbst mitzubestimmen. Die Verschwundenen sind seine vorgeschlagene Erklärung, kein bestätigter Zusammenhang mit VESTRIS. Er nennt heute keine Namen und behauptet nicht, Quorra habe einen von ihnen identifiziert. Auf die Frage nach seiner Grundlage: „Bisher nur die Befugnisse und ihr Verschwinden. Ob es eine Verbindung gibt, muss geprüft werden.“ Quorra ergänzt bei Nachfragen: „Ich habe nicht gesagt, dass die Person verschwunden ist. Ich weiß nicht, wer sie war.“
+*DM:* [Essek](../npcs/Essek-Thelyss.md) greift den Hinweis sofort auf, um die Untersuchung selbst mitzubestimmen. Die Verschwundenen sind seine vorgeschlagene Erklärung, kein bestätigter Zusammenhang mit [VESTRIS](../10-Projekt-VESTRIS-Dossier.md). Er nennt heute keine Namen und behauptet nicht, [Quorra](../npcs/Vaeril-Quorra.md) habe einen von ihnen identifiziert. Auf die Frage nach seiner Grundlage: „Bisher nur die Befugnisse und ihr Verschwinden. Ob es eine Verbindung gibt, muss geprüft werden.“ Quorra ergänzt bei Nachfragen: „Ich habe nicht gesagt, dass die Person verschwunden ist. Ich weiß nicht, wer sie war.“
 
-Leylas entscheidet zuerst über Quorras vorläufigen Schutz und die Form der Beweisaufnahme. Wenn die SC Ryxxar ansprechen, verlangt sie die ursprünglichen Einsatz- und Suchberichte und macht eine Nachprüfung möglich.
+[Leylas](../npcs/Leylas-Kryn.md) entscheidet zuerst über Quorras vorläufigen Schutz und die Form der Beweisaufnahme. Wenn die SC [Ryxxar](../18-SC-Ryxxar.md) ansprechen, verlangt sie die ursprünglichen Einsatz- und Suchberichte und macht eine Nachprüfung möglich.
 
-Taz’na verlangt Nachricht über Quorras Verbleib und eine unabhängige Prüfung der Unterlagen. Essek versucht, über seine fachliche Mitarbeit Einblick zu behalten. Leylas hört die Einwände der SC an, bevor sie entscheidet.
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) verlangt Nachricht über Quorras Verbleib und eine unabhängige Prüfung der Unterlagen. Essek versucht, über seine fachliche Mitarbeit Einblick zu behalten. Leylas hört die Einwände der SC an, bevor sie entscheidet.
 
 ## DIALOG – Leylas’ Fragen und Antworten
 
-Leylas will wissen, wo der Beacon ist, was mit ihm geschehen ist und welche Gefahr daraus für die Dynasty entsteht. Sie nimmt den Bericht der Gruppe ernst. Quorra soll aussagen und für seine Taten zur Rechenschaft gezogen werden. Bei Vorwürfen gegen Essek verlangt sie konkrete Anhaltspunkte.
+[Leylas](../npcs/Leylas-Kryn.md) will wissen, wo der Beacon ist, was mit ihm geschehen ist und welche Gefahr daraus für die [Dynasty](../fraktionen/Kryn-Dynasty.md) entsteht. Sie nimmt den Bericht der Gruppe ernst. [Quorra](../npcs/Vaeril-Quorra.md) soll aussagen und für seine Taten zur Rechenschaft gezogen werden. Bei Vorwürfen gegen [Essek](../npcs/Essek-Thelyss.md) verlangt sie konkrete Anhaltspunkte.
 
 **Zum Beacon**
 
@@ -326,7 +326,7 @@ Leylas will wissen, wo der Beacon ist, was mit ihm geschehen ist und welche Gefa
 
 > „Dass er uns nützlich sein kann, entbindet ihn nicht von seiner Verantwortung. Seine Aussage wird auch gegen ihn selbst verwendet werden.“
 
-**Wenn Liora ihre Eltern anspricht**
+**Wenn [Liora](../15-SC-Liora.md) ihre Eltern anspricht**
 
 > „Wenn er am Tod deiner Eltern beteiligt war, soll er dafür einstehen. Du sollst Gelegenheit bekommen, ihn zu befragen.“
 
@@ -348,7 +348,7 @@ Wenn sie jede Übergabe verweigert:
 
 > „Thelyss, dazu möchte ich Eure Erklärung hören.“ Bleibt der Widerspruch offen: „Bis wir das geklärt haben, führt jemand anderes Quorras Befragung. Die betreffenden Unterlagen bleiben hier.“
 
-**Zu Ryxxar**
+**Zu [Ryxxar](../18-SC-Ryxxar.md)**
 
 > „Auch sein Verschwinden muss aufgeklärt werden. Thelyss, lasst die Einsatzberichte und die Berichte der Suchtrupps bringen. Ich möchte wissen, wo zuletzt jemand mit ihm gesprochen hat.“
 
@@ -356,17 +356,17 @@ Wenn sie jede Übergabe verweigert:
 
 > „Ihr könnt mit den Leuten sprechen, die nach ihm gesucht haben. Wenn sich daraus eine Spur ergibt, legt sie mir oder Taz’na vor. Dann entscheiden wir über den Zugang zu den gesperrten Anlagen.“
 
-**Wenn die Gruppe die Assembly öffentlich anklagen will**
+**Wenn die Gruppe die [Assembly](../fraktionen/Cerberus-Assembly.md) öffentlich anklagen will**
 
 > „Sobald diese Vorwürfe öffentlich werden, wird die Assembly wissen, welche Beweise wir besitzen. Ich möchte vorher wissen, ob wir sie halten können – und ob unsere Zeugen sicher sind.“
 
 ## SPIELEN – Essek wirbt um die Befragung
 
-Auf Leylas’ Frage nach dem Sicherstellungsbefehl antwortet Essek: „Ich wollte verhindern, dass die Assembly ihn erreicht, bevor wir ihn befragen können.“ Dann fährt er fort:
+Auf [Leylas’](../npcs/Leylas-Kryn.md) Frage nach dem Sicherstellungsbefehl antwortet [Essek](../npcs/Essek-Thelyss.md): „Ich wollte verhindern, dass die [Assembly](../fraktionen/Cerberus-Assembly.md) ihn erreicht, bevor wir ihn befragen können.“ Dann fährt er fort:
 
 > „Majestät, Quorra sollte zunächst getrennt von seinen Begleitern zu seiner Arbeit aussagen. Sobald er hört, was sie aus den Unterlagen geschlossen haben, wird er seine Antworten daran ausrichten. Ich kann die technischen Fragen vorbereiten.“
 
-Taz’na antwortet:
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) antwortet:
 
 > „Dann soll jemand von der Gruppe bei der Befragung dabei sein. Sie haben ihn hierhergebracht. Sie sollen auch hören, was er aussagt.“
 
@@ -382,19 +382,19 @@ Leylas sieht zu euch:
 
 > „Dann stellt mir jemanden zur Seite, dem Ihr vertraut. Ein zweiter Blick kann kaum schaden. Ich möchte nur vermeiden, dass wir eine Spur übersehen, weil niemand die Messungen einordnen kann.“
 
-**Die SC verlangen eine neue Suche nach Ryxxar**
+**Die SC verlangen eine neue Suche nach [Ryxxar](../18-SC-Ryxxar.md)**
 
 > „Die Berichte lasse ich bringen. Bevor noch jemand hinuntergeht, sollten wir die geplante Route besprechen. Einige Abschnitte sind weiterhin nicht gesichert.“
 
-*DM:* Die behaupteten Gefahren sind Esseks Begründung für Einfluss auf die Route. Welche Gefahren tatsächlich bestehen, bleibt Teil der offenen Tunnelplanung.
+*DM:* Die behaupteten Gefahren sind [Esseks](../npcs/Essek-Thelyss.md) Begründung für Einfluss auf die Route. Welche Gefahren tatsächlich bestehen, bleibt Teil der offenen Tunnelplanung.
 
 ## SPIELEN – Taz’na fordert Sicherheit für Quorra
 
-Bevor Leylas Quorras Unterbringung anordnet, erinnert Taz’na an ihre Verantwortung:
+Bevor [Leylas](../npcs/Leylas-Kryn.md) [Quorras](../npcs/Vaeril-Quorra.md) Unterbringung anordnet, erinnert [Taz’na](../npcs/Tazna-Bel-Vereth.md) an ihre Verantwortung:
 
 > „Majestät, ich habe vor der Watch für ihn und die Gruppe gebürgt. Ich bitte darum, bei der Übergabe dabei zu sein und von jeder späteren Verlegung zu erfahren.“
 
-Essek bietet anschließend an, die mitgebrachten Forschungsunterlagen auswerten zu lassen. Taz’na ergänzt:
+[Essek](../npcs/Essek-Thelyss.md) bietet anschließend an, die mitgebrachten Forschungsunterlagen auswerten zu lassen. Taz’na ergänzt:
 
 > „Dann gebt dieselben Abschriften einem zweiten Arkanisten. Nach allem, was geschehen ist, sollten wir sie unabhängig prüfen lassen.“
 
@@ -402,26 +402,26 @@ Die Spieler können weitere Bedingungen verlangen oder auf Unterlagen verweisen,
 
 ## Vorläufige Anordnung – abhängig vom Spiel
 
-- **Wenn die SC Quorra übergeben und Zeugenschutz verlangen:** Leylas lässt Quorra unter Wachen ihres Hofs in einem gesicherten Raum der Bastion unterbringen, außerhalb von Esseks unmittelbarer Befehlskette. Taz’na erhält Nachricht über jede Verlegung. Erste Befragung mit Schreiber und unabhängiger Begleitung; ein Vertreter der Gruppe kann auf Wunsch bei den ersten Fragen anwesend sein. Spätere Befragungsrechte bleiben Verhandlungssache.
-- **Wenn die SC ihre Unterlagen zeigen:** Originale werden einzeln benannt und können entweder unter gemeinsamem Siegel verwahrt oder nach Einsicht wieder mitgenommen werden. Abschriften erhalten nur die Personen, die Leylas benennt. Wenn die SC nur mündlich berichten, gibt Leylas Schutz für Quorra, aber noch keine weitreichenden Befehle gegen Essek oder das Empire.
+- **Wenn die SC [Quorra](../npcs/Vaeril-Quorra.md) übergeben und Zeugenschutz verlangen:** [Leylas](../npcs/Leylas-Kryn.md) lässt Quorra unter Wachen ihres Hofs in einem gesicherten Raum der Bastion unterbringen, außerhalb von [Esseks](../npcs/Essek-Thelyss.md) unmittelbarer Befehlskette. [Taz’na](../npcs/Tazna-Bel-Vereth.md) erhält Nachricht über jede Verlegung. Erste Befragung mit Schreiber und unabhängiger Begleitung; ein Vertreter der Gruppe kann auf Wunsch bei den ersten Fragen anwesend sein. Spätere Befragungsrechte bleiben Verhandlungssache.
+- **Wenn die SC ihre Unterlagen zeigen:** Originale werden einzeln benannt und können entweder unter gemeinsamem Siegel verwahrt oder nach Einsicht wieder mitgenommen werden. Abschriften erhalten nur die Personen, die Leylas benennt. Wenn die SC nur mündlich berichten, gibt Leylas Schutz für Quorra, aber noch keine weitreichenden Befehle gegen Essek oder das [Empire](../fraktionen/Dwendalian-Empire.md).
 - **Wenn die SC Quorra nicht übergeben:** Leylas verlangt eine begründete Alternative. Taz’na bietet an, ihn bis zur ersten protokollierten Befragung weiter in ihrem Haus zu bewachen. Lehnen die SC auch das ab, fragt Leylas ausdrücklich, ob sie ihre Anordnung verweigern. Die Gruppe bekommt Gelegenheit zu antworten, bevor Wachen eingreifen.
 - **Wenn Essek erheblich belastet wird:** Er wird für Quorras Aussage und die erste Auswertung ausgeschlossen, während seine Tunnelakten gesichert werden. Das ist eine Vorsichtsmaßnahme, noch kein Urteil.
 - **Wenn Essek nicht belastet wird:** Er bleibt als technischer Berater im Spiel, aber Leylas gibt ihm weder Quorra noch die einzigen Exemplare der Beweise. Er kann später um Einblick und Beteiligung bitten.
 
 ## Proben, Hinweise, Folgen
 
-Keine Pflichtprobe für die Audienz: Die Gruppe erfüllt Leylas’ Auftrag, und die Beacon-Nachricht rechtfertigt ihr Gehör. Persuasion (Charisma) DC 14 kann eine zusätzliche, begrenzte Zusage erleichtern, etwa frühe Einsicht in Suchprotokolle oder einen unabhängigen Experten; gute vorgelegte Beweise ersetzen diese Probe. Insight (Wisdom) DC 13 bei Leylas: Sie interessiert sich für überprüfbare Angaben und Quorras Überleben, nicht für eine spontane Verurteilung Esseks.
+Keine Pflichtprobe für die Audienz: Die Gruppe erfüllt [Leylas’](../npcs/Leylas-Kryn.md) Auftrag, und die Beacon-Nachricht rechtfertigt ihr Gehör. Persuasion (Charisma) DC 14 kann eine zusätzliche, begrenzte Zusage erleichtern, etwa frühe Einsicht in Suchprotokolle oder einen unabhängigen Experten; gute vorgelegte Beweise ersetzen diese Probe. Insight (Wisdom) DC 13 bei Leylas: Sie interessiert sich für überprüfbare Angaben und [Quorras](../npcs/Vaeril-Quorra.md) Überleben, nicht für eine spontane Verurteilung [Esseks](../npcs/Essek-Thelyss.md).
 
 Essek will herausfinden, ob Quorra oder die Unterlagen ihn mit den Zugängen zu Phase III verbinden. Quorras vage Beschreibung erleichtert ihn; er zeigt diese Erleichterung nicht offen. Sein nächster Versuch ist, die Suche nach dem unbekannten Helfer zu übernehmen und die verschwundenen Amtsträger als prüfenswerte Möglichkeit im Gespräch zu halten. Parallel bietet er technische Fragen und Auswertung an, um früh zu erfahren, welche Beweise auftauchen. Wird ihm die Mitarbeit verwehrt, reicht er seine Vorschläge beim Hof ein. Seine Behauptungen und Empfehlungen bleiben überprüfbar; erfolgreiche Einwände der Gruppe können seinen Einfluss begrenzen.
 
-**Spotlights:** Liora kann Quorras Schuld vor Leylas benennen; Teclis kann technische Behauptungen sauber eingrenzen; Kharne kann den Widerspruch der Befehle am Tor darstellen. Nym, Alia und Faith entscheiden, welche persönlichen Folgen von VESTRIS sie hier sichtbar machen wollen. Niemand muss eine vorbereitete Rede halten.
+**Spotlights:** [Liora](../15-SC-Liora.md) kann Quorras Schuld vor Leylas benennen; [Teclis](../16-SC-Teclis-Aenerion.md) kann technische Behauptungen sauber eingrenzen; [Kharne](../17-SC-Kharne.md) kann den Widerspruch der Befehle am Tor darstellen. [Nym](../12-SC-Nym-Lueltar.md), [Alia](../13-SC-Alia.md) und [Faith](../14-SC-Faith.md) entscheiden, welche persönlichen Folgen von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) sie hier sichtbar machen wollen. Niemand muss eine vorbereitete Rede halten.
 
 ## Live-Notizen
 
 - Welche Beweise wurden vorgelegt?
 - Wer bekam Kopien?
-- Was wurde über Essek und Ryxxar behauptet oder bewiesen?
-- Wo befindet sich Quorra am Ende?
+- Was wurde über [Essek](../npcs/Essek-Thelyss.md) und [Ryxxar](../18-SC-Ryxxar.md) behauptet oder bewiesen?
+- Wo befindet sich [Quorra](../npcs/Vaeril-Quorra.md) am Ende?
 
 ---
 
@@ -430,27 +430,27 @@ Essek will herausfinden, ob Quorra oder die Unterlagen ihn mit den Zugängen zu 
 ## Auf einen Blick
 
 - **Ort:** Vorraum der Bastion oder auf dem Rückweg.
-- **Trigger:** Leylas hat die vorläufigen Zuständigkeiten entschieden.
-- **Konflikt:** Essek versucht, den Umfang der nächsten Untersuchung zu bestimmen; die Gruppe will eigene Anhaltspunkte.
+- **Trigger:** [Leylas](../npcs/Leylas-Kryn.md) hat die vorläufigen Zuständigkeiten entschieden.
+- **Konflikt:** [Essek](../npcs/Essek-Thelyss.md) versucht, den Umfang der nächsten Untersuchung zu bestimmen; die Gruppe will eigene Anhaltspunkte.
 - **Ende:** Die SC wählen ihren nächsten Schritt oder die Session endet mit einem überprüfbaren Auftrag.
 
 ## Ablauf
 
-Taz’na hält die Audienzentscheidung schriftlich fest: Wer Quorra bewacht, wer mit ihm sprechen darf, wer die Unterlagen sieht.
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) hält die Audienzentscheidung schriftlich fest: Wer [Quorra](../npcs/Vaeril-Quorra.md) bewacht, wer mit ihm sprechen darf, wer die Unterlagen sieht.
 
 Die SC können Einsicht in die ursprünglichen Einsatzbefehle und Suchberichte sowie unabhängige Gespräche mit den Suchtrupps verlangen. Für heute ist daraus keine konkrete neue Spur vorbereitet. Die bereits bekannte erfolglose Suche kann bestätigt werden; keine verdächtige Lücke, auffällige Unterschrift oder angeblich letzte Fundstelle improvisieren. Ein angeforderter Bericht enthält nicht automatisch einen Hinweis.
 
-Essek kann um Beteiligung an einer technischen Prüfung bitten, einen eigenen Bericht einreichen oder die nächste Suche unter Sicherheitsauflagen stellen. Wenn die Gruppe etwas Konkretes gegen ihn vorgebracht hat, hält er Abstand und arbeitet vorerst über den Hof.
+[Essek](../npcs/Essek-Thelyss.md) kann um Beteiligung an einer technischen Prüfung bitten, einen eigenen Bericht einreichen oder die nächste Suche unter Sicherheitsauflagen stellen. Wenn die Gruppe etwas Konkretes gegen ihn vorgebracht hat, hält er Abstand und arbeitet vorerst über den Hof.
 
-Ein tatsächlicher Abstieg ist noch nicht vorbereitet: Fundorte, Ryxxars Schicksal und verwertbare Spuren sind offen. Wenn die Gruppe diesen Weg wählt, ihre Absicht und Vorbereitung ausspielen. Sobald konkrete Tunnelinhalte benötigt werden, eine Spielpause zur Vorbereitung machen, statt aus Esseks ausweichenden Aussagen nachträglich eine Spur zu erfinden.
+Ein tatsächlicher Abstieg ist noch nicht vorbereitet: Fundorte, [Ryxxars](../18-SC-Ryxxar.md) Schicksal und verwertbare Spuren sind offen. Wenn die Gruppe diesen Weg wählt, ihre Absicht und Vorbereitung ausspielen. Sobald konkrete Tunnelinhalte benötigt werden, eine Spielpause zur Vorbereitung machen, statt aus Esseks ausweichenden Aussagen nachträglich eine Spur zu erfinden.
 
 ## DIALOG – Nach der Audienz
 
-**Taz’na, wenn die Gruppe sofort nach Ryxxar suchen will**
+**[Taz’na](../npcs/Tazna-Bel-Vereth.md), wenn die Gruppe sofort nach [Ryxxar](../18-SC-Ryxxar.md) suchen will**
 
 > „Ich lasse mir sagen, wer bei der letzten Suche dabei war. Mit diesen Leuten können wir anfangen. Vielleicht erinnern sie sich an etwas, das es nicht in den Bericht geschafft hat.“
 
-**Essek sucht die Gruppe nach einer Audienz ohne offene Beschuldigung am Ausgang auf**
+**[Essek](../npcs/Essek-Thelyss.md) sucht die Gruppe nach einer Audienz ohne offene Beschuldigung am Ausgang auf**
 
 > „Wenn Ihr die Berichte gelesen habt, können wir die Karte gemeinsam durchgehen. Sagt Taz’na Bescheid; sie weiß, wo sie mich findet.“
 
@@ -460,14 +460,14 @@ Ein tatsächlicher Abstieg ist noch nicht vorbereitet: Fundorte, Ryxxars Schicks
 
 ## Übergang und offene DM-Entscheidung
 
-Möglicher Abschluss: Die Bedingungen für Quorras Schutz stehen fest. Taz’na lässt die verlangten Unterlagen und Gespräche organisieren; die Gruppe entscheidet, ob sie zuerst Quorra weiter befragen, ihre Forschungsunterlagen prüfen oder Ryxxars Suche vorbereiten will. Kein versiegeltes Schriftstück als Enthüllung inszenieren, solange sein Inhalt noch nicht festgelegt ist.
+Möglicher Abschluss: Die Bedingungen für [Quorras](../npcs/Vaeril-Quorra.md) Schutz stehen fest. [Taz’na](../npcs/Tazna-Bel-Vereth.md) lässt die verlangten Unterlagen und Gespräche organisieren; die Gruppe entscheidet, ob sie zuerst Quorra weiter befragen, ihre Forschungsunterlagen prüfen oder [Ryxxars](../18-SC-Ryxxar.md) Suche vorbereiten will. Kein versiegeltes Schriftstück als Enthüllung inszenieren, solange sein Inhalt noch nicht festgelegt ist.
 
-Bewusst offen für die weitere Planung: Was genau entdeckte Ryxxar? Wie ließ Essek ihn verschwinden, und wo ist er jetzt? Welche späteren Belege können das aufdecken? Heute geben Esseks Aussagen Einblick in die Untersuchung, aber keine vorgefertigte Fährte. Die verschwundenen Personen aus seiner Einlassung sind keine bestätigten Täter; ihre Namen und tatsächlichen Verbindungen bleiben ungesetzt.
+Bewusst offen für die weitere Planung: Was genau entdeckte Ryxxar? Wie ließ [Essek](../npcs/Essek-Thelyss.md) ihn verschwinden, und wo ist er jetzt? Welche späteren Belege können das aufdecken? Heute geben Esseks Aussagen Einblick in die Untersuchung, aber keine vorgefertigte Fährte. Die verschwundenen Personen aus seiner Einlassung sind keine bestätigten Täter; ihre Namen und tatsächlichen Verbindungen bleiben ungesetzt.
 
 ## Live-Notizen
 
 - Welchen Schritt wählt die Gruppe?
-- Wer erhält Zugang zu Ryxxars Akten?
+- Wer erhält Zugang zu [Ryxxars](../18-SC-Ryxxar.md) Akten?
 - Welche Bedingungen für eine Untersuchung der Tunnel gelten?
 
 ---
@@ -482,17 +482,17 @@ Bewusst offen für die weitere Planung: Was genau entdeckte Ryxxar? Wie ließ Es
 
 # Post-Session – tatsächlich passiert
 
-Vom DM bestätigter Spielverlauf. Quelle der geteilten Spielerinformationen: das Handout „Liora – VESTRIS Forschungsakte“ (siehe [`HANDOUT-Liora-VESTRIS-Forschungsakte.md`](HANDOUT-Liora-VESTRIS-Forschungsakte.md)). Der bestätigte Spielverlauf wurde in Recap und Kampagnenstatus übernommen. Dieser Commit umfasst diese beiden Quellen; die fachlichen Dossiers wurden dabei nicht verändert.
+Vom DM bestätigter Spielverlauf. Quelle der geteilten Spielerinformationen: das Handout „[Liora](../15-SC-Liora.md) – [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) Forschungsakte“ (siehe [`HANDOUT-Liora-VESTRIS-Forschungsakte.md`](HANDOUT-Liora-VESTRIS-Forschungsakte.md)). Der bestätigte Spielverlauf wurde in Recap und Kampagnenstatus übernommen. Dieser Commit umfasst diese beiden Quellen; die fachlichen Dossiers wurden dabei nicht verändert.
 
 ## Tatsächliche Ereignisse
 
-Liora teilte ihre aufbereiteten Forschungsunterlagen aus Zadash mit der Gruppe. Kurz darauf erschien Essek im geschützten Haus.
+[Liora](../15-SC-Liora.md) teilte ihre aufbereiteten Forschungsunterlagen aus [Zadash](../orte/Zadash.md) mit der Gruppe. Kurz darauf erschien [Essek](../npcs/Essek-Thelyss.md) im geschützten Haus.
 
 Die Charaktere stellten Essek deutlich zur Rede. Das Gespräch verlief nicht so, wie er es sich erhofft hatte.
 
-Essek wollte bei der Anhörung vor der Bright Queen anwesend sein. Die Gruppe erwiderte, dass allein die Bright Queen darüber entscheidet. Eine Teilnahme wurde nicht zugesagt.
+Essek wollte bei der Anhörung vor der [Bright Queen](../npcs/Leylas-Kryn.md) anwesend sein. Die Gruppe erwiderte, dass allein die Bright Queen darüber entscheidet. Eine Teilnahme wurde nicht zugesagt.
 
-Essek versprach, bei der Suche nach Ryxxar zu helfen und die Berichte der bisherigen Suchaktionen zur Verfügung zu stellen. Eine tatsächliche Übergabe der Berichte ist nicht bestätigt.
+Essek versprach, bei der Suche nach [Ryxxar](../18-SC-Ryxxar.md) zu helfen und die Berichte der bisherigen Suchaktionen zur Verfügung zu stellen. Eine tatsächliche Übergabe der Berichte ist nicht bestätigt.
 
 Vor seinem Abschied bedankte er sich nochmals für die heldenhaften Taten der Gruppe in Zadash. Er erfuhr nichts vom dort verwendeten Luxon Beacon.
 
@@ -502,30 +502,30 @@ Anschließend diskutierten die Charaktere, ob und wie sie diese Warnung vorbring
 
 ## Neue Spielerinformationen
 
-Der Gruppe liegt Lioras geteilte Rekonstruktion der VESTRIS-Phasen I bis V vor. Die Fassung beschreibt Divine Echo als Störung göttlicher Bindungen, die nicht bestätigte Divine-Bloodline-Hypothese, populationsbezogene Zielprofile und einen ungenannten lokalen Berater, der Zugang und Berechnungen für die Tunnel unter Rosohna bereitstellte.
+Der Gruppe liegt [Lioras](../15-SC-Liora.md) geteilte Rekonstruktion der VESTRIS-Phasen I bis V vor. Die Fassung beschreibt [Divine Echo](../10-Projekt-VESTRIS-Dossier.md) als Störung göttlicher Bindungen, die nicht bestätigte Divine-Bloodline-Hypothese, populationsbezogene Zielprofile und einen ungenannten lokalen Berater, der Zugang und Berechnungen für die Tunnel unter [Rosohna](../orte/Rosohna.md) bereitstellte.
 
 Die Graukiel-Akten belegen einen vorbereiteten Feldversuch mit 39 Toten aus der Zielkohorte und acht anschließend abgeführten Überlebenden mit abweichendem Profil. Ihr weiterer Verbleib sowie die vollständige Zielliste von Phase V bleiben unbekannt.
 
-Lioras Identifikation der Energiequelle R0 als Luxon Beacon beruht auf den Messwerten und der eigenen Beobachtung in Zadash. Dass sie dies mit der Gruppe teilte, bedeutet nicht, dass Essek es erfahren hat.
+Lioras Identifikation der Energiequelle R0 als Luxon Beacon beruht auf den Messwerten und der eigenen Beobachtung in [Zadash](../orte/Zadash.md). Dass sie dies mit der Gruppe teilte, bedeutet nicht, dass [Essek](../npcs/Essek-Thelyss.md) es erfahren hat.
 
-Ryxxar war per Message erreichbar. Seine verzögerte Antwort warnte vor Essek. Die Warnung verstärkt den Verdacht der Gruppe; sie liefert noch keinen unabhängig überprüften Beleg für eine bestimmte Tat.
+[Ryxxar](../18-SC-Ryxxar.md) war per Message erreichbar. Seine verzögerte Antwort warnte vor Essek. Die Warnung verstärkt den Verdacht der Gruppe; sie liefert noch keinen unabhängig überprüften Beleg für eine bestimmte Tat.
 
 ## Neue oder veränderte DM-Wahrheiten
 
-Ryxxars Phasenfeld verursachte bei dieser Kontaktaufnahme eine Verzögerung von einer Minute bis zum Eingang seiner Antwort. Daraus wird keine allgemeine Regel für Message oder jede Form von Zeitmagie abgeleitet. Der genaue zeitliche Versatz und sein physischer Aufenthaltsort werden durch diesen Spielbericht nicht festgelegt.
+[Ryxxars](../18-SC-Ryxxar.md) Phasenfeld verursachte bei dieser Kontaktaufnahme eine Verzögerung von einer Minute bis zum Eingang seiner Antwort. Daraus wird keine allgemeine Regel für Message oder jede Form von Zeitmagie abgeleitet. Der genaue zeitliche Versatz und sein physischer Aufenthaltsort werden durch diesen Spielbericht nicht festgelegt.
 
-Essek weiß nach seinem Besuch weiterhin nichts vom Luxon Beacon in Zadash.
+[Essek](../npcs/Essek-Thelyss.md) weiß nach seinem Besuch weiterhin nichts vom Luxon Beacon in [Zadash](../orte/Zadash.md).
 
 ## NPC-/SC-Veränderungen
 
-Essek konnte das Gespräch nicht wie erhofft führen. Seine Bitte um Teilnahme an der Anhörung blieb der Entscheidung der Bright Queen vorbehalten; seine zugesagte Hilfe bei der Suche ist noch einzulösen.
+[Essek](../npcs/Essek-Thelyss.md) konnte das Gespräch nicht wie erhofft führen. Seine Bitte um Teilnahme an der Anhörung blieb der Entscheidung der [Bright Queen](../npcs/Leylas-Kryn.md) vorbehalten; seine zugesagte Hilfe bei der Suche ist noch einzulösen.
 
-Liora hat ihre Forschungsrekonstruktion innerhalb der Gruppe geteilt. Ryxxars Warnung ist der Gruppe bekannt; eine Weitergabe an die Bright Queen ist noch nicht erfolgt.
+[Liora](../15-SC-Liora.md) hat ihre Forschungsrekonstruktion innerhalb der Gruppe geteilt. [Ryxxars](../18-SC-Ryxxar.md) Warnung ist der Gruppe bekannt; eine Weitergabe an die Bright Queen ist noch nicht erfolgt.
 
 ## Fronten / offene Fäden
 
-**Fortsetzungspunkt:** Gruppe mit Quorra in Taz’nas geschütztem Haus, nach Esseks Abgang und nach Ryxxars Warnung. Die Gruppe berät noch über den Umgang damit.
+**Fortsetzungspunkt:** Gruppe mit [Quorra](../npcs/Vaeril-Quorra.md) in [Taz’nas](../npcs/Tazna-Bel-Vereth.md) geschütztem Haus, nach [Esseks](../npcs/Essek-Thelyss.md) Abgang und nach [Ryxxars](../18-SC-Ryxxar.md) Warnung. Die Gruppe berät noch über den Umgang damit.
 
-**Offen:** Ob und wie die Warnung vor Leylas angesprochen wird, welche Belege die Gruppe sucht, wann Essek die Suchberichte liefert und ob Leylas seine Teilnahme an der Anhörung erlaubt.
+**Offen:** Ob und wie die Warnung vor [Leylas](../npcs/Leylas-Kryn.md) angesprochen wird, welche Belege die Gruppe sucht, wann Essek die Suchberichte liefert und ob Leylas seine Teilnahme an der Anhörung erlaubt.
 
-**Noch nicht gespielt:** Aufbruch zur Lucid Bastion, Audienz, Entscheidungen über Quorras Unterbringung und Befragung. Die vorbereiteten Dialoge und Beschlüsse dieser Szenen sind nicht geschehen.
+**Noch nicht gespielt:** Aufbruch zur [Lucid Bastion](../orte/Rosohna.md), Audienz, Entscheidungen über Quorras Unterbringung und Befragung. Die vorbereiteten Dialoge und Beschlüsse dieser Szenen sind nicht geschehen.

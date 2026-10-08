@@ -19,7 +19,7 @@ Fortsetzung an der Prep-Grenze des Vorgängerbuilds: Die Gruppe hat die temporal
 
 # 2. Session-Kern
 
-- **Ausgangslage:** Anomalie lokalisiert und gegenüber dem Hof belegt. Ryxxar ist erreichbar, aber nicht zugänglich.
+- **Ausgangslage:** Anomalie lokalisiert und gegenüber dem Hof belegt. [Ryxxar](../18-SC-Ryxxar.md) ist erreichbar, aber nicht zugänglich.
 - **DM-Ziel:** Die Befreiung als Problem spielen, nicht als Kampf. Ryxxar trägt die Hälfte der Lösung selbst bei.
 - **Kernkonflikt:** Das Feld ist nicht feindlich, nur unnachgiebig. Jede Methode kostet Zeit, Material oder Risiko.
 - **Mögliche Endzustände:** Ryxxar befreit und aussagefähig / Material ohne Ryxxar geborgen / Anomalie dokumentiert, Befreiung verschoben.
@@ -42,7 +42,7 @@ Fortsetzung an der Prep-Grenze des Vorgängerbuilds: Die Gruppe hat die temporal
 - **Priorität:** CORE
 - **Ort:** gesperrter Seitenabschnitt der Tunnelanlage, hinter der Absperrung der Untersuchungstrupps.
 - **Start / Trigger:** Die Gruppe geht mit Hofauftrag hinein.
-- **Ziel / Konflikt:** Ryxxars Arbeitsplatz finden und das Feld erfassen, ohne hineinzugeraten.
+- **Ziel / Konflikt:** [Ryxxars](../18-SC-Ryxxar.md) Arbeitsplatz finden und das Feld erfassen, ohne hineinzugeraten.
 - **Szene endet,** wenn die Gruppe weiß, wo das Feld beginnt und dass Ryxxar hier gearbeitet hat.
 
 ### Vorlesetext
@@ -54,7 +54,7 @@ Fortsetzung an der Prep-Grenze des Vorgängerbuilds: Die Gruppe hat die temporal
 - [ ] Ryxxars aufgebauten Messsatz finden. Er entspricht der Materialanforderung aus den Hofakten.
 - [ ] Das Notizbuch bergen: Messreihen, Skizzen, abgebrochene Berechnungen.
 - [ ] Die Feldgrenze bestimmen, ohne sie zu überschreiten.
-- [ ] Teclis' Auge reagiert — ohne Probe, ohne Zielpunkt.
+- [ ] [Teclis](../16-SC-Teclis-Aenerion.md)' Auge reagiert — ohne Probe, ohne Zielpunkt.
 
 ### NPC – keiner anwesend
 
@@ -83,11 +83,11 @@ Die Szene lebt von Objekten. Falls eine Hofwache mitkommt, sichert sie den Rück
 ### SC-Spotlights
 
 - **Teclis:** erste Szene, in der das Auge etwas liefert, das sonst niemand sehen kann.
-- **Liora:** will den Fundort dokumentieren, bevor etwas angefasst wird. Kollidiert mit Eile.
+- **[Liora](../15-SC-Liora.md):** will den Fundort dokumentieren, bevor etwas angefasst wird. Kollidiert mit Eile.
 
 ### Fraktion / Clock
 
-- **Informationskrieg:** Ein belegter Fundort unter Rosohna ist der erste Beweis, der *hier* liegt und nicht aus Zadash stammt.
+- **Informationskrieg:** Ein belegter Fundort unter [Rosohna](../orte/Rosohna.md) ist der erste Beweis, der *hier* liegt und nicht aus [Zadash](../orte/Zadash.md) stammt.
 
 ### Übergang
 
@@ -109,7 +109,7 @@ Sobald die Feldgrenze steht, ist der Kontakt der nächste Schritt. Falls die Gru
 - **Ort:** an der markierten Feldgrenze.
 - **Start / Trigger:** Die Gruppe nimmt Kontakt auf.
 - **Ziel / Konflikt:** Information gewinnen, obwohl jede Frage Zeit kostet.
-- **Szene endet,** wenn die Gruppe weiß, was Ryxxar über das Feld herausgefunden hat.
+- **Szene endet,** wenn die Gruppe weiß, was [Ryxxar](../18-SC-Ryxxar.md) über das Feld herausgefunden hat.
 
 ### Vorlesetext
 
@@ -118,7 +118,7 @@ Sobald die Feldgrenze steht, ist der Kontakt der nächste Schritt. Falls die Gru
 ### Ablauf / Beats
 
 - [ ] Die Minute Verzögerung als Takt etablieren. Jede Frage kostet messbar Zeit.
-- [ ] Die Gruppe muss priorisieren: Zustand, Ort, Mechanik, Essek.
+- [ ] Die Gruppe muss priorisieren: Zustand, Ort, Mechanik, [Essek](../npcs/Essek-Thelyss.md).
 - [ ] Ryxxar liefert seine eigenen Messergebnisse.
 - [ ] Er benennt, was er für die Öffnung braucht — oder was er von innen versuchen kann.
 
@@ -160,8 +160,8 @@ Sobald die Feldgrenze steht, ist der Kontakt der nächste Schritt. Falls die Gru
 
 ### SC-Spotlights
 
-- **Nym:** Jemand spricht aus einem Zustand heraus, den man von außen nicht erreichen kann. Gelegenheit, kein Zwang.
-- **Faith:** Ryxxar ist erreichbar, aber nicht rettbar — das trifft ihre Achse. Nicht erzwingen.
+- **[Nym](../12-SC-Nym-Lueltar.md):** Jemand spricht aus einem Zustand heraus, den man von außen nicht erreichen kann. Gelegenheit, kein Zwang.
+- **[Faith](../14-SC-Faith.md):** Ryxxar ist erreichbar, aber nicht rettbar — das trifft ihre Achse. Nicht erzwingen.
 
 ### Fraktion / Clock
 
@@ -193,7 +193,7 @@ Mit einem Ansatz geht es zu Szene 3. Ohne Ansatz: Rückmeldung an den Hof und ge
 
 ### Bauform 1 – Resonanz angleichen
 
-Teclis' Auge plus Ryxxars Takt. Schrittweise Annäherung über mehrere Versuche.
+[Teclis](../16-SC-Teclis-Aenerion.md)' Auge plus [Ryxxars](../18-SC-Ryxxar.md) Takt. Schrittweise Annäherung über mehrere Versuche.
 
 - Arcana DC 14 pro Schritt, drei Schritte. Jeder Fehlschlag kostet einen Schritt Rückschlag, keinen Schaden.
 - Verlangt Teclis' Mitwirkung und damit seine Entscheidung über den Einsatz des Auges.
@@ -203,7 +203,7 @@ Teclis' Auge plus Ryxxars Takt. Schrittweise Annäherung über mehrere Versuche.
 Finden, was das Feld hält — parallel zum Zadash-Resonator.
 
 - Investigation DC 13, um die Zuleitung zu finden.
-- **Erzwingt eine Designentscheidung:** Woher bezieht die Kapsel ihre Stabilität? In Zadash war es ein Beacon. `OPEN QUESTION` — vor dem Spiel entscheiden.
+- **Erzwingt eine Designentscheidung:** Woher bezieht die Kapsel ihre Stabilität? In [Zadash](../orte/Zadash.md) war es ein Beacon. `OPEN QUESTION` — vor dem Spiel entscheiden.
 
 ### Bauform 3 – Von innen aufbrechen
 
@@ -236,7 +236,7 @@ Ryxxar baut aus dem, was er hat.
 
 ### Fraktion / Clock
 
-- **Essek:** Eine gelungene Öffnung ist Stufe 3. Flucht nach dem Muster des Vorgängerbuilds.
+- **[Essek](../npcs/Essek-Thelyss.md):** Eine gelungene Öffnung ist Stufe 3. Flucht nach dem Muster des Vorgängerbuilds.
 
 ### Live-Notizen
 
@@ -252,7 +252,7 @@ Ryxxar baut aus dem, was er hat.
 
 - **Priorität:** CORE
 - **Ort:** vor der geöffneten Stelle, dann Rückweg.
-- **Start / Trigger:** Ryxxar ist draußen, oder sein Material ist draußen.
+- **Start / Trigger:** [Ryxxar](../18-SC-Ryxxar.md) ist draußen, oder sein Material ist draußen.
 - **Ziel / Konflikt:** Was er mitbringt, und was es politisch wert ist.
 - **Szene endet** mit dem Übergang oder Cliffhanger.
 
@@ -264,8 +264,8 @@ Ryxxar baut aus dem, was er hat.
 
 - [ ] Ryxxars Zustand feststellen. Zeitverhältnis bleibt `OPEN QUESTION`.
 - [ ] Was er beobachtet hat, ordnen: Befund, Vermutung und Schluss getrennt halten.
-- [ ] Entscheiden, wer davon erfährt — Hof, Taz'na, niemand.
-- [ ] Übergang: Essek oder Ryxxars erster vollständiger Satz.
+- [ ] Entscheiden, wer davon erfährt — Hof, [Taz'na](../npcs/Tazna-Bel-Vereth.md), niemand.
+- [ ] Übergang: [Essek](../npcs/Essek-Thelyss.md) oder Ryxxars erster vollständiger Satz.
 
 ### NPC – Ryxxar
 
@@ -289,13 +289,13 @@ Ryxxar baut aus dem, was er hat.
 
 ### Spielerwege & Fail Forward
 
-- Meldung an den Hof → Leylas löst die zugesagte Nachprüfung ein.
+- Meldung an den Hof → [Leylas](../npcs/Leylas-Kryn.md) löst die zugesagte Nachprüfung ein.
 - Zurückhalten → der Beweis bleibt bei der Gruppe, Essek gewinnt Zeit.
 - Nur Material, kein Ryxxar → der Fundort trägt politisch trotzdem.
 
 ### Fraktion / Clock
 
-- **Kryn / Rosohna:** Erster belastbarer Beweis aus Rosohna selbst.
+- **Kryn / [Rosohna](../orte/Rosohna.md):** Erster belastbarer Beweis aus Rosohna selbst.
 - **Essek:** Flucht oder Festsetzung, je nach Vorsorge der Gruppe.
 
 ### Übergang / Cliffhanger
@@ -325,9 +325,9 @@ Bewusst offen, vor dem Spiel zu entscheiden:
 
 1. Zeitverhältnis in der Kapsel.
 2. Was die Kapsel hält — relevant für Bauform 2.
-3. Ryxxars genaue Entdeckung.
+3. [Ryxxars](../18-SC-Ryxxar.md) genaue Entdeckung.
 4. Ablauf der Gefangensetzung.
-5. Ob Ryxxar weiß, dass Essek dahintersteht.
+5. Ob Ryxxar weiß, dass [Essek](../npcs/Essek-Thelyss.md) dahintersteht.
 6. Was beim Betreten des Feldes passiert.
 
 ---
@@ -335,11 +335,11 @@ Bewusst offen, vor dem Spiel zu entscheiden:
 # 6. Post-Session – tatsächlich passiert
 
 - **Tatsächlich gespielt und übersprungen:**
-- **Ryxxars Zustand, Zeitverhältnis und Aussage:**
+- **[Ryxxars](../18-SC-Ryxxar.md) Zustand, Zeitverhältnis und Aussage:**
 - **Gewählte Bauform und ihre Folgen:**
 - **Gesicherte Belege und wer sie kennt:**
-- **Esseks Wissen, Verhalten und Aufenthaltsort:**
-- **Teclis' Entscheidung und ihre Folgen:**
+- **[Esseks](../npcs/Essek-Thelyss.md) Wissen, Verhalten und Aufenthaltsort:**
+- **[Teclis](../16-SC-Teclis-Aenerion.md)' Entscheidung und ihre Folgen:**
 - **Neu gesetzte DM-Wahrheiten:**
 - **Fortsetzungspunkt und offene Entscheidungen:**
 - **Was aus der Prep NICHT passiert ist:**

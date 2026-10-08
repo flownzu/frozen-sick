@@ -10,7 +10,7 @@ Konkrete Szenenfolgen, Orte, Gegnerkonstellationen, Spielerentscheidungen und Fi
 
 # Leitmotiv & Prämisse
 
-Die Cerberus Assembly entwickelt mit Projekt VESTRIS eine metaphysische Waffe aus Rhigorrha crystallis. Aus selektiver Seuchenforschung entstand mit Divine Echo die Möglichkeit, göttliche Bindung selbst anzugreifen. Die Kryn Dynasty erkennt Teile der Gefahr, ist aber durch eigene Interessen, Geheimnisse und Esseks Beteiligung kein einfacher Gegenpol.
+Die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) entwickelt mit [Projekt VESTRIS](10-Projekt-VESTRIS-Dossier.md) eine metaphysische Waffe aus Rhigorrha crystallis. Aus selektiver Seuchenforschung entstand mit Divine Echo die Möglichkeit, göttliche Bindung selbst anzugreifen. Die [Kryn Dynasty](fraktionen/Kryn-Dynasty.md) erkennt Teile der Gefahr, ist aber durch eigene Interessen, Geheimnisse und [Esseks](npcs/Essek-Thelyss.md) Beteiligung kein einfacher Gegenpol.
 
 ## Wiederkehrende Themen
 
@@ -29,19 +29,19 @@ Die Fronten beschreiben langfristigen Druck. Ihre aktuellen Stände werden nicht
 
 ## VESTRIS / Cerberus Assembly
 
-**Kernspannung:** VESTRIS entwickelt sich von verdeckter Forschung in Richtung praktisch einsetzbarer metaphysischer Waffe.
+**Kernspannung:** [VESTRIS](10-Projekt-VESTRIS-Dossier.md) entwickelt sich von verdeckter Forschung in Richtung praktisch einsetzbarer metaphysischer Waffe.
 
 **Clock-Logik:** Forschung und Erprobung → Einsatzfähigkeit → breitere oder gezieltere Anwendung → ein Punkt, an dem die Folgen nicht mehr einfach verborgen oder rückgängig gemacht werden können.
 
 ## Kryn Dynasty
 
-**Kernspannung:** Die Dynasty versucht Luxon-Sicherheit und politische Handlungsfähigkeit zu bewahren, während eigene Geheimnisse und interne Interessen ihre Reaktion begrenzen.
+**Kernspannung:** Die [Dynasty](fraktionen/Kryn-Dynasty.md) versucht Luxon-Sicherheit und politische Handlungsfähigkeit zu bewahren, während eigene Geheimnisse und interne Interessen ihre Reaktion begrenzen.
 
 **Clock-Logik:** Beobachtung und Aufklärung → aktive Gegenmaßnahmen → politische oder magische Eskalation, falls die Bedrohung nicht mehr intern kontrollierbar bleibt.
 
 ## Imperiale Machtordnung
 
-**Kernspannung:** Die Cerberus Assembly gewinnt durch Krise und Sicherheitslogik Einfluss, während andere Kräfte im Empire diesen Zugriff begrenzen oder für eigene Zwecke nutzen können.
+**Kernspannung:** Die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) gewinnt durch Krise und Sicherheitslogik Einfluss, während andere Kräfte im [Empire](fraktionen/Dwendalian-Empire.md) diesen Zugriff begrenzen oder für eigene Zwecke nutzen können.
 
 **Clock-Logik:** wachsende Assembly-Abhängigkeit und politische Verdichtung → Gegenbewegungen oder Machtverschiebungen → eine neue imperiale Ordnung. Der genaue Weg bleibt offen.
 
@@ -53,7 +53,7 @@ Die Fronten beschreiben langfristigen Druck. Ihre aktuellen Stände werden nicht
 
 ## Persönliche Fäden
 
-**Kernspannung:** Die persönlichen Geschichten der SC berühren VESTRIS, Assembly, Luxon und göttliche Bindung auf unterschiedliche Weise.
+**Kernspannung:** Die persönlichen Geschichten der SC berühren [VESTRIS](10-Projekt-VESTRIS-Dossier.md), [Assembly](fraktionen/Cerberus-Assembly.md), Luxon und göttliche Bindung auf unterschiedliche Weise.
 
 **Clock-Logik:** persönliche Wahrheit wird greifbar → der Charakter entscheidet, was er damit tut → daraus entstehen konkrete Folgen. Zeitpunkt und Form bleiben charakter- und spielgetrieben.
 
@@ -63,7 +63,7 @@ Die Fronten beschreiben langfristigen Druck. Ihre aktuellen Stände werden nicht
 
 Der Konflikt bleibt bevorzugt verdeckt, solange die beteiligten Machtzentren noch davon profitieren, ihn als Geheimdienst-, Forschungs- oder Sicherheitsproblem zu behandeln. Offene Eskalation wird plausibel, wenn mindestens eine dieser Kategorien erreicht ist:
 
-- VESTRIS oder Divine Echo erzeugt sichtbare Folgen, die sich nicht mehr glaubwürdig vertuschen lassen.
+- [VESTRIS](10-Projekt-VESTRIS-Dossier.md) oder Divine Echo erzeugt sichtbare Folgen, die sich nicht mehr glaubwürdig vertuschen lassen.
 - Belastbare Beweise zwingen eine größere Institution öffentlich zu handeln.
 - Ein politisches oder persönliches Geheimnis wird offengelegt, dessen Konsequenzen intern nicht mehr kontrollierbar sind.
 - Eine Fraktion entscheidet bewusst, dass verdeckte Mittel ihre Ziele nicht mehr schützen.
@@ -76,47 +76,47 @@ Diese Punkte sind keine geplanten Szenen, sondern Grenzen dafür, wann sich der 
 
 ## Akt I – Frozen Sick / Der Funke – ABGESCHLOSSEN
 
-Die Gruppe entdeckt, dass Frozen Sick mehr als ein lokaler Krankheitsausbruch ist. Palebank, Eiselcross und Salsvault etablieren Krankheit, Heilmittel und erste Assembly-Spuren.
+Die Gruppe entdeckt, dass Frozen Sick mehr als ein lokaler Krankheitsausbruch ist. [Palebank](orte/Palebank-Village.md), [Eiselcross](orte/Eiselcross.md) und Salsvault etablieren Krankheit, Heilmittel und erste Assembly-Spuren.
 
 ## Akt II – Zwischen Sturm und Schatten – ABGESCHLOSSEN
 
-Der Konflikt wird politisch und metaphysisch. Assembly-Verfolgung, Taz’na, Graukiel, Jigow und erste VESTRIS-Wahrheiten öffnen die Kampagne über Frozen Sick hinaus.
+Der Konflikt wird politisch und metaphysisch. Assembly-Verfolgung, [Taz’na](npcs/Tazna-Bel-Vereth.md), [Graukiel](orte/Graukiel.md), [Jigow](orte/Jigow.md) und erste VESTRIS-Wahrheiten öffnen die Kampagne über Frozen Sick hinaus.
 
 ## Akt III – Erste Rosohna-Phase – ABGESCHLOSSEN
 
-Die Gruppe wird innerhalb der Kryn-Politik zu einem handelnden Faktor. Die Bright Queen beauftragt sie, Vaeril Quorra lebend zu sichern; Kharne stößt zur Gruppe.
+Die Gruppe wird innerhalb der Kryn-Politik zu einem handelnden Faktor. Die [Bright Queen](npcs/Leylas-Kryn.md) beauftragt sie, [Vaeril Quorra](npcs/Vaeril-Quorra.md) lebend zu sichern; [Kharne](17-SC-Kharne.md) stößt zur Gruppe.
 
 ## Akt IV – Zadash / Der Schlag ins Imperium – ABGESCHLOSSEN
 
-Aus Vermutungen wird belastbare Beweislage. Die Gruppe infiltriert die Halls of Erudition, besiegt Nasim, entdeckt den gefangenen Beacon, befreit Quorra und sichert Forschungsdaten.
+Aus Vermutungen wird belastbare Beweislage. Die Gruppe infiltriert die [Halls of Erudition](orte/Zadash.md), besiegt [Nasim](npcs/Nasim-Wisetree.md), entdeckt den gefangenen Beacon, befreit [Quorra](npcs/Vaeril-Quorra.md) und sichert Forschungsdaten.
 
 ## Akt V – Rückkehr nach Rosohna / Wahrheit unter Druck
 
-Funktion dieses Akts: Quorra, die Zadash-Beweise und Esseks Befehl bringen den Konflikt zurück in die Kryn Dynasty. Die Gruppe muss nicht nur herausfinden, was wahr ist, sondern verhindern, dass Zeuge und Beweise politisch verschwinden oder von einer einzelnen Partei kontrolliert werden.
+Funktion dieses Akts: [Quorra](npcs/Vaeril-Quorra.md), die Zadash-Beweise und [Esseks](npcs/Essek-Thelyss.md) Befehl bringen den Konflikt zurück in die [Kryn Dynasty](fraktionen/Kryn-Dynasty.md). Die Gruppe muss nicht nur herausfinden, was wahr ist, sondern verhindern, dass Zeuge und Beweise politisch verschwinden oder von einer einzelnen Partei kontrolliert werden.
 
-Naheliegende Knoten sind Quorra, Essek, die Bright Queen, die Beweissicherung sowie Ryxxars Untersuchungen unter Rosohna. Wie stark diese Linien miteinander kollidieren und welche davon jetzt schon aufgelöst werden, ist offen.
+Naheliegende Knoten sind Quorra, Essek, die [Bright Queen](npcs/Leylas-Kryn.md), die Beweissicherung sowie [Ryxxars](18-SC-Ryxxar.md) Untersuchungen unter [Rosohna](orte/Rosohna.md). Wie stark diese Linien miteinander kollidieren und welche davon jetzt schon aufgelöst werden, ist offen.
 
 Der Akt soll keine bestimmte Enthüllung oder politische Entscheidung erzwingen. Seine konkrete Entwicklung entsteht aus den Reaktionen der Gruppe und der beteiligten Kryn-Akteure.
 
 ## Späterer Horizont – Lighttrapper und Phase V
 
-Wenn die Kampagne weiter eskaliert, kann der Fokus näher an Lighttrapper und an die praktische Anwendung von Phase V rücken. Sein Weltbild, sein Pakt mit Asmodeus und seine langfristige Absicht sollen dabei zunehmend greifbar werden; VESTRIS selbst soll von einem verborgenen Projekt zu einer unmittelbareren Bedrohung werden.
+Wenn die Kampagne weiter eskaliert, kann der Fokus näher an [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) und an die praktische Anwendung von Phase V rücken. Sein Weltbild, sein Pakt mit Asmodeus und seine langfristige Absicht sollen dabei zunehmend greifbar werden; [VESTRIS](10-Projekt-VESTRIS-Dossier.md) selbst soll von einem verborgenen Projekt zu einer unmittelbareren Bedrohung werden.
 
 Nicht festgelegt sind derzeit der Weg dorthin, konkrete Einsatzorte oder Ziele, notwendige Allianzen, die Reihenfolge weiterer Enthüllungen und die genaue Form der Konfrontation mit Lighttrapper.
 
 ## Horizont – Dwendals Comeback (DESIGN / PROPOSAL)
 
-Grundlage ist die DM-Wahrheit, dass Dwendal seinen Tod inszeniert hat (siehe `20-NPC-Dossier.md`).
+Grundlage ist die DM-Wahrheit, dass Dwendal seinen Tod inszeniert hat (siehe [Dwendals Dossier](npcs/Bertrand-Dwendal.md)).
 
-- **Ausgangslage:** Dwendal will Trent loswerden, hat aber keine belastbaren Beweise. Ohne sie stünde sein Wort gegen Trents Sicherheitsapparat. Quorra und die Zadash-Akten der Gruppe sind genau das, was ihm fehlt.
-- **Kontaktweg:** Malrik meldet sich nach einem Gespräch mit Dwendal wieder bei Teclis.
-- **Richtung:** Dwendal tendiert dazu, Verbündeter zu werden. Lebt er, bricht Trents Kriegsgrund gegen die Kryn zusammen. Durch Vermittlung der Gruppe kann der Krieg heruntergefahren werden. Ob es dazu kommt und wie Dwendal zu VESTRIS steht, hängt von den Entscheidungen der Gruppe ab und wird nicht vorab festgelegt.
+- **Ausgangslage:** Dwendal will [Trent](npcs/Trent-Ikithon.md) loswerden, hat aber keine belastbaren Beweise. Ohne sie stünde sein Wort gegen Trents Sicherheitsapparat. [Quorra](npcs/Vaeril-Quorra.md) und die Zadash-Akten der Gruppe sind genau das, was ihm fehlt.
+- **Kontaktweg:** [Malrik](npcs/Malrik-Dornell.md) meldet sich nach einem Gespräch mit Dwendal wieder bei [Teclis](16-SC-Teclis-Aenerion.md).
+- **Richtung:** Dwendal tendiert dazu, Verbündeter zu werden. Lebt er, bricht Trents Kriegsgrund gegen die Kryn zusammen. Durch Vermittlung der Gruppe kann der Krieg heruntergefahren werden. Ob es dazu kommt und wie Dwendal zu [VESTRIS](10-Projekt-VESTRIS-Dossier.md) steht, hängt von den Entscheidungen der Gruppe ab und wird nicht vorab festgelegt.
 - **Timing:** mit Akt V verwoben, nicht nachgelagert. Die Fronten dürfen gleichzeitig eskalieren.
-- **Offen:** wie Dwendal überlebt hat, wo er sich aufhält, wer eingeweiht ist, ob Eidys es weiß, Form und Zeitpunkt des öffentlichen Comebacks, Folgen für Laisa Torven und die Cobalt Soul.
+- **Offen:** wie Dwendal überlebt hat, wo er sich aufhält, wer eingeweiht ist, ob [Eidys](npcs/Prinz-Eidys.md) es weiß, Form und Zeitpunkt des öffentlichen Comebacks, Folgen für [Laisa Torven](npcs/Laisa-Torven.md) und die [Cobalt Soul](fraktionen/Cobalt-Soul.md).
 
 ## Endgame-Horizont – bewusst offen
 
-Langfristig soll die Kampagne die Konsequenzen von Divine Echo und Lighttrappers Versuch berühren, göttliche Abhängigkeit kontrollierbar zu machen. Das Endgame soll aus den bis dahin getroffenen Entscheidungen entstehen, nicht aus einem heute festgelegten Finale.
+Langfristig soll die Kampagne die Konsequenzen von [Divine Echo](10-Projekt-VESTRIS-Dossier.md) und [Lighttrappers](19-Folker-Lighttrapper-Backstory.md) Versuch berühren, göttliche Abhängigkeit kontrollierbar zu machen. Das Endgame soll aus den bis dahin getroffenen Entscheidungen entstehen, nicht aus einem heute festgelegten Finale.
 
 Ort, Mechanik, beteiligte Fraktionen, konkrete Siegbedingungen und mögliche moralische Entscheidungen bleiben bewusst offen. Auch ob Divine Echo am Ende zerstört, verändert, genutzt oder auf ganz andere Weise behandelt wird, wird heute nicht festgelegt.
 
@@ -126,13 +126,13 @@ Ort, Mechanik, beteiligte Fraktionen, konkrete Siegbedingungen und mögliche mor
 
 Diese Punkte sind bereits als DM-Wahrheit oder ausdrücklich festgelegte Planung gesetzt. Sie müssen nicht in einer bestimmten Reihenfolge relevant werden:
 
-- Folker Lighttrapper will göttliche Abhängigkeit technisch kontrollierbar machen und die bestehende göttliche Ordnung aufbrechen.
+- [Folker Lighttrapper](19-Folker-Lighttrapper-Backstory.md) will göttliche Abhängigkeit technisch kontrollierbar machen und die bestehende göttliche Ordnung aufbrechen.
 - Sein Pakt mit Asmodeus ist ein kalkulierter Vertrag; Folker glaubt, dessen Kosten kontrollieren zu können.
-- Essek Thelyss war ein zentraler Ermöglicher von VESTRIS Phase III unter Rosohna.
-- Wenn Ryxxars Untersuchungen Esseks Rolle strukturell zu nahe kommen, lässt Essek ihn verschwinden.
-- König Dwendal hat das von der Assembly organisierte Attentat überlebt; sein tatsächlicher Zustand ist nicht öffentlich.
-- Trent Ikithon profitiert als Erster Königlicher Berater von der neuen imperialen Machtordnung.
-- Vaeril Quorra kennt wesentliche technische Teile von VESTRIS und Divine Echo, aber nicht Lighttrappers vollständiges Endspiel.
+- [Essek Thelyss](npcs/Essek-Thelyss.md) war ein zentraler Ermöglicher von [VESTRIS](10-Projekt-VESTRIS-Dossier.md) Phase III unter [Rosohna](orte/Rosohna.md).
+- Wenn [Ryxxars](18-SC-Ryxxar.md) Untersuchungen Esseks Rolle strukturell zu nahe kommen, lässt Essek ihn verschwinden.
+- König [Dwendal](npcs/Bertrand-Dwendal.md) hat das von der [Assembly](fraktionen/Cerberus-Assembly.md) organisierte Attentat überlebt; sein tatsächlicher Zustand ist nicht öffentlich.
+- [Trent Ikithon](npcs/Trent-Ikithon.md) profitiert als Erster Königlicher Berater von der neuen imperialen Machtordnung.
+- [Vaeril Quorra](npcs/Vaeril-Quorra.md) kennt wesentliche technische Teile von VESTRIS und Divine Echo, aber nicht Lighttrappers vollständiges Endspiel.
 - Phase V ist die Übergangsphase von Forschung zu praktischer Anwendung; ihre konkreten Einsätze in der Kampagne sind noch nicht festgelegt.
 
 ---
@@ -142,8 +142,8 @@ Diese Punkte sind bereits als DM-Wahrheit oder ausdrücklich festgelegte Planung
 Diese Fragen sollen erst beantwortet werden, wenn die Kampagne nahe genug an ihnen ist:
 
 - Wie und wo Phase V erstmals praktisch spürbar wird.
-- Wann und unter welchen Umständen Lighttrapper persönlich erreichbar oder verwundbar wird.
-- Welche politischen Folgen Esseks Beteiligung, Dwendals Überleben und die Zadash-Beweise tatsächlich auslösen.
+- Wann und unter welchen Umständen [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) persönlich erreichbar oder verwundbar wird.
+- Welche politischen Folgen [Esseks](npcs/Essek-Thelyss.md) Beteiligung, [Dwendals](npcs/Bertrand-Dwendal.md) Überleben und die Zadash-Beweise tatsächlich auslösen.
 - Welche Fraktionen langfristig Verbündete, Gegner oder wechselnde Zweckpartner werden.
 - Welche persönlichen Fäden der SC bis ins Endgame reichen und welche vorher abgeschlossen werden.
 - Wie das Endgame konkret aussieht und welche Entscheidungen dort überhaupt entstehen.

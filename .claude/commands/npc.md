@@ -5,7 +5,7 @@ argument-hint: "<Name> [, Situation]"
 
 NPC: $ARGUMENTS
 
-**Quellen.** Das zuständige Dossier — `20-NPC-Dossier.md`, für Folker `19-Folker-Lighttrapper-Backstory.md`, für ehemalige SC wie Ryxxar das jeweilige SC-Dossier. Dazu `00-Kampagnenstatus.md`, um festzustellen, **was die Figur zum jetzigen Zeitpunkt weiß**. Das ist der häufigste Fehler bei NPC-Stimmen: Wissen zu unterstellen, das die Figur nicht hat.
+**Quellen.** Das zuständige Dossier — die Datei der Figur unter `npcs/` (Übersicht in `20-NPCs.md`), für Folker `19-Folker-Lighttrapper-Backstory.md`, für ehemalige SC wie Ryxxar das jeweilige SC-Dossier. Dazu `00-Kampagnenstatus.md`, um festzustellen, **was die Figur zum jetzigen Zeitpunkt weiß**. Das ist der häufigste Fehler bei NPC-Stimmen: Wissen zu unterstellen, das die Figur nicht hat.
 
 **Vor dem ersten Satz** nenn mir in zwei Zeilen: Motivation in dieser Situation, und was die Figur gerade **nicht** weiß. Bei Essek etwa, dass er den Beacon-Fund nicht kennt — davon hängt jede seiner Reaktionen ab.
 

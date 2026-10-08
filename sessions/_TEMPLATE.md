@@ -53,6 +53,7 @@ Jede Szene enthält die Informationen dort, wo sie am Tisch gebraucht werden. De
 
 ### NPC – <Name>
 
+- **Dossier:** [<Name>](../npcs/<Datei>.md)
 - **Motivation in dieser Szene:**
 - **Haltung / Verhalten gegenüber der Gruppe:**
 - **Was weiß der NPC?**

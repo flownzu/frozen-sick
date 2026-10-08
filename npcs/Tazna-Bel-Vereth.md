@@ -1,0 +1,16 @@
+# Taz’na Bel’Vereth
+
+> NPC-Dossier. Fachliche Wahrheit zu dieser Figur. Aktueller Kampagnenstand: [`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md). Alle NPCs: [`20-NPCs.md`](../20-NPCs.md).
+
+| | |
+|---|---|
+| **Quelle** | Campaign original |
+| **Spezies/Geschlecht** | Drow (weiblich) |
+| **Ort** | [Rosohna](../orte/Rosohna.md) |
+| **Fraktion** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
+| **Rolle** | Kryn-Verbündete der Gruppe aus einer angesehenen Familie. Ihre Herkunft verschafft ihr gesellschaftliches Gewicht innerhalb der Dynasty. |
+| **Wesen** | Entschlossen, mutig und loyal; tief im Glauben an den Luxon verwurzelt und grundsätzlich der Dynasty verpflichtet, ohne deshalb blind gegenüber deren Fehlern zu sein. |
+
+## Notizen
+
+Griff auf See gemeinsam mit Kryn-Kriegern in den Kampf gegen die [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) ein, überbrachte eine Botschaft der [Bright Queen](Leylas-Kryn.md) und brachte die Gruppe auf den Weg nach [Rosohna](../orte/Rosohna.md). Bei der jüngsten Rückkehr der Gruppe übernahm sie gegenüber der [Aurora Watch](../fraktionen/Kryn-Dynasty.md) die Verantwortung für Gruppe und [Quorra](Vaeril-Quorra.md), führte sie an einen geschützten Ort und erfuhr vom im Zadash-Labor missbrauchten Luxon Beacon. Sie erwirkte noch in derselben Nacht die Audienz bei der Bright Queen und führte die Gruppe mit Quorra zur Lucid Bastion. Von [Ryxxars](../18-SC-Ryxxar.md) Warnung vor [Essek](Essek-Thelyss.md) weiß sie nichts. Ihr Bruder gilt als verschollen; sein Tod ist nicht belegt. Taz’na vertraut der Gruppe ausdrücklich.

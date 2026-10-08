@@ -1,0 +1,40 @@
+# Rosohna
+
+> Ortsdossier. Fachliche Wahrheit über den Ort, seine Schauplätze und was dort geschehen ist. Aktueller Stand und Position der Gruppe: [`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md). Alle Orte: [`22-Orte.md`](../22-Orte.md).
+
+| | |
+|---|---|
+| **Quelle** | Published Exandria canon – campaign modified |
+| **Region** | [Xhorhas](Xhorhas.md) |
+| **Herrschaft** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
+| **Rolle in der Kampagne** | Hauptstadt der Dynasty; Schauplatz von Akt III und Akt V. |
+
+## Schauplätze
+
+### Tor und Aurora Watch
+
+Bei der Rückkehr mit [Quorra](../npcs/Vaeril-Quorra.md) hielt die [Aurora Watch](../fraktionen/Kryn-Dynasty.md) die Gruppe am Tor an. [Kharne](../17-SC-Kharne.md) erreichte, dass die Frage nach einer Audienz nach oben weitergegeben wurde. Die Gruppe durfte mit Quorra eintreten, begleitet und überwacht von der Aurora Watch.
+
+### Lucid Bastion
+
+Sitz der [Bright Queen](../npcs/Leylas-Kryn.md). Bei der ersten Audienz sprach Leylas über die verstummten Beacons und das Attentat auf König [Dwendal](../npcs/Bertrand-Dwendal.md) und beauftragte die Gruppe, Vaeril Quorra lebend zu sichern. Die Waffenkammer der Bright Queen wurde für die Mission geöffnet. Zur zweiten Audienz hat die Gruppe die Bastion mit Quorra, [Taz’na](../npcs/Tazna-Bel-Vereth.md), [Biz’nuk](../npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk betreten.
+
+### Haus der Wiederkehr
+
+Unterkunft der Gruppe bei der ersten Ankunft. Dort fand sie Noras Abschiedsbrief und ihren Leuchte-Lachs.
+
+### Taz’nas geschütztes Haus
+
+Haus innerhalb Rosohnas, zu dem Taz’na die Gruppe nach der Rückkehr führte. Dort erfuhr Taz’na vom Luxon Beacon in [Zadash](Zadash.md), dort besuchte [Essek](../npcs/Essek-Thelyss.md) die Gruppe, und von dort aus erreichte die Gruppe [Ryxxar](../18-SC-Ryxxar.md) per Message.
+
+### Tunnelanlagen unter Rosohna
+
+- **Spielerwissen:** Essek leitet die Untersuchung der Tunnelanlagen. Ryxxar arbeitete dort als seine rechte Hand und verschwand vor ein bis zwei Wochen in den Tunneln. Laut [Lioras](../15-SC-Liora.md) Rekonstruktion lieferte ein ungenannter lokaler Berater Zugänge und dunamantische Berechnungen für die Tunnel unter Rosohna.
+- **DM-Wahrheit:** VESTRIS Phase III lief in luxon-resonanten Tunnel- und Tiefenstrukturen unter Rosohna, ermöglicht durch Essek. Details im [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md). Ryxxars aktueller Zustand steht im HEAD.
+
+## Personen vor Ort
+
+- [Leylas Kryn – die Bright Queen](../npcs/Leylas-Kryn.md)
+- [Essek Thelyss](../npcs/Essek-Thelyss.md)
+- [Taz’na Bel’Vereth](../npcs/Tazna-Bel-Vereth.md)
+- [Biz’nuk und Tiz’nuk](../npcs/Biznuk-und-Tiznuk.md)

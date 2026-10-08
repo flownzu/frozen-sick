@@ -10,7 +10,7 @@ Führe den Session-Commit nach `CAMPAIGN_WORKFLOW.md` Abschnitt 9 aus.
 
 1. `02-Recap.md` um den gespielten Abschnitt ergänzen, im Stil der bestehenden Einträge (Kurzfassung, Wichtige Szenen, Neue Erkenntnisse, Folgen zu diesem Zeitpunkt).
 2. `00-Kampagnenstatus.md` auf den neuen HEAD bringen, einschließlich aktueller Front-/Clock-Stände, Spielerwissen und persönlicher Fäden.
-3. Dauerhafte Veränderungen in den betroffenen SC-/NPC-/VESTRIS-/Lighttrapper-Dossiers aktualisieren.
+3. Dauerhafte Veränderungen in den betroffenen SC-/NPC-/Fraktions-/Orts-/VESTRIS-/Lighttrapper-Dossiers aktualisieren. Ein neu relevanter NPC, Ort oder eine neue Fraktion bekommt ein eigenes Dossier und einen Eintrag in der Übersicht. Neue Erwähnungen nach Abschnitt 13 „Verlinkung“ verlinken.
 4. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich Definition, Struktur, Aktlogik oder langfristige Planung verändert hat. Mutable Runtime-Stände gehören nicht dorthin.
 5. Lifecycle des Session-Dokuments auf `COMMITTED` setzen und den Post-Session-Abschnitt mit dem bestätigten Verlauf füllen.
 6. Den **Spotlight-Verlauf** in `00-Kampagnenstatus.md` fortschreiben: Wer hatte diesmal eine Szene oder Entscheidung von Gewicht? Nur echte Spotlights eintragen, nicht jede Wortmeldung.

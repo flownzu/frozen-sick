@@ -8,7 +8,7 @@
 >
 > Frozen Sick · Session-Prep
 
-Fortsetzung nach Ryxxars Warnung. Die Gruppe entscheidet, wie sie den Verdacht gegen Essek vor Leylas vorbringt, sichert Quorra und die Beweise und verfolgt die erste überprüfbare Spur zu Ryxxar. Die folgenden Ereignisse sind vorbereitete Möglichkeiten; ihr Ausgang entsteht im Spiel.
+Fortsetzung nach [Ryxxars](../18-SC-Ryxxar.md) Warnung. Die Gruppe entscheidet, wie sie den Verdacht gegen [Essek](../npcs/Essek-Thelyss.md) vor [Leylas](../npcs/Leylas-Kryn.md) vorbringt, sichert [Quorra](../npcs/Vaeril-Quorra.md) und die Beweise und verfolgt die erste überprüfbare Spur zu Ryxxar. Die folgenden Ereignisse sind vorbereitete Möglichkeiten; ihr Ausgang entsteht im Spiel.
 
 # Einstieg für den Spieltisch
 
@@ -18,16 +18,16 @@ Fortsetzung nach Ryxxars Warnung. Die Gruppe entscheidet, wie sie den Verdacht g
 
 ## Ablauf auf einen Blick
 
-- **Szene 1: Im Haus** – Die Gruppe richtet sich zur Nachtruhe ein. Nach der Ruhe kehrt Taz’na mit Nachricht vom Hof zurück; die Gruppe bereitet die Audienz vor.
-- **Szene 2: Vor Leylas** – Bericht, Zeugenschutz und Entscheidung über Esseks Befugnisse.
+- **Szene 1: Im Haus** – Die Gruppe richtet sich zur Nachtruhe ein. Nach der Ruhe kehrt [Taz’na](../npcs/Tazna-Bel-Vereth.md) mit Nachricht vom Hof zurück; die Gruppe bereitet die Audienz vor.
+- **Szene 2: Vor [Leylas](../npcs/Leylas-Kryn.md)** – Bericht, Zeugenschutz und Entscheidung über [Esseks](../npcs/Essek-Thelyss.md) Befugnisse.
 - **Szene 3: Suchberichte und Materialausgabe** – zwei unabhängige Angaben führen zum ausgesparten Wartungszugang.
 - **Szene 4, optional: Am Wartungszugang** – die Gruppe bestätigt ein Phasenphänomen und bereitet die Rettung vor.
 
 ## Wissen und Grenzen zu Beginn
 
-- **Gruppe:** Kennt Ryxxars Warnung, den Beacon-Missbrauch und den ungenannten Berater von Phase III. Der genaue Wortlaut der Warnung wurde nicht festgehalten; keine nachträgliche Täterbeschreibung ergänzen.
-- **Taz’na:** Kennt den Beacon-Fund und ist unterwegs, um die Audienz zu organisieren. Ob Ryxxars Warnung sie bereits erreicht hat, ist nicht bestätigt; keine Kenntnis voraussetzen.
-- **Essek:** Kennt das Misstrauen und die Rückkehr Quorras. Weiß nichts vom Beacon und nichts von der Kontaktaufnahme. Private Gespräche erfährt er nicht automatisch.
+- **Gruppe:** Kennt [Ryxxars](../18-SC-Ryxxar.md) Warnung, den Beacon-Missbrauch und den ungenannten Berater von Phase III. Der genaue Wortlaut der Warnung wurde nicht festgehalten; keine nachträgliche Täterbeschreibung ergänzen.
+- **[Taz’na](../npcs/Tazna-Bel-Vereth.md):** Kennt den Beacon-Fund und ist unterwegs, um die Audienz zu organisieren. Ob Ryxxars Warnung sie bereits erreicht hat, ist nicht bestätigt; keine Kenntnis voraussetzen.
+- **[Essek](../npcs/Essek-Thelyss.md):** Kennt das Misstrauen und die Rückkehr [Quorras](../npcs/Vaeril-Quorra.md). Weiß nichts vom Beacon und nichts von der Kontaktaufnahme. Private Gespräche erfährt er nicht automatisch.
 - **DM:** Essek ermöglichte Phase III; Ryxxar sitzt in einer zeitlichen Phasenkapsel. Suchspur und Rückzugsverhalten sind angenommene Planung. Genaue Gefangensetzung, Kammer und Rettungsmechanik bleiben offen.
 
 Kein Pflichtkampf. Die DCs sind situative Vorschläge dieser Prep; wesentliche Informationen bleiben nach Fehlschlägen erreichbar. Die einmalige verzögerte Message begründet keine allgemeine Fernkommunikations- oder Zeitmagie-Regel.
@@ -40,8 +40,8 @@ Kein Pflichtkampf. Die DCs sind situative Vorschläge dieser Prep; wesentliche I
 
 ### Auf einen Blick
 
-- **Ort:** Taz’nas Haus.
-- **Zu Beginn anwesend:** Gruppe und Quorra. Essek ist gegangen; Taz’na ist zur Organisation der Audienz aufgebrochen.
+- **Ort:** [Taz’nas](../npcs/Tazna-Bel-Vereth.md) Haus.
+- **Zu Beginn anwesend:** Gruppe und [Quorra](../npcs/Vaeril-Quorra.md). [Essek](../npcs/Essek-Thelyss.md) ist gegangen; Taz’na ist zur Organisation der Audienz aufgebrochen.
 - **Trigger:** Die müde Gruppe möchte schlafen.
 - **Ablauf:** Ruhe vorbereiten, Nachtruhe, danach Taz’nas Rückkehr und Vorbereitung der Audienz.
 - **Ende:** Vorgehen für den Hof gewählt.
@@ -54,10 +54,10 @@ Kein Pflichtkampf. Die DCs sind situative Vorschläge dieser Prep; wesentliche I
 
 - [ ] Nur noch offene Absprachen vor dem Schlafen klären: Unterlagen verwahren, Quorras Unterbringung und gegebenenfalls Wachen einteilen. Keine weitere Beratungsrunde erzwingen.
 - [ ] Die Gruppe ruhen lassen. Für die vorbereitete Fortsetzung gibt es keine nächtliche Störung; ausreichend Zeit zur Erholung einräumen. Schlaf und erfüllte Rast erst nach dem ausgespielten beziehungsweise vereinbarten Zeitsprung als geschehen behandeln.
-- [ ] Nach der Ruhe kehrt Taz’na mit der Bestätigung zurück: Leylas wird die Gruppe und Quorra empfangen. Erst jetzt Warnung, gewünschte Vertraulichkeit und die mitzunehmenden Unterlagen besprechen.
+- [ ] Nach der Ruhe kehrt Taz’na mit der Bestätigung zurück: [Leylas](../npcs/Leylas-Kryn.md) wird die Gruppe und Quorra empfangen. Erst jetzt Warnung, gewünschte Vertraulichkeit und die mitzunehmenden Unterlagen besprechen.
 - [ ] Vor dem Aufbruch Quorras Begleitung klären. Eine Bitte um vertrauliche Anhörung kann Taz’na vor dem Eintritt an den Hof weitergeben; die Gruppe bestimmt den Inhalt.
 
-Taz’na ist während des Einstiegs abwesend. Ihre folgenden Dialoge erst nach der Ruhe und ihrer Rückkehr verwenden. Bereits gespielt: Sie hat der Gruppe erklärt, dass sie beim Gespräch aus großem Respekt vor Essek und Angst vor seiner Macht so still war. Das nicht nochmals als neue Offenbarung ausspielen. Bei der Warnung vor seinem möglichen Verrat gerät dieser Respekt ins Wanken: Sie vertraut der Gruppe, muss aber erst verarbeiten, dass der Leiter der Suche selbst eine Gefahr für Ryxxar sein könnte. Ihre Angst zeigt sich in einer Pause, leiserer Stimme und vorsichtigen Fragen; danach unterstützt sie eine unabhängige Prüfung. Quorra bleibt bei der Gruppe; er kann nach seinem Schlafplatz und seiner Bewachung fragen und Essek nicht als den Helfer von Phase III identifizieren.
+Taz’na ist während des Einstiegs abwesend. Ihre folgenden Dialoge erst nach der Ruhe und ihrer Rückkehr verwenden. Bereits gespielt: Sie hat der Gruppe erklärt, dass sie beim Gespräch aus großem Respekt vor Essek und Angst vor seiner Macht so still war. Das nicht nochmals als neue Offenbarung ausspielen. Bei der Warnung vor seinem möglichen Verrat gerät dieser Respekt ins Wanken: Sie vertraut der Gruppe, muss aber erst verarbeiten, dass der Leiter der Suche selbst eine Gefahr für [Ryxxar](../18-SC-Ryxxar.md) sein könnte. Ihre Angst zeigt sich in einer Pause, leiserer Stimme und vorsichtigen Fragen; danach unterstützt sie eine unabhängige Prüfung. Quorra bleibt bei der Gruppe; er kann nach seinem Schlafplatz und seiner Bewachung fragen und Essek nicht als den Helfer von Phase III identifizieren.
 
 ### Dialoghilfe
 
@@ -143,7 +143,7 @@ Taz’na ist während des Einstiegs abwesend. Ihre folgenden Dialoge erst nach d
 
 ### SC-Spotlights
 
-- Kharne kann die Bitte an den Hof formulieren; alle entscheiden selbst über persönliche Aussagen.
+- [Kharne](../17-SC-Kharne.md) kann die Bitte an den Hof formulieren; alle entscheiden selbst über persönliche Aussagen.
 
 ### Reaktion und Übergang
 
@@ -164,8 +164,8 @@ Während der Ruhe kann Essek seine Teilnahme beantragen, Berichte zusammenstelle
 
 ### Auf einen Blick
 
-- **Ort:** Anhörungsraum der Lucid Bastion.
-- **Anwesend:** Leylas, Schreiber, Hofwachen, Gruppe, Taz’na, Quorra; Essek nach Teilnahmeentscheidung.
+- **Ort:** Anhörungsraum der [Lucid Bastion](../orte/Rosohna.md).
+- **Anwesend:** [Leylas](../npcs/Leylas-Kryn.md), Schreiber, Hofwachen, Gruppe, [Taz’na](../npcs/Tazna-Bel-Vereth.md), [Quorra](../npcs/Vaeril-Quorra.md); [Essek](../npcs/Essek-Thelyss.md) nach Teilnahmeentscheidung.
 - **Konflikt:** Handlungsgrundlage und unabhängige Untersuchung.
 - **Ende:** Schutz, Aktenzugriff und nächste Untersuchung angeordnet.
 
@@ -175,16 +175,16 @@ Während der Ruhe kann Essek seine Teilnahme beantragen, Berichte zusammenstelle
 
 ### Ablauf und NPC-Referenz
 
-- [ ] Bei vorab gemeldeten Bedenken hört Leylas die Gruppe zuerst ohne Essek. Er wartet auf eine Entscheidung, nicht heimlich hinter einer Tür. Hat Taz’na die Warnung erfahren und die Zustimmung der Gruppe, unterstützt sie deren Bericht: „Majestät, ich bitte darum, Ryxxars Suche einer anderen Leitung zu übertragen. Solange sich seine Warnung gegen Thelyss richtet, sollten wir sie unabhängig prüfen.“ Ist Essek dabei, braucht sie einen Moment, bevor sie dieselbe Bitte an Leylas richtet.
+- [ ] Bei vorab gemeldeten Bedenken hört Leylas die Gruppe zuerst ohne Essek. Er wartet auf eine Entscheidung, nicht heimlich hinter einer Tür. Hat Taz’na die Warnung erfahren und die Zustimmung der Gruppe, unterstützt sie deren Bericht: „Majestät, ich bitte darum, [Ryxxars](../18-SC-Ryxxar.md) Suche einer anderen Leitung zu übertragen. Solange sich seine Warnung gegen Thelyss richtet, sollten wir sie unabhängig prüfen.“ Ist Essek dabei, braucht sie einen Moment, bevor sie dieselbe Bitte an Leylas richtet.
 - [ ] Bericht in der Reihenfolge der Spieler. Beobachtung, Unterlagen, Quorras Aussage und Schlussfolgerung auseinanderhalten.
-- [ ] Beacon, Graukiel und Phase III besprechen. Nicht voraussetzen, dass der Beacon geborgen wurde.
+- [ ] Beacon, [Graukiel](../orte/Graukiel.md) und Phase III besprechen. Nicht voraussetzen, dass der Beacon geborgen wurde.
 - [ ] Ryxxars Warnung aufnehmen, falls genannt: Zeitpunkt, Empfänger und tatsächlichen Inhalt erfragen.
-- [ ] Quorras Schutz und Beweissicherung klären; Lioras Forderungen anhören.
+- [ ] Quorras Schutz und Beweissicherung klären; [Lioras](../15-SC-Liora.md) Forderungen anhören.
 - [ ] Originalberichte, Materialausgabe und Suchtrupps zugänglich machen. Esseks Zuständigkeit und mögliche Überwachung ausdrücklich entscheiden.
 
 - **Leylas:** Politisch vorsichtig, vom Luxon geprägt; will die Gefahr verstehen, Zeugen sichern und ihre Befehlskette prüfen. Braucht Anhaltspunkte für Maßnahmen, keinen fertigen Schuldbeweis.
 - **Taz’na:** Fürchtet Esseks Macht und hat dies der Gruppe bereits erklärt. Kennt sie Ryxxars Warnung und darf sie darauf Bezug nehmen, unterstützt sie die Gruppe mit einer konkreten Bitte um unabhängige Prüfung. Bei Esseks Anwesenheit spricht sie knapper, blickt zunächst zu Leylas und hält an ihrer Bitte fest. Sie wird nicht plötzlich furchtlos.
-- **Quorra:** Kann Forschung erklären, kennt aber weder Lighttrappers vollständiges Endziel noch die Identität des Helfers.
+- **Quorra:** Kann Forschung erklären, kennt aber weder [Lighttrappers](../19-Folker-Lighttrapper-Backstory.md) vollständiges Endziel noch die Identität des Helfers.
 
 ### Leylas fragt nach
 
@@ -226,7 +226,7 @@ Während der Ruhe kann Essek seine Teilnahme beantragen, Berichte zusammenstelle
 >
 > **Leylas:** „Den könnt Ihr erhalten. Über Eure Verantwortung ist damit nichts entschieden.“
 
-Liora kennt Graukiel aus den Forschungsakten, nicht aus einem eigenen Besuch. Sie kann die dokumentierten 39 Toten und acht abgeführten Überlebenden erläutern. Nym, Alia und Faith können die Folgen von VESTRIS schildern, müssen keine privaten Geheimnisse offenlegen. Teclis kann technische Behauptungen eingrenzen; Kharne den Sicherstellungsbefehl am Tor beschreiben.
+Liora kennt Graukiel aus den Forschungsakten, nicht aus einem eigenen Besuch. Sie kann die dokumentierten 39 Toten und acht abgeführten Überlebenden erläutern. [Nym](../12-SC-Nym-Lueltar.md), [Alia](../13-SC-Alia.md) und [Faith](../14-SC-Faith.md) können die Folgen von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) schildern, müssen keine privaten Geheimnisse offenlegen. [Teclis](../16-SC-Teclis-Aenerion.md) kann technische Behauptungen eingrenzen; [Kharne](../17-SC-Kharne.md) den Sicherstellungsbefehl am Tor beschreiben.
 
 ### Wenn Essek hinzugezogen wird
 
@@ -296,7 +296,7 @@ Vertrauliche Anhörung allein löst keine Flucht aus. Erfährt er vom Leitungsen
 - **Ort:** Arbeitsraum des Hofs, dann Materialausgabe der Tunneluntersuchung.
 - **Trigger:** Berichte treffen ein oder werden angefordert.
 - **Konflikt:** Ehrliche Sucharbeit von gelenkter Auswahl unterscheiden.
-- **Ende:** Wartungszugang lokalisiert; Entscheidung zwischen Suche und Maßnahmen gegen Essek.
+- **Ende:** Wartungszugang lokalisiert; Entscheidung zwischen Suche und Maßnahmen gegen [Essek](../npcs/Essek-Thelyss.md).
 
 ### Vorlesen
 
@@ -307,9 +307,9 @@ Vertrauliche Anhörung allein löst keine Flucht aus. Erfährt er vom Leitungsen
 - [ ] Bote übergibt Esseks versprochene Zusammenstellung; Originale sind beim Hof anforderbar. Die Übergabe wird erst jetzt zum gespielten Ereignis.
 - [ ] Bei Durchsicht den ausgeschlossenen Abschnitt zeigen, ohne Pflichtprobe.
 - [ ] Suchkraft bestätigt Befehl und tatsächliche Route.
-- [ ] Materialanforderungen als zweite Quelle aufsuchen; die Ausgabe verzeichnet Ryxxars Interesse an genau diesem Abschnitt.
+- [ ] Materialanforderungen als zweite Quelle aufsuchen; die Ausgabe verzeichnet [Ryxxars](../18-SC-Ryxxar.md) Interesse an genau diesem Abschnitt.
 - [ ] Angaben vergleichen, Kopien oder Originale sichern.
-- [ ] Nächste Handlung wählen: Zugang untersuchen, Leylas informieren, Essek befragen oder beobachten lassen.
+- [ ] Nächste Handlung wählen: Zugang untersuchen, [Leylas](../npcs/Leylas-Kryn.md) informieren, Essek befragen oder beobachten lassen.
 
 - **Suchkraft:** Hat ehrlich gesucht; will nicht für eine unterlassene Suche verantwortlich gemacht werden. Kennt Route und Befehl, nicht das Phasenfeld.
 - **Materialverwaltung:** Sachlich, bei Hofauftrag kooperativ; kennt Ausgabe und Anforderung, nicht Ryxxars späteren Weg.
@@ -343,7 +343,7 @@ Vertrauliche Anhörung allein löst keine Flucht aus. Erfährt er vom Leitungsen
 
 > „Den Messsatz hat er für diesen Zugang angefordert. Ob er ihn anschließend dorthin getragen hat, kann ich Euch nicht sagen.“
 
-**Taz’na · Die neue Spur**
+**[Taz’na](../npcs/Tazna-Bel-Vereth.md) · Die neue Spur**
 
 > „Jetzt haben wir einen Ort, den Ryxxar untersuchen wollte und an dem niemand gesucht hat. Das können wir prüfen.“
 
@@ -363,7 +363,7 @@ Vertrauliche Anhörung allein löst keine Flucht aus. Erfährt er vom Leitungsen
 
 ### SC-Spotlights
 
-- Liora und Teclis können die Angaben vergleichen; Nym oder Alia die Suchkraft befragen; Faith auf Rettung drängen; Kharne den Zugang absichern. Keine Rolle ist exklusiv.
+- [Liora](../15-SC-Liora.md) und [Teclis](../16-SC-Teclis-Aenerion.md) können die Angaben vergleichen; [Nym](../12-SC-Nym-Lueltar.md) oder [Alia](../13-SC-Alia.md) die Suchkraft befragen; [Faith](../14-SC-Faith.md) auf Rettung drängen; [Kharne](../17-SC-Kharne.md) den Zugang absichern. Keine Rolle ist exklusiv.
 
 ### Esseks Reaktion während der Nachprüfung
 
@@ -383,7 +383,7 @@ Bei Beobachtung: Die Beobachter bemerken seinen Aufbruch und handeln nach dem er
 
 > „Dann werde ich mitkommen. Ich möchte Gelegenheit erhalten, die Anschuldigungen selbst zu hören.“
 
-Ohne Beobachtung und bei freiem Weg erreicht er zunächst das vorbereitete Versteck außerhalb Rosohnas. Eine angeforderte Vorladung oder ein Besuch kann seine Abwesenheit aufdecken. Private Beratungen der Gruppe lösen keine automatische Reaktion aus.
+Ohne Beobachtung und bei freiem Weg erreicht er zunächst das vorbereitete Versteck außerhalb [Rosohnas](../orte/Rosohna.md). Eine angeforderte Vorladung oder ein Besuch kann seine Abwesenheit aufdecken. Private Beratungen der Gruppe lösen keine automatische Reaktion aus.
 
 ### Rückzugsort und Verfolgung
 
@@ -391,7 +391,7 @@ Ohne Beobachtung und bei freiem Weg erreicht er zunächst das vorbereitete Verst
 
 Erfolgreiche Beobachtung liefert die Route. Bei späterer Recherche lässt sich über dienstliche Ortsunterlagen eine frühere Nutzung des Hauses durch Essek ermitteln. Investigation DC 14 beschleunigt die Suche; bei Fehlschlag ist eine zuständige Auskunft nötig. Die Spur verschwindet nicht. Das Haus ist kein garantiert sicheres Refugium.
 
-**Weiterer Plan:** Richtung Menagerie Coast, Nicodranas als mögliches Ziel unter neuer Identität. Kontakte, Reiseroute und Tarnidentität bleiben offen. Lighttrapper wäre nur ein letzter Ausweg. Erfährt Essek vom Beacon, wächst sein Misstrauen gegenüber der Assembly; ohne Weitergabe bleibt dieses Motiv inaktiv.
+**Weiterer Plan:** Richtung Menagerie Coast, Nicodranas als mögliches Ziel unter neuer Identität. Kontakte, Reiseroute und Tarnidentität bleiben offen. [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) wäre nur ein letzter Ausweg. Erfährt Essek vom Beacon, wächst sein Misstrauen gegenüber der [Assembly](../fraktionen/Cerberus-Assembly.md); ohne Weitergabe bleibt dieses Motiv inaktiv.
 
 ### Fail Forward und Übergang
 
@@ -424,15 +424,15 @@ Flüchtet Essek, bleiben Originalakten, Suchkräfte und Materialakte verfügbar.
 
 ### Ablauf und NPC-Referenz
 
-- [ ] Mit Hofauftrag wird die Absperrung geöffnet; ohne Auftrag verlangt die Wache Freigabe, die Taz’na vermitteln kann.
+- [ ] Mit Hofauftrag wird die Absperrung geöffnet; ohne Auftrag verlangt die Wache Freigabe, die [Taz’na](../npcs/Tazna-Bel-Vereth.md) vermitteln kann.
 - [ ] Zeitliche Auffälligkeit ohne Probe beschreiben. Die Sperrung hatte eine reale Gefahr als Anknüpfungspunkt.
 - [ ] Untersuchung aus sicherer Entfernung zulassen; Licht, Wasser und Beobachtung reichen für erste Erkenntnisse.
 - [ ] Kontaktversuche nach verwendeten Fähigkeiten und etablierter Ausnahme behandeln. Keine automatische Antwort mit neuen Plotinformationen zusagen.
-- [ ] Messung, unabhängige Unterstützung, Rückmeldung an Leylas oder Rettungsvorbereitung als nächsten Schritt festhalten.
+- [ ] Messung, unabhängige Unterstützung, Rückmeldung an [Leylas](../npcs/Leylas-Kryn.md) oder Rettungsvorbereitung als nächsten Schritt festhalten.
 
 - **Begleitende Wache, falls angefordert:** Sichert Rückweg, kennt keine Lösung des Felds.
-- **Taz’na, falls dabei:** Will Ryxxar finden, drängt aber nicht blind in unbekannte Magie.
-- **Quorra** bleibt unter dem vereinbarten Schutz und wird nicht automatisch mitgeführt.
+- **Taz’na, falls dabei:** Will [Ryxxar](../18-SC-Ryxxar.md) finden, drängt aber nicht blind in unbekannte Magie.
+- **[Quorra](../npcs/Vaeril-Quorra.md)** bleibt unter dem vereinbarten Schutz und wird nicht automatisch mitgeführt.
 
 ### Dialog und Erkenntnis
 
@@ -451,11 +451,11 @@ Arcana DC 14 ordnet die Beobachtung einem örtlichen Zeit- oder Phasenphänomen 
 
 ### SC-Spotlights
 
-- Liora und Teclis können untersuchen; die anderen Rückweg, Dokumentation und Kontakt sichern. Niemand muss die Zone betreten, um die Kerninformation zu erhalten. Ein misslungener Wurf löst keinen unbegründeten tödlichen Effekt aus.
+- [Liora](../15-SC-Liora.md) und [Teclis](../16-SC-Teclis-Aenerion.md) können untersuchen; die anderen Rückweg, Dokumentation und Kontakt sichern. Niemand muss die Zone betreten, um die Kerninformation zu erhalten. Ein misslungener Wurf löst keinen unbegründeten tödlichen Effekt aus.
 
 ### Reaktion
 
-Meldung an den Hof schafft eine überprüfbare Grundlage für Maßnahmen. Essek erfährt davon nur durch einen konkreten Informationsweg. Das Feld ist kein automatisches Alarmsystem für ihn.
+Meldung an den Hof schafft eine überprüfbare Grundlage für Maßnahmen. [Essek](../npcs/Essek-Thelyss.md) erfährt davon nur durch einen konkreten Informationsweg. Das Feld ist kein automatisches Alarmsystem für ihn.
 
 ### Prep-Grenze
 
@@ -477,8 +477,8 @@ Nach der Session Lifecycle auf PLAYED setzen. Erst nach Übernahme des tatsächl
 
 - **Tatsächlich gespielt und übersprungen:**
 - **Neue Spielerinformationen und gesicherte Belege:**
-- **Leylas’ Anordnungen und Quorras Aufenthaltsort:**
-- **Esseks Wissen, Verhalten und Aufenthaltsort:**
-- **Ryxxars Kontakt und Fortschritt der Suche:**
+- **[Leylas’](../npcs/Leylas-Kryn.md) Anordnungen und [Quorras](../npcs/Vaeril-Quorra.md) Aufenthaltsort:**
+- **[Esseks](../npcs/Essek-Thelyss.md) Wissen, Verhalten und Aufenthaltsort:**
+- **[Ryxxars](../18-SC-Ryxxar.md) Kontakt und Fortschritt der Suche:**
 - **Neue Namen, improvisierte Fakten und ausdrücklich gesetzte DM-Wahrheiten:**
 - **Fortsetzungspunkt und offene Entscheidungen:**

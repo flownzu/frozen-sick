@@ -7,7 +7,7 @@ Plane mit mir die nächste Session nach `CAMPAIGN_WORKFLOW.md` Abschnitt 6, Phas
 
 Schwerpunkt, falls angegeben: $ARGUMENTS
 
-**Vorbereitung.** Falls der Kontext noch nicht geladen ist, erst Phase A und B nachholen (siehe `/bootstrap`). Lade danach gezielt die thematisch nötigen Fachquellen – Masterplan, betroffene SC-/NPC-Dossiers, VESTRIS, Lighttrapper, Recap bei Reihenfolgefragen, vorhandene Session-Prep. Nicht das ganze Repository lesen.
+**Vorbereitung.** Falls der Kontext noch nicht geladen ist, erst Phase A und B nachholen (siehe `/bootstrap`). Lade danach gezielt die thematisch nötigen Fachquellen – Masterplan, betroffene SC-/NPC-Dossiers, Fraktions- und Ortsdossiers, VESTRIS, Lighttrapper, Recap bei Reihenfolgefragen, vorhandene Session-Prep. Nicht das ganze Repository lesen.
 
 **Phase C – Session Skeleton.** Prüfe und schlage vor:
 

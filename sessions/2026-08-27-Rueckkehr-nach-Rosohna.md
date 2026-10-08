@@ -6,7 +6,7 @@
 >
 > **Canonical outcome:** committed to Recap / HEAD / Dossiers
 
-Comeback-Session nach längerer Pause. Fokus: Wiedereinstieg, Quorras politischer Status, Taz’nas Rückkehr und der erste neue Faden in Rosohna.
+Comeback-Session nach längerer Pause. Fokus: Wiedereinstieg, [Quorras](../npcs/Vaeril-Quorra.md) politischer Status, [Taz’nas](../npcs/Tazna-Bel-Vereth.md) Rückkehr und der erste neue Faden in [Rosohna](../orte/Rosohna.md).
 
 # 1. Spieler-Recap
 
@@ -32,16 +32,16 @@ Comeback-Session nach längerer Pause. Fokus: Wiedereinstieg, Quorras politische
 
 # 2. Session-Kern
 
-- **Ausgangslage:** Die Gruppe erreicht Rosohna mit Quorra und den Beweisen aus Zadash. Sie weiß, dass Essek Quorras Sicherstellung angeordnet hat.
-- **DM-Ziel:** Die Gruppe wieder in Figuren und Konflikt bringen. Die Tor-Szene muss echte Agency haben; Taz’na wird in jedem Ausgang wieder eingeführt, ohne den Erfolg der Spieler zu überschreiben.
-- **Kernkonflikt:** Die Gruppe hat ihren Auftrag erfüllt, aber innerhalb der Dynasty konkurrieren bereits unterschiedliche Zugriffe auf Quorra.
+- **Ausgangslage:** Die Gruppe erreicht [Rosohna](../orte/Rosohna.md) mit [Quorra](../npcs/Vaeril-Quorra.md) und den Beweisen aus [Zadash](../orte/Zadash.md). Sie weiß, dass [Essek](../npcs/Essek-Thelyss.md) Quorras Sicherstellung angeordnet hat.
+- **DM-Ziel:** Die Gruppe wieder in Figuren und Konflikt bringen. Die Tor-Szene muss echte Agency haben; [Taz’na](../npcs/Tazna-Bel-Vereth.md) wird in jedem Ausgang wieder eingeführt, ohne den Erfolg der Spieler zu überschreiben.
+- **Kernkonflikt:** Die Gruppe hat ihren Auftrag erfüllt, aber innerhalb der [Dynasty](../fraktionen/Kryn-Dynasty.md) konkurrieren bereits unterschiedliche Zugriffe auf Quorra.
 
 **Leitplanken:**
 
 - Quorra bleibt bei der Gruppe, aber nur unter Eskorte / kontrollierter Unterbringung.
 - Quorra wird vorübergehend dynastisch gesichert; die Gruppe behält ihre Beweise und Taz’na organisiert Zugang.
 - Bei Gewalt entstehen politische Konsequenzen, ohne die Kampagne durch Totalverhaftung zu blockieren.
-- Esseks persönlicher Auftritt setzt Ryxxars Verschwinden als nächsten konkreten Faden.
+- Esseks persönlicher Auftritt setzt [Ryxxars](../18-SC-Ryxxar.md) Verschwinden als nächsten konkreten Faden.
 
 ### Ablauf auf einen Blick
 
@@ -58,8 +58,8 @@ Comeback-Session nach längerer Pause. Fokus: Wiedereinstieg, Quorras politische
 ### Auf einen Blick
 
 - **Priorität:** CORE
-- **Ort:** äußerer Kontrollpunkt / Zugang nach Rosohna.
-- **Start / Trigger:** Die Aurora Watch stoppt die Gruppe und verlangt Quorra in dynastische Sicherungsverwahrung.
+- **Ort:** äußerer Kontrollpunkt / Zugang nach [Rosohna](../orte/Rosohna.md).
+- **Start / Trigger:** Die [Aurora Watch](../fraktionen/Kryn-Dynasty.md) stoppt die Gruppe und verlangt [Quorra](../npcs/Vaeril-Quorra.md) in dynastische Sicherungsverwahrung.
 - **Ziel / Konflikt:** Die Gruppe entscheidet, ob sie Quorra übergibt, die Zuständigkeit politisch anficht oder eskaliert.
 - **Szene endet,** wenn Quorras Status am Tor geklärt ist und die Gruppe Rosohna bzw. einen kontrollierten dynastischen Bereich betritt.
 
@@ -73,14 +73,14 @@ Comeback-Session nach längerer Pause. Fokus: Wiedereinstieg, Quorras politische
 - [ ] Die Gruppe kann nach Rechtsgrundlage, Auftraggeber und Umfang des Befehls fragen.
 - [ ] Die Watch bleibt professionell; sie provoziert nicht und greift nicht ohne Anlass an.
 - [ ] Die Gruppe wählt ihren Weg: überzeugen, übergeben, festfahren lassen oder eskalieren.
-- [ ] Taz’na erscheint abhängig vom Ausgang: nach eigenständigem Erfolg erst hinter dem Tor; bei Festfahren oder Eskalation direkt in der Szene.
+- [ ] [Taz’na](../npcs/Tazna-Bel-Vereth.md) erscheint abhängig vom Ausgang: nach eigenständigem Erfolg erst hinter dem Tor; bei Festfahren oder Eskalation direkt in der Szene.
 
 ### NPC – Aurora-Watch-Offizier
 
 - **Motivation in dieser Szene:** einen gültigen Sicherstellungsbefehl korrekt ausführen, ohne aus der Lage unnötig einen offenen Konflikt zu machen.
-- **Haltung / Verhalten:** respektvoll, angespannt, institutionell. Die Gruppe steht im Auftrag der Bright Queen und gilt nicht als gewöhnliche Verdächtige.
-- **Weiß:** Es existiert ein gültiger Befehl zur Sicherstellung Quorras; die ausstellende Autorität ist Essek Thelyss.
-- **Weiß nicht:** warum Essek Quorra will oder ob Essek in VESTRIS verwickelt ist.
+- **Haltung / Verhalten:** respektvoll, angespannt, institutionell. Die Gruppe steht im Auftrag der [Bright Queen](../npcs/Leylas-Kryn.md) und gilt nicht als gewöhnliche Verdächtige.
+- **Weiß:** Es existiert ein gültiger Befehl zur Sicherstellung Quorras; die ausstellende Autorität ist [Essek Thelyss](../npcs/Essek-Thelyss.md).
+- **Weiß nicht:** warum Essek Quorra will oder ob Essek in [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) verwickelt ist.
 - **Was verändert die Haltung:** sachliche Argumentation öffnet Spielraum; Drohungen und gezogene Waffen schließen ihn schnell.
 
 > „Ihr seid nicht verhaftet. Euch wird der Eintritt nicht verweigert. Vaeril Quorra wird hier übernommen.“
@@ -99,7 +99,7 @@ Comeback-Session nach längerer Pause. Fokus: Wiedereinstieg, Quorras politische
 
 - *Leise zur Gruppe:* „Gebt mich nicht wieder in einen Raum, dessen Tür sich nur von außen öffnen lässt.“
 - *Wenn eine Übergabe erwogen wird:* „Wenn ihr mich übergebt, behaltet wenigstens die Unterlagen. Dann können sie mein Schweigen nicht vollständig machen.“
-- *Zu Liora:* „Ich weiß, dass ich kein Recht habe, euch um Schutz zu bitten. Ich tue es trotzdem.“
+- *Zu [Liora](../15-SC-Liora.md):* „Ich weiß, dass ich kein Recht habe, euch um Schutz zu bitten. Ich tue es trotzdem.“
 - *Auf eine formale Zusicherung der Watch:* „Ein Siegel und ein Protokoll haben mich schon einmal nicht geschützt.“
 
 ### NPC – Taz’na Bel’Vereth
@@ -222,8 +222,8 @@ Lies abhängig vom Ausgang der Tor-Szene genau **eine** Variante vor.
 ### SC-Spotlights
 
 - **Liora:** Quorra wird vor ihren Augen wie ein politisches Gut behandelt; Gelegenheit für Täter-vs.-Zeuge-Konflikt.
-- **Kharne:** kann Befehlslogik, Zuständigkeit und institutionelle Sprache besonders glaubwürdig nutzen.
-- **Faith:** Gehorsam gegenüber legitimer Autorität steht gegen die Frage, ob diese Autorität gerade richtig handelt.
+- **[Kharne](../17-SC-Kharne.md):** kann Befehlslogik, Zuständigkeit und institutionelle Sprache besonders glaubwürdig nutzen.
+- **[Faith](../14-SC-Faith.md):** Gehorsam gegenüber legitimer Autorität steht gegen die Frage, ob diese Autorität gerade richtig handelt.
 
 ### Fraktion / Clock
 
@@ -250,10 +250,10 @@ Lies abhängig vom Ausgang der Tor-Szene genau **eine** Variante vor.
 ### Auf einen Blick
 
 - **Priorität:** CORE
-- **Ort:** vom Tor durch Rosohna bis zu einem geschützten, von Taz’na kontrollierten Zwischenort.
+- **Ort:** vom Tor durch [Rosohna](../orte/Rosohna.md) bis zu einem geschützten, von [Taz’na](../npcs/Tazna-Bel-Vereth.md) kontrollierten Zwischenort.
 - **Start / Trigger:** Taz’na übernimmt die Situation oder fängt die Gruppe nach ihrem eigenen Erfolg ab.
-- **Ziel / Konflikt:** Taz’na als glaubwürdige Verbündete zurückbringen, ohne sie zur Rebellin gegen die Dynasty zu machen; gleichzeitig zeigen, dass der Vorfall am Tor selbst ihr nicht geheuer ist.
-- **Szene endet,** wenn Gruppe und – sofern noch bei ihnen – Quorra hinter einer kontrollierten Tür sind und Taz’na den Debrief eröffnet.
+- **Ziel / Konflikt:** Taz’na als glaubwürdige Verbündete zurückbringen, ohne sie zur Rebellin gegen die [Dynasty](../fraktionen/Kryn-Dynasty.md) zu machen; gleichzeitig zeigen, dass der Vorfall am Tor selbst ihr nicht geheuer ist.
+- **Szene endet,** wenn Gruppe und – sofern noch bei ihnen – [Quorra](../npcs/Vaeril-Quorra.md) hinter einer kontrollierten Tür sind und Taz’na den Debrief eröffnet.
 
 ### Vorlesetext – Vom Tor zum Zwischenort
 
@@ -287,7 +287,7 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 >
 > „Das bedeutet noch nicht, dass jemand gegen euch arbeitet. Es bedeutet nur, dass ich gern verstehen würde, wer hier eigentlich was angeordnet hat, bevor wir noch einmal irgendwo stehen bleiben.“
 
-*Wenn die Gruppe jetzt bereits über Essek sprechen will:*
+*Wenn die Gruppe jetzt bereits über [Essek](../npcs/Essek-Thelyss.md) sprechen will:*
 
 > Taz’na hebt sofort eine Hand.
 >
@@ -319,13 +319,13 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 
 ### Ablauf / Beats
 
-- [ ] Taz’na bringt die Gruppe ohne weitere Diskussion von der Straße. Öffentlich werden weder Quorra noch Essek noch VESTRIS besprochen.
+- [ ] Taz’na bringt die Gruppe ohne weitere Diskussion von der Straße. Öffentlich werden weder Quorra noch Essek noch [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) besprochen.
 - [ ] Auf dem Weg wird deutlich: Der Vorgang am Tor hat sie beunruhigt, weil zwei legitime dynastische Aufträge gegeneinander gelaufen sind.
 - [ ] Sie unterstellt Essek noch keine Schuld. Gerade deshalb will sie Quelle, Wortlaut und Umstände des Befehls sauber verstehen.
 - [ ] Am Zwischenort stellt Taz’na sicher, dass Quorra nicht ohne Zeugen befragt oder verlegt wird.
 - [ ] Falls Quorra bereits übergeben wurde, lässt sie stattdessen sofort feststellen, wo und unter wessen Verantwortung er festgehalten wird; die Gruppe behält ihre Unterlagen.
-- [ ] Erst hinter verschlossener Tür fragt sie nach Essek, der Zone of Truth und den Ereignissen in Zadash.
-- [ ] Eine spätere Anhörung bei Leylas bleibt das politische Ziel, ist aber nicht sofort verfügbar.
+- [ ] Erst hinter verschlossener Tür fragt sie nach Essek, der Zone of Truth und den Ereignissen in [Zadash](../orte/Zadash.md).
+- [ ] Eine spätere Anhörung bei [Leylas](../npcs/Leylas-Kryn.md) bleibt das politische Ziel, ist aber nicht sofort verfügbar.
 
 ### NPC – Taz’na Bel’Vereth
 
@@ -367,7 +367,7 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 
 - „Ich bin froh, dass ihr lebt. Das war der freundliche Teil.“
 - *Danach:* „Jetzt erzählt mir, was in Zadash passiert ist.“
-- *Zu Teclis:* „Dieses Auge hattet Ihr noch nicht, als Ihr Rosohna verlassen habt.“
+- *Zu [Teclis](../16-SC-Teclis-Aenerion.md):* „Dieses Auge hattet Ihr noch nicht, als Ihr Rosohna verlassen habt.“
 - *Wenn sie merkt, wie erschöpft die Gruppe ist:* „Ihr könnt euch später ausruhen. Gebt mir vorher genug, damit ich verhindern kann, dass der nächste Befehl euch im Schlaf erreicht.“
 
 ### NPC – Vaeril Quorra
@@ -403,7 +403,7 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 ### SC-Spotlights
 
 - **Teclis:** Taz’na sieht sein Fractured Eye erstmals nach der langen Trennung; Gelegenheit für eine kurze, konkrete Reaktion.
-- **Nym / Alia:** Nach Nasim kann die neue Unsicherheit innerhalb der Kryn-Strukturen Misstrauen verstärken.
+- **[Nym](../12-SC-Nym-Lueltar.md) / [Alia](../13-SC-Alia.md):** Nach [Nasim](../npcs/Nasim-Wisetree.md) kann die neue Unsicherheit innerhalb der Kryn-Strukturen Misstrauen verstärken.
 
 ### Fraktion / Clock
 
@@ -430,18 +430,18 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 
 ### Auf einen Blick
 
-- **Priorität:** CORE. Der Debrief darf bei knapper Zeit gekürzt werden; Esseks persönlicher Auftritt bleibt gesetzt.
-- **Ort:** geschützter Zwischenort in Rosohna.
-- **Start / Trigger:** Taz’na will verstehen, was in Zadash passiert ist und warum Quorra so schnell gesichert werden sollte.
-- **Ziel / Konflikt:** Die Spieler entscheiden selbst, wie viel sie Taz’na offenlegen. Danach übernimmt Essek persönlich das Gespräch und setzt Ryxxars Verschwinden als nächsten konkreten Faden.
+- **Priorität:** CORE. Der Debrief darf bei knapper Zeit gekürzt werden; [Esseks](../npcs/Essek-Thelyss.md) persönlicher Auftritt bleibt gesetzt.
+- **Ort:** geschützter Zwischenort in [Rosohna](../orte/Rosohna.md).
+- **Start / Trigger:** [Taz’na](../npcs/Tazna-Bel-Vereth.md) will verstehen, was in [Zadash](../orte/Zadash.md) passiert ist und warum [Quorra](../npcs/Vaeril-Quorra.md) so schnell gesichert werden sollte.
+- **Ziel / Konflikt:** Die Spieler entscheiden selbst, wie viel sie Taz’na offenlegen. Danach übernimmt Essek persönlich das Gespräch und setzt [Ryxxars](../18-SC-Ryxxar.md) Verschwinden als nächsten konkreten Faden.
 - **Szene endet,** sobald Essek persönlich bestätigt, dass Ryxxar von ihrer letzten gemeinsamen Untersuchung nicht zurückgekehrt ist.
 
 ### Ablauf / Beats
 
 - [ ] Taz’na eröffnet: „Von Anfang an. Was habt ihr in den Halls gefunden – und was davon weiß Quorra, das jemand anderes lieber für sich behalten würde?“
 - [ ] Die Gruppe entscheidet, welche Beweise und Erkenntnisse sie Taz’na zeigt oder beschreibt.
-- [ ] Quorra reagiert auf Fragen nach VESTRIS, ohne in dieser Session vollständig verhört zu werden.
-- [ ] Ryxxar wird im Debrief nicht von Taz’na als Problem aufgebracht. Falls die Gruppe von sich aus nach ihm fragt, weiß sie nur, dass die Bright Queen ihn wegen seiner praktischen Erfahrung mit alchemischen Rückständen und alten Apparaturen Esseks Untersuchung der Tunnelanlagen zugeordnet hatte.
+- [ ] Quorra reagiert auf Fragen nach [VESTRIS](../10-Projekt-VESTRIS-Dossier.md), ohne in dieser Session vollständig verhört zu werden.
+- [ ] Ryxxar wird im Debrief nicht von Taz’na als Problem aufgebracht. Falls die Gruppe von sich aus nach ihm fragt, weiß sie nur, dass die [Bright Queen](../npcs/Leylas-Kryn.md) ihn wegen seiner praktischen Erfahrung mit alchemischen Rückständen und alten Apparaturen Esseks Untersuchung der Tunnelanlagen zugeordnet hatte.
 - [ ] Esseks zweites Anliegen kommt erst am Ende des Gesprächs: Ryxxar ist bereits seit mehreren Tagen verschwunden.
 - [ ] Essek erscheint persönlich im geschützten Zwischenort. Er entschuldigt sich kontrolliert für die Unannehmlichkeiten am Tor und kennt die Gruppe durch Ryxxars Erzählungen bereits gut.
 
@@ -454,7 +454,7 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 - *Für einen überprüfbaren Einstieg:* „Zeigt mir eine Sache, die ein unabhängiger Arkanist prüfen kann. Danach sagt ihr mir eine Sache, die nur Quorra bestätigen kann.“
 - *Zum Beacon:* „Ihr sagt, ein Luxon Beacon wurde nicht nur untersucht, sondern als Teil der Maschine benutzt?“
 - *Zu den Unterlagen:* „Wer weiß von diesen Dokumenten? Und wer weiß, dass ihr sie noch besitzt?“
-- *An Quorra:* „Was genau brauchte Lighttrapper von euch – und an welchem Punkt wusstet ihr, was ihr da ermöglicht?“
+- *An Quorra:* „Was genau brauchte [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) von euch – und an welchem Punkt wusstet ihr, was ihr da ermöglicht?“
 
 ### Taz’na – wenn Essek auftaucht
 
@@ -463,7 +463,7 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 - *Wenn Essek betont, Quorra habe lediglich gesichert werden sollen und Quorra noch bei der Gruppe ist:* „Dann dürfte es kein Problem sein, wenn er vorerst genau hier gesichert bleibt.“
 - *Wenn Essek Quorra allein sprechen will:* „Nein. Wenn Ihr mit ihm sprechen wollt, geschieht das vor Zeugen.“
 - *Wenn Essek versucht, die Gruppe aus dem Gespräch zu drängen:* „Die Bright Queen hat sie geschickt, ihn zurückzubringen. Solange sie nicht anders entscheidet, gehören sie zu diesem Gespräch.“
-- *Wenn Essek Taz’na vorwirft, seinen Befehl zu behindern:* „Ich behindere ihn nicht. Ich sorge dafür, dass zwei widersprüchliche Anweisungen der Dynasty nicht noch einmal von Soldaten auf einer Straße geklärt werden müssen.“
+- *Wenn Essek Taz’na vorwirft, seinen Befehl zu behindern:* „Ich behindere ihn nicht. Ich sorge dafür, dass zwei widersprüchliche Anweisungen der [Dynasty](../fraktionen/Kryn-Dynasty.md) nicht noch einmal von Soldaten auf einer Straße geklärt werden müssen.“
 - *Wenn Essek sachlich und kooperativ bleibt:* Taz’na wird ebenfalls ruhiger, bleibt aber wachsam. Sie sucht keinen Streit mit ihm.
 - *Wenn die Gruppe Essek offen beschuldigt:* „Nicht hier mit Vermutungen. Wenn ihr ihn beschuldigt, dann mit etwas, das wir prüfen können.“
 - *Wenn Essek die Herausgabe der Unterlagen verlangt:* „Die Unterlagen waren nicht Teil Eures Sicherstellungsbefehls. Dabei bleibt es, bis etwas anderes angeordnet wird.“
@@ -473,7 +473,7 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 - **Motivation:** Überleben und seine eigene Mitverantwortung nicht vollständig offenlegen.
 - **Weiß:** wesentliche technische Teile von VESTRIS und Divine Echo, aber nicht Lighttrappers vollständiges Endspiel.
 - **Verschweigt / rationalisiert:** eigene Mitverantwortung und die Punkte, an denen er Grausamkeit als Forschung behandelt hat.
-- **Verhalten:** fahrig, defensiv, besonders wenn Liora oder andere seine Verantwortung konkret benennen.
+- **Verhalten:** fahrig, defensiv, besonders wenn [Liora](../15-SC-Liora.md) oder andere seine Verantwortung konkret benennen.
 
 - *Zu VESTRIS:* „VESTRIS war nie ein einzelnes Labor. Die Arbeit wurde geteilt, damit kaum jemand das Ganze überblickte.“
 - *Zum Beacon:* „Der Beacon stabilisierte das Phasenfeld. Ohne ihn wäre das Labor nur für Augenblicke in unserer Realität geblieben.“
@@ -533,13 +533,13 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 ### Wenn die Gruppe wissen will, woher Essek sie kennt
 
 - „Ryxxars Berichte waren selten knapp.“
-- „Ich kenne Ihre Namen, einige Ihrer Gewohnheiten und deutlich mehr Geschichten über Palebank und Eiselcross, als für unsere Arbeit in den Tunneln notwendig gewesen wäre.“
+- „Ich kenne Ihre Namen, einige Ihrer Gewohnheiten und deutlich mehr Geschichten über [Palebank](../orte/Palebank-Village.md) und [Eiselcross](../orte/Eiselcross.md), als für unsere Arbeit in den Tunneln notwendig gewesen wäre.“
 - *Mit leichter Spitze:* „Er beschrieb Sie als fähig, hartnäckig und nur begrenzt empfänglich für einfache Anweisungen. Nach dem heutigen Tag halte ich seine Einschätzung für ziemlich präzise.“
 - *Wenn jemand fragt, was Ryxxar über genau diese Person erzählt hat:* Essek darf eine harmlose, charakterbezogene Kleinigkeit improvisieren. Nichts, was neue Backstory-Wahrheit erzeugt.
 
 ### Wenn die Gruppe Essek direkt mit VESTRIS oder den Anlagen unter Rosohna konfrontiert
 
-- „Sie haben Beweise dafür, dass die Assembly Luxon-Resonanz für VESTRIS genutzt hat. Das ist eine wichtige Erkenntnis. Sie ist noch kein Beweis gegen jede Person, die sich mit Dunamantie beschäftigt.“
+- „Sie haben Beweise dafür, dass die [Assembly](../fraktionen/Cerberus-Assembly.md) Luxon-Resonanz für VESTRIS genutzt hat. Das ist eine wichtige Erkenntnis. Sie ist noch kein Beweis gegen jede Person, die sich mit Dunamantie beschäftigt.“
 - „Wenn Sie etwas besitzen, das meinen Namen mit diesen Vorgängen verbindet, zeigen Sie es mir. Verdacht kann ich verstehen. Mit Beweisen kann ich arbeiten.“
 - *Wenn sie behaupten, Quorra könne ihn belasten:* „Dann sollte Quorra sprechen. Vor Zeugen. Und möglichst so, dass seine Aussage anschließend überprüft werden kann.“
 - *Bei sehr direkter Beschuldigung:* „Wenn Sie mich mit VESTRIS in Verbindung bringen wollen, brauche ich mehr als die Tatsache, dass ich Dunamantie verstehe.“
@@ -610,7 +610,7 @@ Falls die Gruppe Ryxxar vorher selbst anspricht, gibt Essek dieselben Informatio
 ### SC-Spotlights
 
 - **Liora:** Quorra sitzt erstmals ohne akute Fluchtgefahr mit ihr im selben Raum; Gelegenheit für konkrete Fragen oder Zurückhaltung.
-- **Teclis:** kann die Bedeutung des Beacons / Resonators aus eigener Erfahrung schildern.
+- **[Teclis](../16-SC-Teclis-Aenerion.md):** kann die Bedeutung des Beacons / Resonators aus eigener Erfahrung schildern.
 
 ### Fraktion / Clock
 
@@ -640,11 +640,11 @@ Nur für Dinge, die keiner einzelnen Szene sinnvoll zugeordnet werden können.
 
 ## Tatsächliche Ereignisse
 
-Die Gruppe erreichte Rosohna mit Quorra. Am Tor überzeugte Kharne die Aurora Watch, einen Boten zur Bright Queen zu schicken und um eine unmittelbare Audienz zu bitten. Eine sofortige Audienz war nicht möglich; die Gruppe durfte mit Quorra unter Begleitung der Aurora Watch eintreten. Kurz innerhalb der Stadt übernahm Taz’na die Verantwortung, führte die Gruppe in ein geschütztes Haus und versuchte auf dem Weg mögliche Verfolger abzuschütteln. Dort sprach die Gruppe mit ihr über den im Zadash-Labor verwendeten Luxon Beacon. Taz’na kündigte an, noch am selben Tag eine Audienz bei der Bright Queen zu organisieren. Sie berichtete außerdem, dass Essek die Tunneluntersuchungen unter Rosohna anführt, Ryxxar dort faktisch seine rechte Hand war und Ryxxar vor ein bis zwei Wochen verschwand. Mehrere Suchversuche blieben erfolglos. Als Taz’na das Haus verlassen wollte, klopfte es an der Tür.
+Die Gruppe erreichte [Rosohna](../orte/Rosohna.md) mit [Quorra](../npcs/Vaeril-Quorra.md). Am Tor überzeugte [Kharne](../17-SC-Kharne.md) die [Aurora Watch](../fraktionen/Kryn-Dynasty.md), einen Boten zur [Bright Queen](../npcs/Leylas-Kryn.md) zu schicken und um eine unmittelbare Audienz zu bitten. Eine sofortige Audienz war nicht möglich; die Gruppe durfte mit Quorra unter Begleitung der Aurora Watch eintreten. Kurz innerhalb der Stadt übernahm [Taz’na](../npcs/Tazna-Bel-Vereth.md) die Verantwortung, führte die Gruppe in ein geschütztes Haus und versuchte auf dem Weg mögliche Verfolger abzuschütteln. Dort sprach die Gruppe mit ihr über den im Zadash-Labor verwendeten Luxon Beacon. Taz’na kündigte an, noch am selben Tag eine Audienz bei der Bright Queen zu organisieren. Sie berichtete außerdem, dass [Essek](../npcs/Essek-Thelyss.md) die Tunneluntersuchungen unter Rosohna anführt, [Ryxxar](../18-SC-Ryxxar.md) dort faktisch seine rechte Hand war und Ryxxar vor ein bis zwei Wochen verschwand. Mehrere Suchversuche blieben erfolglos. Als Taz’na das Haus verlassen wollte, klopfte es an der Tür.
 
 ## Neue Spielerinformationen
 
-Essek führt die Untersuchungen der Tunnelanlagen unter Rosohna an. Ryxxar arbeitete dort eng an seiner Seite und gilt seit ein bis zwei Wochen als vermisst; mehrere Suchversuche waren erfolglos. Taz’na weiß nun vom missbrauchten Luxon Beacon im Zadash-Labor und bewertet die Lage als äußerst brisant.
+[Essek](../npcs/Essek-Thelyss.md) führt die Untersuchungen der Tunnelanlagen unter [Rosohna](../orte/Rosohna.md) an. [Ryxxar](../18-SC-Ryxxar.md) arbeitete dort eng an seiner Seite und gilt seit ein bis zwei Wochen als vermisst; mehrere Suchversuche waren erfolglos. [Taz’na](../npcs/Tazna-Bel-Vereth.md) weiß nun vom missbrauchten Luxon Beacon im Zadash-Labor und bewertet die Lage als äußerst brisant.
 
 ## Neue oder veränderte DM-Wahrheiten
 
@@ -652,18 +652,18 @@ Durch das Spiel wurden keine neuen verborgenen DM-Wahrheiten festgelegt.
 
 ## NPC-/SC-Veränderungen
 
-Taz’na ist wieder aktiv in Rosohna und hat gegenüber der Aurora Watch Verantwortung für Gruppe und Quorra übernommen. Ryxxars Status ist nun offen bekannt: seit ein bis zwei Wochen vermisst.
+[Taz’na](../npcs/Tazna-Bel-Vereth.md) ist wieder aktiv in [Rosohna](../orte/Rosohna.md) und hat gegenüber der [Aurora Watch](../fraktionen/Kryn-Dynasty.md) Verantwortung für Gruppe und [Quorra](../npcs/Vaeril-Quorra.md) übernommen. [Ryxxars](../18-SC-Ryxxar.md) Status ist nun offen bekannt: seit ein bis zwei Wochen vermisst.
 
 ## Clocks / Fronten
 
-- **Kryn / Rosohna** – Quorras Status liegt weiter zur höheren Klärung an.
-- **Informationskrieg** – Taz’na kennt jetzt den Luxon-Beacon-Beweis.
-- **Essek** – zusätzlicher Druck durch Ryxxars bekannt gewordenes Verschwinden.
+- **Kryn / [Rosohna](../orte/Rosohna.md)** – [Quorras](../npcs/Vaeril-Quorra.md) Status liegt weiter zur höheren Klärung an.
+- **Informationskrieg** – [Taz’na](../npcs/Tazna-Bel-Vereth.md) kennt jetzt den Luxon-Beacon-Beweis.
+- **[Essek](../npcs/Essek-Thelyss.md)** – zusätzlicher Druck durch [Ryxxars](../18-SC-Ryxxar.md) bekannt gewordenes Verschwinden.
 
 ## Offene Fäden
 
-Audienz bei der Bright Queen noch am selben Tag? Endgültiger Status Quorras? Was geschah mit Ryxxar in den Tunnelanlagen? Wer klopft am Ende an die Tür?
+Audienz bei der [Bright Queen](../npcs/Leylas-Kryn.md) noch am selben Tag? Endgültiger Status [Quorras](../npcs/Vaeril-Quorra.md)? Was geschah mit [Ryxxar](../18-SC-Ryxxar.md) in den Tunnelanlagen? Wer klopft am Ende an die Tür?
 
 ## Was aus der Prep NICHT passiert ist
 
-Essek trat nicht persönlich in den Raum ein, entschuldigte sich nicht am Tisch und führte kein direktes Gespräch mit der Gruppe. Ryxxars Verschwinden wurde bereits durch Taz’na enthüllt. Die Identität der Person vor der Tür wurde noch nicht festgestellt.
+[Essek](../npcs/Essek-Thelyss.md) trat nicht persönlich in den Raum ein, entschuldigte sich nicht am Tisch und führte kein direktes Gespräch mit der Gruppe. [Ryxxars](../18-SC-Ryxxar.md) Verschwinden wurde bereits durch [Taz’na](../npcs/Tazna-Bel-Vereth.md) enthüllt. Die Identität der Person vor der Tür wurde noch nicht festgestellt.

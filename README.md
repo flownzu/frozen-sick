@@ -72,9 +72,22 @@ Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon is
 | Projektlogik und DM-Wahrheit zu VESTRIS | [`10-Projekt-VESTRIS-Dossier.md`](10-Projekt-VESTRIS-Dossier.md) |
 | Spielercharaktere | `12`–`18` SC-Dossiers |
 | Folker Lighttrapper | [`19-Folker-Lighttrapper-Backstory.md`](19-Folker-Lighttrapper-Backstory.md) |
-| Kampagnenrelevante NPCs | [`20-NPC-Dossier.md`](20-NPC-Dossier.md) |
+| Kampagnenrelevante NPCs | [`npcs/`](npcs/), Übersicht [`20-NPCs.md`](20-NPCs.md) |
+| Fraktionen und Institutionen | [`fraktionen/`](fraktionen/), Übersicht [`21-Fraktionen.md`](21-Fraktionen.md) |
+| Orte | [`orte/`](orte/), Übersicht [`22-Orte.md`](22-Orte.md) |
 | Spielbare Session-Prep | [`sessions/`](sessions/) |
 | Arbeitsregeln | [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) |
 | Dauerhafte kreative DM-Präferenzen | [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) |
 
 Dieses README ist bewusst stabil und knapp. Es ist kein Ort für aktuellen Plotstand, offene Planung oder detaillierte Figurenwahrheit.
+
+## Obsidian
+
+Das Repository lässt sich direkt als Obsidian-Vault öffnen. Der Vault ist der Git-Clone selbst, keine Kopie davon.
+
+1. `git clone https://github.com/flownzu/frozen-sick.git`
+2. In Obsidian „Ordner als Vault öffnen“ und den geklonten Ordner wählen.
+3. Unter Einstellungen → Dateien & Links: **Wikilinks verwenden aus**, **Neues Link-Format: Relativer Pfad zur Datei**, **Interne Links automatisch aktualisieren an**.
+4. Synchronisation über das Community-Plugin **Obsidian Git** (Auto-Pull beim Öffnen, Commit und Push im Intervall) oder von Hand: vor dem Bearbeiten `git pull`, danach committen und pushen.
+
+Der Ordner `.obsidian/` mit Einstellungen und Workspace ist per `.gitignore` ausgeschlossen. Die Linkregeln der Wissensbasis stehen in `CAMPAIGN_WORKFLOW.md`, Abschnitt 13 „Verlinkung“.

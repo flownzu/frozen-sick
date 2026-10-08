@@ -1,72 +1,72 @@
 # Teclis Aenerion
 
-Fokus: Arcana Pansophical, Assembly-Vergangenheit, Wissenshunger, graue Methoden, Malrik Dornell und das Fractured Eye of Ioun.
+Fokus: [Arcana Pansophical](fraktionen/Arcana-Pansophical.md), Assembly-Vergangenheit, Wissenshunger, graue Methoden, [Malrik Dornell](npcs/Malrik-Dornell.md) und das Fractured Eye of Ioun.
 
 # Charakterkern
 
-Teclis Aenerion wuchs als Halbelf in Syngorn auf. Wissen und Magie wurden für ihn früh zu Mitteln, mit denen sich Unsicherheit und Gefahr verstehen lassen. Der Tod seines Vaters, sein späterer Kontakt zu Yurek Windkeeper und seine Beschäftigung mit der Arcana Pansophical prägten seinen Wunsch, Magie nicht nur zu beherrschen, sondern verantwortungsvoll einzusetzen.
+Teclis Aenerion wuchs als Halbelf in Syngorn auf. Wissen und Magie wurden für ihn früh zu Mitteln, mit denen sich Unsicherheit und Gefahr verstehen lassen. Der Tod seines Vaters, sein späterer Kontakt zu Yurek Windkeeper und seine Beschäftigung mit der [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) prägten seinen Wunsch, Magie nicht nur zu beherrschen, sondern verantwortungsvoll einzusetzen.
 
-Nach dem Tod seiner Mutter verließ Teclis Syngorn und ging nach Wildemount, um weiterzulernen. Dort geriet er an einen Lehrer mit Nähe zur Cerberus Assembly. Die Ausbildung verschaffte ihm Wissen, brachte ihn aber zugleich in Kontakt mit einer Forschungskultur, in der Erkenntnis und Nutzen häufig über Verantwortung gestellt wurden.
+Nach dem Tod seiner Mutter verließ Teclis Syngorn und ging nach Wildemount, um weiterzulernen. Dort geriet er an einen Lehrer mit Nähe zur [Cerberus Assembly](fraktionen/Cerberus-Assembly.md). Die Ausbildung verschaffte ihm Wissen, brachte ihn aber zugleich in Kontakt mit einer Forschungskultur, in der Erkenntnis und Nutzen häufig über Verantwortung gestellt wurden.
 
-Als dieser Lehrer wegen verbotener Experimente inhaftiert wurde, orientierte Teclis sich stärker an Cobalt Soul, Ioun und den Grundsätzen der Arcana Pansophical. Sein wiederkehrender Konflikt entsteht seitdem aus der Frage, wie weit man für notwendiges Wissen gehen darf, ohne dieselbe Logik zu übernehmen, die man bekämpfen will.
+Als dieser Lehrer wegen verbotener Experimente inhaftiert wurde, orientierte Teclis sich stärker an [Cobalt Soul](fraktionen/Cobalt-Soul.md), Ioun und den Grundsätzen der Arcana Pansophical. Sein wiederkehrender Konflikt entsteht seitdem aus der Frage, wie weit man für notwendiges Wissen gehen darf, ohne dieselbe Logik zu übernehmen, die man bekämpfen will.
 
 # Vorgeschichte vor Kampagnenstart
 
 - **Kindheit in Syngorn** – Teclis wächst als Halbelf in Syngorn auf und erlebt neben Bildung und familiärer Bindung auch soziale Reibung wegen seiner Herkunft.
 - **Tod des Vaters** – Als Teclis dreizehn ist, stirbt sein Vater bei einem Arbeitsunfall.
 - **Yurek Windkeeper** – Ein gewalttätiger magischer Zwischenfall im Wald bringt Teclis mit Yurek Windkeeper in Kontakt und prägt sein Interesse an verantwortungsvollem Umgang mit Magie.
-- **Arcana Pansophical** – Durch eigene Recherchen stößt Teclis auf die Arcana Pansophical und beginnt, sich an deren Grundsätzen zum verantwortungsvollen Einsatz von Magie zu orientieren.
+- **[Arcana Pansophical](fraktionen/Arcana-Pansophical.md)** – Durch eigene Recherchen stößt Teclis auf die Arcana Pansophical und beginnt, sich an deren Grundsätzen zum verantwortungsvollen Einsatz von Magie zu orientieren.
 - **Seanor Wiles** – Mit sechzehn versucht Teclis über ein Symposium Kontakt zu Seanor Wiles aufzunehmen. Eine Ausbildung entsteht daraus nicht, Wiles bleibt jedoch ein wichtiges Vorbild.
 - **Reise nach Wildemount** – Nach dem Tod seiner Mutter verlässt Teclis Syngorn und sucht in Wildemount weitere Ausbildung und Zugang zu arkanem Wissen.
-- **Assembly-naher Lehrer** – Teclis studiert bei einem Lehrer mit Nähe zur Cerberus Assembly und erhält dadurch Einblick in deren Forschungsumfeld.
-- **Bruch** – Als der Lehrer wegen verbotener Experimente inhaftiert wird, distanziert Teclis sich von diesem Umfeld. Cobalt Soul und Ioun werden danach stärkere Bezugspunkte.
+- **Assembly-naher Lehrer** – Teclis studiert bei einem Lehrer mit Nähe zur [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) und erhält dadurch Einblick in deren Forschungsumfeld.
+- **Bruch** – Als der Lehrer wegen verbotener Experimente inhaftiert wird, distanziert Teclis sich von diesem Umfeld. [Cobalt Soul](fraktionen/Cobalt-Soul.md) und Ioun werden danach stärkere Bezugspunkte.
 
 # Bereits geschehen in der Kampagne
 
-Teclis tritt nicht von Anfang an auf, sondern betritt die Kampagne in einem Moment, in dem aus einem regionalen Krisenabenteuer bereits ein größerer Konflikt zwischen Assembly, Kryn-Dynastie und VESTRIS wird. Dadurch erscheint er sofort als Figur mit Gewicht: nicht als Mitläufer, sondern als jemand, der Informationen, Haltung und eine eigene Vergangenheit mitbringt.
+Teclis tritt nicht von Anfang an auf, sondern betritt die Kampagne in einem Moment, in dem aus einem regionalen Krisenabenteuer bereits ein größerer Konflikt zwischen [Assembly](fraktionen/Cerberus-Assembly.md), [Kryn-Dynastie](fraktionen/Kryn-Dynasty.md) und [VESTRIS](10-Projekt-VESTRIS-Dossier.md) wird. Dadurch erscheint er sofort als Figur mit Gewicht: nicht als Mitläufer, sondern als jemand, der Informationen, Haltung und eine eigene Vergangenheit mitbringt.
 
 ## Syrinlya: Eintritt in die Gruppe
 
-Auf der Rückreise von Eiselcross stößt Teclis zur Gruppe. Seine Funktion ist sofort doppelt: Er ist neuer Verbündeter und gleichzeitig Träger von Vorwissen über die Cerberus Assembly. In einer Lage, in der Syrinlya bereits stark kontrolliert wird, verschiebt seine Anwesenheit die Gruppe näher an politischen und arkanen Kontext. Teclis kommt also nicht als neutraler Reisender, sondern als Figur, die bereits weiß, dass die Assembly ein strukturelles Problem ist.
+Auf der Rückreise von [Eiselcross](orte/Eiselcross.md) stößt Teclis zur Gruppe. Seine Funktion ist sofort doppelt: Er ist neuer Verbündeter und gleichzeitig Träger von Vorwissen über die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md). In einer Lage, in der Syrinlya bereits stark kontrolliert wird, verschiebt seine Anwesenheit die Gruppe näher an politischen und arkanen Kontext. Teclis kommt also nicht als neutraler Reisender, sondern als Figur, die bereits weiß, dass die Assembly ein strukturelles Problem ist.
 
 - Wichtige Funktion dieser Phase: Vertrauensaufbau unter Zeitdruck. Teclis muss sich nicht über gemeinsame Vergangenheit legitimieren, sondern über Nützlichkeit, Wissen und Haltung.
 - Emotionaler Effekt: Er wird früh als jemand lesbar, der in Krisen nicht einfriert, sondern analysiert.
 
 ## Graukiel: erste operative Lesbarkeit
 
-In Graukiel zeigt sich Teclis erstmals als operative Schlüsselfigur. Wo andere vor allem Leere, Unheimlichkeit und Verlust sehen, erkennt er mit Detect Magic eine flächendeckende Aura von Chronurgy-Magie, die nicht stabilisiert, sondern gezielt aktiviert wurde. Damit wird er zum Leser des Unsichtbaren. Er sieht in Graukiel nicht nur ein Mysterium, sondern die Spur eines ausgelösten Prozesses. Auch das ausgebrannte Beobachtungslager und das Pergamentfragment mit Shadow-Network-Aura werden durch seine Perspektive zu verwertbaren Hinweisen.
+In [Graukiel](orte/Graukiel.md) zeigt sich Teclis erstmals als operative Schlüsselfigur. Wo andere vor allem Leere, Unheimlichkeit und Verlust sehen, erkennt er mit Detect Magic eine flächendeckende Aura von Chronurgy-Magie, die nicht stabilisiert, sondern gezielt aktiviert wurde. Damit wird er zum Leser des Unsichtbaren. Er sieht in Graukiel nicht nur ein Mysterium, sondern die Spur eines ausgelösten Prozesses. Auch das ausgebrannte Beobachtungslager und das Pergamentfragment mit Shadow-Network-Aura werden durch seine Perspektive zu verwertbaren Hinweisen.
 
 - Wichtige Funktion dieser Phase: Teclis liest Muster, wo andere nur Symptome sehen.
 - Dramatische Folge: Die Kampagne etabliert ihn hier als ideale Figur für spätere VESTRIS-Rekonstruktion.
 
 ## Jigow und Malrik: Rückbindung an die Arcana Pansophical
 
-In Jigow folgt Teclis einer Spur zu Malrik Dornell. Dieses Treffen ist für seine Figur zentral, weil es seine persönliche Geschichte wieder mit der AP verschaltet. Malrik benennt Projekt VESTRIS ausdrücklich als metaphysische Waffe und bringt Lighttrapper als zentralen Namen ins Spiel. Für Teclis bedeutet das: Seine alten Instinkte waren richtig. Der Missbrauch von Magie ist keine Theorie, sondern in seiner Gegenwart systemisch und weltverändernd geworden. Gleichzeitig wird hier sein Kernkonflikt vorbereitet: Wenn die Bedrohung so groß ist, wie weit darf man gehen, um ihr zu begegnen?
+In [Jigow](orte/Jigow.md) folgt Teclis einer Spur zu [Malrik Dornell](npcs/Malrik-Dornell.md). Dieses Treffen ist für seine Figur zentral, weil es seine persönliche Geschichte wieder mit der AP verschaltet. Malrik benennt [Projekt VESTRIS](10-Projekt-VESTRIS-Dossier.md) ausdrücklich als metaphysische Waffe und bringt [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) als zentralen Namen ins Spiel. Für Teclis bedeutet das: Seine alten Instinkte waren richtig. Der Missbrauch von Magie ist keine Theorie, sondern in seiner Gegenwart systemisch und weltverändernd geworden. Gleichzeitig wird hier sein Kernkonflikt vorbereitet: Wenn die Bedrohung so groß ist, wie weit darf man gehen, um ihr zu begegnen?
 
 ## Rosohna und die Nachricht aus Rexxentrum
 
-Auf dem Weg nach Rosohna erhält Teclis eine brisante Warnung von Malrik: König Dwendal stellt der Cerberus Assembly unbequeme Fragen. Diese Information ist für Teclis mehr als politischer Kontext. Sie bestätigt, dass selbst innerhalb des Empire Risse im Fundament entstehen. Für ihn wird Wissen dadurch erneut ambivalent: Es kann aufklären, aber auch destabilisieren. In Rosohna verstärkt sich diese Linie, als die Bright Queen die verstummten Beacons und die jüngsten Entwicklungen mit der Assembly verknüpft. Teclis steht damit an einer Kreuzung zwischen Forschung, Diplomatie und Eskalation.
+Auf dem Weg nach [Rosohna](orte/Rosohna.md) erhält Teclis eine brisante Warnung von [Malrik](npcs/Malrik-Dornell.md): König [Dwendal](npcs/Bertrand-Dwendal.md) stellt der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) unbequeme Fragen. Diese Information ist für Teclis mehr als politischer Kontext. Sie bestätigt, dass selbst innerhalb des [Empire](fraktionen/Dwendalian-Empire.md) Risse im Fundament entstehen. Für ihn wird Wissen dadurch erneut ambivalent: Es kann aufklären, aber auch destabilisieren. In Rosohna verstärkt sich diese Linie, als die [Bright Queen](npcs/Leylas-Kryn.md) die verstummten Beacons und die jüngsten Entwicklungen mit der Assembly verknüpft. Teclis steht damit an einer Kreuzung zwischen Forschung, Diplomatie und Eskalation.
 
 ## Zadash: Archive, Laisa und operative Vorbereitung
 
-In Zadash kommt Teclis besonders stark in seinem eigentlichen Element zum Tragen. Er findet im Valley Archive mit Laisa Torven nicht nur eine Kontaktperson, sondern eine Figur, die ähnlich funktioniert wie er selbst: offiziell in kompromittierten Strukturen, innerlich aber auf Wahrheit und Gegengewicht ausgerichtet. Über Laisa, Pumat Sol und später Liora wird Teclis zu einem der zentralen Denker des Heist-Abschnitts. Er ist hier kein Frontmann, sondern derjenige, der Gespräch, Recherche, Risikoeinschätzung und Vorbereitung zu Handlung verdichtet.
+In [Zadash](orte/Zadash.md) kommt Teclis besonders stark in seinem eigentlichen Element zum Tragen. Er findet im Valley Archive mit [Laisa Torven](npcs/Laisa-Torven.md) nicht nur eine Kontaktperson, sondern eine Figur, die ähnlich funktioniert wie er selbst: offiziell in kompromittierten Strukturen, innerlich aber auf Wahrheit und Gegengewicht ausgerichtet. Über Laisa, Pumat Sol und später [Liora](15-SC-Liora.md) wird Teclis zu einem der zentralen Denker des Heist-Abschnitts. Er ist hier kein Frontmann, sondern derjenige, der Gespräch, Recherche, Risikoeinschätzung und Vorbereitung zu Handlung verdichtet.
 
 ## Resonatorraum: das Fractured Eye of Ioun
 
-Der entscheidende Wendepunkt seiner bisherigen Kampagnenlinie geschieht im Resonatorraum der Halls of Erudition. Nachdem Nasims Notfallmechanismus den Resonator destabilisiert, ist Teclis die Figur, die versucht, den Kollaps nicht völlig außer Kontrolle geraten zu lassen. Dabei ersetzt das Fractured Eye of Ioun eines seiner Augen. Diese Szene ist für seine Figur von enormer Tragweite: Wissen wird nicht mehr bloß gesucht oder vertreten, sondern greift in seinen Körper ein und verändert ihn dauerhaft. Teclis gewinnt dadurch keine einfache Machtsteigerung, sondern eine neue Form von Preisbindung. Erkenntnis und Opfer sind nun untrennbar.
+Der entscheidende Wendepunkt seiner bisherigen Kampagnenlinie geschieht im Resonatorraum der [Halls of Erudition](orte/Zadash.md). Nachdem [Nasims](npcs/Nasim-Wisetree.md) Notfallmechanismus den Resonator destabilisiert, ist Teclis die Figur, die versucht, den Kollaps nicht völlig außer Kontrolle geraten zu lassen. Dabei ersetzt das Fractured Eye of Ioun eines seiner Augen. Diese Szene ist für seine Figur von enormer Tragweite: Wissen wird nicht mehr bloß gesucht oder vertreten, sondern greift in seinen Körper ein und verändert ihn dauerhaft. Teclis gewinnt dadurch keine einfache Machtsteigerung, sondern eine neue Form von Preisbindung. Erkenntnis und Opfer sind nun untrennbar.
 
 - Wichtige Funktion dieser Phase: Teclis wird von einem Analysten zu einer Figur, die selbst von der metaphysischen Logik der Kampagne berührt und gezeichnet ist.
 - Narrativer Effekt: Ab jetzt ist jede Erkenntnis bei ihm doppelt aufgeladen – als Chance und als mögliche Entfremdung.
 
 ## Quorra und der Rückzug
 
-Nach der Manifestation des Phasenlabors ist Teclis es, der Quorra befreit und zusammen mit der Gruppe die belastenden Unterlagen sichert. Diese Handlung passt perfekt zu seiner Figur: Er greift nicht nach Ruhm, sondern nach Zugriff auf Wissen, Zeugen und Struktur. Mit Quorra, Logbüchern und Kalibrierungsdaten hält er nun genau jene Art Material in Reichweite, die seinen inneren Konflikt weiter schärfen kann: Wie viel Graubereich ist erlaubt, wenn endlich echte Beweise greifbar werden?
+Nach der Manifestation des Phasenlabors ist Teclis es, der [Quorra](npcs/Vaeril-Quorra.md) befreit und zusammen mit der Gruppe die belastenden Unterlagen sichert. Diese Handlung passt perfekt zu seiner Figur: Er greift nicht nach Ruhm, sondern nach Zugriff auf Wissen, Zeugen und Struktur. Mit Quorra, Logbüchern und Kalibrierungsdaten hält er nun genau jene Art Material in Reichweite, die seinen inneren Konflikt weiter schärfen kann: Wie viel Graubereich ist erlaubt, wenn endlich echte Beweise greifbar werden?
 
 ---
 
 # DESIGN / INTERPRETATION – operative Verdichtung
 
-Teclis braucht für die Wissensbasis keine versteckte Labor-Vorgeschichte wie Nym, um hochrelevant zu sein. Sein eigentliches Geheimnis ist struktureller Natur: Er ist die Figur, an der sich zeigt, wie nahe Widerstand und Instrumentalisierung beieinanderliegen können.
+Teclis braucht für die Wissensbasis keine versteckte Labor-Vorgeschichte wie [Nym](12-SC-Nym-Lueltar.md), um hochrelevant zu sein. Sein eigentliches Geheimnis ist struktureller Natur: Er ist die Figur, an der sich zeigt, wie nahe Widerstand und Instrumentalisierung beieinanderliegen können.
 
 Aus DM-Sicht sollte Teclis deshalb nicht bloß als „der schlaue Wizard“ geführt werden. Er ist ein Resonanzkörper für eine andere Art von Gefahr: die Versuchung, richtige Ziele mit immer fragwürdigeren Mitteln zu verfolgen.
 
@@ -74,11 +74,11 @@ Aus DM-Sicht sollte Teclis deshalb nicht bloß als „der schlaue Wizard“ gef�
 
 Teclis vereint mehrere Linien, die ihn operativ einzigartig machen:
 
-- Er besitzt echte biografische Bindung an die Arcana Pansophical und damit an eine glaubwürdige Anti-Missbrauchs-Ethik.
+- Er besitzt echte biografische Bindung an die [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) und damit an eine glaubwürdige Anti-Missbrauchs-Ethik.
 - Er kennt zugleich die Nähe kompromittierter Magieinstitutionen aus eigener Erfahrung und ist dadurch nicht naiv.
 - Er ist forschungsaffin genug, um Archive, Protokolle, Apparaturen und dunkle Theorien nicht reflexhaft abzulehnen.
 - Er ist emotional nicht durch blinde Rache gebunden, sondern durch intellektuelle Integrität und den Wunsch, Zusammenhänge wirklich zu begreifen.
-- Seit dem Auge ist er selbst Teil der metaphysischen Erzählung. Er kann VESTRIS nicht mehr nur untersuchen – er trägt bereits eine eigene Transformation am Körper.
+- Seit dem Auge ist er selbst Teil der metaphysischen Erzählung. Er kann [VESTRIS](10-Projekt-VESTRIS-Dossier.md) nicht mehr nur untersuchen – er trägt bereits eine eigene Transformation am Körper.
 
 ## DESIGN / INTERPRETATION – Das eigentliche Risiko bei Teclis
 
@@ -99,7 +99,7 @@ Wichtig ist dabei, offen zu lassen, wie stark das Auge ihn langfristig beeinflus
 ## OPEN QUESTION – Was absichtlich offen bleiben darf
 
 - Wie genau reagiert das Auge langfristig auf Luxon-Resonanz, VESTRIS-Proben oder Ioun-nahe Phänomene?
-- Ob die Arcana Pansophical Teclis nach der Transformation eher schützen, fürchten oder strategisch nutzen würde.
+- Ob die [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) Teclis nach der Transformation eher schützen, fürchten oder strategisch nutzen würde.
 - Wie Teclis selbst seine Assembly-nahe Vergangenheit bewertet: als Irrweg, notwendige Lehre oder fortwährende Scham.
 - Ob bestimmte Erkenntnisse ihn künftig ermächtigen – oder von der Gruppe entfernen.
 - Wann aus intellektueller Konsequenz tatsächliche moralische Entgrenzung werden könnte.
@@ -125,9 +125,9 @@ Teclis’ tiefste Wunde ist die Angst, dass Wissen zwar sein Lebenssinn ist, ihn
 ## Womit man Teclis ködern kann
 
 - Archivzugänge, verschollene Protokolle, codierte Dokumente oder Resonanzaufzeichnungen.
-- Hinweise auf Yurek Windkeeper, Seanor Wiles, Malrik Dornell oder andere AP-Bezugspunkte.
+- Hinweise auf Yurek Windkeeper, Seanor Wiles, [Malrik Dornell](npcs/Malrik-Dornell.md) oder andere AP-Bezugspunkte.
 - Apparaturen oder magische Phänomene, die nach echter Erklärung verlangen.
-- Beweise, dass die Assembly mehr weiß, als bisher öffentlich sichtbar ist.
+- Beweise, dass die [Assembly](fraktionen/Cerberus-Assembly.md) mehr weiß, als bisher öffentlich sichtbar ist.
 - Möglichkeiten, Wissen nicht nur zu finden, sondern wirksam zu machen.
 
 ## Womit man Teclis verletzt
@@ -141,7 +141,7 @@ Teclis’ tiefste Wunde ist die Angst, dass Wissen zwar sein Lebenssinn ist, ihn
 ## Was ihn am härtesten trifft
 
 - Die Möglichkeit, dass Wissen ihn nicht nur stärkt, sondern von anderen entfremdet.
-- Die Angst, dass er im entscheidenden Moment denselben Pragmatismus rechtfertigt wie die Assembly.
+- Die Angst, dass er im entscheidenden Moment denselben Pragmatismus rechtfertigt wie die [Assembly](fraktionen/Cerberus-Assembly.md).
 - Die Vorstellung, dass das Auge nicht Werkzeug, sondern langsame Neuformatierung sein könnte.
 - Die Erkenntnis, dass manche Wahrheiten nicht reinigen, sondern nur Schuld präziser machen.
 
@@ -157,7 +157,7 @@ Teclis funktioniert am stärksten, wenn Wissen nicht frei verfügbar ist, sonder
 
 ## Typische Dilemmata für Teclis
 
-- Loyalität zur Arcana Pansophical vs. Effizienz grauer Mittel
+- Loyalität zur [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) vs. Effizienz grauer Mittel
 - Transparenz vs. strategische Zurückhaltung
 - Schutz von Personen vs. Schutz von Beweisen
 - Erkenntnisgewinn vs. Selbstentfremdung
@@ -170,10 +170,10 @@ Teclis eskaliert selten laut. Unter Druck wird er eher schärfer, kälter, ratio
 # OPEN QUESTIONS – Aktuelle offene Fäden
 
 - Wie genau wird das Fractured Eye of Ioun Teclis langfristig verändern?
-- Wie belastbar ist seine Bindung an die Arcana Pansophical wirklich, wenn härtere Mittel Erfolg versprechen?
-- Welche Rolle wird Malrik Dornell künftig als Warnender, Prüfer oder Auftraggeber spielen?
+- Wie belastbar ist seine Bindung an die [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) wirklich, wenn härtere Mittel Erfolg versprechen?
+- Welche Rolle wird [Malrik Dornell](npcs/Malrik-Dornell.md) künftig als Warnender, Prüfer oder Auftraggeber spielen?
 - Gibt es aus Teclis’ Assembly-naher Ausbildungszeit noch offene Kontakte, Schuldlinien oder wiederkehrende Feinde?
-- Welche Art Wissen aus Quorras Unterlagen würde Teclis sofort lesen wollen – und welche Konsequenzen hätte das?
+- Welche Art Wissen aus [Quorras](npcs/Vaeril-Quorra.md) Unterlagen würde Teclis sofort lesen wollen – und welche Konsequenzen hätte das?
 - Wie reagiert Teclis, wenn Wahrheit und politische Stabilität offen gegeneinander ausgespielt werden?
 
 # Einsatznotizen für den Tisch
