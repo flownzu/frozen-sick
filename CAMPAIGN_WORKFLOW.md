@@ -43,6 +43,11 @@ Die wiederkehrenden Rituale dieses Workflows liegen als Slash-Commands in `.clau
 | `/commit` | eine bestätigte Einzelinformation setzen | 8 |
 | `/spieler-recap` | vorlesbaren Recap für den Tisch erzeugen | – |
 | `/live` | Co-DM während des Spielabends | 14 |
+| `/spielerwissen` | was die Gruppe zu einem Thema weiß, und was nicht | 4 |
+| `/npc` | einen NPC im Rahmen seines Dossiers sprechen lassen | – |
+| `/encounter` | Encounter gegen das XP-Budget bauen | – |
+| `/was-wenn` | Konsequenzen ableiten, ohne etwas festzulegen | 4 |
+| `/widerspruch` | Wissensbasis auf Inkonsistenzen prüfen | 3, 11 |
 
 Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, wenn der DM ihn in eigenen Worten anstößt – „Committe die Session“ bleibt gleichwertig zu `/session-commit`.
 

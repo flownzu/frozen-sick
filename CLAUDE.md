@@ -27,6 +27,11 @@ Die wiederkehrenden Rituale des Workflows liegen in `.claude/commands/`:
 | `/commit` | eine bestätigte Einzelinformation setzen |
 | `/spieler-recap` | vorlesbaren Recap für den Tisch erzeugen |
 | `/live` | Co-DM während des Spielabends |
+| `/spielerwissen` | was die Gruppe zu einem Thema weiß, und was nicht |
+| `/npc` | einen NPC im Rahmen seines Dossiers sprechen lassen |
+| `/encounter` | Encounter gegen das XP-Budget bauen |
+| `/was-wenn` | Konsequenzen ableiten, ohne etwas festzulegen |
+| `/widerspruch` | Wissensbasis auf Inkonsistenzen prüfen |
 
 Die Commands sind Einstiegspunkte, keine eigene Regelquelle. Stößt der DM denselben Ablauf in eigenen Worten an („Committe die Session“), gilt er unverändert.
 

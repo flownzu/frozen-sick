@@ -39,6 +39,21 @@ Akt V – Rückkehr nach Rosohna / Wahrheit unter Druck.
 - Teclis Aenerion
 - Kharne
 
+## Spotlight-Verlauf
+
+Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spielern rutscht sonst zuverlässig jemand durch. Wird beim Session-Commit mitgeführt.
+
+| SC | Letztes Spotlight | Wie lange her |
+|---|---|---|
+| Liora | Teilte ihre VESTRIS-Rekonstruktion mit der Gruppe | letzte Session |
+| Kharne | Erreichte am Tor, dass die Audienzfrage nach oben ging | Rückkehr nach Rosohna |
+| Teclis | Fractured Eye of Ioun im Resonatorraum | Zadash |
+| Nym | Konfrontation mit Nasim | Zadash |
+| Alia | Nasim legte ihre Assembly-Vergangenheit offen | Zadash |
+| Faith | Tötung Ferol Sals in Salsvault | **lange her** |
+
+> **Erste Einschätzung**, aus `02-Recap.md` abgeleitet und vom DM nicht bestätigt. Faith ist nach diesem Stand am längsten ohne eigene Szene; ihre Divine-Echo-Achse liegt thematisch bereit. Korrigieren, wo die Einschätzung nicht stimmt.
+
 ## Unmittelbar relevante Figuren
 
 - Vaeril Quorra – lebender Zeuge, belasteter Forscher und Schlüssel zu VESTRIS / Divine Echo.

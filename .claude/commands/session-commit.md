@@ -13,7 +13,8 @@ Führe den Session-Commit nach `CAMPAIGN_WORKFLOW.md` Abschnitt 9 aus.
 3. Dauerhafte Veränderungen in den betroffenen SC-/NPC-/VESTRIS-/Lighttrapper-Dossiers aktualisieren.
 4. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich Definition, Struktur, Aktlogik oder langfristige Planung verändert hat. Mutable Runtime-Stände gehören nicht dorthin.
 5. Lifecycle des Session-Dokuments auf `COMMITTED` setzen und den Post-Session-Abschnitt mit dem bestätigten Verlauf füllen.
-6. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
+6. Den **Spotlight-Verlauf** in `00-Kampagnenstatus.md` fortschreiben: Wer hatte diesmal eine Szene oder Entscheidung von Gewicht? Nur echte Spotlights eintragen, nicht jede Wortmeldung.
+7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
 
 **Harte Grenzen.**
 
