@@ -4,13 +4,18 @@
 
 | | |
 |---|---|
-| **Quelle** | Campaign canon – external provenance unverified |
-| **Übergeordnet** | [Cerberus Assembly](Cerberus-Assembly.md) |
-| **Typ** | Verdeckter Nachrichtenkanal der Assembly |
+| **Quelle** | Campaign original |
+| **Übergeordnet** | [Volstrucker](Volstrucker.md) ([Cerberus Assembly](Cerberus-Assembly.md)) |
+| **Typ** | Nachrichtennetz der Volstrucker |
 
-## Soft Canon
+## Gesetzt
 
-Im Wiki gibt es keinen Eintrag unter diesem Namen; die Herkunft ist ungeklärt. Die Kryn nennen ihr eigenes Spionagenetz „The Lens“, die Krone hat den [Augen Trust](Augen-Trust.md). Ob das Shadow Network mit einer kanonischen Gruppe gleichzusetzen ist, ist `OPEN QUESTION`.
+Das Shadow Network ist das Nachrichtennetz, über das die Volstrucker kommunizieren (DM, 08.10.2026). Im veröffentlichten Kanon gibt es keinen Eintrag unter diesem Namen.
+
+## Offen
+
+- Im Soft Canon schreiben Volstrucker Briefe in arkaner Tinte und werfen sie ins Feuer; der Brief erscheint beim Empfänger. Ob das Shadow Network so funktioniert, ist `OPEN QUESTION`. Das Pergamentfragment aus Graukiel war verbrannt.
+- Ob die beiden Agenten in Salsvault selbst Volstrucker waren oder das Netz nur nutzten, ist nicht festgelegt.
 
 ## Kampagnenkanon
 

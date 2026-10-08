@@ -25,7 +25,7 @@ Aufgenommen sind alle Fraktionen, die zum Divergenzpunkt in Wildemount aktiv sin
   - [House Lorelei](fraktionen/Lorelei-Family.md) – Adelsfamilie, heimlich Werwölfe
 - [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) – Träger von VESTRIS, Hauptgegner
   - [Volstrucker](fraktionen/Volstrucker.md) – Assassinen unter Trent Ikithon
-  - [Shadow Network](fraktionen/Shadow-Network.md) – verdeckter Nachrichtenkanal
+    - [Shadow Network](fraktionen/Shadow-Network.md) – Nachrichtennetz der Volstrucker
 - [Cobalt Soul](fraktionen/Cobalt-Soul.md) – Orden des Wissens, verdeckte Verbündete
 - [Knights of Requital](fraktionen/Knights-of-Requital.md) – Untergrund gegen die Korruption in Zadash
 

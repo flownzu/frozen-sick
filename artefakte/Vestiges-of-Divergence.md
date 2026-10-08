@@ -30,4 +30,4 @@ Die mächtigsten Waffen und Gaben aus dem Krieg der Götter, oft von den Prime D
 
 ## Kampagnenbezug
 
-- In der Kampagne bisher ohne Bezug.
+- **Fractured Eye of Ioun** (Campaign original): ein Vestige of Divergence (DM, 08.10.2026). Es ersetzte im Resonatorraum der Halls of Erudition eines von [Teclis](../16-SC-Teclis-Aenerion.md)’ Augen. Einzelheiten und offene Fragen stehen im Teclis-Dossier.

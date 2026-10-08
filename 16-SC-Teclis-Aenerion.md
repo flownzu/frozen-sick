@@ -58,6 +58,8 @@ Der entscheidende Wendepunkt seiner bisherigen Kampagnenlinie geschieht im Reson
 - Wichtige Funktion dieser Phase: Teclis wird von einem Analysten zu einer Figur, die selbst von der metaphysischen Logik der Kampagne berührt und gezeichnet ist.
 - Narrativer Effekt: Ab jetzt ist jede Erkenntnis bei ihm doppelt aufgeladen – als Chance und als mögliche Entfremdung.
 
+**Gesetzt (DM, 08.10.2026):** Das Fractured Eye of Ioun ist ein [Vestige of Divergence](artefakte/Vestiges-of-Divergence.md). Ob Teclis oder die Gruppe das wissen, ist nicht festgelegt.
+
 ## Quorra und der Rückzug
 
 Nach der Manifestation des Phasenlabors ist Teclis es, der [Quorra](npcs/Vaeril-Quorra.md) befreit und zusammen mit der Gruppe die belastenden Unterlagen sichert. Diese Handlung passt perfekt zu seiner Figur: Er greift nicht nach Ruhm, sondern nach Zugriff auf Wissen, Zeugen und Struktur. Mit Quorra, Logbüchern und Kalibrierungsdaten hält er nun genau jene Art Material in Reichweite, die seinen inneren Konflikt weiter schärfen kann: Wie viel Graubereich ist erlaubt, wenn endlich echte Beweise greifbar werden?
@@ -170,6 +172,7 @@ Teclis eskaliert selten laut. Unter Druck wird er eher schärfer, kälter, ratio
 # OPEN QUESTIONS – Aktuelle offene Fäden
 
 - Wie genau wird das Fractured Eye of Ioun Teclis langfristig verändern?
+- In welchem Zustand ist das Vestige (dormant, awakened, exalted), woher stammt es, und wie kam es in den Resonatorraum?
 - Wie belastbar ist seine Bindung an die [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) wirklich, wenn härtere Mittel Erfolg versprechen?
 - Welche Rolle wird [Malrik Dornell](npcs/Malrik-Dornell.md) künftig als Warnender, Prüfer oder Auftraggeber spielen?
 - Gibt es aus Teclis’ Assembly-naher Ausbildungszeit noch offene Kontakte, Schuldlinien oder wiederkehrende Feinde?

@@ -23,8 +23,7 @@
 ## Struktur und Mittel
 
 - **Magister** – Folker Lighttrapper ist Magister und Leiter von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md). [Trent Ikithon](../npcs/Trent-Ikithon.md) ist Führungsfigur der Assembly und verfügt über Gewaltmittel und Volstrucker; andere Magister über Schulen, Titel und eigene Forschungsbereiche.
-- **[Volstrucker](Volstrucker.md)** – operative Gewalt- und Sicherheitskräfte der Assembly; eigenes Dossier.
-- **[Shadow Network](Shadow-Network.md)** – verdeckter Nachrichtenkanal der Assembly; eigenes Dossier.
+- **[Volstrucker](Volstrucker.md)** – operative Gewalt- und Sicherheitskräfte der Assembly; kommunizieren über das [Shadow Network](Shadow-Network.md). Eigene Dossiers.
 - **Agenten und Angriffstrupps** – zwei Agenten in [Salsvault](../orte/Eiselcross.md); auf See ein Divination Wizard mit mehreren Agenten, die die Gruppe lebend in ihre Gewalt bringen wollten.
 - **Abstreitbare Werkzeuge** – Die Assembly setzt auch Personen außerhalb ihrer Strukturen ein. Ein namenloser Kontakt aus der Assembly oder ihrem direkten Umfeld rekrutierte [Alia](../13-SC-Alia.md) für einzelne Aufträge, ohne sie in die Organisation aufzunehmen.
 - **Folkers Infrastruktur** – Ein wachsender Teil der sensiblen Arbeit der Assembly läuft über Beschaffung, Sicherheitsfreigaben und Datensysteme, die Folker kontrolliert. Details in [`19-Folker-Lighttrapper-Backstory.md`](../19-Folker-Lighttrapper-Backstory.md).

@@ -4,7 +4,7 @@
 
 Die Dossiers unter [`artefakte/`](artefakte/) halten bedeutende Artefakte Exandrias als Soft Canon fest (`CAMPAIGN_WORKFLOW.md` Abschnitt 4 und 12) und benennen ihre Bezüge zur Kampagne. Diese Übersicht ist reine Navigation.
 
-Gegenstände, die nur zu einem SC gehören, etwa das Fractured Eye of Ioun oder Nyms Assembly-Dolch, bleiben im jeweiligen SC-Dossier.
+Gegenstände, die einem SC gehören, etwa das Fractured Eye of Ioun oder Nyms Assembly-Dolch, werden im jeweiligen SC-Dossier geführt. Ist ein solcher Gegenstand zugleich ein kanonischer Artefakttyp, steht in dessen Dossier nur ein Verweis; das Fractured Eye of Ioun ist ein Vestige of Divergence.
 
 ---
 

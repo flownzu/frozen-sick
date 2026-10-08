@@ -17,6 +17,10 @@
 - Trent wählt alle paar Jahre begabte Studierende der Soltryce Academy aus. Auf dem Gelände des Vergesson Sanatorium unterzieht er sie einer Konditionierung, die er „Erweckung“ nennt; viele zerbrechen daran und werden weggesperrt.
 - Kennzeichen: Implantate aus Residuum mit Narben an den Armen und schwarze, labyrinthartige Tätowierungen, über die sie die Glyph Chant aktivieren. Sie kommunizieren über Briefe in arkaner Tinte, die sie ins Feuer werfen; der Brief erscheint beim Empfänger.
 
+## Gesetzt
+
+- Die Volstrucker kommunizieren über das [Shadow Network](Shadow-Network.md) (DM, 08.10.2026).
+
 ## Kampagnenkanon
 
 - [Trent Ikithon](../npcs/Trent-Ikithon.md) verfügt über die Gewaltmittel und Volstrucker der [Assembly](Cerberus-Assembly.md).
