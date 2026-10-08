@@ -104,6 +104,16 @@ Wenn die Kampagne weiter eskaliert, kann der Fokus näher an Lighttrapper und an
 
 Nicht festgelegt sind derzeit der Weg dorthin, konkrete Einsatzorte oder Ziele, notwendige Allianzen, die Reihenfolge weiterer Enthüllungen und die genaue Form der Konfrontation mit Lighttrapper.
 
+## Horizont – Dwendals Comeback (DESIGN / PROPOSAL)
+
+Grundlage ist die DM-Wahrheit, dass Dwendal seinen Tod inszeniert hat (siehe `20-NPC-Dossier.md`).
+
+- **Ausgangslage:** Dwendal will Trent loswerden, hat aber keine belastbaren Beweise. Ohne sie stünde sein Wort gegen Trents Sicherheitsapparat. Quorra und die Zadash-Akten der Gruppe sind genau das, was ihm fehlt.
+- **Kontaktweg:** Malrik meldet sich nach einem Gespräch mit Dwendal wieder bei Teclis.
+- **Richtung:** Dwendal tendiert dazu, Verbündeter zu werden. Lebt er, bricht Trents Kriegsgrund gegen die Kryn zusammen. Durch Vermittlung der Gruppe kann der Krieg heruntergefahren werden. Ob es dazu kommt und wie Dwendal zu VESTRIS steht, hängt von den Entscheidungen der Gruppe ab und wird nicht vorab festgelegt.
+- **Timing:** mit Akt V verwoben, nicht nachgelagert. Die Fronten dürfen gleichzeitig eskalieren.
+- **Offen:** wie Dwendal überlebt hat, wo er sich aufhält, wer eingeweiht ist, ob Eidys es weiß, Form und Zeitpunkt des öffentlichen Comebacks, Folgen für Laisa Torven und die Cobalt Soul.
+
 ## Endgame-Horizont – bewusst offen
 
 Langfristig soll die Kampagne die Konsequenzen von Divine Echo und Lighttrappers Versuch berühren, göttliche Abhängigkeit kontrollierbar zu machen. Das Endgame soll aus den bis dahin getroffenen Entscheidungen entstehen, nicht aus einem heute festgelegten Finale.

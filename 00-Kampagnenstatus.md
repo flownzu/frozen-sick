@@ -119,6 +119,8 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 - Auf König Bertrand Dwendal wurde ein von der Cerberus Assembly organisierter Anschlag verübt.
 - Dwendal gilt öffentlich als tot bzw. dauerhaft handlungsunfähig; hinter dem Vorhang hat er überlebt.
 - Prinz Eidys hat die Thronfolge angetreten.
+- Trent Ikithon hat das Attentat öffentlich der Kryn Dynasty zugeschrieben. Zwischen Empire und Dynastie herrscht offener Krieg.
+- Die Grenzen des Empire sind dicht; an ihnen wird mit Wahrheitszaubern kontrolliert. Die Cobalt Soul ermittelt und wird als Verräter unter Druck gesetzt.
 - Trent Ikithon ist Erster Königlicher Berater und verschafft der Cerberus Assembly direkten Einfluss auf Krone und Sicherheitsapparat.
 - „Nationale Sicherheit“ dient zunehmend als Vorwand für Kontrolle, Repression und Geheimhaltung.
 

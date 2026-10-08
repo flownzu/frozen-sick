@@ -205,6 +205,7 @@
 - Leylas Kryn spricht mit der Gruppe über die verstummten Beacons und den Mord an König Dwendal.
 - Die Gruppe erhält den Auftrag, den zuletzt in Zadash gesichteten Forscher Vaeril Quorra lebend zu sichern.
 - Kharne schließt sich der Gruppe an und die Waffenkammer der Bright Queen wird für die Mission geöffnet.
+- Kurz vor dem Aufbruch nach Zadash erreicht Teclis eine Nachricht Malriks: Die Assembly mobilisiert und verdächtigt die Dynastie, die Grenzen sind dicht und es wird mit Wahrheitszaubern kontrolliert, die Cobalt Soul ermittelt und wird als Verräter bedrängt. Für eine Reise ins Imperium rät er, leise zu reisen und Tore zu meiden.
 
 ## Neue Erkenntnisse
 

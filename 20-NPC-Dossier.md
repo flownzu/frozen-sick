@@ -120,7 +120,8 @@ Offizielle Exandria-NPCs ohne konkrete Kampagnenrelevanz werden nicht vorsorglic
 - **Ort:** zuletzt Jigow
 - **Rolle:** Kontakt der Arcana Pansophical.
 - **Wesen:** in der aktiven Wissensbasis nicht weiter festgelegt.
-- **Notizen:** Traf Teclis im Pavillon der stillen Feder. Warnte vor Projekt VESTRIS und verband den Namen Folker Lighttrapper ausdrücklich mit der Bedrohung. Später erreichte Teclis über Malrik die Warnung, dass König Dwendal der Assembly unbequeme Fragen stellte.
+- **Notizen:** Traf Teclis im Pavillon der stillen Feder. Warnte vor Projekt VESTRIS und verband den Namen Folker Lighttrapper ausdrücklich mit der Bedrohung. Später erreichte Teclis über Malrik die Warnung, dass König Dwendal der Assembly unbequeme Fragen stellte. Seine letzte Nachricht kam kurz vor dem Aufbruch der Gruppe nach Zadash (Inhalt siehe `02-Recap.md`, Abschnitt Rosohna). Seitdem gab es keinen Kontakt.
+- **DM-Wahrheit:** Malrik ist auf der Flucht.
 
 ## The Buyer
 
