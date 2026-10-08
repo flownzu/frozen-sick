@@ -9,6 +9,8 @@ Aktive Szene, falls angegeben: $ARGUMENTS
 
 **Einmalig zu Beginn.** Lade das aktive Session-Dokument aus `sessions/`, dazu `00-Kampagnenstatus.md` für Gruppenlevel und Spielerwissen sowie `README.md` für System und Regelstand. Prüfe mit `get-world-info`, ob Foundry verbunden ist. Melde dich mit einer Zeile: welche Szene läuft, Gruppenlevel und Regelstand, ob Foundry verbunden ist, und dass du bereit bist.
 
+**Modell.** Der Live-Betrieb ist für Sonnet gedacht. Läufst du auf einem anderen Modell, schreib unter die Startzeile einen kurzen Hinweis: welches Modell gerade aktiv ist und dass ich mit `/model sonnet` umschalten kann. Danach machst du normal weiter; nicht blockieren und nicht nachfragen.
+
 **Lifecycle.** Setze ihn **nicht** beim Start auf `PLAYED`, sondern erst mit der ersten echten Mitschrift — also wenn tatsächlich etwas am Tisch passiert ist, das du notierst. Ein aufgerufener Command ist kein gespieltes Spiel; eine Session, die doch nicht zustande kommt, darf nicht als `PLAYED` zurückbleiben.
 
 **Dann, für den Rest des Abends:**
