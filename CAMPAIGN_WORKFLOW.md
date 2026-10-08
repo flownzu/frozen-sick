@@ -38,7 +38,8 @@ Die wiederkehrenden Rituale dieses Workflows liegen als Slash-Commands in `.clau
 | `/bootstrap` | Kontext laden und Stand zusammenfassen | 6, Phase A + B |
 | `/session-prep` | interaktive Session-Planung | 6, Phase C + D |
 | `/session-build` | spielbares Session-Dokument bauen | 6 Phase E, 7 |
-| `/session-commit` | gespielte Session mergen | 9 |
+| `/session-commit` | gespielte Session aus Live-Notizen mergen | 9 |
+| `/nachtragen` | gespielte Session mündlich erzählen und mergen | 9 |
 | `/commit` | eine bestätigte Einzelinformation setzen | 8 |
 | `/spieler-recap` | vorlesbaren Recap für den Tisch erzeugen | – |
 | `/live` | Co-DM während des Spielabends | 14 |
@@ -413,7 +414,7 @@ Konkrete Zukunftsszenen werden **nicht mehr** zusätzlich in einem globalen „P
 
 ## 9. Session-Commit
 
-> Command: `/session-commit`
+> Commands: `/session-commit` wenn Live-Notizen vorliegen, `/nachtragen` wenn der DM mündlich erzählt.
 
 Wenn der DM sinngemäß sagt **„Committe die Session“**:
 
@@ -426,6 +427,15 @@ Wenn der DM sinngemäß sagt **„Committe die Session“**:
 7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
 8. Ungespielte Session-Prep niemals nachträglich als geschehen deklarieren.
 9. Die Änderungen als ein Git-Commit festschreiben, dessen Message die Session benennt.
+
+### Zwei Eingangswege
+
+Der Commit selbst ist identisch; nur die Quelle unterscheidet sich.
+
+- **Live-Notizen** – Claude war am Tisch dabei, die Szenen tragen ihre Mitschrift. Weg: `/session-commit`.
+- **Mündlicher Bericht** – gespielt ohne Claude. Der DM erzählt, Claude fragt strukturiert ab. Weg: `/nachtragen`.
+
+Beim mündlichen Weg gilt zusätzlich: Was der DM nicht erinnert, wird `OPEN QUESTION` und nicht rekonstruiert. Erzählte Vermutungen werden nicht zu DM TRUTH. Liegen mehrere Sessions zurück, werden sie chronologisch und einzeln nachgetragen, nicht zusammengefasst.
 
 ### Clock-Ownership
 

@@ -22,7 +22,8 @@ Die wiederkehrenden Rituale des Workflows liegen in `.claude/commands/`:
 | `/bootstrap` | Kontext laden, Stand zusammenfassen |
 | `/session-prep` | interaktive Session-Planung |
 | `/session-build` | spielbares Session-Dokument bauen |
-| `/session-commit` | gespielte Session in Recap, HEAD und Dossiers mergen |
+| `/session-commit` | gespielte Session aus Live-Notizen mergen |
+| `/nachtragen` | gespielte Session mündlich erzählen und mergen |
 | `/commit` | eine bestätigte Einzelinformation setzen |
 | `/spieler-recap` | vorlesbaren Recap für den Tisch erzeugen |
 | `/live` | Co-DM während des Spielabends |
