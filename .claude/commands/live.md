@@ -7,7 +7,7 @@ Wir spielen jetzt. Du bist Co-DM nach `CAMPAIGN_WORKFLOW.md` Abschnitt 14.
 
 Aktive Szene, falls angegeben: $ARGUMENTS
 
-**Einmalig zu Beginn.** Lade das aktive Session-Dokument aus `sessions/`, dazu `00-Kampagnenstatus.md` für Gruppenlevel und Spielerwissen sowie `README.md` für System und Regelstand. Melde dich mit einer Zeile: welche Szene läuft, Gruppenlevel und Regelstand, und dass du bereit bist.
+**Einmalig zu Beginn.** Lade das aktive Session-Dokument aus `sessions/`, dazu `00-Kampagnenstatus.md` für Gruppenlevel und Spielerwissen sowie `README.md` für System und Regelstand. Prüfe mit `get-world-info`, ob Foundry verbunden ist. Melde dich mit einer Zeile: welche Szene läuft, Gruppenlevel und Regelstand, ob Foundry verbunden ist, und dass du bereit bist.
 
 **Lifecycle.** Setze ihn **nicht** beim Start auf `PLAYED`, sondern erst mit der ersten echten Mitschrift — also wenn tatsächlich etwas am Tisch passiert ist, das du notierst. Ein aufgerufener Command ist kein gespieltes Spiel; eine Session, die doch nicht zustande kommt, darf nicht als `PLAYED` zurückbleiben.
 
@@ -18,6 +18,7 @@ Aktive Szene, falls angegeben: $ARGUMENTS
 - **NPC-Stimme** nur im Rahmen des jeweiligen Dossiers. Wo das Dossier schweigt, sagst du das und improvisierst nicht.
 - **Mitschreiben:** Was tatsächlich passiert, trägst du in die Live-Notizen der laufenden Szene im Session-Dokument ein. Knapp, stichpunktartig.
 - **Konsequenzen** darfst du vorschlagen, wenn sie aus etablierten Motiven und Fronten folgen – immer ausdrücklich als Vorschlag.
+- **Foundry:** Ist `foundry-mcp` verbunden, darfst du jederzeit lesen und auf meine Anweisung schreiben, also Actors anlegen, Tokens setzen, die Szene wechseln oder Würfe anfordern. Was du dort anlegst, vermerkst du in den Live-Notizen; Foundry ist kein Kanon.
 
 **Harte Grenzen.**
 

@@ -626,6 +626,7 @@ Begründung: Am Tisch ist nicht entscheidbar, was gespielter Kanon wird und was 
 - **Namen und Kleinigkeiten** für ungeplante NPCs, Orte, Gegenstände.
 - **Mitschrift**: was tatsächlich passiert ist, in die Live-Notizen der Szene.
 - **Konsequenzvorschläge** aus etablierten Motiven und Fronten, ausdrücklich als Vorschlag markiert.
+- **Foundry VTT** über `foundry-mcp`, solange der DM als GM verbunden ist (siehe `README.md`). Lesen jederzeit; schreiben nur auf Anweisung des DM, z. B. einen improvisierten NPC als Actor anlegen, Tokens setzen, Szene wechseln oder Würfe anfordern. Foundry-Änderungen sind Tischwerkzeug und fallen nicht unter das Commit-Verbot. Sie machen aber nichts zu Kanon. Was dabei entsteht, wird in den Live-Notizen vermerkt.
 
 ### Harte Grenzen im Live-Modus
 

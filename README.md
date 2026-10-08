@@ -47,6 +47,16 @@ Abruf als JSON ohne Login: `https://character-service.dndbeyond.com/character/v5
 
 Der Bogen ist maßgeblich für Spielwerte (Stats, Klasse, Zauber, Inventar, Ressourcen). Für Herkunft, Plot und Beziehungen bleibt das SC-Dossier maßgeblich. Weicht der Bogen vom Dossier ab, wird das gemeldet, nicht stillschweigend angeglichen.
 
+## Foundry VTT
+
+Online wird in Foundry VTT gespielt: Welt `frozen-sick` unter `https://dnd.flownzu.com` (Foundry 13, dnd5e 5.3). Claude hat über den MCP-Server `foundry-mcp` lesenden und schreibenden Zugriff: Actors, NPCs, Journals, Szenen, Tokens, Kompendien, Playlists und Würfelanfragen.
+
+Der Zugriff besteht nur, solange die Welt läuft und der DM als GM im Browser eingeloggt ist. Er ist in Claude Code nur für dieses Projekt eingerichtet.
+
+- Foundry ist ein Spielwerkzeug, keine Quelle. Was in Foundry steht, ist kein Kanon; für Figuren und Plot bleiben die Dossiers maßgeblich, für SC-Spielwerte D&D Beyond.
+- In Foundry wird nur auf Anweisung des DM geschrieben. Lesen ist jederzeit erlaubt.
+- Werte, die nur für Foundry angelegt werden (z. B. ein Statblock für einen improvisierten NPC), werden in der Foundry-Biografie als Vorschlag gekennzeichnet und nicht ins Dossier übernommen, solange der DM sie nicht festlegt.
+
 ## Kanon-Baseline
 
 Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon ist die bevorzugte Ausgangsbasis für NPCs, Orte, Fraktionen und Weltwissen, solange unser eigener Kampagnenkanon ihn nicht bewusst überschreibt. Ab Kampagnenbeginn bildet Frozen Sick eine eigene Continuity; späterer offizieller Kanon wird nicht automatisch rückwirkend übernommen. Externe Recherche folgt den Regeln in `CAMPAIGN_WORKFLOW.md`.
