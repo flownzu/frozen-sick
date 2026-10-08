@@ -15,6 +15,8 @@ Auf einer Mission an der Ostküste Tal'Doreis begegnete Faith der Tiefling-Cleri
 
 Nachdem Izzy weiterzog und Faith nicht in das Kollektiv zurückkehrte, wandte sie sich an die Matron of Ravens. Von ihr erhielt Faith neue göttliche Macht. Seitdem steht ihre religiöse Identität zwischen einer auferlegten infernalen Herkunft und einer später selbst gewählten Bindung.
 
+Ihre Domäne ist die Blood Domain (laut D&D-Beyond-Bogen).
+
 # Vorgeschichte vor Kampagnenstart
 
 - **Aufwachsen im Kult** – Faith wächst in einem kollektiv organisierten, infernal geprägten Kult auf, in dem Gehorsam, Funktion und ideologische Reinheit ihren Alltag bestimmen.
