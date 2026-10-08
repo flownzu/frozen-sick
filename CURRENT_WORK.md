@@ -20,6 +20,23 @@ Nächster Strang: neuen Build für die Audienz über `/session-prep` erstellen.
 
 Die Gruppe hat mit Quorra, Taz’na und den Wachen Biz’nuk und Tiz’nuk die Lucid Bastion betreten; die Audienz hat noch nicht begonnen. Essek nimmt auf eigenen Vorschlag mit Leylas’ Erlaubnis teil; er war seit seinem Besuch nicht mehr bei der Gruppe. Die Gruppe will ihn beobachten und fragen, warum er Ryxxar nie per Message kontaktiert hat, ihn aber ohne handfeste Beweise nicht beschuldigen. Ryxxars Warnung kennt nur die Gruppe. Alle haben eine volle Rast hinter sich und eine eigene Kopie von Lioras Unterlagen. Esseks Suchberichte stehen aus.
 
+## Angenommene Planung für die Audienz
+
+### Waffenkammer-Gegenstände und Belohnung
+
+- **Leihgabe bleibt bei der Gruppe.** Leylas fordert die Gegenstände aus der Waffenkammer nicht zurück, weil der Auftrag aus ihrer Sicht weiterläuft. Sie bleiben Eigentum der Dynastie, die Gruppe trägt sie, solange sie für die Dynastie arbeitet. Damit ist die Gruppe enger an Rosohna gebunden.
+- **Dimensional Shackles:** stammen laut DM aus der Waffenkammer. Sie bleiben an Quorra und gehen mit seiner Übergabe aus dem Besitz der Gruppe. Eine ausdrückliche Rückforderung ist nicht vorgesehen.
+- **Liora erhält Zugang zur Waffenkammer.** Sie ist als Einzige der Gruppe nie dort gewesen, weil sie erst in Zadash dazukam. Es ist ihr erster Kontakt mit Leylas: Leylas prüft sie zuerst und erkennt sie dann als Teil des Einsatzteams an. Der Gegenstand ist eine Leihgabe der Krone wie bei den anderen. Liora wählt aus:
+  - Amulet of Proof against Detection and Location
+  - Ring of Mind Shielding
+  - Pearl of Power
+  - Stone of Good Luck
+- **Kein Sondergegenstand für Faith.** Ihr Spotlight soll über die Divine-Echo-Achse kommen.
+- **Sold der Krone:** 250 gp pro Kopf. Die Summe wird mit einer Entschuldigung überreicht: Die Krone hat wegen des laufenden Krieges gerade massive Ausgaben.
+- **Siegel und Schreiben der Bright Queen:** Die Gruppe erhält beides. Es weist sie als Beauftragte der Dynastie aus und öffnet ihr Türen in Rosohna, etwa zu Archiven, Wachen und der Spurensicherung in den Tunneln.
+- **Offen:** Welche weiteren Gegenstände außer den Shackles aus der Waffenkammer stammen, weiß der DM nicht sicher (vermutlich eines der Arcane Grimoires sowie Wand of the War Mage +1 oder Cloak of Protection).
+- **Abhängigkeit:** Wie großzügig Leylas ist, hängt vom Verlauf der Audienz ab, etwa davon, ob Quorra vollständig übergeben und Essek offen belastet wird.
+
 ## Offene sessionübergreifende Fragen
 
 - Ryxxars genaue Entdeckung, physischer Aufenthaltsort innerhalb der Phasenanlage, Ablauf der Gefangensetzung und konkrete Befreiungsmechanik.
