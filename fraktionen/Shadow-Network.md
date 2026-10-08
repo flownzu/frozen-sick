@@ -8,6 +8,10 @@
 | **Übergeordnet** | [Cerberus Assembly](Cerberus-Assembly.md) |
 | **Typ** | Verdeckter Nachrichtenkanal der Assembly |
 
+## Soft Canon
+
+Im Wiki gibt es keinen Eintrag unter diesem Namen; die Herkunft ist ungeklärt. Die Kryn nennen ihr eigenes Spionagenetz „The Lens“, die Krone hat den [Augen Trust](Augen-Trust.md). Ob das Shadow Network mit einer kanonischen Gruppe gleichzusetzen ist, ist `OPEN QUESTION`.
+
 ## Kampagnenkanon
 
 - In [Salsvault](../orte/Eiselcross.md) setzten zwei Assembly-Agenten über das Shadow Network eine Nachricht ab, bevor die Gruppe sie tötete. Sie meldete die Sichtung eines „Subjekts mit Flügeln“. Laut späteren Spuren zielte die Meldung eher auf [Faiths](../14-SC-Faith.md) Profil.

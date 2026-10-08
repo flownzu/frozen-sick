@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
 | **Spezies/Geschlecht** | Mensch (männlich) |
-| **Ort** | Rexxentrum |
+| **Ort** | [Rexxentrum](../orte/Rexxentrum.md) |
 | **Fraktion** | [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |
 | **Rolle** | Nachfolger [Dwendals](Bertrand-Dwendal.md) auf dem Thron. |
 | **Kampagnenstatus** | Hat nach Dwendals vermeintlichem Tod die Thronfolge angetreten. |

@@ -10,7 +10,7 @@ Projekt VESTRIS ist die systematische Weiterentwicklung jener Bedrohung, die zun
 
 Frühere Unterlagen und Szenarioentwürfe verwendeten die Phasenbezeichnungen des Projekts nicht immer völlig einheitlich. Besonders die frühen Rosohna-Anlagen wurden teils bereits als erste operative Projektphase geführt, teils als spätere Ausbauphase beschrieben. Für dieses Dossier wird der Projektverlauf deshalb in eine saubere, lineare Fassung überführt. Phase I beschreibt die Identifikation und Isolation des Stoffes. Phase II umfasst die erste metaphysische Kopplung. Phase III steht für die operative Rosohna-Phase. Phase IV behandelt das Phasenlabor in [Zadash](orte/Zadash.md). Phase V bezeichnet die vorbereitete Reaktivierung und spätere Anwendung. Diese Glättung ordnet den Kanon, ohne seine Wahrheiten zu verändern.
 
-Dieses Dokument ersetzt ältere, stückhafte Beschreibungen von VESTRIS als lose Sammlung aus Hinweisen, Szenen und Fragmenten. Sein Zweck ist es, die innere Logik des Projekts in vollständiger Form abzubilden: von der Entdeckung des Stoffes über seine metaphysische Instrumentalisierung bis hin zur geplanten Einsatzreife als Waffe gegen die göttliche Ordnung Exandrias.
+Dieses Dokument ersetzt ältere, stückhafte Beschreibungen von VESTRIS als lose Sammlung aus Hinweisen, Szenen und Fragmenten. Sein Zweck ist es, die innere Logik des Projekts in vollständiger Form abzubilden: von der Entdeckung des Stoffes über seine metaphysische Instrumentalisierung bis hin zur geplanten Einsatzreife als Waffe gegen die göttliche Ordnung [Exandrias](orte/Exandria.md).
 
 # Ziel von Projekt VESTRIS
 
@@ -18,7 +18,7 @@ Das Ziel von Projekt VESTRIS ist nicht die wahllose Verbreitung einer neuen Seuc
 
 Im Lauf der Forschung verschiebt sich dieses Ziel noch weiter. Aus der Idee einer selektiven, aktivierbaren Krankheit wird ein Projekt, das auf Divine Echo hinausläuft. Divine Echo ist nicht bloß ein einzelner Versuch und auch nicht einfach der Name einer Apparatur. Es ist die eigentliche Endstufe von VESTRIS. Gemeint ist ein Zustand, in dem der Sporenkomplex nicht mehr nur Körper angreift, sondern die Verbindung zwischen Göttern und Sterblichen selbst.
 
-In letzter Konsequenz ist VESTRIS damit ein Angriff auf die metaphysische Ordnung Exandrias. Tempel, heilige Orte, Priester, Glaubensgemeinschaften und göttlich gestützte Institutionen würden nicht in erster Linie durch offene Vernichtung getroffen, sondern durch Stille, Trennung und das Ausbleiben von Antwort. Genau das macht das Projekt strategisch so wertvoll und zugleich so gefährlich: Es ersetzt offene Schlacht durch spirituelle Erosion.
+In letzter Konsequenz ist VESTRIS damit ein Angriff auf die metaphysische Ordnung [Exandrias](orte/Exandria.md). Tempel, heilige Orte, Priester, Glaubensgemeinschaften und göttlich gestützte Institutionen würden nicht in erster Linie durch offene Vernichtung getroffen, sondern durch Stille, Trennung und das Ausbleiben von Antwort. Genau das macht das Projekt strategisch so wertvoll und zugleich so gefährlich: Es ersetzt offene Schlacht durch spirituelle Erosion.
 
 # Phase I – Identifikation, Isolation und erste gerichtete Forschung
 
@@ -58,7 +58,7 @@ Phase III liefert drei Ergebnisse, die das ganze Projekt verändern. Erstens wir
 
 Phase IV ist die Phase der Wiederholbarkeit. Nachdem [Rosohna](orte/Rosohna.md) das Projekt geöffnet hat, verlagert die [Assembly](fraktionen/Cerberus-Assembly.md) den operativen Kern nach [Zadash](orte/Zadash.md) in das verdeckte Labor der Halls of Erudition. Dieses Labor ist nicht offen im Raum angelegt, sondern in einer temporalen Phasenverschiebung verborgen. Es existiert gewissermaßen zwischen den Schichten der Realität und kann nur aufrechterhalten werden, solange die Energiequelle im Tiefenkeller den künstlichen Zustand des Labors stabilisiert.
 
-Der technische Schlüssel dieser Phase ist der Resonator. Seine Energiequelle ist ein gefangener Luxon Beacon, der ausgezehrt wird, um Labor und chronurgische Alarme zu speisen. Dadurch wird das Labor nicht bloß beleuchtet oder angetrieben, sondern auf metaphysischer Ebene gehalten. Dieselbe Struktur erklärt auch die Störungen im Kryn-Netzwerk und die Verbindung zurück nach Rosohna. Was in Phase III noch ortsgebundene Resonanzforschung war, wird hier in eine Maschine übersetzt: ein technisch kontrolliertes System, das Raum, Zeit und metaphysische Bedingungen künstlich zusammenhält.
+Der technische Schlüssel dieser Phase ist der Resonator. Seine Energiequelle ist ein gefangener [Luxon Beacon](religion/Luxon.md), der ausgezehrt wird, um Labor und chronurgische Alarme zu speisen. Dadurch wird das Labor nicht bloß beleuchtet oder angetrieben, sondern auf metaphysischer Ebene gehalten. Dieselbe Struktur erklärt auch die Störungen im Kryn-Netzwerk und die Verbindung zurück nach Rosohna. Was in Phase III noch ortsgebundene Resonanzforschung war, wird hier in eine Maschine übersetzt: ein technisch kontrolliertes System, das Raum, Zeit und metaphysische Bedingungen künstlich zusammenhält.
 
 [Quorra](npcs/Vaeril-Quorra.md) ist in Phase IV zwar leitender Arkanist des Labors, aber kein vollständig eingeweihter Architekt. Er ist ein wertvoller Gefangener, kein freier Projektleiter. Die Halskrause bindet ihn an das Labor und dient als Tötungsmechanismus. [Nasim Wisetree](npcs/Nasim-Wisetree.md) kontrolliert die operative Sicherheit. Quorra kennt zahllose technische Details, aber gerade beim Ursprung der dunamatischen Einspeisung wird ihm das letzte Wissen bewusst vorenthalten. Er misst die Gewalt der Energie, erkennt luxon-nahe Muster und weiß, dass man ihn absichtlich unvollständig informiert. Dass im Resonator tatsächlich ein Beacon missbraucht wird, weiß er nicht sicher, auch wenn ihm das Konzept als Drow selbstverständlich bekannt ist.
 
@@ -78,7 +78,7 @@ Hier erreicht auch Divine Echo seine endgültige Funktion. In Phase II war es Th
 
 > **OPEN QUESTION – Graukiel:** Gespielter Kanon sind die systematische Entleerung der Siedlung, Reste einer Chronurgy-Aura, kristalline Rückstände und ein verbranntes Pergamentfragment, das den Ort als für eine Anwendung geeignet bezeichnet. Diese Indizien machen einen frühen operativen VESTRIS-Testlauf plausibel, bestätigen ihn aber nicht. Bis zu einer ausdrücklichen Festlegung bleibt Graukiels genaue Rolle offen.
 
-Phase V ist damit der eigentliche Kipppunkt des Projekts. Solange VESTRIS auf Labore, Testreihen und verdeckte Entwicklung beschränkt bleibt, ist es ein monströses Geheimprojekt. Sobald Reaktivierung, Signaturauswahl und Divine Echo als einsetzbare Mechanismen zusammentreffen, wird es zu einer Waffe, die Exandrias politische und metaphysische Ordnung zugleich verändern kann.
+Phase V ist damit der eigentliche Kipppunkt des Projekts. Solange VESTRIS auf Labore, Testreihen und verdeckte Entwicklung beschränkt bleibt, ist es ein monströses Geheimprojekt. Sobald Reaktivierung, Signaturauswahl und Divine Echo als einsetzbare Mechanismen zusammentreffen, wird es zu einer Waffe, die [Exandrias](orte/Exandria.md) politische und metaphysische Ordnung zugleich verändern kann.
 
 # Ausblick und Kontext des Projekts
 

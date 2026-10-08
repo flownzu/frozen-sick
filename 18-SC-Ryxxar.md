@@ -11,9 +11,9 @@
 
 # 1. Kurzprofil
 
-Ryxxar ist ein Goblin-Erfinder aus Broonbobah, einem Dorf der Many Hosts of Igrathad in [Xhorhas](orte/Xhorhas.md). Über seine Eltern ist nichts bekannt. Ohne familiären Rückhalt entwickelte er früh eine starke Fixierung auf Alchemie, Arcana, Naturbeobachtung und mechanisches Tüfteln.
+Ryxxar ist ein Goblin-Erfinder aus Broonbobah, einem Dorf der [Many Hosts of Igrathad](fraktionen/Many-Hosts-of-Igrathad.md) in [Xhorhas](orte/Xhorhas.md). Über seine Eltern ist nichts bekannt. Ohne familiären Rückhalt entwickelte er früh eine starke Fixierung auf Alchemie, Arcana, Naturbeobachtung und mechanisches Tüfteln.
 
-Für seine Experimente beschaffte Ryxxar Materialien oft durch Diebstahl. Das verschlechterte seinen ohnehin schwachen Stand in Broonbobah, bis er die Siedlung schließlich verlassen musste. Danach führte ihn sein Weg über Trostenwald und Nicodranas bis nach Rexxentrum und schließlich nach [Palebank Village](orte/Palebank-Village.md).
+Für seine Experimente beschaffte Ryxxar Materialien oft durch Diebstahl. Das verschlechterte seinen ohnehin schwachen Stand in Broonbobah, bis er die Siedlung schließlich verlassen musste. Danach führte ihn sein Weg über [Trostenwald](orte/Trostenwald.md) und [Nicodranas](orte/Nicodranas.md) bis nach [Rexxentrum](orte/Rexxentrum.md) und schließlich nach [Palebank Village](orte/Palebank-Village.md).
 
 Seine Vorgeschichte ist von demselben Muster geprägt: Ryxxar findet über seine Fähigkeiten Anschluss, überschreitet dabei praktische oder soziale Grenzen und muss anschließend mit den Folgen seiner eigenen Experimente umgehen.
 
@@ -21,7 +21,7 @@ Seine Vorgeschichte ist von demselben Muster geprägt: Ryxxar findet über seine
 
 ## 2.1 Broonbobah und die frühe Ausstoßung
 
-Ryxxar wurde in Broonbobah geboren, einem Dorf der Many Hosts of Igrathad in [Xhorhas](orte/Xhorhas.md). Über seine Eltern ist nichts bekannt; er kam als Bastard zur Welt und war damit von Anfang an jemand ohne feste Linie, ohne Schutz durch Familie und ohne echtes Ansehen.
+Ryxxar wurde in Broonbobah geboren, einem Dorf der [Many Hosts of Igrathad](fraktionen/Many-Hosts-of-Igrathad.md) in [Xhorhas](orte/Xhorhas.md). Über seine Eltern ist nichts bekannt; er kam als Bastard zur Welt und war damit von Anfang an jemand ohne feste Linie, ohne Schutz durch Familie und ohne echtes Ansehen.
 
 Ryxxar beschäftigte sich früh mit alchemischen Prozessen, arkanem Tüfteln und natürlichen Gesetzmäßigkeiten. Materialien beschaffte er sich, wo immer er konnte, häufig durch Diebstahl.
 
@@ -29,7 +29,7 @@ Mit acht Jahren galt Ryxxar in Broonbobah bereits als unzuverlässiger Außensei
 
 ## 2.2 Menagerie Coast, Joyburst und die Erfindungskatastrophe
 
-Seine Wanderung führte ihn über den Gehem Basin bis nach Trostenwald und schließlich weiter nach Nicodranas. Dort traf er auf Joyburst, einen Gnom, der für seine verspielten und exzentrischen Konstruktionen bekannt war. Unter Joybursts Anleitung lernte Ryxxar nicht nur mehr über Tüftelei und Mechanik, sondern auch, wie Erfindung Begeisterung, Persönlichkeit und Marktwert miteinander verbinden kann.
+Seine Wanderung führte ihn über den Gehem Basin bis nach [Trostenwald](orte/Trostenwald.md) und schließlich weiter nach [Nicodranas](orte/Nicodranas.md). Dort traf er auf Joyburst, einen Gnom, der für seine verspielten und exzentrischen Konstruktionen bekannt war. Unter Joybursts Anleitung lernte Ryxxar nicht nur mehr über Tüftelei und Mechanik, sondern auch, wie Erfindung Begeisterung, Persönlichkeit und Marktwert miteinander verbinden kann.
 
 Der entscheidende Wendepunkt kam, als Ryxxar gemeinsam mit dem Kind einer reichen Familie eine besondere Konstruktion entwickeln sollte: ein mechanisches Eichhörnchen, das Dinge horten und Sprengkörper verschießen konnte. Was als kreative Freude begann, endete in einem katastrophalen Test am Hafen von Nicodranas. Das Eichhörnchen ergriff eine echte Granate von einem Händlerschiff und schleuderte sie zurück. Ryxxar entkam knapp, doch der Junge verlor seinen linken Arm.
 
@@ -39,7 +39,7 @@ Der Unfall zwang Ryxxar zur erneuten Flucht aus Nicodranas.
 
 ## 2.3 Rexxentrum, Schwarzpulver und erneute Flucht
 
-Auf der Flucht kehrte Ryxxar über Trostenwald Richtung Norden zurück und gelangte schließlich nach Rexxentrum. Dort scheiterte er daran, einen stabilen, ehrlichen Platz zu finden. Stattdessen geriet er an eine Gruppe, die im illegalen Schwarzmarkt mit gestohlenem Schwarzpulver handelte und das Material mit minderwertigen Zutaten streckte.
+Auf der Flucht kehrte Ryxxar über [Trostenwald](orte/Trostenwald.md) Richtung Norden zurück und gelangte schließlich nach [Rexxentrum](orte/Rexxentrum.md). Dort scheiterte er daran, einen stabilen, ehrlichen Platz zu finden. Stattdessen geriet er an eine Gruppe, die im illegalen Schwarzmarkt mit gestohlenem Schwarzpulver handelte und das Material mit minderwertigen Zutaten streckte.
 
 Ryxxar schloss sich in Rexxentrum einer Gruppe an, die mit gestohlenem und gestrecktem Schwarzpulver handelte. Nachdem die Gruppe aufflog, musste er erneut fliehen.
 
@@ -65,7 +65,7 @@ Für die [Dynastie](fraktionen/Kryn-Dynasty.md) wäre er nützlich, weil er Rest
 
 # 5. DESIGN / INTERPRETATION – dramaturgische Funktion
 
-Ryxxars bisherige Geschichte lässt sich als wiederkehrendes Muster lesen: Seine Begabung bringt ihn immer wieder in die Nähe gefährlicher Systeme, und jedes Mal bezahlt er dafür mit sozialer Sicherheit. In Broonbobah wird er ausgestoßen, in Nicodranas wird er gejagt, in Rexxentrum gerät er in Schwarzmarktstrukturen, in [Palebank](orte/Palebank-Village.md) trägt er die Krankheit am eigenen Körper, und unter [Rosohna](orte/Rosohna.md) stößt er erneut auf etwas, das größer ist als er.
+Ryxxars bisherige Geschichte lässt sich als wiederkehrendes Muster lesen: Seine Begabung bringt ihn immer wieder in die Nähe gefährlicher Systeme, und jedes Mal bezahlt er dafür mit sozialer Sicherheit. In Broonbobah wird er ausgestoßen, in [Nicodranas](orte/Nicodranas.md) wird er gejagt, in [Rexxentrum](orte/Rexxentrum.md) gerät er in Schwarzmarktstrukturen, in [Palebank](orte/Palebank-Village.md) trägt er die Krankheit am eigenen Körper, und unter [Rosohna](orte/Rosohna.md) stößt er erneut auf etwas, das größer ist als er.
 
 Aus DM-Sicht ist Ryxxar deshalb die ideale Figur, um das Thema „Erkenntnis ohne Kontrolle“ zu verkörpern. Wo [Teclis](16-SC-Teclis-Aenerion.md) Wissen institutionell und philosophisch rahmt, nähert sich Ryxxar ihm handwerklich, materialnah und experimentell. Er ist jemand, der sich in eine verbotene Kammer nicht aus Machtgier hineinbeugt, sondern weil er eine Mischung aus Rückstand, Temperaturverlauf und Geruch nicht ignorieren kann.
 
@@ -117,7 +117,7 @@ Eine improvisierte Laborumgebung in einer Ruine; ein Rückstand, den nur Ryxxar 
 
 # 8. Beziehungen und potenzielle Rückkehranker
 
-Joyburst eignet sich hervorragend als Figur aus der Vergangenheit, die Ryxxars schöpferische Seite spiegelt. Die verunglückte Adelsfamilie aus Nicodranas kann jederzeit als alter Feind oder peinliches Nachbeben wieder auftauchen. [Palebank](orte/Palebank-Village.md) und Frozen Sick verankern ihn dauerhaft im Ursprung der Kampagne.
+Joyburst eignet sich hervorragend als Figur aus der Vergangenheit, die Ryxxars schöpferische Seite spiegelt. Die verunglückte Adelsfamilie aus [Nicodranas](orte/Nicodranas.md) kann jederzeit als alter Feind oder peinliches Nachbeben wieder auftauchen. [Palebank](orte/Palebank-Village.md) und Frozen Sick verankern ihn dauerhaft im Ursprung der Kampagne.
 
 Die stärkste aktuelle Achse ist jedoch [Rosohna](orte/Rosohna.md): Dort ist Ryxxar nicht bloß ein Ex-SC, der zufällig irgendwo arbeitet, sondern eine Figur, die aktiv an einer Wahrheit gräbt, die mächtige Personen lieber begraben würden. Wenn du ihn zurückholst, dann idealerweise nicht nur als emotionalen Cameo, sondern als jemanden, der etwas Entscheidendes gesehen, notiert, analysiert oder überlebt hat.
 

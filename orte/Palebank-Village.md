@@ -5,8 +5,15 @@
 | | |
 |---|---|
 | **Quelle** | Published Frozen Sick canon – campaign modified |
-| **Lage** | Küstenort in Wildemount, Ausgangspunkt der Eiselcross-Expedition |
+| **Region** | [Greying Wildlands](Greying-Wildlands.md), Crystalsands Tundra |
+| **Herrschaft** | [Diarchy of Uthodurn](../fraktionen/Diarchy-of-Uthodurn.md) |
+| **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Palebank_Village) |
 | **Rolle in der Kampagne** | Ausgangspunkt der Kampagne (Akt I). |
+
+## Soft Canon
+
+- Fischerdorf und erster erfolgreicher Außenposten [Uthodurns](Uthodurn.md) jenseits der Flotket Alps, an den Frigid Depths auf einer niedrigen Klippe über der Crystalsands Tundra. Der kleine Hafen fasst etwa ein Dutzend Schiffe.
+- Die Vellum Steeple in Uthodurn unterhält einen Teleportationskreis nach Palebank. Das Dorf ist Ausgangspunkt der Ausgrabungen in [Eiselcross](Eiselcross.md).
 
 ## Gespielter Kanon
 
@@ -18,4 +25,4 @@
 ## Verbindungen der SC
 
 - [Alia](../13-SC-Alia.md) – fand [Nym](../12-SC-Nym-Lueltar.md) bei Palebank lebend, orientierungslos und ohne Erinnerungen.
-- [Ryxxar](../18-SC-Ryxxar.md) – kam nach seiner Flucht aus Rexxentrum nach Palebank, um weiter mit Alchemie zu arbeiten.
+- [Ryxxar](../18-SC-Ryxxar.md) – kam nach seiner Flucht aus [Rexxentrum](Rexxentrum.md) nach Palebank, um weiter mit Alchemie zu arbeiten.

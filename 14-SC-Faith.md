@@ -9,11 +9,11 @@
 
 # Kurzprofil
 
-Faith ist eine geflügelte Tiefling-Cleric, die in einem infernal geprägten Kollektiv aufwuchs. Das Kollektiv verehrte den Lord of the Hells und behandelte Faith wegen ihrer seltenen Flügel früh als besondere religiöse Figur. Ihr Wert wurde eng an Gehorsam, Funktion und die Erwartungen des Kults gebunden.
+Faith ist eine geflügelte Tiefling-Cleric, die in einem infernal geprägten Kollektiv aufwuchs. Das Kollektiv verehrte den [Lord of the Hells](religion/Lord-of-the-Hells.md) und behandelte Faith wegen ihrer seltenen Flügel früh als besondere religiöse Figur. Ihr Wert wurde eng an Gehorsam, Funktion und die Erwartungen des Kults gebunden.
 
 Auf einer Mission an der Ostküste Tal'Doreis begegnete Faith der Tiefling-Cleric Izzy. In ihren Gesprächen stellte Izzy offen infrage, ob Faiths religiöse Erziehung tatsächlich Berufung oder vor allem Manipulation und Zweckbindung gewesen war. Damit begann Faiths Bruch mit dem Kollektiv.
 
-Nachdem Izzy weiterzog und Faith nicht in das Kollektiv zurückkehrte, wandte sie sich an die Matron of Ravens. Von ihr erhielt Faith neue göttliche Macht. Seitdem steht ihre religiöse Identität zwischen einer auferlegten infernalen Herkunft und einer später selbst gewählten Bindung.
+Nachdem Izzy weiterzog und Faith nicht in das Kollektiv zurückkehrte, wandte sie sich an die [Matron of Ravens](religion/Raven-Queen.md). Von ihr erhielt Faith neue göttliche Macht. Seitdem steht ihre religiöse Identität zwischen einer auferlegten infernalen Herkunft und einer später selbst gewählten Bindung.
 
 Ihre Domäne ist die Blood Domain (laut D&D-Beyond-Bogen).
 
@@ -24,7 +24,7 @@ Ihre Domäne ist die Blood Domain (laut D&D-Beyond-Bogen).
 - **Herald of the Lord** – Faith wird darauf vorbereitet, als religiöse Repräsentantin Macht zu empfangen, Missionen zu erfüllen und das angebliche „Birthright“ des Kollektivs voranzubringen.
 - **Begegnung mit Izzy** – Auf einer Mission an der Ostküste Tal'Doreis trifft Faith die Tiefling-Cleric Izzy. Ihre Gespräche über Glaube und Selbstbestimmung bringen Faith erstmals dazu, die Lehren des Kults grundlegend infrage zu stellen.
 - **Bruch mit dem Kollektiv** – Izzy spricht offen aus, dass Faith manipuliert und als Werkzeug benutzt wurde. Faith akzeptiert die bisherige Deutung ihres Lebens nicht länger.
-- **Matron of Ravens** – Nach Izzys Aufbruch wendet Faith sich an die Matron of Ravens und erhält von ihr göttliche Macht.
+- **[Matron of Ravens](religion/Raven-Queen.md)** – Nach Izzys Aufbruch wendet Faith sich an die Matron of Ravens und erhält von ihr göttliche Macht.
 
 # Was bisher in der Kampagne geschehen ist
 

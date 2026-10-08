@@ -7,6 +7,16 @@
 | **Quelle** | Published Frozen Sick canon – campaign modified |
 | **Lage** | Nördlich von Wildemount |
 | **Rolle in der Kampagne** | Ursprung des Heilmittels gegen Frozen Sick und erste Assembly-Spuren (Akt I). |
+| **Region** | [Wildemount](Wildemount.md) |
+| **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Eiselcross) |
+
+## Soft Canon
+
+- Acht vereiste Inseln jenseits der Frigid Depths, zusammen mit den [Greying Wildlands](Greying-Wildlands.md) der „Biting North“. Magische Reisen dorthin sind gefährlich; man reist meist per Schiff über [Palebank Village](Palebank-Village.md).
+- Hier stürzte in der Calamity die fliegende Stadt **Aeor** ab. Aeor entwickelte im Age of Arcanum eine gottfeindliche Kultur und eine Waffe gegen die Götter, die die Stadt zu Fall brachte. Kurz vor 835 PD begannen einige Außenposten, die Ruinen nach Relikten auszugraben.
+- **Foren**, die größte Insel, trägt die Ruinen von Aeor, das Uthodurn-Lager Syrinlya, den Assembly-Posten **Balenpost**, Allowak's Sanctuary (ein Dorf intelligenter Yetis), die Fortress of the Dead Jarl und den River Inferno.
+- **Gelier** birgt den Leib von Quajath the Undermaw; **Beissel** ist Heimat weißer Drachen; auf **Frostbogen** verschwand eine große Assembly-Expedition spurlos. Weitere Inseln: Dampfkan, Kaltsel, Schneescel, Taergoss.
+- Ein kleiner nomadischer Stamm aus Menschen und Halblingen lebt hier und meidet die Ruinen von Aeor.
 
 ## Schauplätze
 
@@ -22,7 +32,7 @@ Verlassene, von Untoten und Fallen gesicherte Forschungsanlage. Die Gruppe errei
 
 ### Syrinlya
 
-Stand bei der Rückreise der Gruppe unter Kontrolle der Assembly. [Teclis](../16-SC-Teclis-Aenerion.md) stieß hier zur Gruppe. [Alia](../13-SC-Alia.md) übergab mit einem riskanten Manöver mehrere Phiolen des Heilmittels an [The Buyer](../npcs/The-Buyer.md), der sie über seine Steinkiste nach [Palebank](Palebank-Village.md) weiterleiten konnte.
+Im Soft Canon ein Außenposten [Uthodurns](Uthodurn.md), gegründet von Gulrim Shalebrow für Expeditionen in die Ruinen von Aeor; The Buyer ist sein faktischer Anführer. **Abweichung der Kampagne (gespielt):** Bei der Rückreise der Gruppe stand Syrinlya unter Kontrolle der Assembly. [Teclis](../16-SC-Teclis-Aenerion.md) stieß hier zur Gruppe. [Alia](../13-SC-Alia.md) übergab mit einem riskanten Manöver mehrere Phiolen des Heilmittels an [The Buyer](../npcs/The-Buyer.md), der sie über seine Steinkiste nach [Palebank](Palebank-Village.md) weiterleiten konnte.
 
 ## Personen
 

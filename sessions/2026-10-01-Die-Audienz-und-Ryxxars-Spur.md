@@ -182,7 +182,7 @@ Während der Ruhe kann Essek seine Teilnahme beantragen, Berichte zusammenstelle
 - [ ] Quorras Schutz und Beweissicherung klären; [Lioras](../15-SC-Liora.md) Forderungen anhören.
 - [ ] Originalberichte, Materialausgabe und Suchtrupps zugänglich machen. Esseks Zuständigkeit und mögliche Überwachung ausdrücklich entscheiden.
 
-- **Leylas:** Politisch vorsichtig, vom Luxon geprägt; will die Gefahr verstehen, Zeugen sichern und ihre Befehlskette prüfen. Braucht Anhaltspunkte für Maßnahmen, keinen fertigen Schuldbeweis.
+- **Leylas:** Politisch vorsichtig, vom [Luxon](../religion/Luxon.md) geprägt; will die Gefahr verstehen, Zeugen sichern und ihre Befehlskette prüfen. Braucht Anhaltspunkte für Maßnahmen, keinen fertigen Schuldbeweis.
 - **Taz’na:** Fürchtet Esseks Macht und hat dies der Gruppe bereits erklärt. Kennt sie Ryxxars Warnung und darf sie darauf Bezug nehmen, unterstützt sie die Gruppe mit einer konkreten Bitte um unabhängige Prüfung. Bei Esseks Anwesenheit spricht sie knapper, blickt zunächst zu Leylas und hält an ihrer Bitte fest. Sie wird nicht plötzlich furchtlos.
 - **Quorra:** Kann Forschung erklären, kennt aber weder [Lighttrappers](../19-Folker-Lighttrapper-Backstory.md) vollständiges Endziel noch die Identität des Helfers.
 
@@ -391,7 +391,7 @@ Ohne Beobachtung und bei freiem Weg erreicht er zunächst das vorbereitete Verst
 
 Erfolgreiche Beobachtung liefert die Route. Bei späterer Recherche lässt sich über dienstliche Ortsunterlagen eine frühere Nutzung des Hauses durch Essek ermitteln. Investigation DC 14 beschleunigt die Suche; bei Fehlschlag ist eine zuständige Auskunft nötig. Die Spur verschwindet nicht. Das Haus ist kein garantiert sicheres Refugium.
 
-**Weiterer Plan:** Richtung Menagerie Coast, Nicodranas als mögliches Ziel unter neuer Identität. Kontakte, Reiseroute und Tarnidentität bleiben offen. [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) wäre nur ein letzter Ausweg. Erfährt Essek vom Beacon, wächst sein Misstrauen gegenüber der [Assembly](../fraktionen/Cerberus-Assembly.md); ohne Weitergabe bleibt dieses Motiv inaktiv.
+**Weiterer Plan:** Richtung [Menagerie Coast](../orte/Menagerie-Coast.md), [Nicodranas](../orte/Nicodranas.md) als mögliches Ziel unter neuer Identität. Kontakte, Reiseroute und Tarnidentität bleiben offen. [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) wäre nur ein letzter Ausweg. Erfährt Essek vom Beacon, wächst sein Misstrauen gegenüber der [Assembly](../fraktionen/Cerberus-Assembly.md); ohne Weitergabe bleibt dieses Motiv inaktiv.
 
 ### Fail Forward und Übergang
 

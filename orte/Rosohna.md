@@ -4,10 +4,18 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](Exandria.md) canon – campaign modified |
 | **Region** | [Xhorhas](Xhorhas.md) |
 | **Herrschaft** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
 | **Rolle in der Kampagne** | Hauptstadt der Dynasty; Schauplatz von Akt III und Akt V. |
+| **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Rosohna) |
+
+## Soft Canon
+
+- Hauptstadt der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md), erbaut auf den Ruinen von Ghor Dranas; der Name bedeutet in der Sprache der Drow „Wiedergeburt“.
+- Dunamancer halten die Stadt in fast ewiger Nacht unter einer geschlossenen Wolkendecke. Tausende grüne arkane Laternen und vereinzelte Feuer beleuchten die Straßen.
+- Gebaut aus Stein, Metall und dunklem Ton, teils aus wiederhergerichteten Ruinen; zum Zentrum hin schlanke, gezackte Drow-Architektur. Die Reichen leben im Zentrum.
+- Die Lucid Bastion ist Sitz der [Bright Queen](../npcs/Leylas-Kryn.md) und Wohnsitz von [Den Thelyss](../fraktionen/Den-Thelyss.md); das Marble Tomes Conservatory wird von der [Aurora Watch](../fraktionen/Aurora-Watch.md) bewacht.
 
 ## Schauplätze
 
@@ -25,7 +33,7 @@ Unterkunft der Gruppe bei der ersten Ankunft. Dort fand sie Noras Abschiedsbrief
 
 ### Taz’nas geschütztes Haus
 
-Haus innerhalb Rosohnas, zu dem Taz’na die Gruppe nach der Rückkehr führte. Dort erfuhr Taz’na vom Luxon Beacon in [Zadash](Zadash.md), dort besuchte [Essek](../npcs/Essek-Thelyss.md) die Gruppe, und von dort aus erreichte die Gruppe [Ryxxar](../18-SC-Ryxxar.md) per Message.
+Haus innerhalb Rosohnas, zu dem Taz’na die Gruppe nach der Rückkehr führte. Dort erfuhr Taz’na vom [Luxon Beacon](../religion/Luxon.md) in [Zadash](Zadash.md), dort besuchte [Essek](../npcs/Essek-Thelyss.md) die Gruppe, und von dort aus erreichte die Gruppe [Ryxxar](../18-SC-Ryxxar.md) per Message.
 
 ### Tunnelanlagen unter Rosohna
 

@@ -494,7 +494,7 @@ Essek wollte bei der Anhörung vor der [Bright Queen](../npcs/Leylas-Kryn.md) an
 
 Essek versprach, bei der Suche nach [Ryxxar](../18-SC-Ryxxar.md) zu helfen und die Berichte der bisherigen Suchaktionen zur Verfügung zu stellen. Eine tatsächliche Übergabe der Berichte ist nicht bestätigt.
 
-Vor seinem Abschied bedankte er sich nochmals für die heldenhaften Taten der Gruppe in Zadash. Er erfuhr nichts vom dort verwendeten Luxon Beacon.
+Vor seinem Abschied bedankte er sich nochmals für die heldenhaften Taten der Gruppe in Zadash. Er erfuhr nichts vom dort verwendeten [Luxon Beacon](../religion/Luxon.md).
 
 Nach Esseks Weggang überlegte die Gruppe, wie sie Ryxxar finden könnte. Sie nutzte Message zur Kontaktaufnahme. Ryxxars Antwort erreichte sie durch das Phasenfeld um eine Minute verzögert und enthielt eine Warnung vor Essek. Der genaue Wortlaut und weitere Aussagen wurden im Rückblick nicht festgehalten.
 
@@ -506,7 +506,7 @@ Der Gruppe liegt [Lioras](../15-SC-Liora.md) geteilte Rekonstruktion der VESTRIS
 
 Die Graukiel-Akten belegen einen vorbereiteten Feldversuch mit 39 Toten aus der Zielkohorte und acht anschließend abgeführten Überlebenden mit abweichendem Profil. Ihr weiterer Verbleib sowie die vollständige Zielliste von Phase V bleiben unbekannt.
 
-Lioras Identifikation der Energiequelle R0 als Luxon Beacon beruht auf den Messwerten und der eigenen Beobachtung in [Zadash](../orte/Zadash.md). Dass sie dies mit der Gruppe teilte, bedeutet nicht, dass [Essek](../npcs/Essek-Thelyss.md) es erfahren hat.
+Lioras Identifikation der Energiequelle R0 als [Luxon Beacon](../religion/Luxon.md) beruht auf den Messwerten und der eigenen Beobachtung in [Zadash](../orte/Zadash.md). Dass sie dies mit der Gruppe teilte, bedeutet nicht, dass [Essek](../npcs/Essek-Thelyss.md) es erfahren hat.
 
 [Ryxxar](../18-SC-Ryxxar.md) war per Message erreichbar. Seine verzögerte Antwort warnte vor Essek. Die Warnung verstärkt den Verdacht der Gruppe; sie liefert noch keinen unabhängig überprüften Beleg für eine bestimmte Tat.
 
@@ -514,7 +514,7 @@ Lioras Identifikation der Energiequelle R0 als Luxon Beacon beruht auf den Messw
 
 [Ryxxars](../18-SC-Ryxxar.md) Phasenfeld verursachte bei dieser Kontaktaufnahme eine Verzögerung von einer Minute bis zum Eingang seiner Antwort. Daraus wird keine allgemeine Regel für Message oder jede Form von Zeitmagie abgeleitet. Der genaue zeitliche Versatz und sein physischer Aufenthaltsort werden durch diesen Spielbericht nicht festgelegt.
 
-[Essek](../npcs/Essek-Thelyss.md) weiß nach seinem Besuch weiterhin nichts vom Luxon Beacon in [Zadash](../orte/Zadash.md).
+[Essek](../npcs/Essek-Thelyss.md) weiß nach seinem Besuch weiterhin nichts vom [Luxon Beacon](../religion/Luxon.md) in [Zadash](../orte/Zadash.md).
 
 ## NPC-/SC-Veränderungen
 

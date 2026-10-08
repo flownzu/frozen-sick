@@ -108,9 +108,10 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
 - [`19-Folker-Lighttrapper-Backstory.md`](19-Folker-Lighttrapper-Backstory.md)
 - NPC-Dossiers unter [`npcs/`](npcs/), eine Datei pro Figur; Übersicht in [`20-NPCs.md`](20-NPCs.md)
 - Fraktionsdossiers unter [`fraktionen/`](fraktionen/), eine Datei pro Fraktion oder Institution, auch für kleinere Gruppierungen wie Wachen oder Netzwerke (mit Feld `Übergeordnet`); Übersicht in [`21-Fraktionen.md`](21-Fraktionen.md)
-- Ortsdossiers unter [`orte/`](orte/), eine Datei pro Stadt oder Region; Übersicht in [`22-Orte.md`](22-Orte.md)
+- Ortsdossiers unter [`orte/`](orte/), eine Datei pro Siedlung, Region oder Kontinent; Übersicht in [`22-Orte.md`](22-Orte.md)
+- Religionsdossiers unter [`religion/`](religion/), eine Datei pro Gottheit; Übersicht in [`23-Religion.md`](23-Religion.md)
 
-Die Übersichten `20`–`22` sind reine Navigation. Sie listen die Dossiers ihres Ordners und tragen selbst keine fachliche Wahrheit.
+Die Übersichten `20`–`23` sind reine Navigation. Sie listen die Dossiers ihres Ordners und tragen selbst keine fachliche Wahrheit.
 
 ### Session-Ebene
 
@@ -173,6 +174,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Was ist über eine Figur fachlich wahr? | jeweiliges SC-Dossier, `19` oder das Dossier unter `npcs/` |
 | Was ist über eine Fraktion oder Institution fachlich wahr (Struktur, Mittel, Mitglieder, Verhältnis zur Gruppe)? | Dossier unter `fraktionen/` |
 | Was ist über einen Ort fachlich wahr (Lage, Schauplätze, was dort geschah)? | Dossier unter `orte/` |
+| Was ist über eine Gottheit und ihre Bindungen in der Kampagne wahr? | Dossier unter `religion/` |
 | Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | D&D-Beyond-Bogen, live abgerufen (IDs in `README.md`) |
 | Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |
 | Was ist die stabile Kampagnenprämisse? | `README.md` |
@@ -212,6 +214,12 @@ Spontaner Gedanke ohne Verbindlichkeit.
 ### OPEN QUESTION
 
 Bewusst noch nicht entschiedene Stellschraube.
+
+### SOFT CANON
+
+Veröffentlichter Exandria-Kanon zum Stand des Divergenzpunkts (Abschnitt 12), der als Hintergrund in die Wissensbasis übernommen wurde: Orte, Fraktionen, Religion. Er gilt als Weltwissen, bis der DM bewusst davon abweicht. Eine Abweichung braucht keine Begründung; sie wird im Dossier vermerkt, und die Quelle wechselt auf `campaign modified`.
+
+Soft Canon ist weder gespielter Kanon noch Spielerwissen. Was die SC davon wissen, ergibt sich aus Herkunft, Spiel und `00`, nicht daraus, dass es im Repo steht. Gespielter Kanon und gesetzte DM-Wahrheit schlagen Soft Canon immer.
 
 ### CREATIVE PREFERENCE
 
@@ -434,13 +442,14 @@ Beim Commit wird nur bestätigte Information persistiert. Ein fachlicher Commit 
 | NPC-Fakten | Dossier der Figur unter `npcs/` |
 | Fakten zu Fraktion oder Institution | Dossier unter `fraktionen/` |
 | Fakten zu einem Ort | Dossier unter `orte/` |
+| Fakten zu einer Gottheit, Glaubensbindungen | Dossier unter `religion/` |
 | laufende Planung | `CURRENT_WORK.md` |
 | spielbare Session-Prep | `sessions/` |
 | dauerhafte kreative DM-Präferenz | `CAMPAIGN_MEMORY.md` |
 
 Konkrete Zukunftsszenen werden **nicht mehr** zusätzlich in einem globalen „Pläne & Szenarien“-Dokument dupliziert.
 
-Wird ein NPC, eine Fraktion oder ein Ort erstmals dossierwürdig (Abschnitt 12), entsteht eine neue Datei im zuständigen Ordner und ein Eintrag in der passenden Übersicht `20`–`22`. Kleinere Schauplätze bekommen keine eigene Datei, sondern einen Abschnitt im Dossier ihrer Stadt oder Region.
+Wird ein NPC, eine Fraktion oder ein Ort erstmals dossierwürdig (Abschnitt 12), entsteht eine neue Datei im zuständigen Ordner und ein Eintrag in der passenden Übersicht `20`–`23`. Kleinere Schauplätze bekommen keine eigene Datei, sondern einen Abschnitt im Dossier ihrer Stadt oder Region.
 
 ---
 
@@ -524,13 +533,26 @@ Die Kampagne spielt in **Exandria**, primär im Wildemount-/Eiselcross-/Xhorhas-
 
 Das gilt besonders für etablierte NPCs, Orte, Fraktionen, Institutionen, Religionen, Gottheiten, politische Strukturen, historische Ereignisse sowie Luxon-/Dunamantie-Kontext.
 
-Ein kanonischer NPC, Ort oder eine kanonische Fraktion muss nicht vorsorglich in der Knowledge Base gespiegelt werden. Erst wenn er tatsächlich kampagnenrelevant wird, unsere Version von ihm abweicht oder eigene DM-Wahrheiten erhält, bekommt er ein eigenes Dossier unter `npcs/`, `fraktionen/` oder `orte/`.
+Orte, Fraktionen und Religion werden vorsorglich als Soft Canon übernommen (Beschluss des DM, 08.10.2026):
+
+- **Orte:** Wildemount vollständig, also Regionen und alle benannten Siedlungen; Landschaften als Abschnitte ihrer Region. Andere Kontinente je als eine Überblicksdatei.
+- **Fraktionen:** alle, die zum Divergenzpunkt in Wildemount aktiv sind, dazu kontinentübergreifende. Reine Tal'Dorei-, Marquet- oder Issylra-Lokalfraktionen und alles, was erst später entsteht, nicht.
+- **Religion:** das Pantheon (Prime Deities, Betrayer Gods) und Lesser Idols mit Bezug zu Wildemount.
+
+Kanonische **NPCs** werden weiterhin nicht vorsorglich gespiegelt. Erst wenn ein NPC kampagnenrelevant wird, unsere Version abweicht oder eigene DM-Wahrheiten erhält, bekommt er ein Dossier unter `npcs/`.
+
+Soft-Canon-Dossiers fassen den Kanon in eigenen Worten knapp zusammen und verlinken die Wiki-Seite. Sie werden nicht aus dem Wiki kopiert und beschreiben den Stand **vor** dem Divergenzpunkt.
 
 ### Continuity Guard / Divergence Point
 
-Die Kampagne verwendet als Baseline den **veröffentlichten Wildemount-/Frozen-Sick-Zustand, von dem unsere Kampagne gestartet ist**. Ein exaktes Exandria-Jahr ist derzeit nicht als Workflow-Metadatum festgelegt.
+**Divergenzpunkt:** der Ausbruch des Krieges zwischen Dwendalian Empire und Kryn Dynasty. Im veröffentlichten Kanon ist das der 3. Fessuran 835 PD, der Kryn-Angriff auf die Ashguard Garrison. Vom DM am 08.10.2026 festgelegt.
 
-Ab Kampagnenbeginn bildet Frozen Sick eine **eigene Continuity**. Spätere Ereignisse aus Critical Role, später veröffentlichten Zeitständen oder Wiki-Artikeln werden daher **nicht automatisch rückwirkend übernommen**.
+- **Vor dem Divergenzpunkt** gilt veröffentlichter Exandria- und Critical-Role-Kanon als Soft Canon (Abschnitt 4).
+- **Ab dem Divergenzpunkt** bildet Frozen Sick eine **eigene Continuity**. Der kanonische Kriegsverlauf (Ashguard, Felderwin, Hupperdook, Schlacht um Rexxentrum, Waffenstillstand 836 PD) gilt nicht. In unserer Kampagne brach der Krieg aus, nachdem Trent Ikithon das Attentat auf Dwendal der Dynasty zuschrieb; der Stand steht in `00`.
+- **Die Mighty Nein existieren in dieser Timeline nicht** (DM, 08.10.2026). Ereignisse, die im Kanon auf sie zurückgehen, finden nicht statt, auch nicht vor dem Divergenzpunkt.
+- Bereits gespielter oder gesetzter Kampagnenkanon, der vom veröffentlichten Stand vor dem Divergenzpunkt abweicht, bleibt gültig. Beispiel: Im Kanon übergab Essek vor dem Krieg zwei Beacons an das Empire. In unserer Kampagne weiß Essek nichts vom Beacon im Besitz der Assembly (DM-Wahrheit in `00`); der kanonische Beacon-Diebstahl gilt deshalb nicht in dieser Form. Wie es zu den verstummten Beacons kam, ist `OPEN QUESTION`.
+
+Spätere Ereignisse aus Critical Role, später veröffentlichten Zeitständen oder Wiki-Artikeln werden **nicht automatisch übernommen**.
 
 Bei externer Recherche muss deshalb immer unterschieden werden zwischen:
 
@@ -554,6 +576,7 @@ Sekundäre Wikis sind ausdrücklich erwünschte Recherche- und Indexquellen. Bei
 
 In jedem NPC-, Fraktions- und Ortsdossier wird ein kurzes Feld `Quelle` geführt, z. B.:
 
+- `Published Exandria canon – soft canon` (unverändert übernommen, Abschnitt 4)
 - `Published Exandria canon – campaign modified`
 - `Published Frozen Sick canon`
 - `Campaign original`
@@ -595,7 +618,7 @@ Wo sinnvoll beginnt ein Dokument nach dem Titel mit einem kurzen Zweck-, Fokus- 
 
 ### Dossiers
 
-Bei NPC-/SC-/Fraktions-/Ortsdossiers:
+Bei NPC-/SC-/Fraktions-/Orts-/Religionsdossiers:
 
 - Name als Dokumenttitel;
 - direkt darunter ein einzeiliger Statusblock mit Zuständigkeit und Verweis auf `00` und die passende Übersicht;
@@ -610,7 +633,7 @@ Die Wissensbasis ist so verlinkt, dass sie sich in Obsidian und auf GitHub gleic
 
 - Nur Standard-Markdown-Links mit relativem Pfad, z. B. `[Essek](npcs/Essek-Thelyss.md)`. Keine Wikilinks (`[[…]]`); GitHub stellt sie nicht als Link dar.
 - Links zeigen auf Dateien, nicht auf Überschriften. Anker wie `#abschnitt` werden von Obsidian und GitHub unterschiedlich gebildet und brechen bei jeder Umbenennung.
-- Verlinkt werden NPCs, SC, Fraktionen, Orte und VESTRIS, jeweils bei der **ersten Erwähnung pro Abschnitt** (`#`/`##`), nicht bei jeder. Ein Dokument verlinkt nicht auf sich selbst.
+- Verlinkt werden NPCs, SC, Fraktionen, Orte, Gottheiten und VESTRIS, jeweils bei der **ersten Erwähnung pro Abschnitt** (`#`/`##`), nicht bei jeder. Ein Dokument verlinkt nicht auf sich selbst.
 - Nicht verlinkt wird in Überschriften, in Blockquotes (Vorlesetext, NPC-Dialog, Statusblöcke außer Verweisblöcken) und in Code.
 - Neue Inhalte werden beim Schreiben gleich verlinkt; das gilt auch für Session-Builds und Session-Commits.
 
@@ -674,6 +697,8 @@ Nach dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **
 Die Migration von Google Drive in dieses Repository am 07.10.2026 war ein reiner Formatwechsel: Dateinamen, Markdown-Struktur und Git-Commits sind neu, die Architektur und die Verantwortlichkeiten der Dokumente sind unverändert.
 
 Am 08.10.2026 hat der DM eine Architekturänderung ausdrücklich beschlossen: Das NPC-Dossier wurde in Einzeldossiers unter `npcs/` aufgeteilt, Fraktions- und Ortsdossiers kamen als eigene Fachquellen hinzu, und die Wissensbasis wurde durchgängig verlinkt. Anlass war die Nutzung als lokaler Obsidian-Vault am Spieltisch, in dem man sich von Szene zu Figur, Fraktion und Ort durchklicken können soll. Die Verantwortungen der übrigen Dokumente sind unverändert.
+
+Ebenfalls am 08.10.2026 beschloss der DM, Orte, Fraktionen und Religion Exandrias vorsorglich als Soft Canon zu übernehmen (Abschnitt 4 und 12) und den Divergenzpunkt auf den Kriegsausbruch zu legen.
 
 Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
 

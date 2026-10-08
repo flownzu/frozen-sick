@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
 | **Spezies/Geschlecht** | Mensch (männlich) |
 | **Ort** | Dwendalian Empire |
 | **Fraktion** | [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |

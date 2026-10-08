@@ -68,7 +68,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 - Die Gruppe infiltrierte die [Halls of Erudition](orte/Zadash.md).
 - [Nasim Wisetree](npcs/Nasim-Wisetree.md) wurde im Resonatorraum besiegt.
-- Der Resonator enthielt einen gefangenen Luxon Beacon.
+- Der Resonator enthielt einen gefangenen [Luxon Beacon](religion/Luxon.md).
 - [Teclis](16-SC-Teclis-Aenerion.md) wurde durch das Fractured Eye of Ioun dauerhaft verändert.
 - Das Phasenlabor manifestierte sich.
 - [Quorra](npcs/Vaeril-Quorra.md) wurde lebend befreit.
@@ -85,7 +85,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 - Die Spieler wissen konkret, dass [Essek](npcs/Essek-Thelyss.md) die Sicherstellung [Quorras](npcs/Vaeril-Quorra.md) befohlen hat.
 - [Ryxxars](18-SC-Ryxxar.md) Warnung belastet Essek in den Augen der Gruppe. Seine Beteiligung an [VESTRIS](10-Projekt-VESTRIS-Dossier.md) oder Ryxxars Verschwinden ist damit noch nicht unabhängig bewiesen.
-- Essek wurde persönlich zur Rede gestellt und versprach Suchberichte, die bisher nicht übergeben wurden. Er hat sich selbst bei [Leylas](npcs/Leylas-Kryn.md) für die Audienz vorgeschlagen und nimmt mit ihrer Erlaubnis teil. Seine tatsächliche Rolle in Phase III bleibt DM-Wahrheit. Er weiß weiterhin nichts vom Luxon Beacon in [Zadash](orte/Zadash.md).
+- Essek wurde persönlich zur Rede gestellt und versprach Suchberichte, die bisher nicht übergeben wurden. Er hat sich selbst bei [Leylas](npcs/Leylas-Kryn.md) für die Audienz vorgeschlagen und nimmt mit ihrer Erlaubnis teil. Seine tatsächliche Rolle in Phase III bleibt DM-Wahrheit. Er weiß weiterhin nichts vom [Luxon Beacon](religion/Luxon.md) in [Zadash](orte/Zadash.md).
 
 ---
 
@@ -94,7 +94,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 - [Projekt VESTRIS](10-Projekt-VESTRIS-Dossier.md) ist eine gezielte metaphysische Waffenforschung der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md).
 - Luxon-Resonanz und Dunamantie sind zentral für das Projekt.
 - Divine Echo hängt mit der Störung bzw. Trennung göttlicher Bindung zusammen.
-- In [Zadash](orte/Zadash.md) wurde ein Luxon Beacon zur Stabilisierung eines Phasenlabors missbraucht.
+- In [Zadash](orte/Zadash.md) wurde ein [Luxon Beacon](religion/Luxon.md) zur Stabilisierung eines Phasenlabors missbraucht.
 - [Quorra](npcs/Vaeril-Quorra.md) besitzt relevantes Insiderwissen.
 - [Nasim](npcs/Nasim-Wisetree.md) war direkt mit dem Projekt und [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit verbunden.
 - Die Cerberus Assembly behandelt Menschen als Subjekte, Assets und verwertbares Material.
@@ -154,7 +154,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 ## Informationskrieg
 
-**Status:** [Quorra](npcs/Vaeril-Quorra.md) und die Forschungsunterlagen sind bei der Gruppe; [Liora](15-SC-Liora.md) hat ihre Rekonstruktion intern geteilt; jedes Gruppenmitglied besitzt eine eigene Kopie. [Taz’na](npcs/Tazna-Bel-Vereth.md) weiß vom Luxon Beacon, [Essek](npcs/Essek-Thelyss.md) nicht. [Ryxxars](18-SC-Ryxxar.md) Warnung ist nur der Gruppe bekannt; weder Taz’na noch [Leylas](npcs/Leylas-Kryn.md) wissen davon.
+**Status:** [Quorra](npcs/Vaeril-Quorra.md) und die Forschungsunterlagen sind bei der Gruppe; [Liora](15-SC-Liora.md) hat ihre Rekonstruktion intern geteilt; jedes Gruppenmitglied besitzt eine eigene Kopie. [Taz’na](npcs/Tazna-Bel-Vereth.md) weiß vom [Luxon Beacon](religion/Luxon.md), [Essek](npcs/Essek-Thelyss.md) nicht. [Ryxxars](18-SC-Ryxxar.md) Warnung ist nur der Gruppe bekannt; weder Taz’na noch [Leylas](npcs/Leylas-Kryn.md) wissen davon.
 
 **Druck:** Wer die Beweise kontrolliert, entscheidet mit darüber, wer [VESTRIS](10-Projekt-VESTRIS-Dossier.md) entlarven, vertuschen oder instrumentalisieren kann.
 

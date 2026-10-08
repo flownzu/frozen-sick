@@ -6,9 +6,9 @@ Fokus: [Arcana Pansophical](fraktionen/Arcana-Pansophical.md), Assembly-Vergange
 
 Teclis Aenerion wuchs als Halbelf in Syngorn auf. Wissen und Magie wurden für ihn früh zu Mitteln, mit denen sich Unsicherheit und Gefahr verstehen lassen. Der Tod seines Vaters, sein späterer Kontakt zu Yurek Windkeeper und seine Beschäftigung mit der [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) prägten seinen Wunsch, Magie nicht nur zu beherrschen, sondern verantwortungsvoll einzusetzen.
 
-Nach dem Tod seiner Mutter verließ Teclis Syngorn und ging nach Wildemount, um weiterzulernen. Dort geriet er an einen Lehrer mit Nähe zur [Cerberus Assembly](fraktionen/Cerberus-Assembly.md). Die Ausbildung verschaffte ihm Wissen, brachte ihn aber zugleich in Kontakt mit einer Forschungskultur, in der Erkenntnis und Nutzen häufig über Verantwortung gestellt wurden.
+Nach dem Tod seiner Mutter verließ Teclis Syngorn und ging nach [Wildemount](orte/Wildemount.md), um weiterzulernen. Dort geriet er an einen Lehrer mit Nähe zur [Cerberus Assembly](fraktionen/Cerberus-Assembly.md). Die Ausbildung verschaffte ihm Wissen, brachte ihn aber zugleich in Kontakt mit einer Forschungskultur, in der Erkenntnis und Nutzen häufig über Verantwortung gestellt wurden.
 
-Als dieser Lehrer wegen verbotener Experimente inhaftiert wurde, orientierte Teclis sich stärker an [Cobalt Soul](fraktionen/Cobalt-Soul.md), Ioun und den Grundsätzen der Arcana Pansophical. Sein wiederkehrender Konflikt entsteht seitdem aus der Frage, wie weit man für notwendiges Wissen gehen darf, ohne dieselbe Logik zu übernehmen, die man bekämpfen will.
+Als dieser Lehrer wegen verbotener Experimente inhaftiert wurde, orientierte Teclis sich stärker an [Cobalt Soul](fraktionen/Cobalt-Soul.md), [Ioun](religion/Knowing-Mentor.md) und den Grundsätzen der Arcana Pansophical. Sein wiederkehrender Konflikt entsteht seitdem aus der Frage, wie weit man für notwendiges Wissen gehen darf, ohne dieselbe Logik zu übernehmen, die man bekämpfen will.
 
 # Vorgeschichte vor Kampagnenstart
 
@@ -17,9 +17,9 @@ Als dieser Lehrer wegen verbotener Experimente inhaftiert wurde, orientierte Tec
 - **Yurek Windkeeper** – Ein gewalttätiger magischer Zwischenfall im Wald bringt Teclis mit Yurek Windkeeper in Kontakt und prägt sein Interesse an verantwortungsvollem Umgang mit Magie.
 - **[Arcana Pansophical](fraktionen/Arcana-Pansophical.md)** – Durch eigene Recherchen stößt Teclis auf die Arcana Pansophical und beginnt, sich an deren Grundsätzen zum verantwortungsvollen Einsatz von Magie zu orientieren.
 - **Seanor Wiles** – Mit sechzehn versucht Teclis über ein Symposium Kontakt zu Seanor Wiles aufzunehmen. Eine Ausbildung entsteht daraus nicht, Wiles bleibt jedoch ein wichtiges Vorbild.
-- **Reise nach Wildemount** – Nach dem Tod seiner Mutter verlässt Teclis Syngorn und sucht in Wildemount weitere Ausbildung und Zugang zu arkanem Wissen.
+- **Reise nach [Wildemount](orte/Wildemount.md)** – Nach dem Tod seiner Mutter verlässt Teclis Syngorn und sucht in Wildemount weitere Ausbildung und Zugang zu arkanem Wissen.
 - **Assembly-naher Lehrer** – Teclis studiert bei einem Lehrer mit Nähe zur [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) und erhält dadurch Einblick in deren Forschungsumfeld.
-- **Bruch** – Als der Lehrer wegen verbotener Experimente inhaftiert wird, distanziert Teclis sich von diesem Umfeld. [Cobalt Soul](fraktionen/Cobalt-Soul.md) und Ioun werden danach stärkere Bezugspunkte.
+- **Bruch** – Als der Lehrer wegen verbotener Experimente inhaftiert wird, distanziert Teclis sich von diesem Umfeld. [Cobalt Soul](fraktionen/Cobalt-Soul.md) und [Ioun](religion/Knowing-Mentor.md) werden danach stärkere Bezugspunkte.
 
 # Bereits geschehen in der Kampagne
 

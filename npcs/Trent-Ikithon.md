@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
 | **Spezies/Geschlecht** | Mensch (männlich) |
-| **Ort** | Rexxentrum |
+| **Ort** | [Rexxentrum](../orte/Rexxentrum.md) |
 | **Fraktion** | [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md); Berater der Krone im [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |
 | **Rolle** | Führungsfigur der Cerberus Assembly und im aktuellen Kampagnenzustand Erster Königlicher Berater. |
 | **Wesen** | Manipulierend, kontrollierend, nutzt Angst und Schuld. |

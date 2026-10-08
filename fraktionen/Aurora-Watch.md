@@ -4,10 +4,19 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
 | **Übergeordnet** | [Kryn Dynasty](Kryn-Dynasty.md) |
-| **Typ** | Wache in Rosohna |
+| **Typ** | Heer und Gendarmerie der Dynasty |
 | **Präsenz in der Kampagne** | [Rosohna](../orte/Rosohna.md), Stadttor und Begleitschutz |
+| **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Aurora_Watch) |
+
+## Soft Canon
+
+- Soldaten und Wachen der [Kryn Dynasty](Kryn-Dynasty.md), zugleich Heer und Gendarmerie, angeführt von Dusk Captain Quana Kryn aus [Den Kryn](Den-Kryn.md). Überwiegend gut ausgebildete Drow; verbündete Völker stellen zusätzliche Truppen.
+- Bewacht offizielle Gebäude wie die [Lucid Bastion](../orte/Rosohna.md) und das Marble Tomes Conservatory sowie die Stadttore Rosohnas. Patrouilliert die Hauptstraße durch die Ghostlands, um umherirrende Geister zu vernichten.
+- Offiziere tragen eine kleine rote Schärpe über einer Schulter. Vergehen gegen Angehörige der Watch werden doppelt bestraft.
+- Präsenz auch in [Bazzoxan](../orte/Bazzoxan.md) unter Taskhand Verin Thelyss und in [Jigow](../orte/Jigow.md) unter Taskhand Durth Mirimm.
+- Rüstung: chitinartiges, insektenhaftes Leder mit ausladenden Haken an Gelenken und Schultern, eng anliegende schwarze Helme mit Onyxnieten und rückwärts gerichteten Hörnern.
 
 ## Kampagnenkanon
 

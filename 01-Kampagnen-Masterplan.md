@@ -53,7 +53,7 @@ Die Fronten beschreiben langfristigen Druck. Ihre aktuellen Stände werden nicht
 
 ## Persönliche Fäden
 
-**Kernspannung:** Die persönlichen Geschichten der SC berühren [VESTRIS](10-Projekt-VESTRIS-Dossier.md), [Assembly](fraktionen/Cerberus-Assembly.md), Luxon und göttliche Bindung auf unterschiedliche Weise.
+**Kernspannung:** Die persönlichen Geschichten der SC berühren [VESTRIS](10-Projekt-VESTRIS-Dossier.md), [Assembly](fraktionen/Cerberus-Assembly.md), [Luxon](religion/Luxon.md) und göttliche Bindung auf unterschiedliche Weise.
 
 **Clock-Logik:** persönliche Wahrheit wird greifbar → der Charakter entscheidet, was er damit tut → daraus entstehen konkrete Folgen. Zeitpunkt und Form bleiben charakter- und spielgetrieben.
 
@@ -100,7 +100,7 @@ Der Akt soll keine bestimmte Enthüllung oder politische Entscheidung erzwingen.
 
 ## Späterer Horizont – Lighttrapper und Phase V
 
-Wenn die Kampagne weiter eskaliert, kann der Fokus näher an [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) und an die praktische Anwendung von Phase V rücken. Sein Weltbild, sein Pakt mit Asmodeus und seine langfristige Absicht sollen dabei zunehmend greifbar werden; [VESTRIS](10-Projekt-VESTRIS-Dossier.md) selbst soll von einem verborgenen Projekt zu einer unmittelbareren Bedrohung werden.
+Wenn die Kampagne weiter eskaliert, kann der Fokus näher an [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) und an die praktische Anwendung von Phase V rücken. Sein Weltbild, sein Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md) und seine langfristige Absicht sollen dabei zunehmend greifbar werden; [VESTRIS](10-Projekt-VESTRIS-Dossier.md) selbst soll von einem verborgenen Projekt zu einer unmittelbareren Bedrohung werden.
 
 Nicht festgelegt sind derzeit der Weg dorthin, konkrete Einsatzorte oder Ziele, notwendige Allianzen, die Reihenfolge weiterer Enthüllungen und die genaue Form der Konfrontation mit Lighttrapper.
 
@@ -127,7 +127,7 @@ Ort, Mechanik, beteiligte Fraktionen, konkrete Siegbedingungen und mögliche mor
 Diese Punkte sind bereits als DM-Wahrheit oder ausdrücklich festgelegte Planung gesetzt. Sie müssen nicht in einer bestimmten Reihenfolge relevant werden:
 
 - [Folker Lighttrapper](19-Folker-Lighttrapper-Backstory.md) will göttliche Abhängigkeit technisch kontrollierbar machen und die bestehende göttliche Ordnung aufbrechen.
-- Sein Pakt mit Asmodeus ist ein kalkulierter Vertrag; Folker glaubt, dessen Kosten kontrollieren zu können.
+- Sein Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md) ist ein kalkulierter Vertrag; Folker glaubt, dessen Kosten kontrollieren zu können.
 - [Essek Thelyss](npcs/Essek-Thelyss.md) war ein zentraler Ermöglicher von [VESTRIS](10-Projekt-VESTRIS-Dossier.md) Phase III unter [Rosohna](orte/Rosohna.md).
 - Wenn [Ryxxars](18-SC-Ryxxar.md) Untersuchungen Esseks Rolle strukturell zu nahe kommen, lässt Essek ihn verschwinden.
 - König [Dwendal](npcs/Bertrand-Dwendal.md) hat das von der [Assembly](fraktionen/Cerberus-Assembly.md) organisierte Attentat überlebt; sein tatsächlicher Zustand ist nicht öffentlich.

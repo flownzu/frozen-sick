@@ -50,7 +50,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 
 - [Ryxxars](18-SC-Ryxxar.md) genaue Entdeckung, physischer Aufenthaltsort innerhalb der Phasenanlage, Ablauf der Gefangensetzung und konkrete Befreiungsmechanik.
 - **IDEA:** Bei der späteren Suche/Rettung Ryxxars kann [Teclis](16-SC-Teclis-Aenerion.md)’ Fractured Eye of Ioun auf das Phasenfeld reagieren. Kein direktes „Ryxxar-GPS“: Das Auge macht die temporale Anomalie bzw. Überlagerung wahrnehmbar und liefert der Gruppe einen Ansatz, sie zu verfolgen oder zu öffnen.
-- Bei weiterer Verfolgung [Esseks](npcs/Essek-Thelyss.md): genaue Lage des vorbereiteten Rückzugsorts, Route an die Menagerie Coast und mögliche neue Identität oder Kontakte. Nicodranas bleibt mögliches späteres Ziel, kein erreichter Aufenthaltsort.
+- Bei weiterer Verfolgung [Esseks](npcs/Essek-Thelyss.md): genaue Lage des vorbereiteten Rückzugsorts, Route an die [Menagerie Coast](orte/Menagerie-Coast.md) und mögliche neue Identität oder Kontakte. [Nicodranas](orte/Nicodranas.md) bleibt mögliches späteres Ziel, kein erreichter Aufenthaltsort.
 - [Leylas’](npcs/Leylas-Kryn.md) Haltung zu Essek: Nach DM-Einschätzung hat sie bisher keinen Grund, ihm die Teilnahme zu verwehren. Das ist nicht als DM-Wahrheit gesetzt.
 - Der Rettungs-Build setzt eine am Wartungszugang bestätigte Anomalie voraus. Das wurde nicht gespielt; vor einer Freigabe ist seine Einstiegsprämisse zu prüfen.
 - Folgen der tatsächlichen Entscheidungen bei Leylas und Esseks tatsächlicher weiterer Wissensstand entstehen erst im Spiel.

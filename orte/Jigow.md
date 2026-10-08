@@ -4,10 +4,18 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](Exandria.md) canon – campaign modified |
 | **Region** | [Xhorhas](Xhorhas.md) |
 | **Herrschaft** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
 | **Rolle in der Kampagne** | Erste Station der Gruppe in der Dynasty (Akt II). |
+| **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Jigow) |
+
+## Soft Canon
+
+- Fischerstadt an der Nordküste von [Xhorhas](Xhorhas.md), wo der Ifolon River in die Emerald Gulch mündet; aus mehreren Dörfern zusammengewachsen.
+- Überwiegend Orks und Goblins mit einer wettbewerbsfreudigen Kultur.
+- Viertel und Orte: die Meatwaters (Hafen und Fischerei am Fluss), der dicht besiedelte Jumble, das Gasthaus Unbroken Tusk mit berühmten Pasteten.
+- Die [Aurora Watch](../fraktionen/Aurora-Watch.md) ist hier nur mit einer kleinen Einheit unter [Den Mirimm](../fraktionen/Den-Mirimm.md) präsent.
 
 ## Schauplätze
 

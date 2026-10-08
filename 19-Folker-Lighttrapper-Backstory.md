@@ -6,7 +6,7 @@
 |---|---|
 | **Quelle** | Campaign original |
 | **Spezies/Geschlecht** | Mensch (männlich) |
-| **Ort** | primär Rexxentrum / Assembly-Netzwerk |
+| **Ort** | primär [Rexxentrum](orte/Rexxentrum.md) / Assembly-Netzwerk |
 | **Fraktion** | [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) |
 | **Rolle** | Magister der Cerberus Assembly, Leiter und ideologischer Architekt von [Projekt VESTRIS](10-Projekt-VESTRIS-Dossier.md). |
 | **Wesen** | Präzise, höflich, kontrolliert; instrumentalisiert Menschen, Institutionen und Verträge eher als Werkzeuge denn als persönliche Feinde. |
@@ -44,7 +44,7 @@ Folker akzeptiert göttliche Macht nicht als unerklärbare oder unkontrollierbar
 
 ## Asmodeus
 
-Folkers Verhältnis zu Asmodeus ist ein kalkulierter Vertrag, keine devotional gelebte Unterwerfung. Asmodeus liefert ihm infernale Syntax, Schutz und Zugänge; Folkers Gegenleistung ist eine zukünftige „Tür“, deren Öffnung er nicht verhindern wird. Folker glaubt, die Kosten durch präzise Formulierungen und Begrenzungen kontrollieren zu können.
+Folkers Verhältnis zu [Asmodeus](religion/Lord-of-the-Hells.md) ist ein kalkulierter Vertrag, keine devotional gelebte Unterwerfung. Asmodeus liefert ihm infernale Syntax, Schutz und Zugänge; Folkers Gegenleistung ist eine zukünftige „Tür“, deren Öffnung er nicht verhindern wird. Folker glaubt, die Kosten durch präzise Formulierungen und Begrenzungen kontrollieren zu können.
 
 ## Stärken
 
@@ -59,7 +59,7 @@ Folkers Verhältnis zu Asmodeus ist ein kalkulierter Vertrag, keine devotional g
 - **Hybris: Er überschätzt, wie vollständig sich Menschen und metaphysische Systeme modellieren lassen.**
 - **Unterschätzt Entscheidungen, die bewusst irrational, selbstschädigend oder aus Bindung und Liebe getroffen werden.**
 - **Sein Denken braucht Kohärenz; Kontrollverlust und echte Mehrdeutigkeit sind gefährlicher für ihn als rohe Opposition.**
-- **Sein Pakt mit Asmodeus ist ein Hebel gegen ihn, gerade weil Folker überzeugt ist, ihn sauber begrenzt zu haben.**
+- **Sein Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md) ist ein Hebel gegen ihn, gerade weil Folker überzeugt ist, ihn sauber begrenzt zu haben.**
 
 ## Auftreten am Tisch
 
@@ -90,7 +90,7 @@ Nach der Flucht aus [Zadash](orte/Zadash.md) kontaktierte Folker die Gruppe übe
 
 ## Herkunft
 
-Folker Lighttrapper wuchs am Rand von Rexxentrum in einer Familie auf, die mit den großen Machtzentren der Stadt kaum Berührung hatte. Sein Vater arbeitete als Laternenwart für die Stadt und kümmerte sich um jene unscheinbare Infrastruktur, die nachts einfach funktionieren musste. Seine Mutter war gläubig, ohne fanatisch zu sein. Für sie gehörten Tempel, Gebete und kleine Rituale selbstverständlich zum Alltag.
+Folker Lighttrapper wuchs am Rand von [Rexxentrum](orte/Rexxentrum.md) in einer Familie auf, die mit den großen Machtzentren der Stadt kaum Berührung hatte. Sein Vater arbeitete als Laternenwart für die Stadt und kümmerte sich um jene unscheinbare Infrastruktur, die nachts einfach funktionieren musste. Seine Mutter war gläubig, ohne fanatisch zu sein. Für sie gehörten Tempel, Gebete und kleine Rituale selbstverständlich zum Alltag.
 
 Schon als Kind interessierte Folker weniger das Leuchten selbst als die Frage, warum es entstand und unter welchen Bedingungen es sich erhalten ließ. Er fing Glühwürmchen, experimentierte mit phosphoreszierenden Stoffen und versuchte, magisches Licht länger in Kristallen oder Gläsern zu halten. Sein späterer Beiname entstand aus genau dieser Neigung: Ein Mitschüler verspottete ihn als „Lighttrapper“, nachdem Folker in einer Übung einen Lichtzauber ungewöhnlich lange in einem Kristall gebunden hatte. Folker behielt den Namen, weil er präzise beschrieb, was ihn interessierte: etwas Flüchtiges so weit zu verstehen, dass man es festhalten konnte.
 
@@ -116,7 +116,7 @@ Diese Haltung machte ihn für Forschungsgruppen interessant, die mit sensiblen o
 
 Der Wendepunkt seiner Forschung kam mit dem Zugang zu dunamantischem und luxonbezogenem Material. Zum ersten Mal begegnete Folker einem metaphysischen Phänomen, das in religiösen Begriffen beschrieben wurde und sich zugleich messbar verhielt. Resonanz ließ sich verstärken, abschwächen, verschieben und unter bestimmten Bedingungen wiederholen. Erinnerungen, Zeit und Identität hinterließen Muster.
 
-Für Folker war das keine Widerlegung des Luxon und auch kein Beweis, dass Kryn-Glaube bedeutungslos sei. Es war etwas für ihn noch Wichtigeres: ein Hinweis darauf, dass selbst das, was Kulturen als heilig und transzendent betrachteten, strukturelle Eigenschaften besaß.
+Für Folker war das keine Widerlegung des [Luxon](religion/Luxon.md) und auch kein Beweis, dass Kryn-Glaube bedeutungslos sei. Es war etwas für ihn noch Wichtigeres: ein Hinweis darauf, dass selbst das, was Kulturen als heilig und transzendent betrachteten, strukturelle Eigenschaften besaß.
 
 Daraus entstand seine zentrale Hypothese. Göttliche Bindung musste nicht unangreifbar sein. Wenn Gebet, Segen, Weihe und Wiederkehr Spuren und Resonanzen erzeugten, dann musste es prinzipiell möglich sein, diese Verbindung zu überlagern oder zu unterbrechen. Nicht den Gott zu töten, sondern die Leitung zu stören.
 
@@ -124,7 +124,7 @@ Diese Idee wurde zum intellektuellen Vorläufer von [Divine Echo](10-Projekt-VES
 
 ## Der Pakt mit Asmodeus
 
-Folker suchte Asmodeus nicht aus Verehrung auf. Er suchte ihn, weil infernale Magie genau jene Bereiche systematisiert, die ihn interessierten: Bindung, Verpflichtung, Zugriff und die präzise Definition dessen, was eine Vereinbarung erlaubt. Für Folker war ein Pakt deshalb kein Glaubensakt, sondern der Versuch, auf Wissen zuzugreifen, das die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) allein nicht besaß.
+Folker suchte [Asmodeus](religion/Lord-of-the-Hells.md) nicht aus Verehrung auf. Er suchte ihn, weil infernale Magie genau jene Bereiche systematisiert, die ihn interessierten: Bindung, Verpflichtung, Zugriff und die präzise Definition dessen, was eine Vereinbarung erlaubt. Für Folker war ein Pakt deshalb kein Glaubensakt, sondern der Versuch, auf Wissen zuzugreifen, das die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) allein nicht besaß.
 
 Die Vereinbarung entstand nach längerer Beschäftigung mit versiegelten infernalen Texten und Ritualformen. Als Asmodeus schließlich antwortete, behandelte Folker die Begegnung nicht wie eine Audienz bei einer Gottheit. Er stellte Fragen, verlangte Definitionen und verhandelte Grenzen. Asmodeus ließ ihn gewähren. Nicht weil Folker ihm ebenbürtig gewesen wäre, sondern weil dessen Vorhaben für die Hells einen eigenen Wert besaß.
 

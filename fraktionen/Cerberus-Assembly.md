@@ -4,10 +4,20 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
 | **Typ** | Magierrat des [Dwendalian Empire](Dwendalian-Empire.md) |
-| **Sitz** | Rexxentrum |
+| **Sitz** | [Rexxentrum](../orte/Rexxentrum.md) |
 | **Rolle in der Kampagne** | Träger von Projekt VESTRIS; Hauptgegner der Gruppe. |
+| **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Cerberus_Assembly) |
+
+## Soft Canon
+
+- Konklave mächtiger Magier mit Zentrum in [Rexxentrum](../orte/Rexxentrum.md). Entstand 568–570 PD aus dem Machtkampf zwischen magischem Adel des [Empire](Dwendalian-Empire.md) und des besiegten Julous Dominion (Eve of Crimson Midnight). Die Häuser verbündeten sich und boten der Krone ihre Dienste gegen Straffreiheit an.
+- Martinet Ludinus Da'leth, ein Elf aus [Molaesmyr](../orte/Molaesmyr.md), vermittelte die Gründung. Er gehört der ersten Generation an, hat alle anderen überlebt und führt die Assembly.
+- Die Mitglieder tragen Archmage-Titel für Zuständigkeiten, etwa Domestic Protections (Ludinus Da'leth, unter dem Ashguard und Rockguard Garrison entstanden), Diplomatic Union (Athesias [Uludan](Uludan-Family.md)) oder Antiquity (früher Delilah Briarwood, nach deren Verstoßung Vess DeRogna).
+- Die Soltryce Academy in Rexxentrum ist das Ausbildungszentrum. In [Eiselcross](../orte/Eiselcross.md) betreibt die Assembly den Posten Balenpost, auf [Blightshore](../orte/Blightshore.md) [New Haxon](../orte/New-Haxon.md).
+- Mit der [Cobalt Soul](Cobalt-Soul.md) verbindet die Assembly seit über einem Jahrhundert ein System gegenseitiger Kontrolle, mal Zusammenarbeit, mal verdeckte Feindschaft.
+- **Abweichung der Kampagne:** Im Kanon stahl die Assembly vor dem Krieg mit Hilfe [Esseks](../npcs/Essek-Thelyss.md) zwei [Luxon Beacons](../religion/Luxon.md). Das gilt hier nicht in dieser Form; siehe `CAMPAIGN_WORKFLOW.md` Abschnitt 12.
 
 ## Struktur und Mittel
 
@@ -20,7 +30,7 @@
 
 ## Standorte
 
-- **Rexxentrum** – Sitz von [Trent Ikithon](../npcs/Trent-Ikithon.md) und [Folkers](../19-Folker-Lighttrapper-Backstory.md) Netzwerk; Folker wurde an der Soltryce Academy ausgebildet.
+- **[Rexxentrum](../orte/Rexxentrum.md)** – Sitz von [Trent Ikithon](../npcs/Trent-Ikithon.md) und [Folkers](../19-Folker-Lighttrapper-Backstory.md) Netzwerk; Folker wurde an der Soltryce Academy ausgebildet.
 - **[Zadash](../orte/Zadash.md), Halls of Erudition** – verdecktes Labor von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) Phase IV; als Standort weitgehend zerschlagen.
 - **Syrinlya, [Eiselcross](../orte/Eiselcross.md)** – stand bei der Rückreise der Gruppe unter Kontrolle der Assembly.
 

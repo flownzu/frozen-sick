@@ -4,16 +4,25 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
-| **Typ** | Orden im [Dwendalian Empire](Dwendalian-Empire.md), Ioun verbunden |
+| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
+| **Typ** | Orden im [Dwendalian Empire](Dwendalian-Empire.md), [Ioun](../religion/Knowing-Mentor.md) verbunden |
 | **Präsenz in der Kampagne** | [Zadash](../orte/Zadash.md), Umfeld des Valley Archive |
 | **Rolle in der Kampagne** | Verdeckte Verbündete der Gruppe über [Laisa Torven](../npcs/Laisa-Torven.md). |
+| **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Cobalt_Soul) |
+
+## Soft Canon
+
+- Die Library of the Cobalt Soul sammelt und bewahrt Wissen und macht es möglichst allen zugänglich, geleitet von [Ioun](../religion/Knowing-Mentor.md). Ihr weniger öffentlicher Auftrag: dieses Wissen gegen Korruption und Tyrannei einzusetzen. Die Kuratoren der **Cobalt Reserve** entscheiden im Stillen, welches Wissen zu gefährlich für die öffentlichen Archive ist.
+- Entstand nach der Calamity in [Wildemount](../orte/Wildemount.md), noch im Julous Dominion. Das [Empire](Dwendalian-Empire.md) ließ sie nach der Eroberung bestehen, um der Bevölkerung Kontinuität zu geben.
+- Die meisten Mitglieder sind Mönche, dazu Kleriker des Wissens, Barden, Kämpfer und viele Forscher und Archivare. Expositors ermitteln.
+- Mit der [Cerberus Assembly](Cerberus-Assembly.md) verbindet sie seit über einem Jahrhundert gegenseitige Kontrolle, mal Zusammenarbeit, mal verdeckte Gegnerschaft. Mit dem [Augen Trust](Augen-Trust.md) konkurriert sie um dieselben Informationen.
+- Sie unterhält eine Verbindung zur [Revelry](The-Revelry.md) und einen Tempel des Mentor in Ank'Harel ([Marquet](../orte/Marquet.md)).
 
 ## Kampagnenkanon
 
 - [Laisa Torven](../npcs/Laisa-Torven.md) ist offiziell der [Assembly](Cerberus-Assembly.md) verpflichtet, innerlich aber der Cobalt Soul zugewandt. [Teclis](../16-SC-Teclis-Aenerion.md) fand sie im [Valley Archive](../orte/Zadash.md); sie lieferte Hinweise und die Kanalisationskarte für die Flucht aus den Halls of Erudition.
 - [Liora](../15-SC-Liora.md) baute vor der Begegnung mit der Gruppe heimlich Kontakt zur Cobalt Soul auf, konkret zu Laisa.
-- Nach dem Bruch mit seinem Assembly-nahen Lehrer orientierte Teclis sich stärker an Cobalt Soul und Ioun.
+- Nach dem Bruch mit seinem Assembly-nahen Lehrer orientierte Teclis sich stärker an Cobalt Soul und [Ioun](../religion/Knowing-Mentor.md).
 - [Malriks](../npcs/Malrik-Dornell.md) letzte Nachricht vor Zadash meldete, dass die Cobalt Soul ermittelt und als Verräter bedrängt wird.
 
 ## Mitglieder und Kontakte

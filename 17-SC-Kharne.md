@@ -115,6 +115,7 @@ Falls [VESTRIS](10-Projekt-VESTRIS-Dossier.md) in Richtung Divine Echo und metap
 
 ## OPEN QUESTIONS – Noch offen zu härten
 
+- An welche Gottheit seine Tempest Domain gebunden ist; der D&D-Beyond-Bogen nennt keine (Stand 08.10.2026).
 - Ob sein Glaube eher Rettungsanker, Verpflichtung oder zusätzliches Konfliktfeld ist.
 - Ob er in der [Assembly](fraktionen/Cerberus-Assembly.md) noch lebende Kontakte, Feinde oder Schuldzeugen hat.
 - Welche konkrete Handlung aus seiner Vergangenheit ihn bis heute am stärksten verfolgt.

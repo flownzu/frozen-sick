@@ -4,12 +4,12 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
 | **Spezies/Geschlecht** | Drow (weiblich), Umavi |
 | **Ort** | [Rosohna](../orte/Rosohna.md) |
 | **Fraktion** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
 | **Rolle** | Herrscherin der Kryn Dynasty. |
-| **Wesen** | Würdevoll, ideologisch stark vom Luxon geprägt, politisch vorsichtig. |
+| **Wesen** | Würdevoll, ideologisch stark vom [Luxon](../religion/Luxon.md) geprägt, politisch vorsichtig. |
 
 ## Kampagnenkanon
 

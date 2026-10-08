@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Quelle** | Campaign original |
-| **Lage** | Abgelegene Siedlung an der Ostküste Wildemounts |
+| **Lage** | Abgelegene Siedlung an der Ostküste [Wildemounts](Wildemount.md) |
 | **Rolle in der Kampagne** | Mutmaßlicher Testort der [Assembly](../fraktionen/Cerberus-Assembly.md) (Akt II). |
 | **Zustand** | Verlassen; Bewohner verschwunden. |
 

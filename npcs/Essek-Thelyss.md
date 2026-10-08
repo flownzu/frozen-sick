@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – campaign modified |
+| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
 | **Spezies/Geschlecht** | Drow (männlich) |
 | **Ort** | [Rosohna](../orte/Rosohna.md) |
 | **Fraktion** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |

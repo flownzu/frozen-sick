@@ -109,7 +109,7 @@
 
 - Nora gibt Weißbart ihren Moonstone zurück, was den Abschied besonders emotional macht.
 - Das erbeutete Schiff wird mit einem alten Ersatzsegel getarnt.
-- Die Vorräte werden knapp, weshalb die Gruppe an der Ostküste Wildemounts in [Graukiel](orte/Graukiel.md) anlegt.
+- Die Vorräte werden knapp, weshalb die Gruppe an der Ostküste [Wildemounts](orte/Wildemount.md) in [Graukiel](orte/Graukiel.md) anlegt.
 - Die Siedlung wirkt nicht zerstört, sondern gezielt entleert; kristalline Rückstände und eine flächige Chronurgy-Aura machen den Ort unheimlich.
 - Ein verbranntes Pergamentfragment aus einem getarnten Beobachtungslager deutet darauf hin, dass Graukiel als geeigneter Ort für eine „Anwendung“ eingestuft wurde; zudem nimmt die Gruppe die graue Katze [Mauzi](npcs/Mauzi.md) mit.
 
@@ -165,7 +165,7 @@
 - Auf dem Weg durch [Xhorhas](orte/Xhorhas.md) trifft die Gruppe auf Pilger, deren Begegnung [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit erneut berührt.
 - Ein alter Luxon-Resonanzort löst in Nym eine Vision aus, in der er den Namen seines Mörders erfährt: [Nasim](npcs/Nasim-Wisetree.md).
 - Kurz darauf wird die Gruppe von Schattenwesen angegriffen, als hätte der Ort etwas auf sie aufmerksam gemacht.
-- Trotz aller Gefahren erreicht die Gruppe schließlich [Rosohna](orte/Rosohna.md), während [Teclis](16-SC-Teclis-Aenerion.md) zusätzlich eine brisante Nachricht aus Rexxentrum erhält.
+- Trotz aller Gefahren erreicht die Gruppe schließlich [Rosohna](orte/Rosohna.md), während [Teclis](16-SC-Teclis-Aenerion.md) zusätzlich eine brisante Nachricht aus [Rexxentrum](orte/Rexxentrum.md) erhält.
 
 ## Wichtige Szenen
 
@@ -179,7 +179,7 @@
 
 - [Nym](12-SC-Nym-Lueltar.md) erhält erstmals einen konkreten Namen aus seiner Vergangenheit: [Nasim](npcs/Nasim-Wisetree.md).
 - Der Resonanzort reagiert stark auf Nym und scheint tiefere Zusammenhänge mit seiner Geschichte zu berühren.
-- Auch in Rexxentrum beginnt sich politischer Druck gegen die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aufzubauen.
+- Auch in [Rexxentrum](orte/Rexxentrum.md) beginnt sich politischer Druck gegen die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aufzubauen.
 
 ## Folgen zu diesem Zeitpunkt
 
@@ -228,7 +228,7 @@
 - Statt offener Straßen wählt die Gruppe die [Tiefpfade](orte/Xhorhas.md) unter der Penumbra-Flanke, um unauffällig ins [Empire](fraktionen/Dwendalian-Empire.md) zu gelangen.
 - Der Marsch durch enge, kalte Tunnel fordert Geduld, Koordination und Nerven.
 - Ein außer Kontrolle geratener Reitwurm zwingt die Gruppe zu einem heftigen Kampf im Untergrund.
-- Schließlich erreicht sie über einen verborgenen Ausgang bei Alfield das Umland von [Zadash](orte/Zadash.md) – und findet eine Stadt im Ausnahmezustand vor.
+- Schließlich erreicht sie über einen verborgenen Ausgang bei [Alfield](orte/Alfield.md) das Umland von [Zadash](orte/Zadash.md) – und findet eine Stadt im Ausnahmezustand vor.
 
 ## Wichtige Szenen
 
@@ -332,7 +332,7 @@
 
 ## Neue Erkenntnisse
 
-- Im Zentrum der Kammer befindet sich kein normaler Kern, sondern ein gefangener Luxon Beacon.
+- Im Zentrum der Kammer befindet sich kein normaler Kern, sondern ein gefangener [Luxon Beacon](religion/Luxon.md).
 - Der Resonator verbindet Dunamantie, Sporenleitungen und graviturge Apparaturen zu einer erschreckenden Maschine.
 - [Nasim](npcs/Nasim-Wisetree.md) ist nicht nur ein Gegner der Gruppe, sondern direkt mit [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit verknüpft.
 
@@ -351,7 +351,7 @@
 - Mit der Destabilisierung des Resonators bricht [Quorras](npcs/Vaeril-Quorra.md) verborgenes Phasenlabor in die Realität zurück.
 - Zwischen Versuchsliegen, Prototypen und Spuren gescheiterter Experimente findet die Gruppe schließlich Vaeril Quorra.
 - Quorra wird befreit, belastende Unterlagen werden gesichert und die Gruppe schlägt den vorbereiteten Fluchtweg durch die Kanalisation ein.
-- Über den Kalkschuppen entkommt sie aus [Zadash](orte/Zadash.md) und zieht sich mit Quorra in den Untergrund Richtung Alfield zurück.
+- Über den Kalkschuppen entkommt sie aus [Zadash](orte/Zadash.md) und zieht sich mit Quorra in den Untergrund Richtung [Alfield](orte/Alfield.md) zurück.
 
 ## Wichtige Szenen
 
@@ -364,7 +364,7 @@
 ## Neue Erkenntnisse
 
 - [Quorra](npcs/Vaeril-Quorra.md) selbst ist nicht nur Zeuge, sondern Teil eines erschütternden Forschungsapparats der [Assembly](fraktionen/Cerberus-Assembly.md).
-- Die gesicherten Unterlagen belegen den Missbrauch des Luxon Beacons und die VESTRIS-Forschung.
+- Die gesicherten Unterlagen belegen den Missbrauch des [Luxon Beacons](religion/Luxon.md) und die VESTRIS-Forschung.
 - Der vorbereitete Fluchtweg über die Kanalisation erweist sich als entscheidend für das Überleben der Gruppe.
 
 ## Folgen zu diesem Zeitpunkt
@@ -413,7 +413,7 @@
 - [Kharne](17-SC-Kharne.md) erreicht mit seiner Argumentation, dass die Frage nach einer direkten Audienz bei der [Bright Queen](npcs/Leylas-Kryn.md) nach oben weitergegeben wird.
 - Die Audienz ist zu diesem Zeitpunkt nicht möglich; Quorra bleibt bei der Gruppe, während die Aurora Watch sie beim Eintritt begleitet.
 - [Taz’na](npcs/Tazna-Bel-Vereth.md) begegnet der Gruppe kurz nach dem Tor, übernimmt offiziell die Verantwortung und führt sie zu einem Haus innerhalb Rosohnas; auf dem Weg versucht sie mögliche Verfolger abzuschütteln.
-- Im Haus berichtet die Gruppe Taz’na, dass im Labor in [Zadash](orte/Zadash.md) ein Luxon Beacon verwendet wurde.
+- Im Haus berichtet die Gruppe Taz’na, dass im Labor in [Zadash](orte/Zadash.md) ein [Luxon Beacon](religion/Luxon.md) verwendet wurde.
 - Taz’na bewertet die Lage mit diesen Informationen als äußerst brisant und kündigt an, sich noch für denselben Tag um eine Audienz bei der Bright Queen zu kümmern.
 - Taz’na erklärt, dass [Essek Thelyss](npcs/Essek-Thelyss.md) die Untersuchung der Tunnelanlagen unter Rosohna anführt und [Ryxxar](18-SC-Ryxxar.md) dabei faktisch seine rechte Hand war.
 - Sie offenbart, dass Ryxxar vor ein bis zwei Wochen in den Tunnelanlagen verschwunden ist; mehrere Versuche, ihn aufzuspüren, blieben erfolglos.
@@ -422,7 +422,7 @@
 ## Neue Erkenntnisse
 
 - Eine unmittelbare Audienz bei der [Bright Queen](npcs/Leylas-Kryn.md) ist bei der Rückkehr nicht verfügbar.
-- [Taz’na](npcs/Tazna-Bel-Vereth.md) weiß nun, dass ein Luxon Beacon im Zadash-Labor verwendet wurde, und hält die daraus entstehende Lage für äußerst brisant.
+- [Taz’na](npcs/Tazna-Bel-Vereth.md) weiß nun, dass ein [Luxon Beacon](religion/Luxon.md) im Zadash-Labor verwendet wurde, und hält die daraus entstehende Lage für äußerst brisant.
 - [Essek Thelyss](npcs/Essek-Thelyss.md) führt die Untersuchungen der Tunnelanlagen unter [Rosohna](orte/Rosohna.md) an; [Ryxxar](18-SC-Ryxxar.md) arbeitete dort eng an seiner Seite.
 - Ryxxar gilt seit ein bis zwei Wochen als vermisst. Bereits unternommene Suchversuche blieben ohne Erfolg.
 
@@ -446,7 +446,7 @@
 - [Liora](15-SC-Liora.md) zeigte den anderen die Fassung „Liora_VESTRIS_Forschungsakte mit Vermerk.docx“ mit ihrer Rekonstruktion der Phasen I bis V und den Feldakten zu [Graukiel](orte/Graukiel.md).
 - [Essek](npcs/Essek-Thelyss.md) wollte bei der Anhörung vor der [Bright Queen](npcs/Leylas-Kryn.md) anwesend sein. Die Gruppe erklärte, dass diese Entscheidung der Bright Queen obliegt; sie sagte ihm die Teilnahme nicht zu.
 - Essek versprach Hilfe bei der Suche nach [Ryxxar](18-SC-Ryxxar.md), insbesondere die Bereitstellung der Berichte über bisherige Suchaktionen. Eine Übergabe der Berichte fand nach dem bestätigten Spielbericht noch nicht statt.
-- Vor seinem Abschied bedankte Essek sich nochmals für die heldenhaften Taten der Charaktere in [Zadash](orte/Zadash.md). Vom dort verwendeten Luxon Beacon erfuhr er nichts.
+- Vor seinem Abschied bedankte Essek sich nochmals für die heldenhaften Taten der Charaktere in [Zadash](orte/Zadash.md). Vom dort verwendeten [Luxon Beacon](religion/Luxon.md) erfuhr er nichts.
 - Anschließend suchte die Gruppe nach Möglichkeiten, Ryxxar zu finden. Die Kontaktaufnahme erfolgte mit Message, wie vom DM berichtet. Ryxxars Antwort gelangte durch das Phasenfeld eine Minute verzögert zu den Charakteren und enthielt eine Warnung vor Essek. Der genaue Wortlaut ist nicht überliefert.
 
 ## Neue Erkenntnisse

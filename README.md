@@ -59,7 +59,7 @@ Der Zugriff besteht nur, solange die Welt läuft und der DM als GM im Browser ei
 
 ## Kanon-Baseline
 
-Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon ist die bevorzugte Ausgangsbasis für NPCs, Orte, Fraktionen und Weltwissen, solange unser eigener Kampagnenkanon ihn nicht bewusst überschreibt. Ab Kampagnenbeginn bildet Frozen Sick eine eigene Continuity; späterer offizieller Kanon wird nicht automatisch rückwirkend übernommen. Externe Recherche folgt den Regeln in `CAMPAIGN_WORKFLOW.md`.
+Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon ist die bevorzugte Ausgangsbasis für NPCs, Orte, Fraktionen und Weltwissen, solange unser eigener Kampagnenkanon ihn nicht bewusst überschreibt. Divergenzpunkt ist der Kriegsausbruch zwischen Empire und Dynasty (kanonisch 3. Fessuran 835 PD). Davor gilt veröffentlichter Kanon als Soft Canon, danach eine eigene Continuity; die Mighty Nein existieren in dieser Timeline nicht. Orte, Fraktionen und Religion sind als Soft Canon in der Wissensbasis hinterlegt. Externe Recherche folgt den Regeln in `CAMPAIGN_WORKFLOW.md`.
 
 ## Wissensbasis – wohin gehört was?
 
@@ -75,6 +75,7 @@ Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon is
 | Kampagnenrelevante NPCs | [`npcs/`](npcs/), Übersicht [`20-NPCs.md`](20-NPCs.md) |
 | Fraktionen und Institutionen | [`fraktionen/`](fraktionen/), Übersicht [`21-Fraktionen.md`](21-Fraktionen.md) |
 | Orte | [`orte/`](orte/), Übersicht [`22-Orte.md`](22-Orte.md) |
+| Götter und Glaube | [`religion/`](religion/), Übersicht [`23-Religion.md`](23-Religion.md) |
 | Spielbare Session-Prep | [`sessions/`](sessions/) |
 | Arbeitsregeln | [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) |
 | Dauerhafte kreative DM-Präferenzen | [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) |
