@@ -14,12 +14,12 @@
 
 ## Kurzprofil
 
-Gottheit des Lichts, der Wiedergeburt und der Möglichkeit, verehrt von der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md). Die Luxon Beacons sind ihr heiligster Besitz. Der Glaube kennt die Consecution, ein Ritual der Wiedergeburt: Seelen kehren durch die Beacons in neuen Leben wieder und können Erinnerungen an frühere Leben zurückgewinnen.
+Gottheit des Lichts, der Wiedergeburt und der Möglichkeit, verehrt von der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md). Die [Luxon Beacons](../artefakte/Luxon-Beacons.md) sind ihr heiligster Besitz. Der Schöpfungsmythos steht in [Die Gründung](../geschichte/Gruendung.md). Der Glaube kennt die Consecution, ein Ritual der Wiedergeburt: Seelen kehren durch die Beacons in neuen Leben wieder und können Erinnerungen an frühere Leben zurückgewinnen.
 
 ## Kampagnenbezug
 
 - Staatsglaube der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md); Ritual und Prüfung im Tempel des Luxon in [Jigow](../orte/Jigow.md) durch [Vurelis Xol’Daeth](../npcs/Vurelis-Xol-Daeth.md).
-- Bei der ersten Audienz sprach [Leylas](../npcs/Leylas-Kryn.md) über die verstummten Beacons. Im Resonator der Halls of Erudition in [Zadash](../orte/Zadash.md) war ein Luxon Beacon gefangen.
+- Bei der ersten Audienz sprach [Leylas](../npcs/Leylas-Kryn.md) über die verstummten Beacons. Im Resonator der Halls of Erudition in [Zadash](../orte/Zadash.md) war ein [Luxon Beacon](../artefakte/Luxon-Beacons.md) gefangen.
 - **DM-Wahrheit:** VESTRIS Phase III lief in luxon-resonanten Strukturen unter [Rosohna](../orte/Rosohna.md); siehe [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md).
 - [Nym](../12-SC-Nym-Lueltar.md) ist Sohn einer Luxon-Gläubigen, hat keine Erinnerung an ein früheres Leben und erlebte an einem Luxon-Resonanzort seine Vision.
 - [Taz’na](../npcs/Tazna-Bel-Vereth.md) ist tief im Glauben an den Luxon verwurzelt.

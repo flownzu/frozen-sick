@@ -10,7 +10,7 @@
 
 ## Kurzprofil
 
-Die Welt der Kampagne. Ihre Geschichte gliedert sich in die Gründung, das Age of Arcanum, das mit der Calamity endete, und die Era of Reclamation. Jahre werden ab der Divergence gezählt (PD, Post-Divergence). Ein Jahr hat 328 Tage in elf Monaten; die Woche hat sieben Tage.
+Die Welt der Kampagne. Ihre Geschichte gliedert sich in die Gründung, das [Age of Arcanum](../geschichte/Age-of-Arcanum.md), das mit der [Calamity](../geschichte/Calamity.md) endete, und die Era of Reclamation. Jahre werden ab der [Divergence](../geschichte/Divergence.md) gezählt (PD, Post-Divergence). Ein Jahr hat 328 Tage in elf Monaten; die Woche hat sieben Tage.
 
 ## Kontinente
 
@@ -18,7 +18,7 @@ Die Welt der Kampagne. Ihre Geschichte gliedert sich in die Gründung, das Age o
 - [Tal’Dorei](Tal-Dorei.md) – nordwestlich, über den Shearing Channel
 - [Marquet](Marquet.md) – südwestlich von Tal'Dorei
 - [Issylra](Issylra.md) – nordwestlich von Tal'Dorei, mit Vasselheim
-- Domunas / Shattered Teeth – Reste eines Kontinents aus dem Age of Arcanum
+- Domunas / Shattered Teeth – Reste eines Kontinents aus dem [Age of Arcanum](../geschichte/Age-of-Arcanum.md)
 
 ## Monate
 

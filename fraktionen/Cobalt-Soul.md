@@ -13,7 +13,7 @@
 ## Soft Canon
 
 - Die Library of the Cobalt Soul sammelt und bewahrt Wissen und macht es möglichst allen zugänglich, geleitet von [Ioun](../religion/Knowing-Mentor.md). Ihr weniger öffentlicher Auftrag: dieses Wissen gegen Korruption und Tyrannei einzusetzen. Die Kuratoren der **Cobalt Reserve** entscheiden im Stillen, welches Wissen zu gefährlich für die öffentlichen Archive ist.
-- Entstand nach der Calamity in [Wildemount](../orte/Wildemount.md), noch im Julous Dominion. Das [Empire](Dwendalian-Empire.md) ließ sie nach der Eroberung bestehen, um der Bevölkerung Kontinuität zu geben.
+- Entstand nach der [Calamity](../geschichte/Calamity.md) in [Wildemount](../orte/Wildemount.md), noch im Julous Dominion. Das [Empire](Dwendalian-Empire.md) ließ sie nach der Eroberung bestehen, um der Bevölkerung Kontinuität zu geben.
 - Die meisten Mitglieder sind Mönche, dazu Kleriker des Wissens, Barden, Kämpfer und viele Forscher und Archivare. Expositors ermitteln.
 - Mit der [Cerberus Assembly](Cerberus-Assembly.md) verbindet sie seit über einem Jahrhundert gegenseitige Kontrolle, mal Zusammenarbeit, mal verdeckte Gegnerschaft. Mit dem [Augen Trust](Augen-Trust.md) konkurriert sie um dieselben Informationen.
 - Sie unterhält eine Verbindung zur [Revelry](The-Revelry.md) und einen Tempel des Mentor in Ank'Harel ([Marquet](../orte/Marquet.md)).

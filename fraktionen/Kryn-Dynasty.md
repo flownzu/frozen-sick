@@ -13,7 +13,7 @@
 
 ## Soft Canon
 
-- Gegründet von Drow, die sich von der [Spider Queen](../religion/Spider-Queen.md) ab- und dem [Luxon](../religion/Luxon.md) zuwandten; erste Nation, die sich nach der Calamity im Norden von [Xhorhas](../orte/Xhorhas.md) erhob. Sie hat Goblinoide, Orks, Echsenmenschen, Kobolde, Tieflinge und Riesen eingegliedert.
+- Gegründet von Drow, die sich von der [Spider Queen](../religion/Spider-Queen.md) ab- und dem [Luxon](../religion/Luxon.md) zuwandten; erste Nation, die sich nach der [Calamity](../geschichte/Calamity.md) im Norden von [Xhorhas](../orte/Xhorhas.md) erhob. Sie hat Goblinoide, Orks, Echsenmenschen, Kobolde, Tieflinge und Riesen eingegliedert.
 - Dunamancer halten die Städte der Dynasty im Schatten oder in fast ewiger Nacht.
 - Die Macht liegt in den Dens. Von zwölf adligen Dens herrschen drei, [Den Kryn](Den-Kryn.md), [Den Mirimm](Den-Mirimm.md) und [Den Thelyss](Den-Thelyss.md), und kontrollieren den Zugang zur Consecution. Weitere adlige Dens sind etwa Duendalos (gegründet von einer wiedergeborenen Seele aus dem dwendalischen Königshaus), Hythenos und Icozrin (Stahlverarbeitung).
 - **Umavi** sind „vollkommene Seelen“, die viele Leben durch Consecution durchlaufen haben. Sie führen die drei herrschenden Dens, leiten die Consecution, deuten Beacon-Funde und schreiben die Schrift des Luxon-Glaubens. Viele beherrschen Dunamantie.
@@ -27,7 +27,7 @@
 - **Dunamantie und Tunneluntersuchung** – [Essek Thelyss](../npcs/Essek-Thelyss.md) ist hochrangiger Dunamantie-Experte und leitet die Untersuchung der Tunnelanlagen unter [Rosohna](../orte/Rosohna.md) bzw. die Spurensicherung dort.
 - **[Aurora Watch](Aurora-Watch.md)** – Heer und Gendarmerie der Dynasty; eigenes Dossier.
 - **Luxon-Glaube** – Der Tempel des Luxon in [Jigow](../orte/Jigow.md) ist Ort von Ritual und Prüfung; [Vurelis Xol’Daeth](../npcs/Vurelis-Xol-Daeth.md) ist dort Ansprechpartner der Dynasty.
-- **Beacons** – Bei der ersten Audienz sprach Leylas über die verstummten Beacons. Im Resonator der [Halls of Erudition](../orte/Zadash.md) war ein [Luxon Beacon](../religion/Luxon.md) gefangen. Nach dem VESTRIS-Dossier erklärt die Resonator-Struktur die Störungen im Kryn-Netzwerk.
+- **Beacons** – Bei der ersten Audienz sprach Leylas über die verstummten Beacons. Im Resonator der [Halls of Erudition](../orte/Zadash.md) war ein [Luxon Beacon](../artefakte/Luxon-Beacons.md) gefangen. Nach dem VESTRIS-Dossier erklärt die Resonator-Struktur die Störungen im Kryn-Netzwerk.
 - **Militär** – Kryn-Krieger griffen auf See zugunsten der Gruppe ein; in den [Tiefpfaden](../orte/Xhorhas.md) unter der Penumbra traf die Gruppe auf einen verletzten Reitwurm der Dynasty.
 - **Waffenkammer der Bright Queen** – wurde für die Zadash-Mission geöffnet.
 

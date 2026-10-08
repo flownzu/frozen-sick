@@ -12,7 +12,7 @@
 
 ## Kurzprofil
 
-Land östlich der Penumbra Range, vor der Calamity Miskath Strand genannt. Arkane Flüche aus der Calamity prägen es: schwebende Inseln, ewig brennende Wälder, Schwerkraftanomalien, giftige Pilzkolonien, Blitzwinde und Risse in die Ethereal Plane. Es gibt nur zwei dauerhafte Siedlungen.
+Land östlich der Penumbra Range, vor der [Calamity](../geschichte/Calamity.md) Miskath Strand genannt. Arkane Flüche aus der Calamity prägen es: schwebende Inseln, ewig brennende Wälder, Schwerkraftanomalien, giftige Pilzkolonien, Blitzwinde und Risse in die Ethereal Plane. Es gibt nur zwei dauerhafte Siedlungen.
 
 ## Siedlungen
 
@@ -28,7 +28,7 @@ Land östlich der Penumbra Range, vor der Calamity Miskath Strand genannt. Arkan
 ## Gesellschaft
 
 - Eine Minderheit sind Hollow Ones: Menschen, die die Magie der Region ohne ihre ganze Seele zurückbrachte.
-- Vor rund 700 Jahren wurde am Fuß der Penumbra Range auf Blightshore-Seite mindestens ein [Luxon Beacon](../religion/Luxon.md) gefunden.
+- Vor rund 700 Jahren wurde am Fuß der Penumbra Range auf Blightshore-Seite mindestens ein [Luxon Beacon](../artefakte/Luxon-Beacons.md) gefunden.
 
 ## Kampagnenbezug
 

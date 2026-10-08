@@ -14,7 +14,7 @@
 
 ## Kurzprofil
 
-Gott der Gifte, Assassinen und Dunkelheit, Schöpfer der Schlangen und der Yuan-ti. Die meisten seiner Anhänger wurden in der Calamity vernichtet; Überlebende liegen in selbst herbeigeführter Starre oder werden von den Anhängern der [Spider Queen](Spider-Queen.md) und des [Crawling King](Crawling-King.md) gejagt.
+Gott der Gifte, Assassinen und Dunkelheit, Schöpfer der Schlangen und der Yuan-ti. Die meisten seiner Anhänger wurden in der [Calamity](../geschichte/Calamity.md) vernichtet; Überlebende liegen in selbst herbeigeführter Starre oder werden von den Anhängern der [Spider Queen](Spider-Queen.md) und des [Crawling King](Crawling-King.md) gejagt.
 
 ## Kampagnenbezug
 

@@ -19,7 +19,7 @@
 
 ## Landschaften
 
-- **Barbed Fields** – Schauplatz der letzten Schlachten der Calamity, heute gefährliches Ödland zwischen Penumbra Range und Vermaloc Wildwood; Straßen um die Felder verbinden [Rosohna](Rosohna.md), [Bazzoxan](Bazzoxan.md) und den Wandering Oak's Grove (ein von Dryaden der [Wildmother](../religion/Wildmother.md) gehüteter Hain).
+- **Barbed Fields** – Schauplatz der letzten Schlachten der [Calamity](../geschichte/Calamity.md), heute gefährliches Ödland zwischen Penumbra Range und Vermaloc Wildwood; Straßen um die Felder verbinden [Rosohna](Rosohna.md), [Bazzoxan](Bazzoxan.md) und den Wandering Oak's Grove (ein von Dryaden der [Wildmother](../religion/Wildmother.md) gehüteter Hain).
 - **Brokenveil Marsh** – Sumpf in den Brokenveil Bluffs, durch den [Urzin](Urzin.md) zieht.
 - **Sorrowseep Waters** – auffallend klarer See; südlich davon das Grasland der [Many Hosts of Igrathad](../fraktionen/Many-Hosts-of-Igrathad.md).
 - **Iothia Moorland** – Hügel, Sümpfe und Seen im Westen-Zentrum; beansprucht vom Dolorav-Stamm und dem [Koshtask-Clan](../fraktionen/Koshtask-Clan.md).

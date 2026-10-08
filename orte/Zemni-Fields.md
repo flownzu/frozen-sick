@@ -12,7 +12,7 @@
 
 ## Kurzprofil
 
-Geburtsland des [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md). Sprache und Kultur des Empire gehen auf Zeidel zurück, eine der gelehrten Gesellschaften des Age of Arcanum. Die Region liegt um [Rexxentrum](Rexxentrum.md) im Norden des Empire.
+Geburtsland des [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md). Sprache und Kultur des Empire gehen auf Zeidel zurück, eine der gelehrten Gesellschaften des [Age of Arcanum](../geschichte/Age-of-Arcanum.md). Die Region liegt um [Rexxentrum](Rexxentrum.md) im Norden des Empire.
 
 ## Städte und Orte
 

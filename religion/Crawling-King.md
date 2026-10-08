@@ -14,7 +14,7 @@
 
 ## Kurzprofil
 
-Gott der Folterer, Sklavenhalter und Kerkermeister. Die Gänge unter der Welt gelten als Spuren seiner Tränen; sein Reich ist ein Netz tödlicher Höhlen. In der Calamity von [Dawnfather](Dawnfather.md) und [Everlight](Everlight.md) besiegt.
+Gott der Folterer, Sklavenhalter und Kerkermeister. Die Gänge unter der Welt gelten als Spuren seiner Tränen; sein Reich ist ein Netz tödlicher Höhlen. In der [Calamity](../geschichte/Calamity.md) von [Dawnfather](Dawnfather.md) und [Everlight](Everlight.md) besiegt.
 
 ## Kampagnenbezug
 

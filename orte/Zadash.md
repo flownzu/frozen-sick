@@ -39,7 +39,7 @@ Bei Pumat Sol kaufte die Gruppe Ausrüstung und erhielt ein Empfehlungsschreiben
 
 - Lioras Arbeitsplatz; sie verschaffte sich dort eine unauffällige Position, um die Assembly von innen zu beobachten.
 - **Zugang:** Infiltration zum Wachwechsel über Lioras Identifikationskristall, durch den Ostflügel und die Bibliothek mit patrouillierenden magischen Sensoraugen. Im Hausmeisterraum liegt ein verborgener Mechanismus zu den tieferen Bereichen.
-- **Resonatorraum im Tiefenkeller:** Kampf gegen [Nasim Wisetree](../npcs/Nasim-Wisetree.md) und Crimson Helmed Horrors. Der Resonator enthielt einen gefangenen [Luxon Beacon](../religion/Luxon.md) und verband Dunamantie, Sporenleitungen und graviturge Apparaturen. Nach Nasims Fall geriet er in kritische Instabilität; Teclis stabilisierte ihn teilweise mit dem Fractured Eye of Ioun.
+- **Resonatorraum im Tiefenkeller:** Kampf gegen [Nasim Wisetree](../npcs/Nasim-Wisetree.md) und Crimson Helmed Horrors. Der Resonator enthielt einen gefangenen [Luxon Beacon](../artefakte/Luxon-Beacons.md) und verband Dunamantie, Sporenleitungen und graviturge Apparaturen. Nach Nasims Fall geriet er in kritische Instabilität; Teclis stabilisierte ihn teilweise mit dem Fractured Eye of Ioun.
 - **Phasenlabor:** lag in einer temporalen Phasenverschiebung und manifestierte sich mit der Destabilisierung des Resonators. Die Gruppe fand Versuchsliegen, Prototypen und [Quorra](../npcs/Vaeril-Quorra.md) mit dunamantischer Halskrause und sicherte Logbücher, Protokolle und Kalibrierungsdaten.
 - Projektlogik der Phase IV: [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md).
 

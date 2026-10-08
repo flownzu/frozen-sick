@@ -12,8 +12,8 @@
 
 ## Kurzprofil
 
-Großes Dorf am Fuß der Klippen am Nordende der Penumbra Range, unter dem schwarzen Tempel Betrayers' Rise, der in der Calamity Sitz der Dämonenfürsten war. Dämonische Vorstöße seit etwa 795 PD vertrieben die meisten Zivilisten; das Dorf steht unter Kriegsrecht der [Aurora Watch](../fraktionen/Aurora-Watch.md).
+Großes Dorf am Fuß der Klippen am Nordende der Penumbra Range, unter dem schwarzen Tempel Betrayers' Rise, der in der [Calamity](../geschichte/Calamity.md) Sitz der Dämonenfürsten war. Dämonische Vorstöße seit etwa 795 PD vertrieben die meisten Zivilisten; das Dorf steht unter Kriegsrecht der [Aurora Watch](../fraktionen/Aurora-Watch.md).
 
 ## Kampagnenbezug
 
-In der Kampagne bisher ohne Bezug.
+In der Kampagne bisher ohne Bezug. Im Soft Canon fanden Soldaten der [Aurora Watch](../fraktionen/Aurora-Watch.md) in den Tiefen des Tempels das Vestige Kiss of the [Changebringer](../religion/Changebringer.md) ([Vestiges of Divergence](../artefakte/Vestiges-of-Divergence.md)).

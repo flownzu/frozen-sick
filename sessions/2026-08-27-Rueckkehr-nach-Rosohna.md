@@ -452,7 +452,7 @@ Taz’na bewegt sich offen durch die Stadt und achtet genau darauf, wer euch sie
 
 - *Bei wenig Informationen:* „Ich kann nur für das eintreten, was ich zumindest benennen kann.“
 - *Für einen überprüfbaren Einstieg:* „Zeigt mir eine Sache, die ein unabhängiger Arkanist prüfen kann. Danach sagt ihr mir eine Sache, die nur Quorra bestätigen kann.“
-- *Zum Beacon:* „Ihr sagt, ein [Luxon Beacon](../religion/Luxon.md) wurde nicht nur untersucht, sondern als Teil der Maschine benutzt?“
+- *Zum Beacon:* „Ihr sagt, ein [Luxon Beacon](../artefakte/Luxon-Beacons.md) wurde nicht nur untersucht, sondern als Teil der Maschine benutzt?“
 - *Zu den Unterlagen:* „Wer weiß von diesen Dokumenten? Und wer weiß, dass ihr sie noch besitzt?“
 - *An Quorra:* „Was genau brauchte [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) von euch – und an welchem Punkt wusstet ihr, was ihr da ermöglicht?“
 
@@ -640,11 +640,11 @@ Nur für Dinge, die keiner einzelnen Szene sinnvoll zugeordnet werden können.
 
 ## Tatsächliche Ereignisse
 
-Die Gruppe erreichte [Rosohna](../orte/Rosohna.md) mit [Quorra](../npcs/Vaeril-Quorra.md). Am Tor überzeugte [Kharne](../17-SC-Kharne.md) die [Aurora Watch](../fraktionen/Aurora-Watch.md), einen Boten zur [Bright Queen](../npcs/Leylas-Kryn.md) zu schicken und um eine unmittelbare Audienz zu bitten. Eine sofortige Audienz war nicht möglich; die Gruppe durfte mit Quorra unter Begleitung der Aurora Watch eintreten. Kurz innerhalb der Stadt übernahm [Taz’na](../npcs/Tazna-Bel-Vereth.md) die Verantwortung, führte die Gruppe in ein geschütztes Haus und versuchte auf dem Weg mögliche Verfolger abzuschütteln. Dort sprach die Gruppe mit ihr über den im Zadash-Labor verwendeten [Luxon Beacon](../religion/Luxon.md). Taz’na kündigte an, noch am selben Tag eine Audienz bei der Bright Queen zu organisieren. Sie berichtete außerdem, dass [Essek](../npcs/Essek-Thelyss.md) die Tunneluntersuchungen unter Rosohna anführt, [Ryxxar](../18-SC-Ryxxar.md) dort faktisch seine rechte Hand war und Ryxxar vor ein bis zwei Wochen verschwand. Mehrere Suchversuche blieben erfolglos. Als Taz’na das Haus verlassen wollte, klopfte es an der Tür.
+Die Gruppe erreichte [Rosohna](../orte/Rosohna.md) mit [Quorra](../npcs/Vaeril-Quorra.md). Am Tor überzeugte [Kharne](../17-SC-Kharne.md) die [Aurora Watch](../fraktionen/Aurora-Watch.md), einen Boten zur [Bright Queen](../npcs/Leylas-Kryn.md) zu schicken und um eine unmittelbare Audienz zu bitten. Eine sofortige Audienz war nicht möglich; die Gruppe durfte mit Quorra unter Begleitung der Aurora Watch eintreten. Kurz innerhalb der Stadt übernahm [Taz’na](../npcs/Tazna-Bel-Vereth.md) die Verantwortung, führte die Gruppe in ein geschütztes Haus und versuchte auf dem Weg mögliche Verfolger abzuschütteln. Dort sprach die Gruppe mit ihr über den im Zadash-Labor verwendeten [Luxon Beacon](../artefakte/Luxon-Beacons.md). Taz’na kündigte an, noch am selben Tag eine Audienz bei der Bright Queen zu organisieren. Sie berichtete außerdem, dass [Essek](../npcs/Essek-Thelyss.md) die Tunneluntersuchungen unter Rosohna anführt, [Ryxxar](../18-SC-Ryxxar.md) dort faktisch seine rechte Hand war und Ryxxar vor ein bis zwei Wochen verschwand. Mehrere Suchversuche blieben erfolglos. Als Taz’na das Haus verlassen wollte, klopfte es an der Tür.
 
 ## Neue Spielerinformationen
 
-[Essek](../npcs/Essek-Thelyss.md) führt die Untersuchungen der Tunnelanlagen unter [Rosohna](../orte/Rosohna.md) an. [Ryxxar](../18-SC-Ryxxar.md) arbeitete dort eng an seiner Seite und gilt seit ein bis zwei Wochen als vermisst; mehrere Suchversuche waren erfolglos. [Taz’na](../npcs/Tazna-Bel-Vereth.md) weiß nun vom missbrauchten [Luxon Beacon](../religion/Luxon.md) im Zadash-Labor und bewertet die Lage als äußerst brisant.
+[Essek](../npcs/Essek-Thelyss.md) führt die Untersuchungen der Tunnelanlagen unter [Rosohna](../orte/Rosohna.md) an. [Ryxxar](../18-SC-Ryxxar.md) arbeitete dort eng an seiner Seite und gilt seit ein bis zwei Wochen als vermisst; mehrere Suchversuche waren erfolglos. [Taz’na](../npcs/Tazna-Bel-Vereth.md) weiß nun vom missbrauchten [Luxon Beacon](../artefakte/Luxon-Beacons.md) im Zadash-Labor und bewertet die Lage als äußerst brisant.
 
 ## Neue oder veränderte DM-Wahrheiten
 

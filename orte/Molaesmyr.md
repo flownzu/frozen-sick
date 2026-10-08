@@ -14,6 +14,8 @@
 
 Einst Zentrum eines mächtigen Elfenreichs im Norden, heute zerstörte Ruine im nördlichen Savalirwood am Boreal Omen River. Eine Seuche vernichtete Molaesmyr und verdarb den Wald; Überlebende gründeten [Bysaes Tyl](Bysaes-Tyl.md) oder gingen nach [Uthodurn](Uthodurn.md). Ihr Symbol, ein weißer Baum, lebt im Wappen Uthodurns fort.
 
+**Kaum bekannt (Soft Canon):** Die Verderbnis löste Ludinus Da'leth aus, als er 585 PD versuchte, über den Kristallbrunnen unter der Stadt Kontakt zu Predathos herzustellen. Seine Beteiligung blieb geheim; siehe [Predathos und Ruidus](../geschichte/Predathos-und-Ruidus.md).
+
 ## Kampagnenbezug
 
 In der Kampagne bisher ohne Bezug.

@@ -30,7 +30,7 @@ Kontinent östlich von [Tal'Dorei](Tal-Dorei.md), von dem ihn der kaum passierba
 - **Penumbra Range** – trennt Xhorhas von [Blightshore](Blightshore.md).
 - **Frigid Depths** – Eismeer zwischen Festland und [Eiselcross](Eiselcross.md).
 - **Lucidian Ocean** – südlich der Menagerie Coast.
-- **Shearing Channel** – Meerenge zu [Tal'Dorei](Tal-Dorei.md); die frühere Landbrücke zerbrach in der Calamity.
+- **Shearing Channel** – Meerenge zu [Tal'Dorei](Tal-Dorei.md); die frühere Landbrücke zerbrach in der [Calamity](../geschichte/Calamity.md).
 
 ## Kampagnenbezug
 

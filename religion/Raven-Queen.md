@@ -16,7 +16,7 @@
 
 ## Kurzprofil
 
-Göttin des Todes, des Schicksals und des Winters; wacht über den Übergang zwischen Leben und Tod. Sie war im Age of Arcanum eine Sterbliche, stieg zur Göttin auf und vernichtete den vorherigen Todesgott; ihr wahrer Name ist verloren. Ihre Anhänger suchen ihren Beistand im Tod und gegen den Fluch der Untoten.
+Göttin des Todes, des Schicksals und des Winters; wacht über den Übergang zwischen Leben und Tod. Sie war im [Age of Arcanum](../geschichte/Age-of-Arcanum.md) eine Sterbliche, stieg zur Göttin auf und vernichtete den vorherigen Todesgott; ihr wahrer Name ist verloren. Ihre Anhänger suchen ihren Beistand im Tod und gegen den Fluch der Untoten.
 
 ## Kampagnenbezug
 

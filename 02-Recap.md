@@ -332,7 +332,7 @@
 
 ## Neue Erkenntnisse
 
-- Im Zentrum der Kammer befindet sich kein normaler Kern, sondern ein gefangener [Luxon Beacon](religion/Luxon.md).
+- Im Zentrum der Kammer befindet sich kein normaler Kern, sondern ein gefangener [Luxon Beacon](artefakte/Luxon-Beacons.md).
 - Der Resonator verbindet Dunamantie, Sporenleitungen und graviturge Apparaturen zu einer erschreckenden Maschine.
 - [Nasim](npcs/Nasim-Wisetree.md) ist nicht nur ein Gegner der Gruppe, sondern direkt mit [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit verknüpft.
 
@@ -364,7 +364,7 @@
 ## Neue Erkenntnisse
 
 - [Quorra](npcs/Vaeril-Quorra.md) selbst ist nicht nur Zeuge, sondern Teil eines erschütternden Forschungsapparats der [Assembly](fraktionen/Cerberus-Assembly.md).
-- Die gesicherten Unterlagen belegen den Missbrauch des [Luxon Beacons](religion/Luxon.md) und die VESTRIS-Forschung.
+- Die gesicherten Unterlagen belegen den Missbrauch des [Luxon Beacons](artefakte/Luxon-Beacons.md) und die VESTRIS-Forschung.
 - Der vorbereitete Fluchtweg über die Kanalisation erweist sich als entscheidend für das Überleben der Gruppe.
 
 ## Folgen zu diesem Zeitpunkt
@@ -413,7 +413,7 @@
 - [Kharne](17-SC-Kharne.md) erreicht mit seiner Argumentation, dass die Frage nach einer direkten Audienz bei der [Bright Queen](npcs/Leylas-Kryn.md) nach oben weitergegeben wird.
 - Die Audienz ist zu diesem Zeitpunkt nicht möglich; Quorra bleibt bei der Gruppe, während die Aurora Watch sie beim Eintritt begleitet.
 - [Taz’na](npcs/Tazna-Bel-Vereth.md) begegnet der Gruppe kurz nach dem Tor, übernimmt offiziell die Verantwortung und führt sie zu einem Haus innerhalb Rosohnas; auf dem Weg versucht sie mögliche Verfolger abzuschütteln.
-- Im Haus berichtet die Gruppe Taz’na, dass im Labor in [Zadash](orte/Zadash.md) ein [Luxon Beacon](religion/Luxon.md) verwendet wurde.
+- Im Haus berichtet die Gruppe Taz’na, dass im Labor in [Zadash](orte/Zadash.md) ein [Luxon Beacon](artefakte/Luxon-Beacons.md) verwendet wurde.
 - Taz’na bewertet die Lage mit diesen Informationen als äußerst brisant und kündigt an, sich noch für denselben Tag um eine Audienz bei der Bright Queen zu kümmern.
 - Taz’na erklärt, dass [Essek Thelyss](npcs/Essek-Thelyss.md) die Untersuchung der Tunnelanlagen unter Rosohna anführt und [Ryxxar](18-SC-Ryxxar.md) dabei faktisch seine rechte Hand war.
 - Sie offenbart, dass Ryxxar vor ein bis zwei Wochen in den Tunnelanlagen verschwunden ist; mehrere Versuche, ihn aufzuspüren, blieben erfolglos.
@@ -422,7 +422,7 @@
 ## Neue Erkenntnisse
 
 - Eine unmittelbare Audienz bei der [Bright Queen](npcs/Leylas-Kryn.md) ist bei der Rückkehr nicht verfügbar.
-- [Taz’na](npcs/Tazna-Bel-Vereth.md) weiß nun, dass ein [Luxon Beacon](religion/Luxon.md) im Zadash-Labor verwendet wurde, und hält die daraus entstehende Lage für äußerst brisant.
+- [Taz’na](npcs/Tazna-Bel-Vereth.md) weiß nun, dass ein [Luxon Beacon](artefakte/Luxon-Beacons.md) im Zadash-Labor verwendet wurde, und hält die daraus entstehende Lage für äußerst brisant.
 - [Essek Thelyss](npcs/Essek-Thelyss.md) führt die Untersuchungen der Tunnelanlagen unter [Rosohna](orte/Rosohna.md) an; [Ryxxar](18-SC-Ryxxar.md) arbeitete dort eng an seiner Seite.
 - Ryxxar gilt seit ein bis zwei Wochen als vermisst. Bereits unternommene Suchversuche blieben ohne Erfolg.
 
@@ -446,7 +446,7 @@
 - [Liora](15-SC-Liora.md) zeigte den anderen die Fassung „Liora_VESTRIS_Forschungsakte mit Vermerk.docx“ mit ihrer Rekonstruktion der Phasen I bis V und den Feldakten zu [Graukiel](orte/Graukiel.md).
 - [Essek](npcs/Essek-Thelyss.md) wollte bei der Anhörung vor der [Bright Queen](npcs/Leylas-Kryn.md) anwesend sein. Die Gruppe erklärte, dass diese Entscheidung der Bright Queen obliegt; sie sagte ihm die Teilnahme nicht zu.
 - Essek versprach Hilfe bei der Suche nach [Ryxxar](18-SC-Ryxxar.md), insbesondere die Bereitstellung der Berichte über bisherige Suchaktionen. Eine Übergabe der Berichte fand nach dem bestätigten Spielbericht noch nicht statt.
-- Vor seinem Abschied bedankte Essek sich nochmals für die heldenhaften Taten der Charaktere in [Zadash](orte/Zadash.md). Vom dort verwendeten [Luxon Beacon](religion/Luxon.md) erfuhr er nichts.
+- Vor seinem Abschied bedankte Essek sich nochmals für die heldenhaften Taten der Charaktere in [Zadash](orte/Zadash.md). Vom dort verwendeten [Luxon Beacon](artefakte/Luxon-Beacons.md) erfuhr er nichts.
 - Anschließend suchte die Gruppe nach Möglichkeiten, Ryxxar zu finden. Die Kontaktaufnahme erfolgte mit Message, wie vom DM berichtet. Ryxxars Antwort gelangte durch das Phasenfeld eine Minute verzögert zu den Charakteren und enthielt eine Warnung vor Essek. Der genaue Wortlaut ist nicht überliefert.
 
 ## Neue Erkenntnisse

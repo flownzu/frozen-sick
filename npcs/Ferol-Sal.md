@@ -10,6 +10,10 @@
 | **Rolle** | Kanonischer untoter Forscher in Salsvault. |
 | **Status** | Von [Faith](../14-SC-Faith.md) getötet. |
 
+## Soft Canon
+
+Im Kanon leitete der Nekromant Ferol Sal [Salsvault](../orte/Eiselcross.md), das Seuchenlabor der fliegenden Stadt Aeor, in dem Frigid Woe als Waffe gegen die Streitkräfte der Götter entstand. Kurz vor dem Absturz setzte er eine Seuche frei, die die Toten als Untote zurückbrachte, und wurde selbst zum Wight. Jahrhundertelang arbeitete er vergeblich an einer Seuche, die die Götter selbst töten sollte, und verlor dabei Verstand und Erinnerung. Siehe [Aeor](../geschichte/Aeor.md).
+
 ## Notizen
 
 Eine Verhandlung war noch möglich, als [Faith](../14-SC-Faith.md) ihn tötete. Die Szene etablierte früh Faiths kompromisslose Haltung gegenüber Untoten.
