@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Übergeordnet** | [Cerberus Assembly](Cerberus-Assembly.md) |
 | **Typ** | Operative Gewalt- und Sicherheitskräfte der Assembly |
 | **Schreibweise** | In [Nyms](../12-SC-Nym-Lueltar.md) Visionen, im Recap und im Liora-Dossier auch „Vollstrucker“ |

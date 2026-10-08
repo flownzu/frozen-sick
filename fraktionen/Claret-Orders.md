@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Untergrundorden |
 | **Sitz / Präsenz** | [Wildemount](../orte/Wildemount.md), kontinentübergreifend |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Claret_Orders) |

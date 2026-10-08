@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Region** | [Xhorhas](Xhorhas.md) |
 | **Herrschaft** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
 | **Rolle in der Kampagne** | Hauptstadt der Dynasty; Schauplatz von Akt III und Akt V. |

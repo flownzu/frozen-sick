@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Clan |
 | **Sitz / Präsenz** | Iothia Moorland, [Xhorhas](../orte/Xhorhas.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Koshtask_clan) |

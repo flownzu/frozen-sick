@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Gruppe** | Lesser Idol (Leviathan) |
 | **Gesinnung** | Neutral Evil |
 | **Symbol** | Gelbes, geschlitztes Auge |

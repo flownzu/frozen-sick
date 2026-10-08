@@ -546,7 +546,7 @@ Orte, Fraktionen, Religion, Geschichte und Artefakte werden vorsorglich als Soft
 - **Religion:** das Pantheon (Prime Deities, Betrayer Gods) und Lesser Idols mit Bezug zu Wildemount.
 - **Geschichte und Artefakte:** Zeitalter, Calamity, Divergence und Schlüsselthemen wie Aeor und Predathos; bedeutende Artefakte wie Luxon Beacons, Vestiges of Divergence und Arms of the Betrayers.
 
-Kanonische **NPCs** werden weiterhin nicht vorsorglich gespiegelt. Erst wenn ein NPC kampagnenrelevant wird, unsere Version abweicht oder eigene DM-Wahrheiten erhält, bekommt er ein Dossier unter `npcs/`.
+Kanonische **NPCs** werden nur begrenzt vorsorglich angelegt: wenn sie eine übernommene Fraktion oder einen Ort anführen oder an einer offenen Frage hängen (DM, 08.10.2026). Alle anderen erst, wenn sie kampagnenrelevant werden, unsere Version abweicht oder sie eigene DM-Wahrheiten erhalten.
 
 Soft-Canon-Dossiers fassen den Kanon in eigenen Worten knapp zusammen und verlinken die Wiki-Seite. Sie werden nicht aus dem Wiki kopiert und beschreiben den Stand **vor** dem Divergenzpunkt.
 

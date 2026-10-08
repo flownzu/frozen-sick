@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Insel |
 | **Region** | [Menagerie Coast](Menagerie-Coast.md) |
 | **Herrschaft** | [The Revelry](../fraktionen/The-Revelry.md) |
@@ -12,7 +12,7 @@
 
 ## Kurzprofil
 
-Insel der Swavain Islands vor der Südwestküste, Heimat der Piratenunion [Revelry](../fraktionen/The-Revelry.md) unter dem Plank King. Auf der Insel gilt ein striktes Verbot, einander zu betrügen; einlaufende Schiffe melden ihre Beute und zahlen Tribut. Zum Divergenzpunkt ist Wyatt Maranoss Plank King.
+Insel der Swavain Islands vor der Südwestküste, Heimat der Piratenunion [Revelry](../fraktionen/The-Revelry.md) unter dem Plank King. Auf der Insel gilt ein striktes Verbot, einander zu betrügen; einlaufende Schiffe melden ihre Beute und zahlen Tribut. Zum Divergenzpunkt ist [Wyatt Maranoss](../npcs/Wyatt-Maranoss.md) Plank King.
 
 ## Kampagnenbezug
 

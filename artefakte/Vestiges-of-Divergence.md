@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Legendäre Artefakte aus der [Calamity](../geschichte/Calamity.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Vestiges_of_Divergence) |
 
@@ -30,4 +30,4 @@ Die mächtigsten Waffen und Gaben aus dem Krieg der Götter, oft von den Prime D
 
 ## Kampagnenbezug
 
-- **Fractured Eye of Ioun** (Campaign original): ein Vestige of Divergence (DM, 08.10.2026). Es ersetzte im Resonatorraum der Halls of Erudition eines von [Teclis](../16-SC-Teclis-Aenerion.md)’ Augen. Einzelheiten und offene Fragen stehen im Teclis-Dossier.
+- **Fractured Eye of Ioun** (Campaign original): ein Vestige of [Divergence](../geschichte/Divergence.md) (DM, 08.10.2026). Es ersetzte im Resonatorraum der [Halls of Erudition](../orte/Zadash.md) eines von [Teclis](../16-SC-Teclis-Aenerion.md)’ Augen. Einzelheiten und offene Fragen stehen im Teclis-Dossier.

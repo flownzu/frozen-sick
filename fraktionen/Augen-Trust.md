@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Übergeordnet** | [Dwendalian Empire](Dwendalian-Empire.md) |
 | **Typ** | Spionagenetz der Krone |
 | **Sitz / Präsenz** | [Rexxentrum](../orte/Rexxentrum.md) |
@@ -14,7 +14,7 @@
 
 - Spionagenetz der dwendalischen Krone.
 - Steht in Konkurrenz zur [Cobalt Soul](Cobalt-Soul.md), weil beide oft denselben Informationen nachjagen. Augen Trust und [Volstrucker](Volstrucker.md) halten einander in Schach, obwohl sie nominell auf derselben Seite stehen.
-- Geheimes Oberhaupt ist Oliver Schreiber.
+- Geheimes Oberhaupt ist [Oliver Schreiber](../npcs/Oliver-Schreiber.md).
 
 ## Kampagnenbezug
 

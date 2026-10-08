@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Zeitraum** | Ende des [Age of Arcanum](Age-of-Arcanum.md), rund zwei Jahrhunderte |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Calamity) |
 

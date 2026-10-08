@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Übergeordnet** | [Dwendalian Empire](Dwendalian-Empire.md) |
 | **Typ** | Adelsfamilie |
 | **Sitz / Präsenz** | Castle Lorelei, nicht weit von [Deastok](../orte/Deastok.md) |

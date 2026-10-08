@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Zeitraum** | [Age of Arcanum](Age-of-Arcanum.md); Absturz in den letzten Jahrzehnten der [Calamity](Calamity.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Aeor) |
 

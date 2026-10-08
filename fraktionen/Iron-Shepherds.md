@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Sklavenhändler |
 | **Sitz / Präsenz** | Sour Nest nördlich von [Shadycreek Run](../orte/Shadycreek-Run.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Iron_Shepherds) |

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Stadt |
 | **Region** | [Marrow Valley](Marrow-Valley.md) |
 | **Herrschaft** | [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |
@@ -12,7 +12,7 @@
 
 ## Kurzprofil
 
-Wohlhabende, ummauerte Stadt im südlichen Truscan Vale am Rand des Cyrengreen Forest, umgeben von geordnetem Ackerland. Schwesterstadt von [Kamordah](Kamordah.md). Heimat von Taryon Darrington.
+Wohlhabende, ummauerte Stadt im südlichen Truscan Vale am Rand des Cyrengreen Forest, umgeben von geordnetem Ackerland. Schwesterstadt von [Kamordah](Kamordah.md). Heimat von [Taryon Darrington](../npcs/Taryon-Darrington.md).
 
 ## Kampagnenbezug
 

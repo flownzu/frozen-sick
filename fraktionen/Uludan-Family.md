@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Einflussreiche Familie |
 | **Sitz / Präsenz** | [Nicodranas](../orte/Nicodranas.md) und [Dwendalian Empire](Dwendalian-Empire.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Uludan_family) |
@@ -12,8 +12,8 @@
 ## Soft Canon
 
 - Politisch einflussreiche Familie [Wildemounts](../orte/Wildemount.md) mit einem Zweig im [Empire](Dwendalian-Empire.md) und einem an der [Menagerie Coast](../orte/Menagerie-Coast.md).
-- Lord Athesias Uludan ist Archmage of Diplomatic Union der [Cerberus Assembly](Cerberus-Assembly.md).
-- Sein entfernter Cousin Zhafe Uludan ist Marquis von [Nicodranas](../orte/Nicodranas.md), eingesetzt als diplomatisches Zugeständnis zwischen [Concord](Clovis-Concord.md) und Empire. Aus Furcht vor der Assembly ist er faktisch eine Marionette seines Cousins.
+- Lord [Athesias Uludan](../npcs/Athesias-Uludan.md) ist Archmage of Diplomatic Union der [Cerberus Assembly](Cerberus-Assembly.md).
+- Sein entfernter Cousin [Zhafe Uludan](../npcs/Zhafe-Uludan.md) ist Marquis von [Nicodranas](../orte/Nicodranas.md), eingesetzt als diplomatisches Zugeständnis zwischen [Concord](Clovis-Concord.md) und Empire. Aus Furcht vor der Assembly ist er faktisch eine Marionette seines Cousins.
 
 ## Kampagnenbezug
 

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Stadt |
 | **Region** | [Blightshore](Blightshore.md) |
 | **Herrschaft** | Miliz; keine Herrschaft |

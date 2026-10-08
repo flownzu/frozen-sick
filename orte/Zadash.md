@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Region** | [Marrow Valley](Marrow-Valley.md), [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |
 | **Rolle in der Kampagne** | Schauplatz von Akt IV; Standort des VESTRIS-Labors der Phase IV. |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Zadash) |
@@ -29,7 +29,7 @@ Hier fand [Teclis](../16-SC-Teclis-Aenerion.md) [Laisa Torven](../npcs/Laisa-Tor
 
 ### Pumat Sol
 
-Bei Pumat Sol kaufte die Gruppe Ausrüstung und erhielt ein Empfehlungsschreiben für die [Assembly](../fraktionen/Cerberus-Assembly.md). [Kharne](../17-SC-Kharne.md) nahm es entgegen.
+Bei [Pumat Sol](../npcs/Pumat-Sol.md) kaufte die Gruppe Ausrüstung und erhielt ein Empfehlungsschreiben für die [Assembly](../fraktionen/Cerberus-Assembly.md). [Kharne](../17-SC-Kharne.md) nahm es entgegen.
 
 ### Buchbinderei „Zum Goldenen Falz“
 

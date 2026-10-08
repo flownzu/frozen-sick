@@ -4,17 +4,17 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Doppelmonarchie |
 | **Sitz / Präsenz** | [Uthodurn](../orte/Uthodurn.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Diarchy_of_Uthodurn) |
 
 ## Soft Canon
 
-- Gemeinsame Herrschaft von Zwergen und Elfen über [Uthodurn](../orte/Uthodurn.md). Nach dem Untergang von [Molaesmyr](../orte/Molaesmyr.md) nahmen die Zwerge elfische Flüchtlinge auf. Königin Judessa Fruunast schlug dem thronlosen Elfenkönig Imathan Talviel eine Doppelmonarchie vor.
-- Zum Divergenzpunkt regieren Königin Simone Fruunast (seit 794 PD) und König Imathan Talviel, ein Priester des [Arch Heart](../religion/Arch-Heart.md).
+- Gemeinsame Herrschaft von Zwergen und Elfen über [Uthodurn](../orte/Uthodurn.md). Nach dem Untergang von [Molaesmyr](../orte/Molaesmyr.md) nahmen die Zwerge elfische Flüchtlinge auf. Königin Judessa Fruunast schlug dem thronlosen Elfenkönig [Imathan Talviel](../npcs/Imathan-Talviel.md) eine Doppelmonarchie vor.
+- Zum Divergenzpunkt regieren Königin [Simone Fruunast](../npcs/Simone-Fruunast.md) (seit 794 PD) und König Imathan Talviel, ein Priester des [Arch Heart](../religion/Arch-Heart.md).
 - Ziele: Expansion, weil die abgelegene Bergstadt Ressourcen braucht, und Abwehr der Verderbnis aus dem Savalirwood. [Palebank Village](../orte/Palebank-Village.md) ist der erste erfolgreiche Außenposten.
-- Interesse an [Eiselcross](../orte/Eiselcross.md): Professor Gulrim Shalebrow gründete im Auftrag der Königin das Lager Syrinlya auf Foren.
+- Interesse an [Eiselcross](../orte/Eiselcross.md): Professor [Gulrim Shalebrow](../npcs/Gulrim-Shalebrow.md) gründete im Auftrag der Königin das Lager Syrinlya auf Foren.
 
 ## Kampagnenbezug
 

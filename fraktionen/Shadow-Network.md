@@ -10,12 +10,12 @@
 
 ## Gesetzt
 
-Das Shadow Network ist das Nachrichtennetz, über das die Volstrucker kommunizieren (DM, 08.10.2026). Im veröffentlichten Kanon gibt es keinen Eintrag unter diesem Namen.
+Das Shadow Network ist das Nachrichtennetz, über das die [Volstrucker](Volstrucker.md) kommunizieren (DM, 08.10.2026). Im veröffentlichten Kanon gibt es keinen Eintrag unter diesem Namen.
 
 ## Offen
 
-- Im Soft Canon schreiben Volstrucker Briefe in arkaner Tinte und werfen sie ins Feuer; der Brief erscheint beim Empfänger. Ob das Shadow Network so funktioniert, ist `OPEN QUESTION`. Das Pergamentfragment aus Graukiel war verbrannt.
-- Ob die beiden Agenten in Salsvault selbst Volstrucker waren oder das Netz nur nutzten, ist nicht festgelegt.
+- Im Soft Canon schreiben [Volstrucker](Volstrucker.md) Briefe in arkaner Tinte und werfen sie ins Feuer; der Brief erscheint beim Empfänger. Ob das Shadow Network so funktioniert, ist `OPEN QUESTION`. Das Pergamentfragment aus [Graukiel](../orte/Graukiel.md) war verbrannt.
+- Ob die beiden Agenten in [Salsvault](../orte/Eiselcross.md) selbst Volstrucker waren oder das Netz nur nutzten, ist nicht festgelegt.
 
 ## Kampagnenkanon
 

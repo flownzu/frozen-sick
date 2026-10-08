@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Region** | [Xhorhas](Xhorhas.md) |
 | **Herrschaft** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
 | **Rolle in der Kampagne** | Erste Station der Gruppe in der Dynasty (Akt II). |

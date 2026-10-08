@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Gruppe** | Betrayer God (mitgezählt) |
 | **Name** | Vecna |
 | **Weitere Namen** | Undying King, Lord of the Rotted Tower |

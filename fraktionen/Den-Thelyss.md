@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Übergeordnet** | [Kryn Dynasty](Kryn-Dynasty.md) |
 | **Typ** | Herrschender Den |
 | **Sitz / Präsenz** | [Rosohna](../orte/Rosohna.md), Lucid Bastion |
@@ -13,7 +13,7 @@
 ## Soft Canon
 
 - Einer der drei herrschenden Dens; die meisten Mitglieder leben in der [Lucid Bastion](../orte/Rosohna.md). Der Den scheint die Aufsicht über das Marble Tomes Conservatory zu führen.
-- Geführt von Deirta Thelyss; ihre jüngsten Seelen sind ihre Söhne [Essek](../npcs/Essek-Thelyss.md) und Verin Thelyss. Verin ist Taskhand und befehligt die [Aurora Watch](Aurora-Watch.md) in [Bazzoxan](../orte/Bazzoxan.md).
+- Geführt von [Deirta Thelyss](../npcs/Deirta-Thelyss.md); ihre jüngsten Seelen sind ihre Söhne [Essek](../npcs/Essek-Thelyss.md) und [Verin Thelyss](../npcs/Verin-Thelyss.md). Verin ist Taskhand und befehligt die [Aurora Watch](Aurora-Watch.md) in [Bazzoxan](../orte/Bazzoxan.md).
 
 ## Kampagnenbezug
 

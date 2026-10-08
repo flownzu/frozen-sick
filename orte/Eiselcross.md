@@ -32,7 +32,7 @@ Verlassene, von Untoten und Fallen gesicherte Forschungsanlage. Die Gruppe errei
 
 ### Syrinlya
 
-Im Soft Canon ein Außenposten [Uthodurns](Uthodurn.md), gegründet von Gulrim Shalebrow für Expeditionen in die Ruinen von [Aeor](../geschichte/Aeor.md); The Buyer ist sein faktischer Anführer. **Abweichung der Kampagne (gespielt):** Bei der Rückreise der Gruppe stand Syrinlya unter Kontrolle der Assembly. [Teclis](../16-SC-Teclis-Aenerion.md) stieß hier zur Gruppe. [Alia](../13-SC-Alia.md) übergab mit einem riskanten Manöver mehrere Phiolen des Heilmittels an [The Buyer](../npcs/The-Buyer.md), der sie über seine Steinkiste nach [Palebank](Palebank-Village.md) weiterleiten konnte.
+Im Soft Canon ein Außenposten [Uthodurns](Uthodurn.md), gegründet von [Gulrim Shalebrow](../npcs/Gulrim-Shalebrow.md) für Expeditionen in die Ruinen von [Aeor](../geschichte/Aeor.md); The Buyer ist sein faktischer Anführer. **Abweichung der Kampagne (gespielt):** Bei der Rückreise der Gruppe stand Syrinlya unter Kontrolle der Assembly. [Teclis](../16-SC-Teclis-Aenerion.md) stieß hier zur Gruppe. [Alia](../13-SC-Alia.md) übergab mit einem riskanten Manöver mehrere Phiolen des Heilmittels an [The Buyer](../npcs/The-Buyer.md), der sie über seine Steinkiste nach [Palebank](Palebank-Village.md) weiterleiten konnte.
 
 ## Personen
 

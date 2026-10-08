@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Typ** | Orden im [Dwendalian Empire](Dwendalian-Empire.md), [Ioun](../religion/Knowing-Mentor.md) verbunden |
 | **Präsenz in der Kampagne** | [Zadash](../orte/Zadash.md), Umfeld des Valley Archive |
 | **Rolle in der Kampagne** | Verdeckte Verbündete der Gruppe über [Laisa Torven](../npcs/Laisa-Torven.md). |

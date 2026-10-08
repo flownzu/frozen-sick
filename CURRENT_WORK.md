@@ -8,13 +8,17 @@
 >
 > **Nächster Build, Review ausstehend:** [SESSION – Die Rettung aus der Phasenkapsel](sessions/2026-10-08-Die-Rettung-aus-der-Phasenkapsel.md) · PREP
 >
+> **Handoff für die nächste Sitzung:** zuerst die offenen Designfragen klären (Abschnitt unten), dann `/session-prep` für die Audienz.
+>
 > **Last committed session:** [SESSION – Die Audienz und Ryxxars Spur](sessions/2026-10-01-Die-Audienz-und-Ryxxars-Spur.md) (Recap: „Die Nacht vor der Audienz“)
 
 ## Aktueller Arbeitsstand
 
 Die Session vom 01.10.2026 ist nachgetragen. Gespielt wurde nur der Weg bis in die [Lucid Bastion](orte/Rosohna.md). Die ungespielten Szenen 2 bis 4 des Builds (Audienz, Suchberichte, Wartungszugang) sind historische Prep und können als Material für den neuen Build dienen. Sie setzen aber teils Dinge voraus, die so nicht gespielt wurden. Insbesondere weiß [Taz’na](npcs/Tazna-Bel-Vereth.md) nichts von [Ryxxars](18-SC-Ryxxar.md) Warnung, und [Esseks](npcs/Essek-Thelyss.md) Teilnahme ist bereits von [Leylas](npcs/Leylas-Kryn.md) entschieden.
 
-Nächster Strang: neuen Build für die Audienz über `/session-prep` erstellen.
+Am 08.10.2026 wurde die Wissensbasis umgebaut: NPC-Einzeldossiers, Fraktions-, Orts-, Religions-, Geschichts- und Artefaktdossiers als Soft Canon, durchgängige Verlinkung. Dabei sind die offenen Designfragen unten entstanden.
+
+Nächster Strang: erst die offenen Designfragen klären, dann neuen Build für die Audienz über `/session-prep` erstellen.
 
 ## Fortsetzungspunkt
 
@@ -55,6 +59,40 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 - Der Rettungs-Build setzt eine am Wartungszugang bestätigte Anomalie voraus. Das wurde nicht gespielt; vor einer Freigabe ist seine Einstiegsprämisse zu prüfen.
 - Folgen der tatsächlichen Entscheidungen bei Leylas und Esseks tatsächlicher weiterer Wissensstand entstehen erst im Spiel.
 
+## Offene Designfragen – Handoff 08.10.2026
+
+**Einstieg:** `/bootstrap`, dann sagen: „Lass uns die offenen Designfragen aus `CURRENT_WORK.md` durchgehen.“ Jede Frage einzeln entscheiden oder bewusst offen lassen; Entscheidungen wie gewohnt per `/commit` in die zuständige Quelle schreiben und hier abhaken. Die Fragen sind nach Dringlichkeit sortiert.
+
+### A. Wirkt auf die Audienz
+
+- [ ] **Esseks Titel:** Trägt Essek wie im Kanon den Titel Shadowhand der Bright Queen? → [Den Thelyss](fraktionen/Den-Thelyss.md), [Essek](npcs/Essek-Thelyss.md)
+- [ ] **Herkunft des Zadash-Beacons:** Woher hat die Assembly den Beacon im Resonator, wenn nicht von Essek? Und wie sind die Beacons der Dynasty „verstummt“, von denen Leylas sprach? → [Luxon Beacons](artefakte/Luxon-Beacons.md), Workflow Abschnitt 12
+- [ ] **Leylas’ Umfeld:** Sind Quana Kryn (Dusk Captain, Leylas’ Partnerin) oder Deirta Thelyss (Esseks Mutter) bei der Audienz anwesend? → [Quana Kryn](npcs/Quana-Kryn.md), [Deirta Thelyss](npcs/Deirta-Thelyss.md)
+
+### B. Große Linien der Kampagne
+
+- [ ] **Ludinus Da'leth und Predathos:** Existiert Ludinus mit seinem Ziel, den Gottfresser zu befreien? Wenn ja: Ist er Folkers Verbündeter, Rivale oder Auftraggeber, oder wissen die beiden nichts voneinander? → [Predathos und Ruidus](geschichte/Predathos-und-Ruidus.md), [Ludinus](npcs/Ludinus-Daleth.md)
+- [ ] **VESTRIS und Aeor:** Baut Folker gezielt auf aeorischer Forschung auf (Frigid Woe aus Salsvault, Factorum Malleus, Dunamantie am Beacon)? → [Aeor](geschichte/Aeor.md), [VESTRIS-Dossier](10-Projekt-VESTRIS-Dossier.md)
+- [ ] **Mitglieder der Mighty Nein als Einzelpersonen:** Die Gruppe existiert nicht. Gibt es ihre Mitglieder trotzdem, etwa Caleb, Beau, Jester, Veth oder Fjord? Betrifft Astrid und Eadwulf, Dairon, Nicodranas, Felderwin, Kamordah und Star Razor. → Workflow Abschnitt 12
+- [ ] **Datum in der Kampagne:** `00-Kampagnenstatus.md` führt kein Exandria-Datum. Welches Datum ist jetzt, und wie viel Zeit ist seit dem Kriegsausbruch vergangen? Wichtig für Reisezeiten, Feiertage und Kriegsverlauf.
+
+### C. Einzelfragen
+
+- [ ] **Kharnes Gottheit** (Tempest Domain; D&D Beyond nennt keine) → [Kharne](17-SC-Kharne.md), [`23-Religion.md`](23-Religion.md)
+- [ ] **Fractured Eye of Ioun:** Zustand (dormant, awakened, exalted), Herkunft, wie es in den Resonatorraum kam, ob Teclis weiß, dass es ein Vestige ist → [Teclis](16-SC-Teclis-Aenerion.md)
+- [ ] **Shadow Network:** Funktioniert es wie die kanonischen Feuerbriefe der Volstrucker? Waren die Agenten in Salsvault Volstrucker? → [Shadow Network](fraktionen/Shadow-Network.md)
+- [ ] **Oliver Schreiber:** Weiß der Retainer der Krone und Chef des Augen Trust von Dwendals inszeniertem Tod? → [Oliver Schreiber](npcs/Oliver-Schreiber.md)
+- [ ] **Syrinlya:** Wie kam es unter Kontrolle der Assembly, und was wurde aus Gulrim Shalebrow? → [Eiselcross](orte/Eiselcross.md), [Gulrim Shalebrow](npcs/Gulrim-Shalebrow.md)
+- [ ] **Star Razor:** Verbleib des Vestige in dieser Timeline → [Vestiges of Divergence](artefakte/Vestiges-of-Divergence.md)
+- [ ] **Querverbindungen, nur falls gewünscht:** Dairon und Laisa (beide Valley Archive), Astrid/Eadwulf und Lioras Eltern (Blumenthal, Volstrucker)
+
+### D. Widersprüche in der Wissensbasis
+
+- [ ] **Nym-Dossier:** Es behauptet, das NPC-Dossier beschreibe Nasim als „Beseitiger von Instabilen und Verrätern“. Das stand dort nie. Streichen oder bei Nasim ergänzen? → [Nym](12-SC-Nym-Lueltar.md), [Nasim](npcs/Nasim-Wisetree.md)
+- [ ] **Graukiel:** Das VESTRIS-Dossier führt Graukiels Rolle als `OPEN QUESTION`. Laut Spielerwissen in `00` dokumentieren Lioras Akten aber einen vorbereiteten Feldversuch. Ist der Feldversuch DM-Wahrheit? → [VESTRIS-Dossier](10-Projekt-VESTRIS-Dossier.md), [Graukiel](orte/Graukiel.md)
+
+Die offenen Fäden in den SC-Dossiers sind bewusst offen und nicht Teil dieses Durchgangs.
+
 ## Nächster Schritt
 
-`/session-prep` für die Audienz in der [Lucid Bastion](orte/Rosohna.md) starten. Erst danach den Rettungs-Build gegen den neuen Stand prüfen.
+Offene Designfragen oben durchgehen. Danach `/session-prep` für die Audienz in der [Lucid Bastion](orte/Rosohna.md) starten. Erst danach den Rettungs-Build gegen den neuen Stand prüfen.

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Typ** | Netzwerk mit Grundsätzen zum verantwortungsvollen Einsatz von Magie |
 | **Rolle in der Kampagne** | Informationsquelle über [Malrik Dornell](../npcs/Malrik-Dornell.md); ethischer Bezugspunkt für [Teclis](../16-SC-Teclis-Aenerion.md). |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Arcana_Pansophical) |
@@ -14,7 +14,7 @@
 - Halbgeheimer Kreis der mächtigsten Arkanisten [Exandrias](../orte/Exandria.md). Die Mitglieder teilen Wissen, folgen der selbst auferlegten **Truth of Magic** und ahnden, was sie als Missbrauch von Magie sehen. Wer in ihrem Bereich hochstufige Magie wirkt, soll sich registrieren.
 - Gegründet um 511 PD von **Yurek Windkeeper**, dem Hochverzauberer von Syngorn, nachdem die großen Magier in der Schlacht in den Umbra Hills den Einfall von Dämonen und Teufeln erlebt hatten.
 - Nach der Chroma Crisis 810–811 PD spalteten sich Arkanisten ab und gründeten die ethisch fragwürdige League of Miracles.
-- Mitgliedschaften sind meist geheim; Allura Vysoren aus [Tal'Dorei](../orte/Tal-Dorei.md) gehört dazu.
+- Mitgliedschaften sind meist geheim; [Allura Vysoren](../npcs/Allura-Vysoren.md) aus [Tal'Dorei](../orte/Tal-Dorei.md) gehört dazu.
 
 ## Kampagnenkanon
 

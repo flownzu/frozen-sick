@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Siedlung |
 | **Region** | [Marrow Valley](Marrow-Valley.md) |
 | **Herrschaft** | [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Regierung der Drachenblütigen |
 | **Sitz / Präsenz** | [Xarzith Kitril](../orte/Xarzith-Kitril.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Scars_of_Scale_and_Tooth) |

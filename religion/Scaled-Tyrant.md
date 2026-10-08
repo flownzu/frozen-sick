@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Gruppe** | Betrayer God |
 | **Name** | Tiamat |
 | **Bereiche** | Gier, Neid, gehorteter Reichtum; böse Drachen |

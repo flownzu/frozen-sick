@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Typ** | Magierrat des [Dwendalian Empire](Dwendalian-Empire.md) |
 | **Sitz** | [Rexxentrum](../orte/Rexxentrum.md) |
 | **Rolle in der Kampagne** | Träger von Projekt VESTRIS; Hauptgegner der Gruppe. |
@@ -13,9 +13,9 @@
 ## Soft Canon
 
 - Konklave mächtiger Magier mit Zentrum in [Rexxentrum](../orte/Rexxentrum.md). Entstand 568–570 PD aus dem Machtkampf zwischen magischem Adel des [Empire](Dwendalian-Empire.md) und des besiegten Julous Dominion (Eve of Crimson Midnight). Die Häuser verbündeten sich und boten der Krone ihre Dienste gegen Straffreiheit an.
-- Martinet Ludinus Da'leth, ein Elf aus [Molaesmyr](../orte/Molaesmyr.md), vermittelte die Gründung. Er gehört der ersten Generation an, hat alle anderen überlebt und führt die Assembly.
+- Martinet [Ludinus Da'leth](../npcs/Ludinus-Daleth.md), ein Elf aus [Molaesmyr](../orte/Molaesmyr.md), vermittelte die Gründung. Er gehört der ersten Generation an, hat alle anderen überlebt und führt die Assembly.
 - **Kaum bekannt:** Ludinus Da'leth verfolgt das Ziel, den Gottfresser Predathos aus Ruidus zu befreien; er verursachte 585 PD den Untergang von Molaesmyr. Wie sich das zu [Folker](../19-Folker-Lighttrapper-Backstory.md) und [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) verhält, ist `OPEN QUESTION`; siehe [Predathos und Ruidus](../geschichte/Predathos-und-Ruidus.md).
-- Die Mitglieder tragen Archmage-Titel für Zuständigkeiten, etwa Domestic Protections (Ludinus Da'leth, unter dem Ashguard und Rockguard Garrison entstanden), Diplomatic Union (Athesias [Uludan](Uludan-Family.md)) oder Antiquity (früher Delilah Briarwood, nach deren Verstoßung Vess DeRogna).
+- Die Mitglieder tragen Archmage-Titel für Zuständigkeiten, etwa Domestic Protections (Ludinus Da'leth, unter dem Ashguard und Rockguard Garrison entstanden), Diplomatic Union ([Athesias](../npcs/Athesias-Uludan.md) [Uludan](Uludan-Family.md)) oder Antiquity (früher Delilah Briarwood, nach deren Verstoßung [Vess DeRogna](../npcs/Vess-DeRogna.md)).
 - Die Soltryce Academy in Rexxentrum ist das Ausbildungszentrum. In [Eiselcross](../orte/Eiselcross.md) betreibt die Assembly den Posten Balenpost, auf [Blightshore](../orte/Blightshore.md) [New Haxon](../orte/New-Haxon.md).
 - Mit der [Cobalt Soul](Cobalt-Soul.md) verbindet die Assembly seit über einem Jahrhundert ein System gegenseitiger Kontrolle, mal Zusammenarbeit, mal verdeckte Feindschaft.
 - **Abweichung der Kampagne:** Im Kanon stahl die Assembly vor dem Krieg mit Hilfe [Esseks](../npcs/Essek-Thelyss.md) zwei [Luxon Beacons](../artefakte/Luxon-Beacons.md). Das gilt hier nicht in dieser Form; siehe `CAMPAIGN_WORKFLOW.md` Abschnitt 12.

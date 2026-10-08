@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Verbrechersyndikat |
 | **Sitz / Präsenz** | verstreut; Ursprung [Yrrosa](../orte/Yrrosa.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Myriad) |

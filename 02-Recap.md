@@ -258,14 +258,14 @@
 
 - In [Zadash](orte/Zadash.md) sucht die Gruppe zunächst das Evening Nip auf und beginnt, Kontakte und Machtverhältnisse auszuloten.
 - [Teclis](16-SC-Teclis-Aenerion.md) findet im Valley Archive mit [Laisa Torven](npcs/Laisa-Torven.md) eine wichtige, aber heikle Verbündete.
-- Ein Besuch bei Pumat Sol bringt nützliche Ausrüstung und ein Empfehlungsschreiben der [Assembly](fraktionen/Cerberus-Assembly.md).
+- Ein Besuch bei [Pumat Sol](npcs/Pumat-Sol.md) bringt nützliche Ausrüstung und ein Empfehlungsschreiben der [Assembly](fraktionen/Cerberus-Assembly.md).
 - Über eine versteckte Nachricht gelangt die Gruppe zur Buchbinderei „Zum Goldenen Falz“, wo [Liora](15-SC-Liora.md) den Kern des Einbruchsplans offenlegt.
 
 ## Wichtige Szenen
 
 - Informationsbeschaffung im [Evening Nip](orte/Zadash.md) und vorsichtige Annäherung an den Barkeeper.
 - [Teclis](16-SC-Teclis-Aenerion.md)’ Gespräch mit [Laisa Torven](npcs/Laisa-Torven.md) im Valley Archive über nächtliche Aktivitäten, verschlossene Depots und dunamatische Dokumente.
-- Besuch bei Pumat Sol mit Einkäufen und dem Erhalt eines Empfehlungsschreibens für die [Assembly](fraktionen/Cerberus-Assembly.md).
+- Besuch bei [Pumat Sol](npcs/Pumat-Sol.md) mit Einkäufen und dem Erhalt eines Empfehlungsschreibens für die [Assembly](fraktionen/Cerberus-Assembly.md).
 - Eine unscheinbare Kurierin führt die Gruppe zur Archivarin [Liora](15-SC-Liora.md) und zur Buchbinderei als neuem Hauptquartier.
 - Liora erklärt, dass [Quorras](npcs/Vaeril-Quorra.md) Labor in einer temporalen Phasenverschiebung verborgen liegt und nur über die Sabotage eines dunamantischen Resonators erzwungen werden kann.
 

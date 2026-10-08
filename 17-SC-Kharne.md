@@ -18,7 +18,7 @@ Er tritt im gesicherten Recap-Verlauf erst in [Rosohna](orte/Rosohna.md) offen a
 
 Sein Eintritt ist narrativ nicht neutral. Der Recap hält ausdrücklich fest, dass mit Kharne nicht nur die Gruppe wächst, sondern auch ihre Nähe zur Vergangenheit der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md). Damit ist sein wichtigster Kampagnenwert bereits benannt: Kharne ist keine bloße Verstärkung für Kämpfe, sondern eine Figur, die Systemnähe, Schuld und Insiderwissen in die Gruppe trägt.
 
-Er zieht mit der Gruppe durch die [Tiefpfade](orte/Xhorhas.md) der Penumbra nach [Zadash](orte/Zadash.md), ist also Teil der eigentlichen Quorra-Mission. Außerdem nimmt er später bei Pumat Sol das Empfehlungsschreiben entgegen, das der Gruppe einen formalen Türöffner in Richtung Assembly verschafft.
+Er zieht mit der Gruppe durch die [Tiefpfade](orte/Xhorhas.md) der Penumbra nach [Zadash](orte/Zadash.md), ist also Teil der eigentlichen Quorra-Mission. Außerdem nimmt er später bei [Pumat Sol](npcs/Pumat-Sol.md) das Empfehlungsschreiben entgegen, das der Gruppe einen formalen Türöffner in Richtung Assembly verschafft.
 
 # 3. Kharne im Kampagnengefüge
 
@@ -94,7 +94,7 @@ Sein Glaube und seine arkanen Fähigkeiten machen ihn doppelt interessant: Er ka
 # 8. Spotlight-Szenen, die Kharne sofort stark machen
 
 - Ein Verhör oder Gespräch mit jemandem aus einer alten imperialen/assembly-nahen Struktur, der Kharne sofort in der Sprache des Apparats anspricht.
-- Eine Szene, in der das Empfehlungsschreiben von Pumat Sol plötzlich praktisch relevant wird und Kharne entscheiden muss, ob er diese Tür wirklich wieder benutzt.
+- Eine Szene, in der das Empfehlungsschreiben von [Pumat Sol](npcs/Pumat-Sol.md) plötzlich praktisch relevant wird und Kharne entscheiden muss, ob er diese Tür wirklich wieder benutzt.
 - Eine Mission, bei der Kharne exakt weiß, wie man effizienter, rücksichtsloser und „sauberer“ vorgehen könnte – und die Gruppe beobachtet, ob er diesen Weg empfiehlt.
 - Ein Moment, in dem die Kryn oder ein anderer Verbündeter ihm nur so weit trauen, wie seine Nützlichkeit reicht.
 - Eine Konfrontation mit jemandem, der im System geblieben ist und behauptet, Kharne sei nicht besser geworden, sondern bloß sentimental.

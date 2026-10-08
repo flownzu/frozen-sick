@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Herrschaft** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
 | **Städte mit eigenem Dossier** | [Rosohna](Rosohna.md), [Jigow](Jigow.md), [Asarius](Asarius.md), [Bazzoxan](Bazzoxan.md), [Urzin](Urzin.md), [Xarzith Kitril](Xarzith-Kitril.md), [Ruinen von Draconia](Draconia.md) |
 | **Rolle in der Kampagne** | Kernland der Dynasty; Schauplatz von Akt II bis V. |

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Region |
 | **Region** | [Wildemount](Wildemount.md) |
 | **Herrschaft** | [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |
@@ -30,7 +30,7 @@ Früher unabhängige Region, heute Kernland des [Empire](../fraktionen/Dwendalia
 
 ## Grenzfestungen
 
-- **Ashguard Garrison** – bewacht die Südseite der Brokenveil Bluffs gegen [Xhorhas](Xhorhas.md); unter Ludinus Da'leth als Archmage of Domestic Protections errichtet. Im Kanon begann mit dem Kryn-Angriff auf Ashguard der Krieg; in unserer Kampagne gilt dieser Verlauf nicht.
+- **Ashguard Garrison** – bewacht die Südseite der Brokenveil Bluffs gegen [Xhorhas](Xhorhas.md); unter [Ludinus Da'leth](../npcs/Ludinus-Daleth.md) als Archmage of Domestic Protections errichtet. Im Kanon begann mit dem Kryn-Angriff auf Ashguard der Krieg; in unserer Kampagne gilt dieser Verlauf nicht.
 - **Rockguard Garrison** – Schwesterfestung an der Nordseite der Bluffs.
 - **Wuyun Gates** – bewachen den Pass zur [Menagerie Coast](Menagerie-Coast.md).
 - **Rastum Den** – Lager in den Dunrock Mountains zur Zucht und Ausbildung von Kriegsgreifen.

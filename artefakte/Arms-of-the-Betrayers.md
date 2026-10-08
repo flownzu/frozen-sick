@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Empfindungsfähige Waffen der Betrayer Gods |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Arms_of_the_Betrayers) |
 

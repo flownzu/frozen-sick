@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Siedlung |
 | **Region** | [Xhorhas](Xhorhas.md) |
 | **Herrschaft** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |

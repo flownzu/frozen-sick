@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Söldnerkompanie |
 | **Sitz / Präsenz** | [Port Damali](../orte/Port-Damali.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Golden_Chain) |

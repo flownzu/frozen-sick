@@ -49,7 +49,7 @@ Auf dem Weg nach [Rosohna](orte/Rosohna.md) erhält Teclis eine brisante Warnung
 
 ## Zadash: Archive, Laisa und operative Vorbereitung
 
-In [Zadash](orte/Zadash.md) kommt Teclis besonders stark in seinem eigentlichen Element zum Tragen. Er findet im Valley Archive mit [Laisa Torven](npcs/Laisa-Torven.md) nicht nur eine Kontaktperson, sondern eine Figur, die ähnlich funktioniert wie er selbst: offiziell in kompromittierten Strukturen, innerlich aber auf Wahrheit und Gegengewicht ausgerichtet. Über Laisa, Pumat Sol und später [Liora](15-SC-Liora.md) wird Teclis zu einem der zentralen Denker des Heist-Abschnitts. Er ist hier kein Frontmann, sondern derjenige, der Gespräch, Recherche, Risikoeinschätzung und Vorbereitung zu Handlung verdichtet.
+In [Zadash](orte/Zadash.md) kommt Teclis besonders stark in seinem eigentlichen Element zum Tragen. Er findet im Valley Archive mit [Laisa Torven](npcs/Laisa-Torven.md) nicht nur eine Kontaktperson, sondern eine Figur, die ähnlich funktioniert wie er selbst: offiziell in kompromittierten Strukturen, innerlich aber auf Wahrheit und Gegengewicht ausgerichtet. Über Laisa, [Pumat Sol](npcs/Pumat-Sol.md) und später [Liora](15-SC-Liora.md) wird Teclis zu einem der zentralen Denker des Heist-Abschnitts. Er ist hier kein Frontmann, sondern derjenige, der Gespräch, Recherche, Risikoeinschätzung und Vorbereitung zu Handlung verdichtet.
 
 ## Resonatorraum: das Fractured Eye of Ioun
 
@@ -172,7 +172,7 @@ Teclis eskaliert selten laut. Unter Druck wird er eher schärfer, kälter, ratio
 # OPEN QUESTIONS – Aktuelle offene Fäden
 
 - Wie genau wird das Fractured Eye of Ioun Teclis langfristig verändern?
-- In welchem Zustand ist das Vestige (dormant, awakened, exalted), woher stammt es, und wie kam es in den Resonatorraum?
+- In welchem Zustand ist das [Vestige](artefakte/Vestiges-of-Divergence.md) (dormant, awakened, exalted), woher stammt es, und wie kam es in den Resonatorraum?
 - Wie belastbar ist seine Bindung an die [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) wirklich, wenn härtere Mittel Erfolg versprechen?
 - Welche Rolle wird [Malrik Dornell](npcs/Malrik-Dornell.md) künftig als Warnender, Prüfer oder Auftraggeber spielen?
 - Gibt es aus Teclis’ Assembly-naher Ausbildungszeit noch offene Kontakte, Schuldlinien oder wiederkehrende Feinde?

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Bund von sieben Dörfern, mit der [Kryn Dynasty](Kryn-Dynasty.md) verbündet |
 | **Sitz / Präsenz** | Grasland südlich der Sorrowseep Waters, [Xhorhas](../orte/Xhorhas.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Many_Hosts_of_Igrathad) |

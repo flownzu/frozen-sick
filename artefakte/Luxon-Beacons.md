@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Heilige Relikte der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Luxon_beacon) |
 

@@ -8,6 +8,8 @@ Aufgenommen werden nur NPCs, die für unsere konkrete Frozen-Sick-Kampagne tats�
 
 Offizielle Exandria-NPCs ohne konkrete Kampagnenrelevanz werden nicht vorsorglich gespiegelt. Ihre kanonischen Details können bei Bedarf aus der jeweiligen Quelle geladen werden. Jedes Dossier führt ein Feld `Quelle`, damit veröffentlichter Kanon, Kampagnenoriginal und kampagnenspezifische Modifikation unterscheidbar bleiben.
 
+Soft-Canon-Figuren (Abschnitt 6) sind vorsorglich angelegt und tragen die Quelle `soft canon`; tritt eine davon im Spiel auf, wandert sie in die passende Gruppe oben.
+
 Ein neuer NPC bekommt eine eigene Datei `npcs/<Vorname-Nachname>.md` und einen Eintrag in dieser Übersicht.
 
 ---
@@ -37,11 +39,46 @@ Ein neuer NPC bekommt eine eigene Datei `npcs/<Vorname-Nachname>.md` und einen E
 
 - [Ferol Sal](npcs/Ferol-Sal.md) – untoter Forscher in Salsvault
 - [Mauzi](npcs/Mauzi.md) – Katze, Begleiterin der Gruppe
+- [Pumat Sol](npcs/Pumat-Sol.md) – Händler in Zadash, Empfehlungsschreiben
 
 # 5. Imperiale Figuren mit kampagnenspezifischem Status
 
 - [Bertrand Dwendal](npcs/Bertrand-Dwendal.md) – König, öffentlich tot
 - [Prinz Eidys](npcs/Prinz-Eidys.md) – Nachfolger auf dem Thron
+
+# 6. Soft Canon – kanonische Figuren ohne bisherigen Auftritt
+
+Vorsorglich angelegt, weil sie eine übernommene Fraktion oder einen Ort anführen oder an einer offenen Frage hängen (`CAMPAIGN_WORKFLOW.md` Abschnitt 12).
+
+**Cerberus Assembly und Empire**
+
+- [Ludinus Da'leth](npcs/Ludinus-Daleth.md) – Martinet der Assembly; will Predathos befreien
+- [Vess DeRogna](npcs/Vess-DeRogna.md) – Archmage of Antiquity
+- [Athesias Uludan](npcs/Athesias-Uludan.md) – Archmage of Diplomatic Union
+- [Zivan Margolin](npcs/Zivan-Margolin.md) – Archmage of Conscription, Rektor der Soltryce Academy
+- [Astrid Becke](npcs/Astrid-Becke.md) · [Eadwulf Grieve](npcs/Eadwulf-Grieve.md) – Volstrucker aus Blumenthal
+- [Oliver Schreiber](npcs/Oliver-Schreiber.md) – Retainer der Krone, heimlich Chef des Augen Trust
+- [Wyatt Fedar](npcs/Wyatt-Fedar.md) – Starosta von Zadash
+- [Diedric Sutan](npcs/Diedric-Sutan.md) – Oberhaupt des Hauses Sutan in Zadash
+- [Dairon](npcs/Dairon.md) – Expositorin der Cobalt Soul, Valley Archive Zadash
+
+**Kryn Dynasty**
+
+- [Quana Kryn](npcs/Quana-Kryn.md) – Dusk Captain, Partnerin der Bright Queen
+- [Deirta Thelyss](npcs/Deirta-Thelyss.md) – Umavi, Esseks Mutter
+- [Verin Thelyss](npcs/Verin-Thelyss.md) – Taskhand in Bazzoxan, Esseks Bruder
+- [Durth Mirimm](npcs/Durth-Mirimm.md) – Taskhand in Jigow
+
+**Menagerie Coast, Norden und übriges Exandria**
+
+- [Zhafe Uludan](npcs/Zhafe-Uludan.md) – Marquis von Nicodranas
+- [Yussa Errenis](npcs/Yussa-Errenis.md) – Magier, Herr des Open Quay
+- [Wyatt Maranoss](npcs/Wyatt-Maranoss.md) – Plank King der Revelry
+- [Simone Fruunast](npcs/Simone-Fruunast.md) · [Imathan Talviel](npcs/Imathan-Talviel.md) – Doppelmonarchie Uthodurn
+- [Gulrim Shalebrow](npcs/Gulrim-Shalebrow.md) – Gründer von Syrinlya
+- [Lorenzo](npcs/Lorenzo.md) – Anführer der Iron Shepherds
+- [Taryon Darrington](npcs/Taryon-Darrington.md) – Gründer der Darrington Brigade
+- [Allura Vysoren](npcs/Allura-Vysoren.md) – Arcana Pansophical, Tal'Dorei
 
 ---
 

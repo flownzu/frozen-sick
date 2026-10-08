@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Übergeordnet** | [Dwendalian Empire](Dwendalian-Empire.md) |
 | **Typ** | Gendarmerie und Geheimpolizei |
 | **Sitz / Präsenz** | alle größeren Städte des Empire; Ausbildung in [Bladegarden](../orte/Bladegarden.md) |

@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Spezies/Geschlecht** | Mensch (männlich) |
 | **Ort** | [Rexxentrum](../orte/Rexxentrum.md) |
 | **Fraktion** | [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md); Berater der Krone im [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |

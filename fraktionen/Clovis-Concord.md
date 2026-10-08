@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Bund der Stadtstaaten der Menagerie Coast und der Swavain Islands |
 | **Sitz / Präsenz** | [Menagerie Coast](../orte/Menagerie-Coast.md); inoffizielle Hauptstadt [Port Damali](../orte/Port-Damali.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Clovis_Concord) |

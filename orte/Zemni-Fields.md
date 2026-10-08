@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Region |
 | **Region** | [Wildemount](Wildemount.md) |
 | **Herrschaft** | [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) |

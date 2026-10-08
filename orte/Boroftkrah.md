@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Siedlung |
 | **Region** | [Greying Wildlands](Greying-Wildlands.md) |
 | **Herrschaft** | unabhängig |

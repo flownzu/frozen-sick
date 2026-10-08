@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Übergeordnet** | [Kryn Dynasty](Kryn-Dynasty.md) |
 | **Typ** | Herrschender Den |
 | **Sitz / Präsenz** | [Rosohna](../orte/Rosohna.md) |
@@ -13,7 +13,7 @@
 ## Soft Canon
 
 - Einer der zwölf adligen Dens und einer der drei herrschenden unter der [Bright Queen](../npcs/Leylas-Kryn.md); zuständig für die Strafverfolgung.
-- Taskhand Durth Mirimm führt die kleine Einheit der [Aurora Watch](Aurora-Watch.md) in [Jigow](../orte/Jigow.md).
+- Taskhand [Durth Mirimm](../npcs/Durth-Mirimm.md) führt die kleine Einheit der [Aurora Watch](Aurora-Watch.md) in [Jigow](../orte/Jigow.md).
 
 ## Kampagnenbezug
 

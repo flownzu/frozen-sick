@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Zeitraum** | zweites Zeitalter, endet mit der [Divergence](Divergence.md) |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Age_of_Arcanum) |
 

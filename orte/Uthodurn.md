@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Stadt |
 | **Region** | [Greying Wildlands](Greying-Wildlands.md) |
 | **Herrschaft** | [Diarchy of Uthodurn](../fraktionen/Diarchy-of-Uthodurn.md) |

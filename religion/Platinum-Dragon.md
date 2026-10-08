@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Gruppe** | Prime Deity |
 | **Name** | Bahamut |
 | **Bereiche** | Ehre, Gerechtigkeit |

@@ -4,14 +4,14 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – soft canon |
+| **Quelle** | Published Exandria canon – soft canon |
 | **Typ** | Untergrundorganisation |
 | **Sitz / Präsenz** | [Zadash](../orte/Zadash.md); Treffen im Leaky Tap |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/The_Knights_of_Requital) |
 
 ## Soft Canon
 
-- Geheime Organisation, die die korrupten Amtsträger von [Zadash](../orte/Zadash.md) loswerden will, darunter Diedric Sutan, Ren Sutan und Dayana Prucine.
+- Geheime Organisation, die die korrupten Amtsträger von [Zadash](../orte/Zadash.md) loswerden will, darunter [Diedric Sutan](../npcs/Diedric-Sutan.md), Ren Sutan und Dayana Prucine.
 - Trifft sich regelmäßig in der Taverne The Leaky Tap.
 
 ## Kampagnenbezug

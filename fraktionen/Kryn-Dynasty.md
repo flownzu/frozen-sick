@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Typ** | Reich in [Xhorhas](../orte/Xhorhas.md), geprägt vom Glauben an den [Luxon](../religion/Luxon.md) |
 | **Sitz** | [Rosohna](../orte/Rosohna.md), Lucid Bastion |
 | **Herrschaft** | [Leylas Kryn](../npcs/Leylas-Kryn.md), die Bright Queen |

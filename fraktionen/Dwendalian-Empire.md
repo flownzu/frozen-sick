@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published [Exandria](../orte/Exandria.md) canon – campaign modified |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Typ** | Monarchie in [Wildemount](../orte/Wildemount.md) |
 | **Hauptstadt** | [Rexxentrum](../orte/Rexxentrum.md) |
 | **Rolle in der Kampagne** | Machtbasis der [Cerberus Assembly](Cerberus-Assembly.md); seit dem Dwendal-Attentat in der Regimekrise. |
