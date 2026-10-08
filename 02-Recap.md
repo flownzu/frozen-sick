@@ -477,6 +477,7 @@ Taz’na ging kurz nach Esseks Besuch, um die Audienz zu organisieren. Die Grupp
 - Alle Charaktere hielten eine volle Rast.
 - Am nächsten Morgen erhielt jedes Gruppenmitglied eine eigene Kopie der Akten. Die Gruppe beschloss, dass Esseks Anwesenheit ihr nützt: Sie will beobachten, wie er handelt und reagiert, insbesondere auf die Frage, warum er nie per Message Kontakt zu Ryxxar aufgenommen hat, während das der Gruppe gelang. Ohne handfeste Beweise will sie Essek nicht beschuldigen, da ihr seine Stellung in der Dynastie bewusst ist. Ihre Entscheidung, Esseks Teilnahme mitzutragen, teilte sie Taz’na mit.
 - Die Gruppe brach mit Taz’na, Quorra und den beiden Taz’na gegenüber loyalen Wachen der Aurora Watch, Biz’nuk und Tiz’nuk, zur Lucid Bastion auf. Essek war seit seinem Besuch nicht mehr bei der Gruppe und ging nicht mit.
+- Vor dem Betreten der Bastion wirkte Teclis Gift of Alacrity auf Liora. Außerdem wirkte er Detect Magic, um eine mögliche magische Manipulation durch Essek zu bemerken.
 - Vor dem Gebäude drehte Taz’na sich noch einmal um und fragte, ob alle wirklich bereit seien. Dann traten sie ein.
 
 ## Neue Erkenntnisse

@@ -24,7 +24,7 @@ Akt V – Rückkehr nach Rosohna / Wahrheit unter Druck.
 - Essek hatte sich als Leiter der Spurensicherung in den Tunnelanlagen selbst bei Leylas für die Audienz vorgeschlagen; sie hat seine Teilnahme gestattet. Die Gruppe weiß das.
 - Liora und Teclis fertigten Abschriften von Lioras Unterlagen an; jedes Gruppenmitglied besitzt eine eigene Kopie. Alle Charaktere hielten eine volle Rast.
 - Die Gruppe beschloss, Esseks Teilnahme mitzutragen und ihn bei der Audienz zu beobachten, insbesondere bei der Frage, warum er Ryxxar nie per Message kontaktiert hat. Ohne handfeste Beweise will sie ihn nicht beschuldigen. Den Beschluss teilte sie Taz’na mit; von Ryxxars Warnung erzählte sie ihr nichts.
-- Mit Taz’na, Quorra, Biz’nuk und Tiz’nuk ging die Gruppe zur Lucid Bastion und trat ein. Essek ging nicht mit; seit seinem Besuch hat die Gruppe ihn nicht gesehen. Die Session endete beim Eintritt.
+- Mit Taz’na, Quorra, Biz’nuk und Tiz’nuk ging die Gruppe zur Lucid Bastion und trat ein. Essek ging nicht mit; seit seinem Besuch hat die Gruppe ihn nicht gesehen. Vor dem Eintritt wirkte Teclis Gift of Alacrity auf Liora und Detect Magic, um eine mögliche magische Manipulation durch Essek zu bemerken. Die Session endete beim Eintritt.
 
 ## Aktive Gruppe
 
