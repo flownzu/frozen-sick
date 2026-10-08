@@ -132,7 +132,7 @@ Eine globale „Quellenhierarchie“ gibt es nicht, weil unterschiedliche Dokume
 
 ### Bootstrap-Reihenfolge
 
-Beim Start einer neuen Planungssession zuerst lesen:
+Beim Start einer neuen Planungssession (`/bootstrap`, `/session-prep`) zuerst lesen:
 
 1. `CAMPAIGN_WORKFLOW.md`
 2. `CAMPAIGN_MEMORY.md`
@@ -140,6 +140,20 @@ Beim Start einer neuen Planungssession zuerst lesen:
 4. `CURRENT_WORK.md`
 
 Danach nur die für die Aufgabe relevanten Fachquellen laden.
+
+### Kontext nach Aufgabe
+
+Außerhalb einer Planungssession wird nicht bei jeder Anfrage der volle Bootstrap gelesen. Claude lädt, was die Aufgabe braucht:
+
+| Aufgabe | Mindestens laden |
+|---|---|
+| Frage, Brainstorming, Ideen ohne Persistenz | was die Frage berührt; `00` sobald der aktuelle Stand eine Rolle spielt |
+| Kreativer Text (Szenen, Vorlesetext, NPC-Stimmen) | `CAMPAIGN_MEMORY.md` + zuständige Fachquelle |
+| Schreiben in eine Datei der Wissensbasis | zuständigen Workflow-Abschnitt (Commit: 8, Session-Commit: 9, Build: 7, `CURRENT_WORK`: 5), Abschnitt 4 und Zielrouting |
+| Planung, Session-Prep | voller Bootstrap wie oben |
+| Live am Spieltisch | Abschnitt 14 und was `/live` nennt |
+
+Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments. Im Zweifel einen Abschnitt mehr lesen als einen zu wenig, vor allem bevor etwas persistiert wird.
 
 ### Authority by Domain
 

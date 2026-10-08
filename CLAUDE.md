@@ -2,14 +2,16 @@
 
 Dieses Repository ist die Wissensbasis einer laufenden D&D-Kampagne (Frozen Sick / Projekt VESTRIS, Exandria). Es enthält keinen Code.
 
-## Bootstrap – zu Beginn jeder Session in dieser Reihenfolge lesen
+## Kontext laden – nach Aufgabe, nicht pauschal
 
-1. [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) – die verbindliche Arbeitsanweisung
-2. [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) – dauerhafte kreative Präferenzen des DM
-3. [`00-Kampagnenstatus.md`](00-Kampagnenstatus.md) – der aktuelle operative HEAD
-4. [`CURRENT_WORK.md`](CURRENT_WORK.md) – der aktive Planungsstrang
+Es gibt kein Pflichtlesen bei jeder Anfrage. Lade, was die Aufgabe braucht. Die Zuordnung steht in `CAMPAIGN_WORKFLOW.md` Abschnitt 3, „Kontext nach Aufgabe“. Die Kernquellen:
 
-Danach nur die für die konkrete Aufgabe relevanten Fachquellen laden, nicht das ganze Repository.
+1. [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) – die verbindliche Arbeitsanweisung; der zuständige Abschnitt wird gelesen, bevor etwas persistiert wird
+2. [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) – dauerhafte kreative Präferenzen des DM; vor jedem kreativen Text
+3. [`00-Kampagnenstatus.md`](00-Kampagnenstatus.md) – der aktuelle operative HEAD; sobald der aktuelle Stand eine Rolle spielt
+4. [`CURRENT_WORK.md`](CURRENT_WORK.md) – der aktive Planungsstrang; bei Planung
+
+Den vollen Bootstrap in dieser Reihenfolge gibt es zu Beginn einer Planungssession (`/bootstrap`, `/session-prep`). Fachquellen nur laden, wenn sie gebraucht werden, nicht das ganze Repository.
 
 `CAMPAIGN_WORKFLOW.md` hat Vorrang vor allem, was hier steht. Diese Datei ist nur der Einstieg.
 
