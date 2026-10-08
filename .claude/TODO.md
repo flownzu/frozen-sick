@@ -7,12 +7,15 @@ Nur Tooling, keine Kampagneninhalte. Kampagnenfragen gehören in `CURRENT_WORK.m
 Der DM betreibt einen eigenen Proxy auf die Character Services, der die Authentifizierung über seinen Cobalt-Cookie abwickelt.
 
 - **Host:** `dnd.flownzu.com`
-- **Pfad:** vermutlich `/proxy` — vom DM noch zu bestätigen
-- **Dahinter:** D&D Beyond Character Service, üblicherweise `character-service.dndbeyond.com/character/v5/character/{id}`
+- **Software:** [mrprimate/ddb-proxy](https://github.com/mrprimate/ddb-proxy)
+- **Aufruf (aus dem Quellcode):** `POST /proxy/character`, JSON-Body `{"characterId": "<id>", "cobalt": "<cookie>"}`. Der Proxy hält den Cookie **nicht** selbst, er erwartet ihn pro Request.
+- **Testcharakter:** `145089950`
 
-Zu klären:
+Stand 08.10.2026:
 
-- [ ] Exakter Pfad und Aufrufform des Proxys
+- [ ] **Netzwerk:** Die Cloud-Umgebung blockt `dnd.flownzu.com` (Policy-Denial, HTTP 403 am Gateway). Host in den Environment-Einstellungen unter Network access → Allowed domains freigeben.
+- [ ] **Cookie:** Entweder serverseitig im Proxy hinterlegen (Env-Variable als Fallback, wenn der Body kein `cobalt` enthält) – dann muss Claude ihn nie sehen. Oder als Environment-Secret bereitstellen.
+- [ ] **Absicherung:** Injiziert der Proxy den Cookie serverseitig, ist er ohne weiteren Schutz ein offenes Relay auf den DDB-Account. Dann einen Shared-Secret-Header verlangen.
 - [ ] Charakter-IDs der sechs SC
 - [ ] Antwortformat: durchgereichtes DDB-JSON oder eigenes Schema?
 - [ ] Welche Felder gebraucht werden — AC, HP, Saves, Skills, Zauberplätze, Ressourcen reichen für `/live` und `/encounter`
