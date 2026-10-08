@@ -50,7 +50,7 @@ Die Commands sind Einstiegspunkte, keine eigene Regelquelle. Stößt der DM dens
 
 ## Git
 
-Es wird direkt auf `main` gearbeitet und committet. Keine Feature-Branches, keine Pull Requests.
+Es wird direkt auf `main` gearbeitet, committet und nach `origin/main` gepusht. Keine Feature-Branches, keine Pull Requests. Das gilt auch dann, wenn eine Cloud-Session einen eigenen Arbeitsbranch vorgibt.
 
 Jeder fachliche Commit wird auch als Git-Commit festgeschrieben. Die Commit-Message benennt, was geändert wurde und warum, z. B. `Session-Commit: Esseks Besuch – Recap + HEAD aktualisiert`.
 
