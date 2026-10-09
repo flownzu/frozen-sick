@@ -13,6 +13,7 @@ Gegenstände, die einem SC gehören, etwa das Fractured Eye of Ioun oder Nyms As
 - [Luxon Beacons](artefakte/Luxon-Beacons.md) – heilige Relikte der Kryn; Consecution, Dunamantie, der Beacon im Zadash-Resonator
 - [Vestiges of Divergence](artefakte/Vestiges-of-Divergence.md) – Waffen und Gaben der Götter aus der Calamity
 - [Arms of the Betrayers](artefakte/Arms-of-the-Betrayers.md) – acht Unholdswaffen der Betrayer Gods, verstreut über Wildemount
+- [Factorum Malleus](artefakte/Factorum-Malleus.md) – Aeors Waffe gegen die Götter; Ludinus verfolgt den Nachbau
 
 ---
 

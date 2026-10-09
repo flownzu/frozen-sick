@@ -30,7 +30,7 @@
 Festgelegt vom DM am 09.10.2026.
 
 - Ludinus und [Folker Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) wissen voneinander und sind Rivalen.
-- Ludinus verfolgt den Nachbau des Factorum Malleus, der aeorischen Waffe gegen die Götter ([Aeor](../geschichte/Aeor.md)). Folker versucht unterschwellig zu verhindern, dass Ludinus dabei weiterkommt. Hier liegt ein Konfliktpunkt der Rivalität.
+- Ludinus verfolgt den Nachbau des [Factorum Malleus](../artefakte/Factorum-Malleus.md), der aeorischen Waffe gegen die Götter ([Aeor](../geschichte/Aeor.md)). Folker versucht unterschwellig zu verhindern, dass Ludinus dabei weiterkommt. Hier liegt ein Konfliktpunkt der Rivalität.
 
 ## Design / Proposal
 

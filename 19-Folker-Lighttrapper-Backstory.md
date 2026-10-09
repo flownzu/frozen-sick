@@ -48,7 +48,7 @@ Folkers Verhältnis zu [Asmodeus](religion/Lord-of-the-Hells.md) ist ein kalkuli
 
 ## Ludinus Da'leth
 
-**DM-Wahrheit (09.10.2026):** Folker und [Ludinus Da'leth](npcs/Ludinus-Daleth.md), der Martinet der [Assembly](fraktionen/Cerberus-Assembly.md), wissen voneinander und sind Rivalen. Folker versucht unterschwellig zu verhindern, dass Ludinus beim Nachbau des Factorum Malleus weiterkommt. Details im Dossier von Ludinus.
+**DM-Wahrheit (09.10.2026):** Folker und [Ludinus Da'leth](npcs/Ludinus-Daleth.md), der Martinet der [Assembly](fraktionen/Cerberus-Assembly.md), wissen voneinander und sind Rivalen. Folker versucht unterschwellig zu verhindern, dass Ludinus beim Nachbau des [Factorum Malleus](artefakte/Factorum-Malleus.md) weiterkommt. Details im Dossier von Ludinus.
 
 ## Stärken
 

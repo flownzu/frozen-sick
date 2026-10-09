@@ -18,7 +18,7 @@ Was in der Kampagne tatsächlich gespielt wurde, steht ausschließlich in [`02-R
 
 # Schlüsselthemen für die Kampagne
 
-- [Aeor](geschichte/Aeor.md) – gottfeindliche Magierstadt; Frigid Woe, Salsvault, Ferol Sal, Factorum Malleus
+- [Aeor](geschichte/Aeor.md) – gottfeindliche Magierstadt; Frigid Woe, Salsvault, Ferol Sal, [Factorum Malleus](artefakte/Factorum-Malleus.md)
 - [Predathos und Ruidus](geschichte/Predathos-und-Ruidus.md) – der Gottfresser und Ludinus Da'leths Ziel
 
 ---
