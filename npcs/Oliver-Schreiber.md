@@ -14,4 +14,12 @@
 
 ## Kampagnenbezug
 
-- `OPEN QUESTION`: Ob Schreiber von Dwendals inszeniertem Tod weiß ([Bertrand Dwendal](Bertrand-Dwendal.md)). Als engster Diener des Königs und Spionagechef läge es nahe; gesetzt ist es nicht.
+## DM-Wahrheit
+
+Festgelegt vom DM am 09.10.2026.
+
+- Schreiber ist in [Dwendals](Bertrand-Dwendal.md) inszenierten Tod nicht eingeweiht, ahnt aber, dass etwas nicht stimmt. Er hält still und beobachtet.
+
+## Offen
+
+- Welche Unstimmigkeiten ihm aufgefallen sind und ob der [Augen Trust](../fraktionen/Augen-Trust.md) dem nachgeht (`OPEN QUESTION`).

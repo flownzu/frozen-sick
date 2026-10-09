@@ -17,4 +17,4 @@ Dwendal hat den von der [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) 
 
 ## Offen
 
-Wie genau er überlebt hat, wo er sich aufhält, wer eingeweiht ist, ob [Eidys](Prinz-Eidys.md) davon weiß und welches Ziel Dwendal gegenüber [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) verfolgt (beenden oder selbst nutzen).
+Wie genau er überlebt hat, wo er sich aufhält, wer eingeweiht ist ([Oliver Schreiber](Oliver-Schreiber.md) nicht, ahnt aber etwas), ob [Eidys](Prinz-Eidys.md) davon weiß und welches Ziel Dwendal gegenüber [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) verfolgt (beenden oder selbst nutzen).
