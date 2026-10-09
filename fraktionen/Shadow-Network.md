@@ -12,10 +12,12 @@
 
 Das Shadow Network ist das Nachrichtennetz, über das die [Volstrucker](Volstrucker.md) kommunizieren (DM, 08.10.2026). Im veröffentlichten Kanon gibt es keinen Eintrag unter diesem Namen.
 
-## Offen
+## DM-Wahrheit
 
-- Im Soft Canon schreiben [Volstrucker](Volstrucker.md) Briefe in arkaner Tinte und werfen sie ins Feuer; der Brief erscheint beim Empfänger. Ob das Shadow Network so funktioniert, ist `OPEN QUESTION`. Das Pergamentfragment aus [Graukiel](../orte/Graukiel.md) war verbrannt.
-- Ob die beiden Agenten in [Salsvault](../orte/Eiselcross.md) selbst Volstrucker waren oder das Netz nur nutzten, ist nicht festgelegt.
+Festgelegt vom DM am 09.10.2026.
+
+- Das Shadow Network funktioniert über die Feuerbriefe der [Volstrucker](Volstrucker.md): Briefe in arkaner Tinte werden ins Feuer geworfen und erscheinen beim Empfänger. Am Tisch wurde das bereits angeteasert. Daher war das Pergamentfragment aus [Graukiel](../orte/Graukiel.md) verbrannt.
+- Das Netz wird nicht nur von Volstrucker genutzt. Die beiden Agenten in [Salsvault](../orte/Eiselcross.md) waren gewöhnliche Agenten der [Cerberus Assembly](Cerberus-Assembly.md), keine Volstrucker.
 
 ## Kampagnenkanon
 
