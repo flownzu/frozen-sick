@@ -24,7 +24,7 @@ Diese Fähigkeiten machten Alia später für [Nasim Wisetree](npcs/Nasim-Wisetre
 - **Außenseitertum** – Alias teuflisches Erbe und besonders ihre Flügel machten sie früh zum Ziel von Misstrauen und Verfolgung.
 - **Straßenleben** – Sie überlebt durch Beweglichkeit, Heimlichkeit, Gewaltkompetenz und Kontakte außerhalb offizieller Strukturen; Thieves’ Cant gehört zu ihrem Alltag.
 - **Operative Fähigkeiten** – Beobachtung, Heimlichkeit und der Umgang mit Waffen machen sie für Auftraggeber interessant, die nicht selbst sichtbar werden wollen.
-- **Assembly-Kontakt** – [Nasim Wisetree](npcs/Nasim-Wisetree.md) rekrutiert Alia für einzelne Aufträge; sie wird nicht in die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aufgenommen. Gespielt und der Gruppe bekannt (bestätigt vom DM, 09.10.2026).
+- **Assembly-Kontakt** – [Nasim Wisetree](npcs/Nasim-Wisetree.md) rekrutiert Alia für einzelne Aufträge; sie wird nicht in die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aufgenommen. Gespielt: Im Resonatorraum in [Zadash](orte/Zadash.md) legte Nasim offen, dass er ihr aufgetragen hatte, Nym zu beobachten und bei Bedarf zu beseitigen. Die Gruppe, auch Nym, weiß das (bestätigt vom DM, 09.10.2026).
 - **Auftrag zu [Nym](12-SC-Nym-Lueltar.md)** – Alia erhält die Beschreibung eines Halb-Drow mit schwarzem Haar und goldenen Augen. Sie soll ihn beobachten und ihn bei Bedarf beseitigen.
 - **Massaker auf See** – Nym gilt nach dem Angriff als tot. Alia sucht trotzdem weiter nach ihm.
 - **Fund bei [Palebank](orte/Palebank-Village.md)** – Alia findet Nym lebend, orientierungslos und ohne Erinnerungen. Sie bleibt bei ihm, obwohl der ursprüngliche Auftrag damit nicht einfach erledigt ist.
@@ -109,7 +109,6 @@ Nicht jede Wahrheit um Alia muss bereits festgezurrt sein. Für spätere Enthül
 - Hat Alia jemals aktiv Informationen weitergegeben, oder brach die Linie schon vorher faktisch ab?
 - War ihr Auftrag nur Beobachtung plus Abschluss, oder sollte sie langfristig als stiller Nähekanal zu [Nym](12-SC-Nym-Lueltar.md) aufgebaut werden?
 - Welche Akte existiert über sie – und wie wäre sie dort beschrieben: als Asset, Problem, Monster, Opportunität oder Verbrauchsmaterial?
-- Wie viel weiß Nym tatsächlich über Alias erste Verbindung zu ihm – und was passiert, wenn die Wahrheit in falschem Moment offen auf den Tisch kommt?
 
 ---
 
