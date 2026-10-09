@@ -79,7 +79,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 
 ### C. Einzelfragen
 
-- [ ] **Kharnes Gottheit** (Tempest Domain; D&D Beyond nennt keine) → [Kharne](17-SC-Kharne.md), [`23-Religion.md`](23-Religion.md)
+- [x] **Kharnes Gottheit:** vorläufig der Stormlord als Arbeitsannahme, bis der Spieler sich festlegt (DM, 09.10.2026) → [Kharne](17-SC-Kharne.md)
 - [ ] **Fractured Eye of Ioun:** Zustand (dormant, awakened, exalted), Herkunft, wie es in den Resonatorraum kam, ob Teclis weiß, dass es ein Vestige ist → [Teclis](16-SC-Teclis-Aenerion.md)
 - [ ] **Shadow Network:** Funktioniert es wie die kanonischen Feuerbriefe der Volstrucker? Waren die Agenten in Salsvault Volstrucker? → [Shadow Network](fraktionen/Shadow-Network.md)
 - [ ] **Oliver Schreiber:** Weiß der Retainer der Krone und Chef des Augen Trust von Dwendals inszeniertem Tod? → [Oliver Schreiber](npcs/Oliver-Schreiber.md)

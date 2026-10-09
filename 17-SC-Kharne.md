@@ -115,7 +115,7 @@ Falls [VESTRIS](10-Projekt-VESTRIS-Dossier.md) in Richtung Divine Echo und metap
 
 ## OPEN QUESTIONS – Noch offen zu härten
 
-- An welche Gottheit seine Tempest Domain gebunden ist; der D&D-Beyond-Bogen nennt keine (Stand 08.10.2026).
+- An welche Gottheit seine Tempest Domain gebunden ist; der D&D-Beyond-Bogen nennt keine (Stand 08.10.2026). **Vorläufige Arbeitsannahme des DM (09.10.2026):** der [Stormlord](religion/Stormlord.md). Der Spieler hat sich noch nicht festgelegt; seine Entscheidung geht vor.
 - Ob sein Glaube eher Rettungsanker, Verpflichtung oder zusätzliches Konfliktfeld ist.
 - Ob er in der [Assembly](fraktionen/Cerberus-Assembly.md) noch lebende Kontakte, Feinde oder Schuldzeugen hat.
 - Welche konkrete Handlung aus seiner Vergangenheit ihn bis heute am stärksten verfolgt.

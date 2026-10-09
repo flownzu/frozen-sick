@@ -19,4 +19,4 @@ Sturmgott und Herr von Kampf und Krieg. In [Wildemount](../orte/Wildemount.md) v
 
 ## Kampagnenbezug
 
-In der Kampagne bisher ohne Bezug.
+- Vorläufige Arbeitsannahme für die Gottheit hinter [Kharnes](../17-SC-Kharne.md) Tempest Domain (DM, 09.10.2026). Nicht gesetzt; der Spieler hat sich noch nicht festgelegt.
