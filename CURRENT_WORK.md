@@ -133,14 +133,6 @@ Die offenen Fäden in den SC-Dossiers sind bewusst offen und nicht Teil dieses D
 
 ## Nächster Schritt
 
-**Handoff 09.10.2026 – Battle-Map „Der Anker“.** Der DM baut die Karte in Inkarnate nach der [Raumskizze](sessions/2026-10-08-Der-Anker-Raumskizze.png) (22 × 16 Felder à 5 ft, Export 70 px pro Feld = 1540 × 1120 px, ohne Grid). Der MCP-Kartengenerator ist nicht nutzbar (kein GPU-Backend). Wenn die Karte da ist:
-
-1. Bild nach `worlds/frozen-sick/assets/homebrew/` auf den Pi legen, Scene „Der Anker – Tunnel unter Rosohna“ anlegen, Grid 70 px.
-2. Walls um Kammer, Säulen und Nische; Licht dunkel mit kaltem Blau an Feld und Speicherzellen, höchstens eine Fackel am Eingang.
-3. Feldgrenze (5 ft vor dem Phasenfeld) als Region, die beim Betreten *slow* setzt; das Feld selbst unbetretbar.
-4. Zwei Speicherzellen als Tokens (AC 13, 15 HP, immune poison/psychic, vulnerable thunder) an den Wandpositionen der Skizze.
-5. Construct in die Nische, zwei Phase Echoes daneben, Ryxxar-Marker im Feld.
-
-Danach weiter mit dem bisherigen nächsten Schritt:
+**Battle-Map „Der Anker“ erledigt (09.10.2026).** Scene „Der Anker – Tunnel unter Rosohna“ steht in Foundry: Karte nach der [Raumskizze](sessions/2026-10-08-Der-Anker-Raumskizze.png) (WebP, 67-px-Grid), Walls mit Tür an der Absperrung und unpassierbarem Feld, blaues Licht an Feld und Speicherzellen, Fackeln am Eingang, Region „Feldgrenze (slow)“ mit Effekt beim Betreten, versteckte Tokens für Construct, zwei Phase Echoes und zwei Storage Cells. Vor dem Spiel einmal mit einem Test-Token durch den Randstreifen laufen.
 
 `/session-prep` für die Audienz in der [Lucid Bastion](orte/Rosohna.md) starten. Für die Audienz relevant aus dem Durchgang vom 09.10.2026: Essek ist Shadowhand, die Beacons der Dynasty erholen sich seit Zadash, die Audienz bleibt klein (ohne Quana und Deirta), Datum 17. Fessuran 835 PD. Erst danach den Rettungs-Build gegen den neuen Stand prüfen.
