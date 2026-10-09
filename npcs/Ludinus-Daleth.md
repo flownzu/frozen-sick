@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – soft canon |
+| **Quelle** | Published Exandria canon – campaign modified |
 | **Spezies/Geschlecht** | Elf (männlich), sehr alt |
 | **Ort** | [Rexxentrum](../orte/Rexxentrum.md) |
 | **Fraktion** | [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) |
@@ -23,4 +23,21 @@
 
 ## Kampagnenbezug
 
-- `OPEN QUESTION`: Ob Ludinus in der Kampagne existiert und wie er zu [Folker Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) und [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) steht.
+- Ludinus existiert in der Kampagne wie im Soft Canon beschrieben, einschließlich seines Ziels, Predathos zu befreien.
+
+## DM-Wahrheit
+
+Festgelegt vom DM am 09.10.2026.
+
+- Ludinus und [Folker Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) wissen voneinander und sind Rivalen.
+
+## Design / Proposal
+
+Nicht bestätigt, nur als Material für die Ausgestaltung der Rivalität:
+
+- Ludinus will die Gottlosigkeit vollständig, Folker will die Bindung nur unterbrechbar machen und die frei werdende Ordnung selbst kontrollieren. Für Ludinus wäre [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) ein Werkzeug auf dem Weg zu Predathos.
+- Predathos würde auch [Asmodeus](../religion/Lord-of-the-Hells.md) verschlingen. Folkers Patron hätte damit einen eigenen Grund, gegen Ludinus zu arbeiten.
+
+## Offen
+
+- Worum die Rivalität konkret geht, wie offen sie innerhalb der Assembly ausgetragen wird und was Ludinus über VESTRIS weiß (`OPEN QUESTION`).

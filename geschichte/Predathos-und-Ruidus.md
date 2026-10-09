@@ -26,5 +26,5 @@ Predathos, der „Gottfresser“, ist ein Wesen von jenseits der Sterne, das sic
 
 ## Kampagnenbezug
 
-- `OPEN QUESTION`: Im Soft Canon verfolgt der Anführer der [Assembly](../fraktionen/Cerberus-Assembly.md) ein eigenes Ziel gegen die Götter, das Folkers [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) sehr ähnelt. Ob [Ludinus](../npcs/Ludinus-Daleth.md) und dieses Ziel in der Kampagne existieren und wie sie sich zu [Folker Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) verhalten (Verbündeter, Rivale, Auftraggeber, unbekannt), ist nicht gesetzt.
+- Im Soft Canon verfolgt der Anführer der [Assembly](../fraktionen/Cerberus-Assembly.md) ein eigenes Ziel gegen die Götter, das Folkers [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) sehr ähnelt. [Ludinus](../npcs/Ludinus-Daleth.md) und dieses Ziel existieren in der Kampagne; er und [Folker Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) sind Rivalen (DM, 09.10.2026). Details im Dossier von Ludinus.
 - Folkers Pakt mit [Asmodeus](../religion/Lord-of-the-Hells.md) und die „Tür“, die sich bei geschwächter göttlicher Ordnung öffnen soll, berühren dasselbe Feld.

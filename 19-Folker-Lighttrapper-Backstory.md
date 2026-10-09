@@ -46,6 +46,10 @@ Folker akzeptiert göttliche Macht nicht als unerklärbare oder unkontrollierbar
 
 Folkers Verhältnis zu [Asmodeus](religion/Lord-of-the-Hells.md) ist ein kalkulierter Vertrag, keine devotional gelebte Unterwerfung. Asmodeus liefert ihm infernale Syntax, Schutz und Zugänge; Folkers Gegenleistung ist eine zukünftige „Tür“, deren Öffnung er nicht verhindern wird. Folker glaubt, die Kosten durch präzise Formulierungen und Begrenzungen kontrollieren zu können.
 
+## Ludinus Da'leth
+
+**DM-Wahrheit (09.10.2026):** Folker und [Ludinus Da'leth](npcs/Ludinus-Daleth.md), der Martinet der [Assembly](fraktionen/Cerberus-Assembly.md), wissen voneinander und sind Rivalen. Details im Dossier von Ludinus.
+
 ## Stärken
 
 - **Außergewöhnliche Geduld und langfristige Planung.**

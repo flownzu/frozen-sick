@@ -39,6 +39,7 @@ Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Ve
 - **Sold der Krone:** 250 gp pro Kopf. Die Summe wird mit einer Entschuldigung überreicht: Die Krone hat wegen des laufenden Krieges gerade massive Ausgaben.
 - **Siegel und Schreiben der Bright Queen:** Die Gruppe erhält beides. Es weist sie als Beauftragte der Dynastie aus und öffnet ihr Türen in Rosohna, etwa zu Archiven, Wachen und der Spurensicherung in den Tunneln.
 - **Offen:** Welche weiteren Gegenstände außer den Shackles aus der Waffenkammer stammen, weiß der DM nicht sicher (vermutlich eines der Arcane Grimoires sowie Wand of the War Mage +1 oder Cloak of Protection).
+- **Kleine Audienz:** Weder [Quana Kryn](npcs/Quana-Kryn.md) noch [Deirta Thelyss](npcs/Deirta-Thelyss.md) sind anwesend. Quana ist stärker in den Krieg eingebunden; wo Deirta ist, ist offen, sie soll den Fokus nicht vom Treffen wegziehen.
 - **Abhängigkeit:** Wie großzügig Leylas ist, hängt vom Verlauf der Audienz ab, etwa davon, ob Quorra vollständig übergeben und [Essek](npcs/Essek-Thelyss.md) offen belastet wird.
 
 ## Angenommene Planung – Malriks Kontakt (Dwendal-Linie)
@@ -67,11 +68,11 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 
 - [x] **Esseks Titel:** Trägt Essek wie im Kanon den Titel Shadowhand der Bright Queen? → **Ja** (DM, 09.10.2026), gesetzt in [Essek](npcs/Essek-Thelyss.md) und [Den Thelyss](fraktionen/Den-Thelyss.md)
 - [x] **Herkunft des Zadash-Beacons:** Eigener Fund der Assembly in Eiselcross (Fundort offen); die Divine-Echo-Experimente am Beacon störten die Verbindung der übrigen Beacons. Beacon jetzt bei Lighttrapper, die Beacons der Dynasty erholen sich (DM, 09.10.2026) → gesetzt in [Luxon Beacons](artefakte/Luxon-Beacons.md)
-- [ ] **Leylas’ Umfeld:** Sind Quana Kryn (Dusk Captain, Leylas’ Partnerin) oder Deirta Thelyss (Esseks Mutter) bei der Audienz anwesend? → [Quana Kryn](npcs/Quana-Kryn.md), [Deirta Thelyss](npcs/Deirta-Thelyss.md)
+- [x] **Leylas’ Umfeld:** Keine von beiden anwesend, die Audienz bleibt klein (DM, 09.10.2026) → Planung oben unter „Angenommene Planung für die Audienz“
 
 ### B. Große Linien der Kampagne
 
-- [ ] **Ludinus Da'leth und Predathos:** Existiert Ludinus mit seinem Ziel, den Gottfresser zu befreien? Wenn ja: Ist er Folkers Verbündeter, Rivale oder Auftraggeber, oder wissen die beiden nichts voneinander? → [Predathos und Ruidus](geschichte/Predathos-und-Ruidus.md), [Ludinus](npcs/Ludinus-Daleth.md)
+- [x] **Ludinus Da'leth und Predathos:** Ludinus existiert mit seinem Predathos-Ziel; er und Folker wissen voneinander und sind Rivalen (DM, 09.10.2026). Ausgestaltung der Rivalität offen → [Predathos und Ruidus](geschichte/Predathos-und-Ruidus.md), [Ludinus](npcs/Ludinus-Daleth.md)
 - [ ] **VESTRIS und Aeor:** Baut Folker gezielt auf aeorischer Forschung auf (Frigid Woe aus Salsvault, Factorum Malleus, Dunamantie am Beacon)? → [Aeor](geschichte/Aeor.md), [VESTRIS-Dossier](10-Projekt-VESTRIS-Dossier.md)
 - [ ] **Mitglieder der Mighty Nein als Einzelpersonen:** Die Gruppe existiert nicht. Gibt es ihre Mitglieder trotzdem, etwa Caleb, Beau, Jester, Veth oder Fjord? Betrifft Astrid und Eadwulf, Dairon, Nicodranas, Felderwin, Kamordah und Star Razor. → Workflow Abschnitt 12
 - [ ] **Datum in der Kampagne:** `00-Kampagnenstatus.md` führt kein Exandria-Datum. Welches Datum ist jetzt, und wie viel Zeit ist seit dem Kriegsausbruch vergangen? Wichtig für Reisezeiten, Feiertage und Kriegsverlauf.
