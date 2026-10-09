@@ -17,4 +17,4 @@
 
 ## Kampagnenbezug
 
-- [Essek Thelyss](../npcs/Essek-Thelyss.md) gehört zu diesem Den. Im Kanon trägt er den Titel Shadowhand der [Bright Queen](../npcs/Leylas-Kryn.md); ob das in der Kampagne gilt, ist `OPEN QUESTION`. Sein Dossier geht in jedem Fall vor.
+- [Essek Thelyss](../npcs/Essek-Thelyss.md) gehört zu diesem Den. Wie im Kanon trägt er auch in der Kampagne den Titel Shadowhand der [Bright Queen](../npcs/Leylas-Kryn.md). Sein Dossier geht in jedem Fall vor.

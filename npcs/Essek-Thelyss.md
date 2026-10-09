@@ -8,7 +8,7 @@
 | **Spezies/Geschlecht** | Drow (männlich) |
 | **Ort** | [Rosohna](../orte/Rosohna.md) |
 | **Fraktion** | [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) |
-| **Rolle** | Hochrangiger Dunamantie-Experte und politischer Akteur der Dynasty. |
+| **Rolle** | Shadowhand der [Bright Queen](Leylas-Kryn.md) wie im Kanon (DM, 09.10.2026); hochrangiger Dunamantie-Experte und politischer Akteur der Dynasty. |
 | **Wesen** | Kühl, hochintelligent, geheimniskrämerisch. |
 
 ## Spielerwissen

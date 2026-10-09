@@ -65,7 +65,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 
 ### A. Wirkt auf die Audienz
 
-- [ ] **Esseks Titel:** Trägt Essek wie im Kanon den Titel Shadowhand der Bright Queen? → [Den Thelyss](fraktionen/Den-Thelyss.md), [Essek](npcs/Essek-Thelyss.md)
+- [x] **Esseks Titel:** Trägt Essek wie im Kanon den Titel Shadowhand der Bright Queen? → **Ja** (DM, 09.10.2026), gesetzt in [Essek](npcs/Essek-Thelyss.md) und [Den Thelyss](fraktionen/Den-Thelyss.md)
 - [ ] **Herkunft des Zadash-Beacons:** Woher hat die Assembly den Beacon im Resonator, wenn nicht von Essek? Und wie sind die Beacons der Dynasty „verstummt“, von denen Leylas sprach? → [Luxon Beacons](artefakte/Luxon-Beacons.md), Workflow Abschnitt 12
 - [ ] **Leylas’ Umfeld:** Sind Quana Kryn (Dusk Captain, Leylas’ Partnerin) oder Deirta Thelyss (Esseks Mutter) bei der Audienz anwesend? → [Quana Kryn](npcs/Quana-Kryn.md), [Deirta Thelyss](npcs/Deirta-Thelyss.md)
 
