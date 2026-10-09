@@ -58,6 +58,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 - Bei weiterer Verfolgung [Esseks](npcs/Essek-Thelyss.md): genaue Lage des vorbereiteten Rückzugsorts, Route an die [Menagerie Coast](orte/Menagerie-Coast.md) und mögliche neue Identität oder Kontakte. [Nicodranas](orte/Nicodranas.md) bleibt mögliches späteres Ziel, kein erreichter Aufenthaltsort.
 - [Leylas’](npcs/Leylas-Kryn.md) Haltung zu Essek: Nach DM-Einschätzung hat sie bisher keinen Grund, ihm die Teilnahme zu verwehren. Das ist nicht als DM-Wahrheit gesetzt.
 - Der Rettungs-Build setzt eine am Wartungszugang bestätigte Anomalie voraus. Das wurde nicht gespielt; vor einer Freigabe ist seine Einstiegsprämisse zu prüfen.
+- **Für die Audienz prüfen:** Seit 09.10.2026 ist gesetzt, dass der Zadash-Beacon von einer verschollenen Dynasty-Expedition stammt, zu der [Nym](12-SC-Nym-Lueltar.md) gehörte. Offen: Was weiß die Dynasty über Ziel und Verbleib der Expedition, und kann Leylas den Beacon in Zadash mit ihr verbinden?
 - Folgen der tatsächlichen Entscheidungen bei Leylas und Esseks tatsächlicher weiterer Wissensstand entstehen erst im Spiel.
 
 ## Offene Designfragen – Handoff 08.10.2026
@@ -67,7 +68,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 ### A. Wirkt auf die Audienz
 
 - [x] **Esseks Titel:** Trägt Essek wie im Kanon den Titel Shadowhand der Bright Queen? → **Ja** (DM, 09.10.2026), gesetzt in [Essek](npcs/Essek-Thelyss.md) und [Den Thelyss](fraktionen/Den-Thelyss.md)
-- [x] **Herkunft des Zadash-Beacons:** Eigener Fund der Assembly in Eiselcross (Fundort offen); die Divine-Echo-Experimente am Beacon störten die Verbindung der übrigen Beacons. Beacon jetzt bei Lighttrapper, die Beacons der Dynasty erholen sich (DM, 09.10.2026) → gesetzt in [Luxon Beacons](artefakte/Luxon-Beacons.md)
+- [x] **Herkunft des Zadash-Beacons:** Aeors verschollener Beacon, von einer Dynasty-Expedition mit Nym gefunden und von Nasim an die Assembly verraten (ergänzt 09.10.2026); die Divine-Echo-Experimente am Beacon störten die Verbindung der übrigen Beacons. Beacon jetzt bei Lighttrapper, die Beacons der Dynasty erholen sich (DM, 09.10.2026) → gesetzt in [Luxon Beacons](artefakte/Luxon-Beacons.md)
 - [x] **Leylas’ Umfeld:** Keine von beiden anwesend, die Audienz bleibt klein (DM, 09.10.2026) → Planung oben unter „Angenommene Planung für die Audienz“
 
 ### B. Große Linien der Kampagne

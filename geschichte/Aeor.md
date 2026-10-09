@@ -47,5 +47,5 @@ Mächtigste der fliegenden Magierstädte des [Age of Arcanum](Age-of-Arcanum.md)
 
 Festgelegt vom DM am 09.10.2026.
 
-- [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) baut teilweise auf aeorischem Erbe auf: Frigid Woe bzw. Rhigorrha crystallis ist der Ausgangsstoff, und der Zadash-Beacon stammt aus [Eiselcross](../orte/Eiselcross.md) ([Luxon Beacons](../artefakte/Luxon-Beacons.md)). Die Theorie, die göttliche Bindung zu stören, ist [Folkers](../19-Folker-Lighttrapper-Backstory.md) eigene Entwicklung und keine aeorische Technik.
+- [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) baut teilweise auf aeorischem Erbe auf: Frigid Woe bzw. Rhigorrha crystallis ist der Ausgangsstoff, und der Zadash-Beacon ist der verschollene Beacon Aeors ([Luxon Beacons](../artefakte/Luxon-Beacons.md)). Die Theorie, die göttliche Bindung zu stören, ist [Folkers](../19-Folker-Lighttrapper-Backstory.md) eigene Entwicklung und keine aeorische Technik.
 - Der [Factorum Malleus](../artefakte/Factorum-Malleus.md) ist nicht Teil von VESTRIS. Ihn verfolgt [Ludinus Da'leth](../npcs/Ludinus-Daleth.md); Folker versucht unterschwellig, ihn dabei zu behindern.

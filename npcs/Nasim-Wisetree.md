@@ -21,3 +21,4 @@ Erkannte [Nym](../12-SC-Nym-Lueltar.md) sofort und machte die Konfrontation pers
 Festgelegt vom DM am 09.10.2026.
 
 - Innerhalb von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) war Nasim der Beseitiger von Instabilen und Verrätern: Er räumte Testpersonen und Beteiligte aus dem Weg, die nicht mehr verwertbar oder nicht mehr loyal waren.
+- Er war als Maulwurf Teil der Dynasty-Expedition nach [Eiselcross](../orte/Eiselcross.md), verriet den Beacon-Fund an die Assembly und ließ die Delegation auf See töten; [Nym](../12-SC-Nym-Lueltar.md) erstach er selbst. Details im Nym-Dossier.

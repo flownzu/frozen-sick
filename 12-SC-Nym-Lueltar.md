@@ -60,6 +60,24 @@ In [Zadash](orte/Zadash.md) wird die Linie endgültig physisch. Im Resonatorraum
 
 **DM TRUTH:** An Nym wurde experimentiert – in einem frühen, unvollkommenen Resonanz-/Vorläufer-Setting, das in Logik und Zielsetzung klar an das spätere Phasenlabor [Quorras](npcs/Vaeril-Quorra.md) erinnert, ohne bereits dessen technische Reife erreicht zu haben.
 
+## DM-Wahrheit – Expedition, Tod und Rückkehr
+
+Festgelegt vom DM am 09.10.2026.
+
+- **Die Expedition:** Die Delegation nach [Eiselcross](orte/Eiselcross.md) war eine Expedition der [Kryn Dynasty](fraktionen/Kryn-Dynasty.md). Sie suchte in den Ruinen von [Aeor](geschichte/Aeor.md) nach dem verschollenen aeorischen [Luxon Beacon](artefakte/Luxon-Beacons.md) und fand ihn.
+- **Der Verrat:** [Nasim](npcs/Nasim-Wisetree.md) war als Maulwurf Teil der Delegation und spielte den Fund der [Assembly](fraktionen/Cerberus-Assembly.md) zu. Der Beacon wurde per Schiff abtransportiert, die Delegation festgesetzt. Dieser Beacon ist der spätere Beacon im Resonator von [Zadash](orte/Zadash.md).
+- **Die Experimente:** Nym reagierte auf den Beacon anders als alle anderen. Eine Seele ohne frühere Leben ist für Luxon-Resonanz ein unbeschriebenes Blatt. Deshalb wurde er noch während des Transports zum Versuchssubjekt; das ist das frühe Resonanz-Setting oben. Die Ergebnisse waren instabil.
+- **Der Mord:** Als unbrauchbar eingestuft und als Zeuge des Beacon-Diebstahls gefährlich, wurde Nym von Nasim beseitigt. Nasim ließ die Delegation auf See umbringen, getarnt als Überfall; das ist das Massaker auf See.
+- **Rückkehr und Gedächtnisverlust:** Nym starb in Reichweite des Beacons, während die Experimente seine Bindung an den [Luxon](religion/Luxon.md) gestört hatten. Statt weiterzugehen oder in einem Kind wiedergeboren zu werden, wurde seine Seele in seinen eigenen Körper zurückgeworfen – eine fehlerhafte Consecution. Seine Erinnerungen blieben dabei an den Luxon gebunden und nicht an ihn. Deshalb kehren sie nur an Luxon-Resonanzorten zurück.
+- Weil eine Seele im Umkreis eines Beacons zurückkehren kann, war die Assembly sich seines Todes nicht sicher.
+
+## DESIGN / PROPOSAL – Nasim und Alias Auftrag
+
+Vom DM als Möglichkeit genannt (09.10.2026), nicht gesetzt:
+
+- Nasim kam mit Nym ins Gespräch, und Nym erzählte ihm, dass er kein früheres Leben hatte. Nasim witterte darin ein Risiko für seine Pläne und setzte [Alia](13-SC-Alia.md) darauf an, Nym im Auge zu behalten und ihn bei Bedarf zu beseitigen. Nasim wäre damit der namenlose Kontakt aus Alias Vorgeschichte, was zu seinem gezielten Angriff auf Alia in Zadash passen würde.
+- Folker besitzt den Beacon inzwischen. Er könnte erneut auf Nym reagieren und Nym damit für Folker wieder interessant machen.
+
 ## DESIGN / PROPOSAL – Warum Nym für die Assembly interessant war
 
 Nym vereint mehrere Merkmale, die ihn für VESTRIS-nahe Forschung außergewöhnlich attraktiv machen: eine heikle Mischherkunft, Nähe zur Luxon-Sphäre, fehlende oder gestörte Einordnung in die Kryn-Wiederkehrlogik, magische Auffälligkeit und eine Identitätsstruktur, die von außen als instabil gelesen werden kann. Für eine Organisation wie die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) – und speziell für Akteure wie [Nasim](npcs/Nasim-Wisetree.md) oder [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) – ist ein solches Subjekt nicht bloß verdächtig, sondern wissenschaftlich und strategisch interessant.
@@ -102,8 +120,6 @@ Nicht jede Frage muss bereits entschieden oder benannt sein. Einige Punkte dürf
 
 - Wo genau fand das proto-phasenlaborartige Setting statt – unter [Rosohna](orte/Rosohna.md), in einem mobilen Resonanzraum oder in einer frühen Zwischenanlage?
 - Wie lange war Nym tatsächlich in dieser Versuchsumgebung, und welche Erinnerungslücken sind natürlich, welche erzwungen?
-- War seine Rückkehr am Strand ein Nebeneffekt, ein gescheiterter Abschluss oder ein unvollständig beendeter Prozess?
-- Wurde Nym als untauglich eingestuft – oder als zu gefährlich, um weiter leben zu dürfen?
 
 ---
 
@@ -174,7 +190,6 @@ Nym eskaliert eher in Richtung fokussierter, innerlich hochgespannter Zielgerich
 - Welche Rolle spielte der Dolch innerhalb dieser Experimente tatsächlich?
 - Was wusste [Nasim](npcs/Nasim-Wisetree.md) – und was führte er nur für andere aus?
 - Gibt es Protokolle, Sequenzen oder Residuen, die Nym als Subjekt eindeutig identifizieren?
-- Ist seine Rückkehr nach [Palebank](orte/Palebank-Village.md) ein Ausreißer, ein geplanter Nebeneffekt oder ein Hinweis auf eine tiefere VESTRIS-/Luxon-Fehlkopplung?
 - Was würde mit Nym passieren, wenn Phase V oder ein ähnlicher Reaktivierungsmechanismus ihn erneut trifft?
 
 # Einsatznotizen für den Tisch

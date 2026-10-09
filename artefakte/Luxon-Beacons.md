@@ -37,13 +37,14 @@ Die Kryn halten die Beacons für Bruchstücke der körperlichen Gestalt des [Lux
 
 Festgelegt vom DM am 09.10.2026.
 
-- **Herkunft:** Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat den Beacon selbst in [Eiselcross](../orte/Eiselcross.md) geborgen. Er stammt nicht aus dem Besitz der [Dynasty](../fraktionen/Kryn-Dynasty.md).
+- **Herkunft:** Es ist der verschollene Beacon [Aeors](../geschichte/Aeor.md). Eine Expedition der [Dynasty](../fraktionen/Kryn-Dynasty.md), zu der [Nym](../12-SC-Nym-Lueltar.md) gehörte, fand ihn in den Ruinen in [Eiselcross](../orte/Eiselcross.md). [Nasim](../npcs/Nasim-Wisetree.md) verriet den Fund an die [Assembly](../fraktionen/Cerberus-Assembly.md), die den Beacon abtransportierte. Er stand also nie im Besitz der Dynasty; [Essek](../npcs/Essek-Thelyss.md) hatte damit nichts zu tun. Details zur Expedition im Nym-Dossier.
 - **Verstummte Beacons:** In Zadash diente der Beacon als dunamantischer Resonator, der das Phasenlabor mit Energie versorgte; zugleich wurde an ihm die Divine-Echo-Technologie erprobt. Das störte die Verbindung zwischen den übrigen Beacons erheblich. Deshalb verstummten die Beacons der Dynasty.
 - **Erholung:** Seit der Resonator zerstört ist, erholen sich die Beacons der Dynasty. Der Schaden ist nicht dauerhaft.
 - **Verbleib:** Die Assembly hat den Beacon aus dem Labor in Zadash sichergestellt. Er ist vorerst in den persönlichen Besitz von [Folker Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) übergegangen.
 
 ## Offen
 
-- Genauer Fundort in Eiselcross (`OPEN QUESTION`).
+- Genauer Fundort in den Ruinen Aeors (`OPEN QUESTION`).
+- Was die Dynasty über Ziel und Verbleib der Expedition weiß (`OPEN QUESTION`).
 - [Nym](../12-SC-Nym-Lueltar.md) hat keine Erinnerung an ein früheres Leben, was in der Kryn-Gesellschaft ungewöhnlich ist.
 - Laut den [Arms of the Betrayers](Arms-of-the-Betrayers.md) kann ein Beacon eine solche Waffe zerstören, wird dabei aber selbst vernichtet.
