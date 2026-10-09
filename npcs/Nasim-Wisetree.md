@@ -15,3 +15,9 @@
 ## Notizen
 
 Erkannte [Nym](../12-SC-Nym-Lueltar.md) sofort und machte die Konfrontation persönlich. Auch die frühere Assembly-Verstrickung von [Alia](../13-SC-Alia.md) wurde durch ihn offen angegriffen. Mit seinem Fall setzte ein Notfallmechanismus den Resonator in kritische Instabilität.
+
+## DM-Wahrheit
+
+Festgelegt vom DM am 09.10.2026.
+
+- Innerhalb von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) war Nasim der Beseitiger von Instabilen und Verrätern: Er räumte Testpersonen und Beteiligte aus dem Weg, die nicht mehr verwertbar oder nicht mehr loyal waren.

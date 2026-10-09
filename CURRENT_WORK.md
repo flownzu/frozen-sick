@@ -8,7 +8,7 @@
 >
 > **Nächster Build, Review ausstehend:** [SESSION – Die Rettung aus der Phasenkapsel](sessions/2026-10-08-Die-Rettung-aus-der-Phasenkapsel.md) · PREP
 >
-> **Handoff für die nächste Sitzung:** zuerst die offenen Designfragen klären (Abschnitt unten), dann `/session-prep` für die Audienz.
+> **Handoff für die nächste Sitzung:** Designfragen am 09.10.2026 geklärt; als Nächstes `/session-prep` für die Audienz.
 >
 > **Last committed session:** [SESSION – Die Audienz und Ryxxars Spur](sessions/2026-10-01-Die-Audienz-und-Ryxxars-Spur.md) (Recap: „Die Nacht vor der Audienz“)
 
@@ -18,7 +18,7 @@ Die Session vom 01.10.2026 ist nachgetragen. Gespielt wurde nur der Weg bis in d
 
 Am 08.10.2026 wurde die Wissensbasis umgebaut: NPC-Einzeldossiers, Fraktions-, Orts-, Religions-, Geschichts- und Artefaktdossiers als Soft Canon, durchgängige Verlinkung. Dabei sind die offenen Designfragen unten entstanden.
 
-Nächster Strang: erst die offenen Designfragen klären, dann neuen Build für die Audienz über `/session-prep` erstellen.
+Am 09.10.2026 wurden die Designfragen durchgegangen und entschieden (Abschnitt unten). Nächster Strang: neuer Build für die Audienz über `/session-prep`.
 
 ## Fortsetzungspunkt
 
@@ -62,7 +62,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 
 ## Offene Designfragen – Handoff 08.10.2026
 
-**Einstieg:** `/bootstrap`, dann sagen: „Lass uns die offenen Designfragen aus `CURRENT_WORK.md` durchgehen.“ Jede Frage einzeln entscheiden oder bewusst offen lassen; Entscheidungen wie gewohnt per `/commit` in die zuständige Quelle schreiben und hier abhaken. Die Fragen sind nach Dringlichkeit sortiert.
+**Erledigt am 09.10.2026.** Alle Fragen sind entschieden oder bewusst offen gelassen; die Entscheidungen stehen in den verlinkten Quellen. Der Abschnitt kann beim nächsten Strangwechsel entfernt werden.
 
 ### A. Wirkt auf die Audienz
 
@@ -85,15 +85,15 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 - [x] **Oliver Schreiber:** nicht eingeweiht, ahnt aber, dass etwas nicht stimmt; hält still und beobachtet (DM, 09.10.2026) → [Oliver Schreiber](npcs/Oliver-Schreiber.md)
 - [x] **Syrinlya:** Übernahme durch die Assembly nach dem Ausbruch in Palebank, während die Gruppe nach Salsvault unterwegs war; Gulrim schuftete einen Monat für sie und floh mit Weißbarts Hilfe nach Uthodurn (DM, 09.10.2026) → [Gulrim Shalebrow](npcs/Gulrim-Shalebrow.md), [Eiselcross](orte/Eiselcross.md)
 - [x] **Star Razor:** liegt zerbrochen in Molaesmyr (DM, 09.10.2026) → [Vestiges of Divergence](artefakte/Vestiges-of-Divergence.md)
-- [ ] **Querverbindungen, nur falls gewünscht:** Dairon und Laisa (beide Valley Archive), Astrid/Eadwulf und Lioras Eltern (Blumenthal, Volstrucker)
+- [x] **Querverbindungen:** Dairon/Laisa und Astrid/Eadwulf/Lioras Eltern bleiben bewusst offen (DM, 09.10.2026). IDEA: Dairon könnte im Zuge der Cobalt-Soul-Verfolgung verschleppt worden sein → [Dairon](npcs/Dairon.md)
 
 ### D. Widersprüche in der Wissensbasis
 
-- [ ] **Nym-Dossier:** Es behauptet, das NPC-Dossier beschreibe Nasim als „Beseitiger von Instabilen und Verrätern“. Das stand dort nie. Streichen oder bei Nasim ergänzen? → [Nym](12-SC-Nym-Lueltar.md), [Nasim](npcs/Nasim-Wisetree.md)
-- [ ] **Graukiel:** Das VESTRIS-Dossier führt Graukiels Rolle als `OPEN QUESTION`. Laut Spielerwissen in `00` dokumentieren Lioras Akten aber einen vorbereiteten Feldversuch. Ist der Feldversuch DM-Wahrheit? → [VESTRIS-Dossier](10-Projekt-VESTRIS-Dossier.md), [Graukiel](orte/Graukiel.md)
+- [x] **Nym-Dossier:** bei Nasim gesetzt – er war der Beseitiger von Instabilen und Verrätern (DM, 09.10.2026) → [Nasim](npcs/Nasim-Wisetree.md)
+- [x] **Graukiel:** war ein operativer VESTRIS-Feldversuch (DM, 09.10.2026); Verbleib der acht Überlebenden und „N.T.“ offen → [VESTRIS-Dossier](10-Projekt-VESTRIS-Dossier.md)
 
 Die offenen Fäden in den SC-Dossiers sind bewusst offen und nicht Teil dieses Durchgangs.
 
 ## Nächster Schritt
 
-Offene Designfragen oben durchgehen. Danach `/session-prep` für die Audienz in der [Lucid Bastion](orte/Rosohna.md) starten. Erst danach den Rettungs-Build gegen den neuen Stand prüfen.
+`/session-prep` für die Audienz in der [Lucid Bastion](orte/Rosohna.md) starten. Für die Audienz relevant aus dem Durchgang vom 09.10.2026: Essek ist Shadowhand, die Beacons der Dynasty erholen sich seit Zadash, die Audienz bleibt klein (ohne Quana und Deirta), Datum 17. Fessuran 835 PD. Erst danach den Rettungs-Build gegen den neuen Stand prüfen.

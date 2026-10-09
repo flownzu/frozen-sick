@@ -22,7 +22,7 @@ Die geteilten Graukiel-Akten und ihr Stand stehen im HEAD unter „Spielerwissen
 
 ## Offen
 
-Die genaue Rolle Graukiels innerhalb von VESTRIS ist im [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md) als `OPEN QUESTION` geführt.
+Graukiel war ein operativer Feldversuch von VESTRIS (DM-Wahrheit, 09.10.2026); Details im [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md).
 
 ## Personen
 

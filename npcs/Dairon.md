@@ -18,4 +18,5 @@
 
 ## Kampagnenbezug
 
-- Das [Valley Archive](../orte/Zadash.md) ist der Ort, an dem [Teclis](../16-SC-Teclis-Aenerion.md) [Laisa Torven](Laisa-Torven.md) fand. Eine Verbindung zwischen Dairon und Laisa ist nicht gesetzt.
+- Das [Valley Archive](../orte/Zadash.md) ist der Ort, an dem [Teclis](../16-SC-Teclis-Aenerion.md) [Laisa Torven](Laisa-Torven.md) fand. Eine Verbindung zwischen Dairon und Laisa ist nicht gesetzt (bewusst offen, DM 09.10.2026).
+- **IDEA (DM, 09.10.2026):** Weil die [Cobalt Soul](../fraktionen/Cobalt-Soul.md) im Empire gerade verfolgt wird, könnte Dairon „verschleppt“ worden sein. Nicht gesetzt.
