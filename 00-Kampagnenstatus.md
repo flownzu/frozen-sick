@@ -100,7 +100,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 - Divine Echo hängt mit der Störung bzw. Trennung göttlicher Bindung zusammen.
 - In [Zadash](orte/Zadash.md) wurde ein [Luxon Beacon](artefakte/Luxon-Beacons.md) zur Stabilisierung eines Phasenlabors missbraucht.
 - [Quorra](npcs/Vaeril-Quorra.md) besitzt relevantes Insiderwissen.
-- [Nasim](npcs/Nasim-Wisetree.md) war direkt mit dem Projekt und [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit verbunden.
+- [Nasim](npcs/Nasim-Wisetree.md) war direkt mit dem Projekt und [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit verbunden. Er war [Alias](13-SC-Alia.md) früherer Kontakt und Auftraggeber.
 - Die Cerberus Assembly behandelt Menschen als Subjekte, Assets und verwertbares Material.
 - [Essek](npcs/Essek-Thelyss.md) führt die Tunneluntersuchungen unter [Rosohna](orte/Rosohna.md) an; [Ryxxar](18-SC-Ryxxar.md) arbeitete dort eng mit ihm zusammen. Die Gruppe hat inzwischen eine um eine Minute verzögerte Antwort Ryxxars auf Message erhalten, in der er vor Essek warnt.
 - [Liora](15-SC-Liora.md) hat die Forschungsrekonstruktion mit der Gruppe geteilt: Ein ungenannter lokaler Berater stellte Zugänge und dunamantische Berechnungen für Phase III bereit. Die Divine-Bloodline-Hypothese wurde nicht bestätigt; aus Vergleichsreihen entstanden populationsbezogene Zielprofile.
@@ -173,7 +173,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 ## Alia
 
-[Nasims](npcs/Nasim-Wisetree.md) Wissen über ihre frühere Assembly-Asset-Rolle bleibt sozialer Sprengstoff. Wie vollständig [Nym](12-SC-Nym-Lueltar.md) bzw. die Gruppe ihre ursprüngliche Verbindung kennt, ist noch nicht abschließend geklärt.
+Die Gruppe weiß, dass [Nasim](npcs/Nasim-Wisetree.md) ihr früherer Kontakt und Auftraggeber war; ihre frühere Assembly-Asset-Rolle bleibt sozialer Sprengstoff. Wie vollständig [Nym](12-SC-Nym-Lueltar.md) bzw. die Gruppe ihre ursprüngliche Verbindung kennt, ist noch nicht abschließend geklärt.
 
 ## Faith
 

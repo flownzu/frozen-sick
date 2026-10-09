@@ -71,11 +71,13 @@ Festgelegt vom DM am 09.10.2026.
 - **Rückkehr und Gedächtnisverlust:** Nym starb in Reichweite des Beacons, während die Experimente seine Bindung an den [Luxon](religion/Luxon.md) gestört hatten. Statt weiterzugehen oder in einem Kind wiedergeboren zu werden, wurde seine Seele in seinen eigenen Körper zurückgeworfen – eine fehlerhafte Consecution. Seine Erinnerungen blieben dabei an den Luxon gebunden und nicht an ihn. Deshalb kehren sie nur an Luxon-Resonanzorten zurück.
 - Weil eine Seele im Umkreis eines Beacons zurückkehren kann, war die Assembly sich seines Todes nicht sicher.
 
-## DESIGN / PROPOSAL – Nasim und Alias Auftrag
+## Nasim und Alias Auftrag
 
-Vom DM als Möglichkeit genannt (09.10.2026), nicht gesetzt:
+**Kanon:** Nasim war [Alias](13-SC-Alia.md) Kontakt und Auftraggeber; der Gruppe ist das bekannt.
 
-- Nasim kam mit Nym ins Gespräch, und Nym erzählte ihm, dass er kein früheres Leben hatte. Nasim witterte darin ein Risiko für seine Pläne und setzte [Alia](13-SC-Alia.md) darauf an, Nym im Auge zu behalten und ihn bei Bedarf zu beseitigen. Nasim wäre damit der namenlose Kontakt aus Alias Vorgeschichte, was zu seinem gezielten Angriff auf Alia in Zadash passen würde.
+**DESIGN / PROPOSAL** (vom DM als Möglichkeit genannt, 09.10.2026, nicht gesetzt):
+
+- Nasim kam mit Nym ins Gespräch, und Nym erzählte ihm, dass er kein früheres Leben hatte. Nasim witterte darin ein Risiko für seine Pläne und setzte Alia darauf an, Nym im Auge zu behalten und ihn bei Bedarf zu beseitigen.
 - Folker besitzt den Beacon inzwischen. Er könnte erneut auf Nym reagieren und Nym damit für Folker wieder interessant machen.
 
 ## DESIGN / PROPOSAL – Warum Nym für die Assembly interessant war

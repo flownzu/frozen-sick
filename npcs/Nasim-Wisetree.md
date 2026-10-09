@@ -14,7 +14,7 @@
 
 ## Notizen
 
-Erkannte [Nym](../12-SC-Nym-Lueltar.md) sofort und machte die Konfrontation persönlich. Auch die frühere Assembly-Verstrickung von [Alia](../13-SC-Alia.md) wurde durch ihn offen angegriffen. Mit seinem Fall setzte ein Notfallmechanismus den Resonator in kritische Instabilität.
+Erkannte [Nym](../12-SC-Nym-Lueltar.md) sofort und machte die Konfrontation persönlich. Auch die frühere Assembly-Verstrickung von [Alia](../13-SC-Alia.md) wurde durch ihn offen angegriffen: Er war ihr Kontakt und Auftraggeber, was die Gruppe weiß. Mit seinem Fall setzte ein Notfallmechanismus den Resonator in kritische Instabilität.
 
 ## DM-Wahrheit
 

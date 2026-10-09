@@ -7,7 +7,7 @@ Fokus: Außenseitertum, Überlebenslogik, Assembly-Instrumentalisierung, die Bin
 | **Status** | Aktiver Spielercharakter; ehemalige/inoffizielle Assembly-Asset-Linie, heute selbstbestimmter Teil der Gruppe. |
 | **Plotrolle** | Alia ist der direkteste Zugang zur Frage, wie die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) Menschen nicht nur in Laboren, sondern auch sozial, operativ und psychologisch instrumentalisiert. |
 | **Kernwunde** | Als Außenseiterin lernte Alia früh, dass man nur lebt, solange man nützlich ist. Nähe, Schutz und Zugehörigkeit sind für sie deshalb immer von Misstrauen begleitet. |
-| **Primärantagonist** | Nicht nur ein einzelner Feind, sondern die ganze Logik der Instrumentalisierung; konkret sichtbar im unbekannten früheren Kontakt und in [Nasims](npcs/Nasim-Wisetree.md) Entlarvung ihrer Vergangenheit. |
+| **Primärantagonist** | Nicht nur ein einzelner Feind, sondern die ganze Logik der Instrumentalisierung; konkret sichtbar in [Nasim](npcs/Nasim-Wisetree.md), ihrem früheren Kontakt, und seiner Entlarvung ihrer Vergangenheit. |
 | **Resonanzanker** | Flügel, Dächer, Schatten, Thieves’ Cant, verschlüsselte Befehle, das Motiv des Beobachtens – und Nym als Ziel, das längst zu mehr geworden ist als ein Auftrag. |
 | **Leitdilemma** | Selbstbestimmung oder alte Bindung; Schutz der gewählten Familie oder Angst, dass jede Nähe auf einer Lüge begonnen hat. |
 
@@ -17,14 +17,14 @@ Alia ist eine geflügelte Tiefling, die mit Misstrauen, Ausgrenzung und Verfolgu
 
 Ihr Leben auf und zwischen den Straßen machte Heimlichkeit zu einer praktischen Überlebensfähigkeit. Alia lernte, sich durch Dächer und Gassen zu bewegen, Menschen zu beobachten, Thieves’ Cant zu nutzen und Gewalt gezielt einzusetzen, wenn Flucht oder Verbergen nicht ausreichten.
 
-Diese Fähigkeiten machten Alia später für einen namenlosen Kontakt aus dem Umfeld der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) interessant. Sie wurde nicht eingeweiht, sondern als abstreitbares Werkzeug eingesetzt. Einer ihrer Aufträge führte sie zu [Nym](12-SC-Nym-Lueltar.md).
+Diese Fähigkeiten machten Alia später für [Nasim Wisetree](npcs/Nasim-Wisetree.md) interessant, einen Agenten der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md). Sie wurde nicht eingeweiht, sondern als abstreitbares Werkzeug eingesetzt. Einer ihrer Aufträge führte sie zu [Nym](12-SC-Nym-Lueltar.md).
 
 # Vorgeschichte vor Kampagnenstart
 
 - **Außenseitertum** – Alias teuflisches Erbe und besonders ihre Flügel machten sie früh zum Ziel von Misstrauen und Verfolgung.
 - **Straßenleben** – Sie überlebt durch Beweglichkeit, Heimlichkeit, Gewaltkompetenz und Kontakte außerhalb offizieller Strukturen; Thieves’ Cant gehört zu ihrem Alltag.
 - **Operative Fähigkeiten** – Beobachtung, Heimlichkeit und der Umgang mit Waffen machen sie für Auftraggeber interessant, die nicht selbst sichtbar werden wollen.
-- **Assembly-Kontakt** – Ein namenloser Kontakt aus der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) oder ihrem direkten Umfeld rekrutiert Alia für einzelne Aufträge; sie wird nicht in die Organisation aufgenommen.
+- **Assembly-Kontakt** – [Nasim Wisetree](npcs/Nasim-Wisetree.md) rekrutiert Alia für einzelne Aufträge; sie wird nicht in die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aufgenommen. Gespielt und der Gruppe bekannt (bestätigt vom DM, 09.10.2026).
 - **Auftrag zu [Nym](12-SC-Nym-Lueltar.md)** – Alia erhält die Beschreibung eines Halb-Drow mit schwarzem Haar und goldenen Augen. Sie soll ihn beobachten und ihn bei Bedarf beseitigen.
 - **Massaker auf See** – Nym gilt nach dem Angriff als tot. Alia sucht trotzdem weiter nach ihm.
 - **Fund bei [Palebank](orte/Palebank-Village.md)** – Alia findet Nym lebend, orientierungslos und ohne Erinnerungen. Sie bleibt bei ihm, obwohl der ursprüngliche Auftrag damit nicht einfach erledigt ist.
@@ -106,7 +106,6 @@ Ob Nasim selbst ihr Handler war, nur Zugriff auf entsprechende Unterlagen hatte 
 
 Nicht jede Wahrheit um Alia muss bereits festgezurrt sein. Für spätere Enthüllungen ist es sogar besser, einige Dinge offen zu lassen.
 
-- Wer genau war der ursprüngliche Kontakt? Ein lokaler Agent, ein Mittelsmann, ein Volstrucker-Nebenkanal oder ein Akteur aus [Lighttrappers](19-Folker-Lighttrapper-Backstory.md) Schattennetz?
 - Hat Alia jemals aktiv Informationen weitergegeben, oder brach die Linie schon vorher faktisch ab?
 - War ihr Auftrag nur Beobachtung plus Abschluss, oder sollte sie langfristig als stiller Nähekanal zu [Nym](12-SC-Nym-Lueltar.md) aufgebaut werden?
 - Welche Akte existiert über sie – und wie wäre sie dort beschrieben: als Asset, Problem, Monster, Opportunität oder Verbrauchsmaterial?
@@ -179,7 +178,6 @@ Wenn der Druck steigt, verdichtet sich diese Kontrolle. Sie wird präziser, nich
 
 # OPEN QUESTIONS – Aktuelle offene Fäden
 
-- Wer war der ursprüngliche Kontakt, der Alia an [Nym](12-SC-Nym-Lueltar.md) band?
 - Wie viel wusste [Nasim](npcs/Nasim-Wisetree.md) tatsächlich über sie, und woher hatte er dieses Wissen?
 - Existieren operative Akten über Alia innerhalb der [Assembly](fraktionen/Cerberus-Assembly.md) – und wenn ja, wie würde ihre Rolle darin beschrieben?
 - Hat Alia ihre Vergangenheit gegenüber Nym und der ganzen Gruppe bereits in voller Tiefe offengelegt oder steht diese Konfrontation noch aus?
