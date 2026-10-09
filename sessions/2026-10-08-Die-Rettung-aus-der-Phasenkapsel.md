@@ -214,7 +214,7 @@ Mit einem Ansatz geht es an die Feldgrenze; sobald die Gruppe das Feld manipulie
 | Phase Echo (Homebrew) | 2 | 2 | 900 |
 | **Summe** | | | 3,800 × 1.5 = **5,700 adjusted → Hard** |
 
-Beide Actors liegen in Foundry im Ordner „Foundry MCP Creatures“, mit Token, Ring, Legendary Actions und Battery-Tracker. Die Battery-Charges werden über die Uses von „Dunamantic Battery“ verbraucht; Stasis und *slow* setzt der DM von Hand.
+Beide Actors liegen in Foundry im Ordner „Foundry MCP Creatures“, mit Token, Ring, Legendary Actions, Battery-Tracker, JB2A-Animationen und Effekten. Die Battery-Charges werden über die Uses von „Dunamantic Battery“ verbraucht. Stasis, Prone (Implosion), Stasis (Safeguard) und Phase Drag gehen als Effekte auf das Ziel; Stasis würfelt den Con-Save am Zugende selbst. Split Echo beschwört ein Phase Echo; löscht der DM auf dem Konstrukt den Effekt „Summon: Split Echo“, verschwinden alle Echoes (bei 0 HP oder Burned Out). Von Hand: der Push von Gravity Slam, das Maximum von zwei Echoes, deren Initiative und der *slow*-Randstreifen.
 
 **Encounter Objective:** Das Feld wird instabil, wenn das Konstrukt auf 0 HP fällt **oder** Burned Out ist. Ein leeres, unbeschädigtes Konstrukt ist das bessere Beweisstück: Esseks Ladesignatur ist daran ablesbar (Arcana DC 15 nach dem Kampf).
 
