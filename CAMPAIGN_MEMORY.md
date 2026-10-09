@@ -24,6 +24,8 @@ Arbeitsregeln, Beispiele, Lore, Plotpunkte, Figurenfakten und offene Fragen geh�
 - **Klare Trennung der Textsorten.** Operative DM-Information und Vorlese-/Szenenbeschreibung sollen nicht ineinanderlaufen: erst klar, was spielmechanisch bzw. narrativ passiert; atmosphärische Beschreibung dort, wo sie den Spielern hilft, die Szene zu erleben.
 - **Konkrete NPC-Dialoghilfe direkt in der Szene.** Session-Dokumente sollen bei relevanten NPCs nicht nur Haltung, Motivation und operative Stichpunkte enthalten, sondern mehrere situationsabhängige Gesprächsschnipsel, die am Tisch direkt verwendet oder angepasst werden können. An diesen Stellen darf die Prep bewusst ausführlicher sein.
 
+- **D&D-Begriffe auf Englisch.** Stat Blocks, Regelbegriffe und Spielwerte stehen auf Englisch, wie in Foundry: HP, AC, Save DC, Skills (Stealth, Perception), Conditions, Damage Types, Feature- und Action-Namen. Der übrige Text bleibt Deutsch.
+
 ### Encounter-Design
 
 - **Encounter erzählen etwas.** Jeder Kampf erzählt eine Geschichte oder bringt die Handlung voran, etwa als Folge einer früheren Entscheidung der Gruppe. Kämpfe, die nur zum Rumkloppen da sind, sind unerwünscht.
