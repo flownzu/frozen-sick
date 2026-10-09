@@ -75,7 +75,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 - [x] **Ludinus Da'leth und Predathos:** Ludinus existiert mit seinem Predathos-Ziel; er und Folker wissen voneinander und sind Rivalen (DM, 09.10.2026). Ausgestaltung der Rivalität offen → [Predathos und Ruidus](geschichte/Predathos-und-Ruidus.md), [Ludinus](npcs/Ludinus-Daleth.md)
 - [x] **VESTRIS und Aeor:** Teilweise – Frigid Woe und der Eiselcross-Beacon sind aeorisches Erbe, die Theorie ist Folkers. Den Factorum Malleus verfolgt Ludinus, Folker behindert ihn unterschwellig (DM, 09.10.2026) → [Aeor](geschichte/Aeor.md), [VESTRIS-Dossier](10-Projekt-VESTRIS-Dossier.md)
 - [x] **Mitglieder der Mighty Nein als Einzelpersonen:** Existieren nicht (DM, 09.10.2026); gesetzt in Workflow Abschnitt 12. Star Razor bleibt Frage C. Betrifft Astrid und Eadwulf, Dairon, Nicodranas, Felderwin, Kamordah und Star Razor. → Workflow Abschnitt 12
-- [ ] **Datum in der Kampagne:** `00-Kampagnenstatus.md` führt kein Exandria-Datum. Welches Datum ist jetzt, und wie viel Zeit ist seit dem Kriegsausbruch vergangen? Wichtig für Reisezeiten, Feiertage und Kriegsverlauf.
+- [x] **Datum in der Kampagne:** 17. Fessuran 835 PD, Kriegsausbruch am kanonischen 3. Fessuran, seither zwei Wochen (DM, 09.10.2026) → gesetzt in `00-Kampagnenstatus.md`. Foundry-Kalender (Simple Calendar) noch auf Exandrian umstellen
 
 ### C. Einzelfragen
 

@@ -14,6 +14,10 @@ Konkrete Zukunftsplanung und offene Designentscheidungen gehören nicht hierher,
 
 Die Gruppe hat in [Rosohna](orte/Rosohna.md) die Lucid Bastion betreten, um vor der [Bright Queen](npcs/Leylas-Kryn.md) angehört zu werden. Bei ihr sind [Vaeril Quorra](npcs/Vaeril-Quorra.md), [Taz’na Bel’Vereth](npcs/Tazna-Bel-Vereth.md) und die beiden Taz’na gegenüber loyalen Wachen der [Aurora Watch](fraktionen/Aurora-Watch.md), [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk. Die Audienz hat noch nicht begonnen.
 
+## Datum
+
+**17. Fessuran 835 PD** (Herbst). Der Krieg zwischen [Empire](fraktionen/Dwendalian-Empire.md) und [Dynasty](fraktionen/Kryn-Dynasty.md) brach am 3. Fessuran 835 PD aus, dem kanonischen Datum; seither sind zwei Wochen vergangen (DM, 09.10.2026). Kalender: Exandrian, 11 Monate, Fessuran hat 29 Tage.
+
 ## Aktueller Akt
 
 Akt V – Rückkehr nach [Rosohna](orte/Rosohna.md) / Wahrheit unter Druck.
