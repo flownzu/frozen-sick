@@ -69,7 +69,8 @@ Vom DM angenommen, nicht gesetzt. Beantwortet für den Rettungs-Build die offene
 - **Encounter:** kleiner Homebrew-Boss in den Tunneln. Gebaut zum Festhalten, nicht zum Töten, passend dazu, dass Essek nicht mordet: etwa verlangsamen, kurz in Stasis versetzen, gegen die Feldgrenze drücken.
 - **Beweiskette:** Die Gruppe weiß aus [Lioras](15-SC-Liora.md) Rekonstruktion, dass ein ungenannter lokaler Berater Phase III Zugänge und dunamantische Berechnungen lieferte. Ein Konstrukt, das nur ein Dunamant von Esseks Rang speisen kann, in einem Abschnitt, den Essek sperren ließ, zeigt auf ihn. Mit dem besiegten Konstrukt und Ryxxars Aussage ist die Beweislast gegenüber [Leylas](npcs/Leylas-Kryn.md) gedeckt.
 - **Im Build umgesetzt (09.10.2026):** Encounter als Szene 3 „Der Anker“ im [Rettungs-Build](sessions/2026-10-08-Die-Rettung-aus-der-Phasenkapsel.md), mit Stat Blocks, Budget (Hard), Terrain und Fail Forward. Dunamantic Construct und Phase Echo sind in Foundry angelegt. Randstreifen der Feldgrenze wirkt wie *slow*.
-- **Offen:** Battle-Map für den Abschnitt; ob Essek dafür Reste der Phase-III-Anlage umgebaut hat (direkter Hinweis auf seine VESTRIS-Beteiligung, Frage des Enthüllungs-Timings); ob und wie die Gruppe Esseks Wartungsgänge nachweisen kann.
+- **Foundry (09.10.2026):** Construct und Echo haben lokale Token mit Ring, JB2A-Animationen (Automated Animations), Effekte (Stasis mit Midi-OverTime-Save, Prone, Stasis (Safeguard), Phase Drag) und ein funktionierendes Split Echo (Summon, Dauer permanent; Effekt „Summon: Split Echo“ auf dem Konstrukt löschen entfernt alle Echoes). Vom DM getestet.
+- **Offen:** ob Essek dafür Reste der Phase-III-Anlage umgebaut hat (direkter Hinweis auf seine VESTRIS-Beteiligung, Frage des Enthüllungs-Timings); ob und wie die Gruppe Esseks Wartungsgänge nachweisen kann.
 
 ## Kharne / Ryxxar – Spielerlage (09.10.2026)
 
@@ -131,5 +132,15 @@ Vom DM als Idee angenommen, nicht gesetzt. Für `/session-prep` und spätere Ses
 Die offenen Fäden in den SC-Dossiers sind bewusst offen und nicht Teil dieses Durchgangs.
 
 ## Nächster Schritt
+
+**Handoff 09.10.2026 – Battle-Map „Der Anker“.** Der DM baut die Karte in Inkarnate nach der [Raumskizze](sessions/2026-10-08-Der-Anker-Raumskizze.png) (22 × 16 Felder à 5 ft, Export 70 px pro Feld = 1540 × 1120 px, ohne Grid). Der MCP-Kartengenerator ist nicht nutzbar (kein GPU-Backend). Wenn die Karte da ist:
+
+1. Bild nach `worlds/frozen-sick/assets/homebrew/` auf den Pi legen, Scene „Der Anker – Tunnel unter Rosohna“ anlegen, Grid 70 px.
+2. Walls um Kammer, Säulen und Nische; Licht dunkel mit kaltem Blau an Feld und Speicherzellen, höchstens eine Fackel am Eingang.
+3. Feldgrenze (5 ft vor dem Phasenfeld) als Region, die beim Betreten *slow* setzt; das Feld selbst unbetretbar.
+4. Zwei Speicherzellen als Tokens (AC 13, 15 HP, immune poison/psychic, vulnerable thunder) an den Wandpositionen der Skizze.
+5. Construct in die Nische, zwei Phase Echoes daneben, Ryxxar-Marker im Feld.
+
+Danach weiter mit dem bisherigen nächsten Schritt:
 
 `/session-prep` für die Audienz in der [Lucid Bastion](orte/Rosohna.md) starten. Für die Audienz relevant aus dem Durchgang vom 09.10.2026: Essek ist Shadowhand, die Beacons der Dynasty erholen sich seit Zadash, die Audienz bleibt klein (ohne Quana und Deirta), Datum 17. Fessuran 835 PD. Erst danach den Rettungs-Build gegen den neuen Stand prüfen.

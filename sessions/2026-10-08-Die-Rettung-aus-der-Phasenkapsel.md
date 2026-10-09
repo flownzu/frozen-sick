@@ -274,6 +274,8 @@ Beide Actors liegen in Foundry im Ordner „Foundry MCP Creatures“, mit Token,
 
 ### Terrain
 
+Raumskizze für die Battle-Map: [Der Anker – Raumskizze](2026-10-08-Der-Anker-Raumskizze.png) (22 × 16 Felder à 5 ft).
+
 - [ ] **Feldgrenze.** Ein 5 ft. breiter Randstreifen wirkt wie *slow*: half speed, −2 AC, no reactions, only one attack. Verhindert, dass die Gruppe aus der Distanz kited. Das Feld selbst bleibt unbetretbar.
 - [ ] **Zwei Speicherzellen** in den Wänden, von Essek gefüllte Kristalle. AC 13, 15 HP, immune to poison and psychic, vulnerable to thunder. Zerstört, kann das Konstrukt nicht mehr nachladen.
 - [ ] **Eingebrochener Schacht,** 15 ft. tief, 2d6 bludgeoning bei Sturz. Gravity Slam und Implosion können Charaktere hineinziehen.
