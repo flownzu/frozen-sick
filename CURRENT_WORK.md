@@ -51,6 +51,16 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 - Malrik nennt weder Dwendal noch einen Ort, weil er nicht weiß, wer mithört. Die Gruppe soll selbst darauf kommen, wer gemeint ist; eine Verwechslung mit [Ryxxar](18-SC-Ryxxar.md) ist möglich.
 - **Offen:** Zeitpunkt bzw. Auslöser der Nachricht und was Malrik auf Teclis' Antwort erwidert.
 
+## IDEA – Faith an den Hauptplot binden (09.10.2026)
+
+Vom DM als Idee angenommen, nicht gesetzt. Für `/session-prep` und spätere Sessions.
+
+- **Warum die Assembly Faith jagt:** Über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md) weiß die [Assembly](fraktionen/Cerberus-Assembly.md) von der geflügelten Herald, die dem Kult entkommen ist. Das beantwortet den gespielten offenen Faden aus [Salsvault](orte/Eiselcross.md) („Subjekt mit Flügeln“) und vom Angriff auf See (geflügelter Tiefling, lebend gesucht).
+- **Faith als Testfall für [VESTRIS](10-Projekt-VESTRIS-Dossier.md):** Sie hat ihre Bindung gewechselt, von Asmodeus zur [Matron of Ravens](religion/Raven-Queen.md). Für Divine Echo ist interessant, was nach einer Trennung von ihr übrig bleibt oder zurückkommt.
+- **Kult und Asmodeus** können über Folker an Faith herantreten, ohne einen eigenen Nebenplot.
+- **Izzy als Spiegel:** Sie taucht auf, weil die Jagd auf geflügelte Tieflinge oder ehemalige Kultmitglieder auch sie getroffen hat, und hält Faith vor, was sie mit aller Wahrscheinlichkeit erwartet. Vom DM besonders gewünscht.
+- **Kleiner Einstieg in der Audienz:** Faith bekommt von außen gespiegelt, dass sie gesucht wird, etwa weil [Quorra](npcs/Vaeril-Quorra.md) oder [Lioras](15-SC-Liora.md) Akten ein Zielprofil enthalten, das auf sie passt.
+
 ## Offene sessionübergreifende Fragen
 
 - [Ryxxars](18-SC-Ryxxar.md) genaue Entdeckung, physischer Aufenthaltsort innerhalb der Phasenanlage, Ablauf der Gefangensetzung und konkrete Befreiungsmechanik.
