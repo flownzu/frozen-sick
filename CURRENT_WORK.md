@@ -80,7 +80,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 ### C. Einzelfragen
 
 - [x] **Kharnes Gottheit:** vorläufig der Stormlord als Arbeitsannahme, bis der Spieler sich festlegt (DM, 09.10.2026) → [Kharne](17-SC-Kharne.md)
-- [ ] **Fractured Eye of Ioun:** Zustand (dormant, awakened, exalted), Herkunft, wie es in den Resonatorraum kam, ob Teclis weiß, dass es ein Vestige ist → [Teclis](16-SC-Teclis-Aenerion.md)
+- [x] **Fractured Eye of Ioun:** dormant; von der Assembly als Messinstrument in den Resonator eingebaut; Teclis weiß nicht, dass es ein Vestige ist (DM, 09.10.2026). Herkunft vor der Assembly bleibt offen → [Teclis](16-SC-Teclis-Aenerion.md)
 - [ ] **Shadow Network:** Funktioniert es wie die kanonischen Feuerbriefe der Volstrucker? Waren die Agenten in Salsvault Volstrucker? → [Shadow Network](fraktionen/Shadow-Network.md)
 - [ ] **Oliver Schreiber:** Weiß der Retainer der Krone und Chef des Augen Trust von Dwendals inszeniertem Tod? → [Oliver Schreiber](npcs/Oliver-Schreiber.md)
 - [ ] **Syrinlya:** Wie kam es unter Kontrolle der Assembly, und was wurde aus Gulrim Shalebrow? → [Eiselcross](orte/Eiselcross.md), [Gulrim Shalebrow](npcs/Gulrim-Shalebrow.md)

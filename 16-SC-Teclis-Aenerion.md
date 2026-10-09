@@ -58,7 +58,13 @@ Der entscheidende Wendepunkt seiner bisherigen Kampagnenlinie geschieht im Reson
 - Wichtige Funktion dieser Phase: Teclis wird von einem Analysten zu einer Figur, die selbst von der metaphysischen Logik der Kampagne berührt und gezeichnet ist.
 - Narrativer Effekt: Ab jetzt ist jede Erkenntnis bei ihm doppelt aufgeladen – als Chance und als mögliche Entfremdung.
 
-**Gesetzt (DM, 08.10.2026):** Das Fractured Eye of Ioun ist ein [Vestige of Divergence](artefakte/Vestiges-of-Divergence.md). Ob Teclis oder die Gruppe das wissen, ist nicht festgelegt.
+**Gesetzt (DM, 08.10.2026):** Das Fractured Eye of Ioun ist ein [Vestige of Divergence](artefakte/Vestiges-of-Divergence.md).
+
+**DM-Wahrheit (09.10.2026):**
+
+- Das Auge ist im Zustand **dormant**. Spielwerte stehen als Item „The Fractured Eye of Ioun (Dormant)“ auf Teclis’ D&D-Beyond-Bogen (`README.md`).
+- Die [Assembly](fraktionen/Cerberus-Assembly.md) hatte das Auge als Messinstrument in den Resonator eingebaut: Ein Vestige macht göttliche Resonanz sichtbar und diente so dazu, die Wirkung von Divine Echo am [Beacon](artefakte/Luxon-Beacons.md) zu beobachten.
+- Teclis weiß nicht, dass das Auge ein Vestige ist.
 
 ## Quorra und der Rückzug
 
@@ -172,7 +178,7 @@ Teclis eskaliert selten laut. Unter Druck wird er eher schärfer, kälter, ratio
 # OPEN QUESTIONS – Aktuelle offene Fäden
 
 - Wie genau wird das Fractured Eye of Ioun Teclis langfristig verändern?
-- In welchem Zustand ist das [Vestige](artefakte/Vestiges-of-Divergence.md) (dormant, awakened, exalted), woher stammt es, und wie kam es in den Resonatorraum?
+- Woher stammt das [Vestige](artefakte/Vestiges-of-Divergence.md) vor der Assembly, und wie kam die Assembly an es?
 - Wie belastbar ist seine Bindung an die [Arcana Pansophical](fraktionen/Arcana-Pansophical.md) wirklich, wenn härtere Mittel Erfolg versprechen?
 - Welche Rolle wird [Malrik Dornell](npcs/Malrik-Dornell.md) künftig als Warnender, Prüfer oder Auftraggeber spielen?
 - Gibt es aus Teclis’ Assembly-naher Ausbildungszeit noch offene Kontakte, Schuldlinien oder wiederkehrende Feinde?
