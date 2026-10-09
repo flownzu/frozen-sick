@@ -98,6 +98,13 @@ Naheliegende Knoten sind Quorra, Essek, die [Bright Queen](npcs/Leylas-Kryn.md),
 
 Der Akt soll keine bestimmte Enthüllung oder politische Entscheidung erzwingen. Seine konkrete Entwicklung entsteht aus den Reaktionen der Gruppe und der beteiligten Kryn-Akteure.
 
+## Stufenaufstieg nach Meilensteinen
+
+Die Gruppe steigt nicht über XP auf, sondern wenn ein Akt oder ein großer Arc abgeschlossen ist. Die gespielten Aufstiege stehen in `02-Recap.md`, die aktuelle Stufe in `00-Kampagnenstatus.md`.
+
+- **Stufe 6:** nach dem Sieg über [Nasim](npcs/Nasim-Wisetree.md) in Akt IV (gespielt).
+- **Stufe 7 (DESIGN / PROPOSAL):** zum Abschluss von Akt V, wenn die Gruppe [Ryxxar](18-SC-Ryxxar.md) gefunden bzw. gerettet hat.
+
 ## Späterer Horizont – Lighttrapper und Phase V
 
 Wenn die Kampagne weiter eskaliert, kann der Fokus näher an [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) und an die praktische Anwendung von Phase V rücken. Sein Weltbild, sein Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md) und seine langfristige Absicht sollen dabei zunehmend greifbar werden; [VESTRIS](10-Projekt-VESTRIS-Dossier.md) selbst soll von einem verborgenen Projekt zu einer unmittelbareren Bedrohung werden.

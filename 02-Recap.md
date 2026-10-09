@@ -227,7 +227,7 @@
 
 - Statt offener Straßen wählt die Gruppe die [Tiefpfade](orte/Xhorhas.md) unter der Penumbra-Flanke, um unauffällig ins [Empire](fraktionen/Dwendalian-Empire.md) zu gelangen.
 - Der Marsch durch enge, kalte Tunnel fordert Geduld, Koordination und Nerven.
-- Ein außer Kontrolle geratener Reitwurm zwingt die Gruppe zu einem heftigen Kampf im Untergrund.
+- Ein außer Kontrolle geratener, bereits verletzter Reitwurm, ein Purple Worm, zwingt die Gruppe zu einem heftigen Kampf im Untergrund.
 - Schließlich erreicht sie über einen verborgenen Ausgang bei [Alfield](orte/Alfield.md) das Umland von [Zadash](orte/Zadash.md) – und findet eine Stadt im Ausnahmezustand vor.
 
 ## Wichtige Szenen
@@ -235,7 +235,7 @@
 - Ausrüstungswahl in der Waffenkammer und Entscheidung für die [Tiefpfade](orte/Xhorhas.md).
 - Mühsamer Abstieg und Marsch durch die weitverzweigten Tunnel unter der Penumbra.
 - Kampf gegen den rasenden, bereits verletzten Reitwurm der [Kryn-Dynastie](fraktionen/Kryn-Dynasty.md).
-- Bergung brauchbarer Ausrüstung aus den Resten des Sattels und den Taschen des Tiers.
+- Bergung brauchbarer Ausrüstung aus den Resten des Sattels und den Taschen des Tiers; aus der Tasche des ehemaligen Reiters stammt eine Karte der Tunnel.
 - Ankunft in [Zadash](orte/Zadash.md), wo verstärkte Kontrollen, arkane Sicherheit und kriegsähnliche Stimmung den Ton angeben.
 
 ## Neue Erkenntnisse
@@ -247,6 +247,7 @@
 ## Folgen zu diesem Zeitpunkt
 
 - Die Gruppe erreicht [Zadash](orte/Zadash.md) unauffällig genug, um ihre Mission fortsetzen zu können.
+- Der Kadaver des Wurms bleibt in den [Tiefpfaden](orte/Xhorhas.md) liegen.
 - Offene Bewegung in der Stadt wird riskant – Vorsicht und Tarnung werden zur Grundvoraussetzung.
 - Die Suche nach [Quorra](npcs/Vaeril-Quorra.md) muss nun mitten im Herzen einer überwachten Metropole erfolgen.
 
@@ -341,6 +342,7 @@
 ## Folgen zu diesem Zeitpunkt
 
 - [Nasim](npcs/Nasim-Wisetree.md) wird besiegt, doch der Komplex steht kurz vor dem Kollaps.
+- Nach dem Sieg über Nasim steigt die Gruppe auf Stufe 6 auf.
 - [Teclis](16-SC-Teclis-Aenerion.md) wird durch die Bindung an das Auge dauerhaft verändert.
 - Der Weg zum verborgenen Phasenlabor öffnet sich unter höchstem Druck.
 
@@ -411,6 +413,7 @@
 
 ## Wichtige Szenen
 
+- Auf dem Rückweg durch die [Tiefpfade](orte/Xhorhas.md) haben sich Carrion Crawler am Kadaver des Purple Worms gesammelt. Die Gruppe schaltet sie aus.
 - Die [Aurora Watch](fraktionen/Aurora-Watch.md) hält die Gruppe am Zugang nach [Rosohna](orte/Rosohna.md) an und stellt [Quorras](npcs/Vaeril-Quorra.md) Status erneut zur Disposition.
 - [Kharne](17-SC-Kharne.md) erreicht mit seiner Argumentation, dass die Frage nach einer direkten Audienz bei der [Bright Queen](npcs/Leylas-Kryn.md) nach oben weitergegeben wird.
 - Die Audienz ist zu diesem Zeitpunkt nicht möglich; Quorra bleibt bei der Gruppe, während die Aurora Watch sie beim Eintritt begleitet.

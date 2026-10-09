@@ -37,7 +37,7 @@
 
 ### Tiefpfade unter der Penumbra
 
-Weitverzweigte, enge und kalte Tunnel unter der Penumbra-Flanke, die die Gruppe statt offener Straßen ins [Empire](../fraktionen/Dwendalian-Empire.md) nahm. Die Tunnel werden nicht nur von Kreaturen, sondern auch von Menschen genutzt. Die Gruppe kämpfte gegen einen rasenden, bereits verletzten Reitwurm der [Kryn-Dynastie](../fraktionen/Kryn-Dynasty.md) und erreichte über einen verborgenen Ausgang bei [Alfield](Alfield.md) das Umland von [Zadash](Zadash.md).
+Weitverzweigte, enge und kalte Tunnel unter der Penumbra-Flanke, die die Gruppe statt offener Straßen ins [Empire](../fraktionen/Dwendalian-Empire.md) nahm. Die Tunnel werden nicht nur von Kreaturen, sondern auch von Menschen genutzt. Die Gruppe kämpfte gegen einen rasenden, bereits verletzten Reitwurm der [Kryn-Dynastie](../fraktionen/Kryn-Dynasty.md), einen Purple Worm, fand bei seinem ehemaligen Reiter eine Karte der Tunnel und erreichte über einen verborgenen Ausgang bei [Alfield](Alfield.md) das Umland von [Zadash](Zadash.md). Der Kadaver blieb liegen; auf dem Rückweg mit [Quorra](../npcs/Vaeril-Quorra.md) hatten sich dort Carrion Crawler gesammelt, die die Gruppe ausschaltete.
 
 ## Verbindungen der SC
 
