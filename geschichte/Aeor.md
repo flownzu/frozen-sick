@@ -42,4 +42,9 @@ Mächtigste der fliegenden Magierstädte des [Age of Arcanum](Age-of-Arcanum.md)
 
 - Frozen Sick (Akt I): Die Gruppe holte das Heilmittel aus [Salsvault](../orte/Eiselcross.md), [Faith](../14-SC-Faith.md) tötete [Ferol Sal](../npcs/Ferol-Sal.md). Die Seuche der Kampagne, Frigid Woe bzw. Rhigorrha crystallis, ist im Kanon eine Waffe Aeors gegen die Götter.
 - Laut [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md) ist der Ursprung von Rhigorrha crystallis mit Salsvault verknüpft. Was Aeor wollte, setzt VESTRIS mit Divine Echo fort: Krankheit als Waffe gegen göttliche Bindung.
-- `OPEN QUESTION`: Ob [Folker](../19-Folker-Lighttrapper-Backstory.md) oder VESTRIS gezielt auf aeorische Forschung aufbauen (Frigid Woe, Factorum Malleus, Dunamantie am Beacon), ist nicht gesetzt.
+## DM-Wahrheit
+
+Festgelegt vom DM am 09.10.2026.
+
+- [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) baut teilweise auf aeorischem Erbe auf: Frigid Woe bzw. Rhigorrha crystallis ist der Ausgangsstoff, und der Zadash-Beacon stammt aus [Eiselcross](../orte/Eiselcross.md) ([Luxon Beacons](../artefakte/Luxon-Beacons.md)). Die Theorie, die göttliche Bindung zu stören, ist [Folkers](../19-Folker-Lighttrapper-Backstory.md) eigene Entwicklung und keine aeorische Technik.
+- Der Factorum Malleus ist nicht Teil von VESTRIS. Ihn verfolgt [Ludinus Da'leth](../npcs/Ludinus-Daleth.md); Folker versucht unterschwellig, ihn dabei zu behindern.
