@@ -327,7 +327,7 @@
 - Unauffälliger Zugang in die [Halls of Erudition](orte/Zadash.md) und Vorrücken durch den Ostflügel.
 - Vorsichtige Passage durch die Bibliothek mit patrouillierenden magischen Sensoraugen.
 - Konfrontation mit [Nasim Wisetree](npcs/Nasim-Wisetree.md) und den Crimson Helmed Horrors im Resonatorraum.
-- Nasim legt offen, dass er [Alias](13-SC-Alia.md) Auftraggeber war und ihr aufgetragen hatte, [Nym](12-SC-Nym-Lueltar.md) zu beobachten und bei Bedarf zu beseitigen.
+- Nasim legt offen, dass er [Alias](13-SC-Alia.md) Auftraggeber war und ihr aufgetragen hatte, [Nym](12-SC-Nym-Lueltar.md) zu beobachten und bei Bedarf zu beseitigen. Damit versucht er, die Gruppe gegeneinander auszuspielen.
 - Mit Nasims Fall setzt der Notfallmechanismus seiner Ausrüstung den Resonator in kritische Instabilität.
 - Das Fractured Eye of Ioun ersetzt eines von [Teclis](16-SC-Teclis-Aenerion.md)’ Augen und ermöglicht es ihm, den kollabierenden Reaktor zumindest teilweise zu stabilisieren.
 
