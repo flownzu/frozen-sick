@@ -49,7 +49,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 |---|---|---|
 | [Liora](15-SC-Liora.md) | Abschriften ihrer Unterlagen für alle (schwach gewichtet); davor VESTRIS-Rekonstruktion | letzte Session |
 | [Teclis](16-SC-Teclis-Aenerion.md) | Abschriften von Lioras Unterlagen (schwach gewichtet) | letzte Session |
-| [Kharne](17-SC-Kharne.md) | Erreichte am Tor, dass die Audienzfrage nach oben ging | Rückkehr nach [Rosohna](orte/Rosohna.md) |
+| [Kharne](17-SC-Kharne.md) | Erreichte am Tor, dass die Audienzfrage nach oben ging | Rückkehr nach [Rosohna](orte/Rosohna.md); **bewusst im Hintergrund** (Wunsch des Spielers) – Abstand zählt nicht als Lücke |
 | [Nym](12-SC-Nym-Lueltar.md) | Konfrontation mit [Nasim](npcs/Nasim-Wisetree.md) | [Zadash](orte/Zadash.md) |
 | [Alia](13-SC-Alia.md) | Nasim legte ihre Assembly-Vergangenheit offen | Zadash |
 | [Faith](14-SC-Faith.md) | Tötung [Ferol Sals](npcs/Ferol-Sal.md) in [Salsvault](orte/Eiselcross.md) | **lange her** |

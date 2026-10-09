@@ -51,6 +51,20 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 - Malrik nennt weder Dwendal noch einen Ort, weil er nicht weiß, wer mithört. Die Gruppe soll selbst darauf kommen, wer gemeint ist; eine Verwechslung mit [Ryxxar](18-SC-Ryxxar.md) ist möglich.
 - **Offen:** Zeitpunkt bzw. Auslöser der Nachricht und was Malrik auf Teclis' Antwort erwidert.
 
+## Planungsrichtung – Esseks Ende in Rosohna (09.10.2026)
+
+Vom DM als Richtung angenommen, nicht gesetzt.
+
+- Die Gruppe trägt genug Belastendes zusammen, etwa über die Rettung [Ryxxars](18-SC-Ryxxar.md) oder seine Aussage, dass [Leylas](npcs/Leylas-Kryn.md) eine Festnahme oder Anklage [Esseks](npcs/Essek-Thelyss.md) anordnet.
+- Essek flieht kurz davor oder dabei, spätestens wenn er merkt, dass die Rettung Ryxxars gelingt. Ziel ist sein vorbereiteter Rückzugsort Richtung [Menagerie Coast](orte/Menagerie-Coast.md).
+- **Die Flucht ist das Geständnis:** Leylas sieht es, die Gruppe bekommt Recht und hat ihren Erfolg, Essek bleibt als offener Gegner erhalten.
+- Alternative, noch nicht verworfen: Die Gruppe stellt Essek, und er kommt als Verräter vor Gericht.
+
+## Kharne / Ryxxar – Spielerlage (09.10.2026)
+
+- [Kharnes](17-SC-Kharne.md) Spieler will bewusst im Hintergrund bleiben. Er spielte vorher [Ryxxar](18-SC-Ryxxar.md); ob er Ryxxar nach der Rettung wieder übernimmt, ist offen.
+- Folge für die Planung: Die Rettung Ryxxars kann sein Wiedereinstieg sein, muss aber auch funktionieren, wenn er bei Kharne bleibt.
+
 ## IDEA – Faith an den Hauptplot binden (09.10.2026)
 
 Vom DM als Idee angenommen, nicht gesetzt. Für `/session-prep` und spätere Sessions.
