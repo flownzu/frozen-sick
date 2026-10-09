@@ -27,4 +27,5 @@ Arbeitsregeln, Beispiele, Lore, Plotpunkte, Figurenfakten und offene Fragen geh�
 ### Encounter-Design
 
 - **Encounter erzählen etwas.** Jeder Kampf erzählt eine Geschichte oder bringt die Handlung voran, etwa als Folge einer früheren Entscheidung der Gruppe. Kämpfe, die nur zum Rumkloppen da sind, sind unerwünscht.
+- **Die Welt reagiert auf das, was die Gruppe hinterlässt.** Besonders erwünscht sind Encounter, die als logische Folge früherer Handlungen entstehen: Was die Gruppe zurücklässt, auslöst oder offen lässt, zieht nach einer plausiblen Zeit eine Reaktion der Welt nach sich. Encounter-Ideen sollen deshalb zuerst prüfen, welche Spuren die Gruppe zuletzt hinterlassen hat.
 - **Keine feste Kampfquote.** Die Kampagne ist narrativ aufgebaut, aber nicht bewusst kampfarm. Wenn es zur Situation passt, sind auch viele Encounter willkommen; die Spieler freuen sich darüber.
