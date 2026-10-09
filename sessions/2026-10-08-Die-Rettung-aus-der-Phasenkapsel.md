@@ -11,7 +11,7 @@
 
 Fortsetzung an der Prep-Grenze des Vorgängerbuilds: Die Gruppe hat die temporale Anomalie am ausgesparten Wartungszugang bestätigt. Diese Session führt die Befreiung. Die Öffnungsmechanik ist bewusst nicht festgelegt.
 
-> **DC-Hinweis:** Die Werte unten übernehmen die Hausbasis des Vorgängerbuilds. System, Regelstand und Gruppenlevel sind in der Wissensbasis nicht hinterlegt; vor dem Spiel nachjustieren.
+> **DC-Hinweis:** Die Werte unten übernehmen die Hausbasis des Vorgängerbuilds. Regelstand D&D 5e 2014, Gruppenlevel 6, sechs SC; der Encounter in Szene 3 ist dagegen gerechnet.
 
 # 1. Spieler-Recap
 
@@ -20,7 +20,7 @@ Fortsetzung an der Prep-Grenze des Vorgängerbuilds: Die Gruppe hat die temporal
 # 2. Session-Kern
 
 - **Ausgangslage:** Anomalie lokalisiert und gegenüber dem Hof belegt. [Ryxxar](../18-SC-Ryxxar.md) ist erreichbar, aber nicht zugänglich.
-- **DM-Ziel:** Die Befreiung als Problem spielen, nicht als Kampf. Ryxxar trägt die Hälfte der Lösung selbst bei.
+- **DM-Ziel:** Die Befreiung als Problem spielen, mit einem Kampf als Teil davon: Das dunamantische Konstrukt hält das Feld (Szene 3). Ryxxar trägt die Hälfte der Lösung selbst bei.
 - **Kernkonflikt:** Das Feld ist nicht feindlich, nur unnachgiebig. Jede Methode kostet Zeit, Material oder Risiko.
 - **Mögliche Endzustände:** Ryxxar befreit und aussagefähig / Material ohne Ryxxar geborgen / Anomalie dokumentiert, Befreiung verschoben.
 
@@ -28,8 +28,9 @@ Fortsetzung an der Prep-Grenze des Vorgängerbuilds: Die Gruppe hat die temporal
 
 - Szene 1 – Hinter der Absperrung
 - Szene 2 – Kontakt durch das Feld
-- Szene 3 – Das Öffnen
-- Szene 4 – Was herauskommt
+- Szene 3 – Der Anker
+- Szene 4 – Das Öffnen
+- Szene 5 – Was herauskommt
 
 ---
 
@@ -68,7 +69,7 @@ Die Szene lebt von Objekten. Falls eine Hofwache mitkommt, sichert sie den Rück
 
 ### Checks & Mechaniken
 
-- Investigation DC 13 – Notizbuch ordnen → Erfolg: Ryxxars Messmethode ist nachvollziehbar und in Szene 3 nutzbar | Fehlschlag: dauert länger, Ryxxar kann sie in Szene 2 selbst erklären | Fail Forward: die Methode ist nie verloren, nur langsamer verfügbar.
+- Investigation DC 13 – Notizbuch ordnen → Erfolg: Ryxxars Messmethode ist nachvollziehbar und in Szene 4 nutzbar | Fehlschlag: dauert länger, Ryxxar kann sie in Szene 2 selbst erklären | Fail Forward: die Methode ist nie verloren, nur langsamer verfügbar.
 - Teclis' Fractured Eye – **keine Probe**. Er nimmt die Überlagerung wahr: zwei Zustände desselben Gangs, gegeneinander verschoben. Das liefert keinen Aufenthaltsort.
 - Arcana DC 14 – Feldgrenze bestimmen → Erfolg: die Grenze ist markierbar | Fehlschlag: sie bleibt unscharf, Annäherung wird riskant.
 
@@ -141,21 +142,21 @@ Sobald die Feldgrenze steht, ist der Kontakt der nächste Schritt. Falls die Gru
 
 ### Secrets & Clues
 
-- [ ] Das Feld hat einen messbaren Takt — Ansatzpunkt für Bauform 1 in Szene 3.
+- [ ] Das Feld hat einen messbaren Takt — Ansatzpunkt für Bauform 1 in Szene 4.
 - [ ] Esseks schriftliche Begründung der Sperrung widerspricht dem tatsächlichen Befund. Das ist der belastbare Widerspruch, den die Gruppe bisher nicht hatte.
 - [ ] Alternative Quelle: derselbe Widerspruch ist aus Notizbuch plus Hofakten auch ohne Ryxxars Aussage ableitbar.
 
 ### Checks & Mechaniken
 
 - Keine Probe für den Kontakt selbst. Die Verzögerung ist etabliert und bleibt bei etwa einer Minute.
-- Arcana DC 14 – Ryxxars Takt-Beobachtung einordnen → Erfolg: Bauform 1 wird in Szene 3 gangbar | Fehlschlag: Ryxxar erklärt es nochmal, kostet eine weitere Minute.
+- Arcana DC 14 – Ryxxars Takt-Beobachtung einordnen → Erfolg: Bauform 1 wird in Szene 4 gangbar | Fehlschlag: Ryxxar erklärt es nochmal, kostet eine weitere Minute.
 
 > **Prep-Grenze.** Keine neue allgemeine Regel für Message, Zeitmagie oder Fernkommunikation ableiten. Die Verzögerung gilt für dieses Feld.
 
 ### Spielerwege & Fail Forward
 
-- Effiziente Fragen → vollständige Datenlage für Szene 3.
-- Verplauderte Fragen → Szene 3 startet mit weniger, aber nie ohne Ansatz.
+- Effiziente Fragen → vollständige Datenlage für Szene 4.
+- Verplauderte Fragen → Szene 4 startet mit weniger, aber nie ohne Ansatz.
 - Kontakt bricht ab → Notizbuch und Messsatz tragen die Szene allein.
 
 ### SC-Spotlights
@@ -169,7 +170,7 @@ Sobald die Feldgrenze steht, ist der Kontakt der nächste Schritt. Falls die Gru
 
 ### Übergang
 
-Mit einem Ansatz geht es zu Szene 3. Ohne Ansatz: Rückmeldung an den Hof und gezielte Vorbereitung.
+Mit einem Ansatz geht es an die Feldgrenze; sobald die Gruppe das Feld manipuliert oder der Zuleitung folgt, erwacht der Anker (Szene 3). Danach Szene 4. Ohne Ansatz: Rückmeldung an den Hof und gezielte Vorbereitung.
 
 ### Live-Notizen
 
@@ -179,7 +180,142 @@ Mit einem Ansatz geht es zu Szene 3. Ohne Ansatz: Rückmeldung an den Hof und ge
 
 ---
 
-## Szene 3 – Das Öffnen
+## Szene 3 – Der Anker
+
+### Auf einen Blick
+
+- **Priorität:** CORE
+- **Ort:** Feldgrenze und die Nische dahinter, in der das Konstrukt ruht.
+- **Start / Trigger:** Die Gruppe beginnt, das Feld zu manipulieren, oder folgt der Zuleitung (Investigation DC 13) bis zur Nische. Das Konstrukt erwacht und stellt sich zwischen Gruppe und Feld.
+- **Ziel / Konflikt:** Das Konstrukt hält das Feld. Es ist gebaut, um Eindringlinge festzuhalten, nicht um sie zu töten.
+- **Szene endet,** wenn das Konstrukt auf 0 HP fällt, sein Akku leer ist (Burned Out) oder die Gruppe den Abschnitt verlässt.
+
+> **Entschieden (09.10.2026):** Die Kapsel hält kein Beacon, sondern ein dunamantisches Konstrukt, das [Essek](../npcs/Essek-Thelyss.md) mit eigener Kraft auflädt und regelmäßig nachladen muss. Planungsgrundlage: `CURRENT_WORK.md`, „Phasenfeld und Konstrukt“.
+
+### Vorlesetext
+
+> Aus der Nische hinter der Feldgrenze löst sich etwas, das ihr für einen Teil der Wand gehalten habt. Dunkler Stein, in Platten gefügt, durchzogen von Linien, die in einem kalten Blau aufglimmen. Um sein rechtes Handgelenk dreht sich ein Ring aus Runen, langsam, im selben Takt, in dem die Wassertropfen hinter euch in der Luft stehen bleiben. Es setzt keinen Fuß auf den Boden. Es schwebt eine Handbreit darüber, und der Staub unter ihm fällt nach oben. Für einen Moment flackert neben ihm eine zweite Gestalt, dieselbe, eine Sekunde versetzt. Dann noch eine.
+
+### Ablauf / Beats
+
+- [ ] Das Konstrukt erwacht und stellt sich vor das Feld. Zwei Phase Echoes spalten sich ab.
+- [ ] Erste Runde: Das Konstrukt schiebt Gegner an die Feldgrenze und zeigt so den *slow*-Randstreifen.
+- [ ] Die Gruppe kann erkennen, dass sich der Akku leeren lässt (Arcana DC 13 oder *detect magic*: Die Linien werden mit jeder Fähigkeit schwächer, die Speicherzellen in der Wand speisen nach).
+- [ ] Spätestens ab Runde 2: Ein Charakter fällt auf 0 HP und wird in Stasis versetzt, nicht getötet. Daran ist erkennbar, dass das Konstrukt festhalten soll.
+- [ ] Ende: Das Konstrukt erstarrt (0 HP) oder brennt aus. Das Feld beginnt zu flackern, Ryxxars Stimme kommt nur noch mit Sekunden Verzögerung durch.
+
+### Encounter
+
+**Budget (DMG 2014, sechs SC auf Stufe 6):** Easy 1,800 / Medium 3,600 / Hard 5,400 / Deadly 8,400. Large-Party-Korrektur: Bei drei bis sechs Gegnern sinkt der Multiplikator von ×2 auf ×1.5.
+
+| Gegner | Anzahl | CR | XP |
+|---|---|---|---|
+| Dunamantic Construct (Homebrew) | 1 | 7 | 2,900 |
+| Phase Echo (Homebrew) | 2 | 2 | 900 |
+| **Summe** | | | 3,800 × 1.5 = **5,700 adjusted → Hard** |
+
+Beide Actors liegen in Foundry im Ordner „Foundry MCP Creatures“, mit Token, Ring, Legendary Actions und Battery-Tracker. Die Battery-Charges werden über die Uses von „Dunamantic Battery“ verbraucht; Stasis und *slow* setzt der DM von Hand.
+
+**Encounter Objective:** Das Feld wird instabil, wenn das Konstrukt auf 0 HP fällt **oder** Burned Out ist. Ein leeres, unbeschädigtes Konstrukt ist das bessere Beweisstück: Esseks Ladesignatur ist daran ablesbar (Arcana DC 15 nach dem Kampf).
+
+**Uhr außerhalb des Kampfes:** Der Angriff auf das Konstrukt alarmiert Essek. Siehe Fraktion / Clock.
+
+### Stat Block – Dunamantic Construct
+
+*Large construct, unaligned*
+
+- **AC** 17 (natural armor) · **HP** 178 (17d10 + 85) · **Speed** 30 ft., fly 30 ft. (hover)
+- **STR** 20 (+5) · **DEX** 10 (+0) · **CON** 20 (+5) · **INT** 6 (−2) · **WIS** 14 (+2) · **CHA** 1 (−5)
+- **Saving Throws** Con +8, Wis +5
+- **Damage Resistances** force · **Damage Immunities** poison, psychic
+- **Condition Immunities** charmed, exhaustion, frightened, paralyzed, petrified, poisoned
+- **Senses** darkvision 120 ft., passive Perception 12 · **Languages** understands the commands of its creator but can't speak
+- **Challenge** 7 (2,900 XP) · **Proficiency Bonus** +3
+
+**Dunamantic Battery.** Starts with 4 charges (maximum 6). Stasis Pulse, Implosion and Split Echo each cost 1 charge. At 0 charges the construct is *Burned Out*: no Stasis Pulse, Implosion, Phase Step or Split Echo, all Phase Echoes dissipate, the field begins to flicker.
+
+**Dunamantic Bond.** *Dispel magic* cast on the construct removes 2 charges, plus 1 for each slot level above 3rd. Stasis Pulse counts as a 5th-level spell for *counterspell*.
+
+**Anchor.** At 0 HP the construct freezes in place. The field becomes unstable but does not open by itself. The construct never moves more than 120 feet from the field.
+
+**Actions**
+
+- **Multiattack.** Two Gravity Slams, or one Gravity Slam and Stasis Pulse.
+- **Gravity Slam.** *Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 12 (2d6 + 5) bludgeoning damage. A Large or smaller target is moved up to 10 feet toward or away from the construct.
+- **Stasis Pulse (1 charge).** One creature within 60 ft. makes a DC 16 Constitution saving throw. On a failure it is frozen in time for up to 1 minute: incapacitated, speed 0, immune to all damage. It repeats the save at the end of each of its turns.
+- **Implosion (Recharge 5–6, 1 charge).** 15-ft.-radius sphere centered on a point within 60 ft., DC 16 Strength saving throw. On a failure: 22 (4d10) force damage, pulled to the center and knocked prone. On a success: half damage, no pull.
+
+**Bonus Action**
+
+- **Recharge.** While adjacent to an intact storage cell, the construct regains 1 charge.
+
+**Reaction**
+
+- **Stasis Safeguard.** When a creature within 60 ft. drops to 0 HP, the construct places it in stasis: unconscious, stable, can't take damage or regain HP. Ends when the construct drops to 0 HP, is Burned Out, or after 1 hour.
+
+**Legendary Actions (3 per round)**
+
+- **Phase Step (Costs 1).** Teleports up to 30 feet to an unoccupied space it can see.
+- **Legendary Slam (Costs 2).** One Gravity Slam against a creature it hasn't hit since the end of its last turn.
+- **Split Echo (Costs 2 and 1 charge).** If fewer than two Phase Echoes exist, a new one appears adjacent to the construct.
+
+### Stat Block – Phase Echo
+
+*Medium construct, unaligned.* Ein flackerndes Abbild des Konstrukts, eine Sekunde versetzt.
+
+- **AC** 15 · **HP** 52 (8d8 + 16) · **Speed** 30 ft., fly 30 ft. (hover)
+- **STR** 12 (+1) · **DEX** 16 (+3) · **CON** 14 (+2) · **INT** 3 (−4) · **WIS** 10 (+0) · **CHA** 1 (−5)
+- **Damage Immunities** poison, psychic · **Condition Immunities** charmed, exhaustion, frightened, poisoned
+- **Senses** darkvision 60 ft., passive Perception 10 · **Challenge** 2 (450 XP)
+
+- **Bound Echo.** Dissipates when the construct drops to 0 HP or is Burned Out.
+- **Phase Strike.** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 12 (2d8 + 3) force damage, and the target's speed is reduced by 10 feet until the end of its next turn.
+- **Swap Places (Reaction, 1/round).** When the construct within 30 ft. is hit by an attack, the echo swaps places with it and becomes the target instead.
+
+### Terrain
+
+- [ ] **Feldgrenze.** Ein 5 ft. breiter Randstreifen wirkt wie *slow*: half speed, −2 AC, no reactions, only one attack. Verhindert, dass die Gruppe aus der Distanz kited. Das Feld selbst bleibt unbetretbar.
+- [ ] **Zwei Speicherzellen** in den Wänden, von Essek gefüllte Kristalle. AC 13, 15 HP, immune to poison and psychic, vulnerable to thunder. Zerstört, kann das Konstrukt nicht mehr nachladen.
+- [ ] **Eingebrochener Schacht,** 15 ft. tief, 2d6 bludgeoning bei Sturz. Gravity Slam und Implosion können Charaktere hineinziehen.
+- [ ] **Ryxxars Arbeitsplatz.** Kisten und Messgerät geben half cover. Trifft eine Implosion den Platz, wird Ryxxars Messsatz beschädigt; Bauform 1 in Szene 4 braucht dann einen Schritt mehr.
+
+### Secrets & Clues
+
+- [ ] Das Konstrukt hält das Feld; ohne es ist die Kapsel instabil.
+- [ ] Die Ladung stammt von einem einzelnen Dunamanten, nicht von einem Beacon. Arcana DC 15: Die Signatur ist frisch, das Konstrukt wurde vor wenigen Tagen nachgeladen.
+- [ ] Gebaut zum Festhalten, nicht zum Töten: Stasis statt Tod ist an der Stasis Safeguard erkennbar.
+- [ ] Zusammen mit [Lioras](../15-SC-Liora.md) Rekonstruktion (ungenannter lokaler Berater mit dunamantischen Berechnungen für Phase III) und Esseks Sperrung des Abschnitts zeigt der Befund auf [Essek](../npcs/Essek-Thelyss.md). Beweislast ist es erst mit [Ryxxars](../18-SC-Ryxxar.md) Aussage.
+
+### Spielerwege & Fail Forward
+
+- Konstrukt auf 0 HP → Feld instabil, weiter mit Szene 4.
+- Akku geleert (*dispel magic*, Speicherzellen zerstört, Charges verbraucht) → Feld instabil, Konstrukt bleibt als Beweisstück intakt, weiter mit Szene 4.
+- Gruppe verliert oder flieht → Das Konstrukt versetzt alle in Reichweite in Stasis und schiebt sie aus dem gesperrten Abschnitt. Sie erwachen außerhalb. Zeit verloren, Essek gewarnt, aber Akku und Speicherzellen sind bekannt; ein zweiter Anlauf ist vorbereitet möglich. Kein TPK.
+
+### SC-Spotlights
+
+- **[Teclis](../16-SC-Teclis-Aenerion.md):** Chronurgist gegen ein Werk der Chronurgie. Momentary Stasis spiegelt Esseks Magie; *dispel magic* ist sein verlässlicher Weg, den Akku zu leeren.
+- **[Kharne](../17-SC-Kharne.md):** Tempest-Donnerschaden gegen die Speicherzellen und *counterspell* gegen den Stasis Pulse. Bewusst im Hintergrund, nicht erzwingen.
+- **[Faith](../14-SC-Faith.md):** *Spirit guardians* gegen die Echoes.
+
+### Fraktion / Clock
+
+- **[Essek](../npcs/Essek-Thelyss.md):** Der Angriff auf das Konstrukt alarmiert ihn. Das ist Stufe 3 der Eskalationsleiter: Er flieht, solange die Gruppe noch unten ist. Die Flucht ist das Geständnis.
+
+### Übergang
+
+Das Feld flackert. Ryxxars Antworten kommen fast ohne Verzögerung. Weiter mit Szene 4.
+
+### Live-Notizen
+
+- Weg zum Sieg (0 HP / Burned Out / Rückzug):
+- Wer in Stasis war:
+- Zustand der Speicherzellen und des Messsatzes:
+- Was die Gruppe über die Ladesignatur weiß:
+
+---
+
+## Szene 4 – Das Öffnen
 
 ### Auf einen Blick
 
@@ -202,8 +338,8 @@ Mit einem Ansatz geht es zu Szene 3. Ohne Ansatz: Rückmeldung an den Hof und ge
 
 Finden, was das Feld hält — parallel zum Zadash-Resonator.
 
-- Investigation DC 13, um die Zuleitung zu finden.
-- **Erzwingt eine Designentscheidung:** Woher bezieht die Kapsel ihre Stabilität? In [Zadash](../orte/Zadash.md) war es ein Beacon. `OPEN QUESTION` — vor dem Spiel entscheiden.
+- **Entschieden:** Die Kapsel hält das dunamantische Konstrukt aus Szene 3, kein Beacon.
+- Ist das Konstrukt auf 0 HP oder Burned Out, ist das Feld instabil. `DESIGN / PROPOSAL`: Bauform 1 braucht dann zwei statt drei Schritte, Bauform 3 erhält advantage.
 
 ### Bauform 3 – Von innen aufbrechen
 
@@ -226,8 +362,8 @@ Ryxxar baut aus dem, was er hat.
 
 ### Spielerwege & Fail Forward
 
-- Erfolg → Szene 4.
-- Teilerfolg → Material und Notizen heraus, Ryxxar nicht. Szene 4 in reduzierter Form.
+- Erfolg → Szene 5.
+- Teilerfolg → Material und Notizen heraus, Ryxxar nicht. Szene 5 in reduzierter Form.
 - Abbruch → Anomalie bleibt dokumentiert, Befreiung wird neues Ziel. Kein Softlock.
 
 ### SC-Spotlights
@@ -236,7 +372,7 @@ Ryxxar baut aus dem, was er hat.
 
 ### Fraktion / Clock
 
-- **[Essek](../npcs/Essek-Thelyss.md):** Eine gelungene Öffnung ist Stufe 3. Flucht nach dem Muster des Vorgängerbuilds.
+- **[Essek](../npcs/Essek-Thelyss.md):** Stufe 3 ist bereits mit dem Kampf in Szene 3 ausgelöst. Eine gelungene Öffnung bestätigt ihm nur, was er schon weiß.
 
 ### Live-Notizen
 
@@ -246,7 +382,7 @@ Ryxxar baut aus dem, was er hat.
 
 ---
 
-## Szene 4 – Was herauskommt
+## Szene 5 – Was herauskommt
 
 ### Auf einen Blick
 
@@ -324,11 +460,11 @@ Ryxxar baut aus dem, was er hat.
 Bewusst offen, vor dem Spiel zu entscheiden:
 
 1. Zeitverhältnis in der Kapsel.
-2. Was die Kapsel hält — relevant für Bauform 2.
+2. ~~Was die Kapsel hält~~ — entschieden 09.10.2026: das dunamantische Konstrukt (Szene 3).
 3. [Ryxxars](../18-SC-Ryxxar.md) genaue Entdeckung.
 4. Ablauf der Gefangensetzung.
 5. Ob Ryxxar weiß, dass [Essek](../npcs/Essek-Thelyss.md) dahintersteht.
-6. Was beim Betreten des Feldes passiert.
+6. Was beim Betreten des Feldes passiert. Teilweise entschieden: Der 5 ft. Randstreifen wirkt wie *slow* (Szene 3); das Innere bleibt offen.
 
 ---
 

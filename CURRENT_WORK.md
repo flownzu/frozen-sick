@@ -60,6 +60,17 @@ Vom DM als Richtung angenommen, nicht gesetzt.
 - **Die Flucht ist das Geständnis:** Leylas sieht es, die Gruppe bekommt Recht und hat ihren Erfolg, Essek bleibt als offener Gegner erhalten.
 - Alternative, noch nicht verworfen: Die Gruppe stellt Essek, und er kommt als Verräter vor Gericht.
 
+## Angenommene Planung – Phasenfeld und Konstrukt (09.10.2026)
+
+Vom DM angenommen, nicht gesetzt. Beantwortet für den Rettungs-Build die offene Frage aus Bauform 2, woher die Kapsel ihre Stabilität bezieht.
+
+- **Kein Beacon.** Essek missbraucht keinen [Luxon Beacon](artefakte/Luxon-Beacons.md), um [Ryxxar](18-SC-Ryxxar.md) festzuhalten. Er weiß nichts vom Missbrauch in [Zadash](orte/Zadash.md), ein ausgezehrter Beacon würde neben den sich erholenden Beacons der Dynasty auffallen, und für einen einzelnen Gefangenen wäre das unverhältnismäßig. Die Gruppe vermutet bisher einen Beacon.
+- **Das Konstrukt ist Wächter und Anker.** Ein dunamantisches Konstrukt hält und reguliert das Phasenfeld. [Essek](npcs/Essek-Thelyss.md) lädt es mit eigener dunamantischer Kraft auf und muss dafür regelmäßig in die Gewölbe hinabsteigen. Wird das Konstrukt besiegt oder abgeschaltet, wird das Feld instabil; geöffnet werden muss es weiterhin über Ryxxars Takt oder [Teclis](16-SC-Teclis-Aenerion.md)' Auge.
+- **Encounter:** kleiner Homebrew-Boss in den Tunneln. Gebaut zum Festhalten, nicht zum Töten, passend dazu, dass Essek nicht mordet: etwa verlangsamen, kurz in Stasis versetzen, gegen die Feldgrenze drücken.
+- **Beweiskette:** Die Gruppe weiß aus [Lioras](15-SC-Liora.md) Rekonstruktion, dass ein ungenannter lokaler Berater Phase III Zugänge und dunamantische Berechnungen lieferte. Ein Konstrukt, das nur ein Dunamant von Esseks Rang speisen kann, in einem Abschnitt, den Essek sperren ließ, zeigt auf ihn. Mit dem besiegten Konstrukt und Ryxxars Aussage ist die Beweislast gegenüber [Leylas](npcs/Leylas-Kryn.md) gedeckt.
+- **Im Build umgesetzt (09.10.2026):** Encounter als Szene 3 „Der Anker“ im [Rettungs-Build](sessions/2026-10-08-Die-Rettung-aus-der-Phasenkapsel.md), mit Stat Blocks, Budget (Hard), Terrain und Fail Forward. Dunamantic Construct und Phase Echo sind in Foundry angelegt. Randstreifen der Feldgrenze wirkt wie *slow*.
+- **Offen:** Battle-Map für den Abschnitt; ob Essek dafür Reste der Phase-III-Anlage umgebaut hat (direkter Hinweis auf seine VESTRIS-Beteiligung, Frage des Enthüllungs-Timings); ob und wie die Gruppe Esseks Wartungsgänge nachweisen kann.
+
 ## Kharne / Ryxxar – Spielerlage (09.10.2026)
 
 - [Kharnes](17-SC-Kharne.md) Spieler will bewusst im Hintergrund bleiben. Er spielte vorher [Ryxxar](18-SC-Ryxxar.md); ob er Ryxxar nach der Rettung wieder übernimmt, ist offen.
