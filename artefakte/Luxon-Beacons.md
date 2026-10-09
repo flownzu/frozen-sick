@@ -30,7 +30,20 @@ Die Kryn halten die Beacons für Bruchstücke der körperlichen Gestalt des [Lux
 
 ## Kampagnenbezug
 
-- Im Resonator der Halls of Erudition in [Zadash](../orte/Zadash.md) war ein Beacon gefangen und wurde ausgezehrt, um das Phasenlabor zu stabilisieren. Woher die [Assembly](../fraktionen/Cerberus-Assembly.md) ihn hat, ist `OPEN QUESTION`; laut DM-Wahrheit weiß [Essek](../npcs/Essek-Thelyss.md) nichts davon.
+- Im Resonator der Halls of Erudition in [Zadash](../orte/Zadash.md) war ein Beacon gefangen und wurde ausgezehrt, um das Phasenlabor zu stabilisieren. Laut DM-Wahrheit weiß [Essek](../npcs/Essek-Thelyss.md) nichts davon.
 - Bei der ersten Audienz sprach [Leylas](../npcs/Leylas-Kryn.md) über die verstummten Beacons.
+
+## DM-Wahrheit – der Zadash-Beacon
+
+Festgelegt vom DM am 09.10.2026.
+
+- **Herkunft:** Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat den Beacon selbst in [Eiselcross](../orte/Eiselcross.md) geborgen. Er stammt nicht aus dem Besitz der [Dynasty](../fraktionen/Kryn-Dynasty.md).
+- **Verstummte Beacons:** In Zadash diente der Beacon als dunamantischer Resonator, der das Phasenlabor mit Energie versorgte; zugleich wurde an ihm die Divine-Echo-Technologie erprobt. Das störte die Verbindung zwischen den übrigen Beacons erheblich. Deshalb verstummten die Beacons der Dynasty.
+- **Erholung:** Seit der Resonator zerstört ist, erholen sich die Beacons der Dynasty. Der Schaden ist nicht dauerhaft.
+- **Verbleib:** Die Assembly hat den Beacon aus dem Labor in Zadash sichergestellt. Er ist vorerst in den persönlichen Besitz von [Folker Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) übergegangen.
+
+## Offen
+
+- Genauer Fundort in Eiselcross (`OPEN QUESTION`).
 - [Nym](../12-SC-Nym-Lueltar.md) hat keine Erinnerung an ein früheres Leben, was in der Kryn-Gesellschaft ungewöhnlich ist.
 - Laut den [Arms of the Betrayers](Arms-of-the-Betrayers.md) kann ein Beacon eine solche Waffe zerstören, wird dabei aber selbst vernichtet.

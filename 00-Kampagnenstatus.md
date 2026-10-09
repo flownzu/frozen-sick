@@ -110,6 +110,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 - Seine Motivation lag in Hybris, Neugier und dem Wunsch, Luxon-Resonanz zu verstehen bzw. zu entmythologisieren – nicht in Loyalität zu Lighttrapper.
 - [Ryxxars](18-SC-Ryxxar.md) Untersuchungen unter Rosohna brachten ihn gefährlich nahe an Esseks Rolle. Er ist in einer zeitlichen Phasenkapsel gefangen. Bei der gespielten Kontaktaufnahme verursachte das Phasenfeld eine Verzögerung von einer Minute bis zum Eingang seiner Antwort. Das begründet keine allgemeine Regel für Message oder Zeitmagie.
 - Essek wusste nichts vom Beacon im Besitz der [Assembly](fraktionen/Cerberus-Assembly.md) und hat auch bei seinem Besuch nichts davon erfahren.
+- Der Zadash-Beacon wurde von der Assembly aus dem Labor sichergestellt und befindet sich vorerst im persönlichen Besitz [Lighttrappers](19-Folker-Lighttrapper-Backstory.md). Seit der Zerstörung des Resonators erholen sich die Beacons der [Dynasty](fraktionen/Kryn-Dynasty.md); der Schaden ist nicht dauerhaft. Details: [Luxon Beacons](artefakte/Luxon-Beacons.md).
 - VESTRIS ist über reine Laborforschung hinaus: Phase V zielt auf Reaktivierung, Ziellisten und selektive Anwendung von Divine Echo.
 
 ---
