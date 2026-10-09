@@ -15,7 +15,7 @@ Die mächtigsten Waffen und Gaben aus dem Krieg der Götter, oft von den Prime D
 ## Mit Bezug zu Wildemount
 
 - **Kiss of the [Changebringer](../religion/Changebringer.md)** – glitzernder Smaragd an silberner Kette; von Soldaten der [Aurora Watch](../fraktionen/Aurora-Watch.md) in den Tiefen von [Bazzoxan](../orte/Bazzoxan.md) gefunden.
-- **Star Razor** – Langschwert von Akolythen der [Wildmother](../religion/Wildmother.md) und der [Moonweaver](../religion/Moonweaver.md), zerbrochen, von Dulgrim Smeltborne aus [Uthodurn](../orte/Uthodurn.md) neu geschmiedet und in den Ruinen von [Molaesmyr](../orte/Molaesmyr.md) erneut zerbrochen. Im Kanon gelangt es später zu Fjord von den Mighty Nein; in dieser Timeline ist sein Verbleib offen.
+- **Star Razor** – Langschwert von Akolythen der [Wildmother](../religion/Wildmother.md) und der [Moonweaver](../religion/Moonweaver.md), zerbrochen, von Dulgrim Smeltborne aus [Uthodurn](../orte/Uthodurn.md) neu geschmiedet und in den Ruinen von [Molaesmyr](../orte/Molaesmyr.md) erneut zerbrochen. Im Kanon gelangt es später zu Fjord von den Mighty Nein. In dieser Timeline liegt es weiterhin zerbrochen in den Ruinen von Molaesmyr (DM, 09.10.2026).
 - **Danoth's Visor** – Mithril-Brille mit Diamantgläsern, sieht Unsichtbares; einst getragen vom Hervorrufer Danoth Oro. Unentdeckt.
 - **Grimoire Infinitus** – silberbeschlagenes Zauberbuch mit unendlich vielen Seiten; im [Age of Arcanum](../geschichte/Age-of-Arcanum.md) mehrfach geschaffen, seit der [Calamity](../geschichte/Calamity.md) nur eines gefunden. Weitere unentdeckt.
 - **Hide of the Feral Guardian** – Lederrüstung, angeblich ein Geschenk der Wildmother an einen vergessenen Erzdruiden. Unentdeckt.

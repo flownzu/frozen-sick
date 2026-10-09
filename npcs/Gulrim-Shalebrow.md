@@ -24,8 +24,11 @@
 
 Festgelegt vom DM am 09.10.2026.
 
-- Shalebrow musste unter Zwang für die Assembly arbeiten, als sie Syrinlya kontrollierte. Inzwischen ist er nach [Uthodurn](../orte/Uthodurn.md) geflohen.
+- Nach der Übernahme Syrinlyas durch die [Assembly](../fraktionen/Cerberus-Assembly.md) (siehe [Eiselcross](../orte/Eiselcross.md)) arbeitete Shalebrow einen Monat unter Zwang für sie und ermöglichte ihr weitere Expeditionen in die Ruinen.
+- Dann ergriff er eine Gelegenheit zur Flucht. Kapitän Weißbart, mit dem er seit Längerem befreundet ist, holte ihn mit seiner Crew ab. Die Rettung lief schief: Ein Großteil von Weißbarts Crew kam ums Leben, Weißbart brachte Shalebrow nur mit Mühe aufs Festland. Von dort ist Shalebrow nach [Uthodurn](../orte/Uthodurn.md) gelangt.
+- Der Tod der Crew ist der Grund, weshalb Nora die Gruppe verlassen hat.
+- Weißbart und seine Crew spielen im weiteren Verlauf keine Rolle mehr.
 
 ## Offen
 
-- Wie die Assembly Syrinlya unter ihre Kontrolle brachte, wann Shalebrow floh und was er Uthodurn über die Assembly berichtet hat (`OPEN QUESTION`).
+- Was Shalebrow Uthodurn über die Assembly berichtet hat (`OPEN QUESTION`).
