@@ -18,4 +18,14 @@
 
 ## Kampagnenbezug
 
-- Bei der Rückreise der Gruppe stand [Syrinlya](../orte/Eiselcross.md) unter Kontrolle der [Assembly](../fraktionen/Cerberus-Assembly.md) (gespielte Abweichung). Wo Shalebrow da war, ist nicht festgelegt.
+- Bei der Rückreise der Gruppe stand [Syrinlya](../orte/Eiselcross.md) unter Kontrolle der [Assembly](../fraktionen/Cerberus-Assembly.md) (gespielte Abweichung).
+
+## DM-Wahrheit
+
+Festgelegt vom DM am 09.10.2026.
+
+- Shalebrow musste unter Zwang für die Assembly arbeiten, als sie Syrinlya kontrollierte. Inzwischen ist er nach [Uthodurn](../orte/Uthodurn.md) geflohen.
+
+## Offen
+
+- Wie die Assembly Syrinlya unter ihre Kontrolle brachte, wann Shalebrow floh und was er Uthodurn über die Assembly berichtet hat (`OPEN QUESTION`).

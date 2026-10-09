@@ -83,7 +83,7 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 - [x] **Fractured Eye of Ioun:** dormant; von der Assembly als Messinstrument in den Resonator eingebaut; Teclis weiß nicht, dass es ein Vestige ist (DM, 09.10.2026). Herkunft vor der Assembly bleibt offen → [Teclis](16-SC-Teclis-Aenerion.md)
 - [x] **Shadow Network:** funktioniert über Feuerbriefe; die Agenten in Salsvault waren gewöhnliche Cerberus-Agenten, keine Volstrucker (DM, 09.10.2026) → [Shadow Network](fraktionen/Shadow-Network.md)
 - [x] **Oliver Schreiber:** nicht eingeweiht, ahnt aber, dass etwas nicht stimmt; hält still und beobachtet (DM, 09.10.2026) → [Oliver Schreiber](npcs/Oliver-Schreiber.md)
-- [ ] **Syrinlya:** Wie kam es unter Kontrolle der Assembly, und was wurde aus Gulrim Shalebrow? → [Eiselcross](orte/Eiselcross.md), [Gulrim Shalebrow](npcs/Gulrim-Shalebrow.md)
+- [x] **Syrinlya:** Gulrim arbeitete unter Zwang für die Assembly und ist inzwischen nach Uthodurn geflohen (DM, 09.10.2026). Wie die Assembly Syrinlya übernahm, bleibt offen → [Gulrim Shalebrow](npcs/Gulrim-Shalebrow.md)
 - [ ] **Star Razor:** Verbleib des Vestige in dieser Timeline → [Vestiges of Divergence](artefakte/Vestiges-of-Divergence.md)
 - [ ] **Querverbindungen, nur falls gewünscht:** Dairon und Laisa (beide Valley Archive), Astrid/Eadwulf und Lioras Eltern (Blumenthal, Volstrucker)
 
