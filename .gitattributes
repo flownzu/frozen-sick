@@ -1,0 +1,2 @@
+# Zeilenenden im Repository und im Arbeitsverzeichnis einheitlich LF (sonst erzeugt core.autocrlf Phantom-Änderungen)
+* text=auto eol=lf
