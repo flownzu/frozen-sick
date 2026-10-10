@@ -23,7 +23,9 @@ Titel, falls angegeben: $ARGUMENTS
 - Szenenzentriert: NPC-Haltungen, Secrets & Clues, Checks / DCs, Spielerwege, Fail Forward, Spotlights, Fraktionsreaktionen und Übergänge stehen direkt bei der Szene, in der sie gebraucht werden. Keine globalen Sammelkapitel, wenn die Information zu einer Szene gehört.
 - Ablauf-Beats und aufdeckbare Hinweise als Checklisten (`- [ ]`), Vorlesetext und NPC-Dialog als Blockquote.
 - Bei relevanten NPCs mehrere konkrete, situationsabhängige Gesprächsschnipsel – hier darf die Prep ausführlich sein.
-- NPCs, Orte und Fraktionen nach `CAMPAIGN_WORKFLOW.md` Abschnitt 13 „Verlinkung“ auf ihr Dossier verlinken, etwa die Überschrift `### NPC – Essek` mit einer Link-Zeile darunter. Nicht in Vorlesetext und NPC-Dialog.
+- Format für das Seitenpanel nach `CAMPAIGN_WORKFLOW.md` Abschnitt 13 „Format für das Seitenpanel“: je relevantem NPC ein Block `### NPC – <Name>` mit `- **Dossier:** [<Name>](../npcs/<Datei>.md)` als erster Zeile; die Gesprächsschnipsel des NPCs stehen in diesem Block (fette Situationszeile, Blockquote, optional `*Regie:*`), nicht in einem getrennten Abschnitt „Dialoghilfe“.
+- Frage beim Pre-Build Review nach Foundry-Szene, Playlist und Dunkelheit pro Szene und trage sie als `- **Foundry:** …`-Zeile in „Auf einen Blick“ ein. Was der DM offen lässt, fehlt in der Zeile.
+- NPCs, Orte und Fraktionen nach `CAMPAIGN_WORKFLOW.md` Abschnitt 13 „Verlinkung“ auf ihr Dossier verlinken. Nicht in Vorlesetext und NPC-Dialog.
 - Markiere klar, was Prep-Grenze ist: was bewusst offen bleibt und an welcher Stelle eine Planungspause nötig wird, statt zu improvisieren.
 
 **Ownership-Handoff.** Nach dem Build übernimmt das Session-Dokument die Prep-Ownership. Reduziere `CURRENT_WORK.md` für diesen Teil auf einen Verweis `Active Build: sessions/<Datei>.md` plus Lifecycle und noch ungelöste sessionübergreifende Fragen. Pflege die Session danach nicht parallel in zwei Dateien.

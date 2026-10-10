@@ -654,6 +654,17 @@ NPCs, Orte und Fraktionen einer Szene sind auf ihr Dossier verlinkt. Die Szene e
 
 Checklisten eignen sich für Ablauf-Beats, aufdeckbare Hinweise und andere Dinge, die am Tisch als „erledigt / noch offen“ markiert werden sollen. Normale Bullets eignen sich für Referenzinformationen, Optionen und Konsequenzen. Längerer Fließtext ist vor allem für Recaps und Vorlese-/Szenenbeschreibung vorgesehen.
 
+### Format für das Seitenpanel
+
+Das Seitenpanel liest das Session-Dokument des Active Builds und bietet daraus am Tisch Szenenstart, NPC-Schnellzugriff und Protokoll an. Damit das funktioniert, halten Session-Dokumente ab dem 10.10.2026 diese Form ein (Vorlage: `sessions/_TEMPLATE.md`):
+
+- **Szene:** Überschrift `## Szene <N> – <Titel>`. Unter ihr stehen alle Unterabschnitte der Szene als `###`.
+- **Foundry-Zeile:** in „Auf einen Blick“ optional `- **Foundry:** Szene „<Szenenname in Foundry>“ · Musik „<Playlist>“ · Dunkelheit <0–1>`. Jeder Teil darf fehlen. Beim Szenenstart wechselt das Panel die Spielerkarte, startet die Playlist und setzt die Dunkelheit.
+- **NPC-Block:** je relevantem NPC ein eigener Abschnitt `### NPC – <Name>`, darunter zuerst `- **Dossier:** [<Name>](../npcs/<Datei>.md)`, dann Haltung und Stimme. Die Gesprächsschnipsel des NPCs stehen **in diesem Block**, nicht in einem getrennten Abschnitt „Dialoghilfe“: je Situation eine fette Zeile, darunter der Schnipsel als Blockquote, optional eine Zeile `*Regie:* …`. Das Panel zeigt den Block bis zur nächsten `###`-Überschrift vollständig an.
+- **Live-Notizen:** jede Szene endet mit `### Live-Notizen`. Das Panel hängt dort unter `- **Protokoll:**` die Mitschrift mit Uhrzeit an. Ohne gestartete Szene landet sie in „Sessionweite Notizen“.
+
+Ältere Dokumente ohne NPC-Blöcke funktionieren eingeschränkt: Das Panel bietet dann nur die in der Szene verlinkten Dossiers und den Szenentext an.
+
 ### Konsistenz bei neuen Dokumenten
 
 Beim Erstellen oder größeren Umbauen eines aktiven Dokuments wird dieses Designsystem automatisch angewandt.
@@ -706,6 +717,8 @@ Die Migration von Google Drive in dieses Repository am 07.10.2026 war ein reiner
 Am 08.10.2026 hat der DM eine Architekturänderung ausdrücklich beschlossen: Das NPC-Dossier wurde in Einzeldossiers unter `npcs/` aufgeteilt, Fraktions- und Ortsdossiers kamen als eigene Fachquellen hinzu, und die Wissensbasis wurde durchgängig verlinkt. Anlass war die Nutzung als lokaler Obsidian-Vault am Spieltisch, in dem man sich von Szene zu Figur, Fraktion und Ort durchklicken können soll. Die Verantwortungen der übrigen Dokumente sind unverändert.
 
 Ebenfalls am 08.10.2026 beschloss der DM, Orte, Fraktionen, Religion, Geschichte und Artefakte Exandrias vorsorglich als Soft Canon zu übernehmen (Abschnitt 4 und 12) und den Divergenzpunkt auf den Kriegsausbruch zu legen.
+
+Am 10.10.2026 legte der DM ein festes Format für Session-Dokumente fest (Abschnitt 13, „Format für das Seitenpanel“). Anlass war das Seitenpanel am Spieltisch, das Szenen, NPC-Blöcke mit Gesprächsschnipseln und Live-Notizen direkt aus dem Session-Dokument liest. Die Verantwortungen der Dokumente sind unverändert.
 
 Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
 

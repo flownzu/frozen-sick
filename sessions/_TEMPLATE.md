@@ -39,6 +39,7 @@ Jede Szene enthält die Informationen dort, wo sie am Tisch gebraucht werden. De
 - **Start / Trigger:**
 - **Ziel / Konflikt:**
 - **Szene endet, wenn:**
+- **Foundry:** Szene „<Szenenname in Foundry>“ · Musik „<Playlist>“ · Dunkelheit <0–1>
 
 ### Vorlesetext / Szenenbeschreibung
 
@@ -59,7 +60,17 @@ Jede Szene enthält die Informationen dort, wo sie am Tisch gebraucht werden. De
 - **Was weiß der NPC?**
 - **Was verschweigt oder versteht der NPC nicht?**
 - **Was verändert seine Haltung?**
-- **Nützlicher Satz / Stimme:**
+- **Stimme:**
+
+**<Situation, z. B. Begrüßung>**
+
+> „<Gesprächsschnipsel>“
+
+*Regie:* <optional: Geste, Pause, Reaktion>
+
+**<Situation, z. B. Wenn die Gruppe X anspricht>**
+
+> „<Gesprächsschnipsel>“
 
 ### Secrets & Clues
 
