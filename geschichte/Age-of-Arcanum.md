@@ -2,11 +2,11 @@
 
 > Geschichtsdossier. Soft Canon zur Weltgeschichte vor dem Divergenzpunkt (`CAMPAIGN_WORKFLOW.md` Abschnitt 12) und Bezüge zur Kampagne. Übersicht: [`24-Geschichte.md`](../24-Geschichte.md).
 
-| | |
-|---|---|
-| **Quelle** | Published Exandria canon – soft canon |
-| **Zeitraum** | zweites Zeitalter, endet mit der [Divergence](Divergence.md) |
-| **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Age_of_Arcanum) |
+|              |                                                                           |
+| ------------ | ------------------------------------------------------------------------- |
+| **Quelle**   | Published Exandria canon – soft canon                                     |
+| **Zeitraum** | zweites Zeitalter, endet mit der [Divergence](Divergence.md)              |
+| **Wiki**     | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Age_of_Arcanum) |
 
 ## Kurzprofil
 
