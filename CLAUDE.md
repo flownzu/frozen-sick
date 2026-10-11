@@ -44,6 +44,8 @@ Die Commands sind Einstiegspunkte, keine eigene Regelquelle. Stößt der DM dens
 - **Zuständigkeiten respektieren:** Jedes Dokument hat eine eigene Source-of-Truth-Verantwortung (Tabelle „Authority by Domain“ im Workflow). Keine Information in zwei Dokumente duplizieren.
 - **Nur auf Freigabe persistieren.** Ein fachlicher Commit erfolgt bei eindeutiger Ansage („Committe das“, „Das ist gesetzt“, „Übernimm das“) oder wenn der DM konkret an einem Eintrag arbeitet und endgültige Änderungen vorgibt.
 - **Nach dem Spiel nur den bestätigten Verlauf übernehmen.** Ungespielte Prep wird niemals nachträglich als geschehen deklariert.
+- **`sessions/` ist keine Kanonquelle.** Gespielter Stand steht in `02-Recap.md`, `00-Kampagnenstatus.md` und den Dossiers. Ein Treffer in einem Session-Dokument kann ungespielte Prep sein; erst Lifecycle und Szenen-Kennzeichnung `(NICHT GESPIELT)` prüfen.
+- **Session-Dokumente nur für die nächste Session.** Vorgriffe auf spätere Sessions gehören als „Vorgemerkt: …“ in `CURRENT_WORK.md`.
 - **Zeitstand:** Divergenzpunkt ist der Kriegsausbruch zwischen Empire und Dynasty (kanonisch 3. Fessuran 835 PD). Davor gilt veröffentlichter Kanon als Soft Canon, danach eigene Continuity. Die Mighty Nein existieren nicht, auch nicht ihre Mitglieder einzeln. Details: `CAMPAIGN_WORKFLOW.md` Abschnitt 12.
 - **Sprache:** Die Wissensbasis ist auf Deutsch. Neue Inhalte ebenfalls auf Deutsch schreiben.
 - **Spielwerte der SC** kommen live von D&D Beyond. Bogen-IDs und Abrufweg stehen in `README.md`, Abschnitt „Charakterbögen“.

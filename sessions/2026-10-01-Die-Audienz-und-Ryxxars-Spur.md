@@ -160,7 +160,9 @@ Während der Ruhe kann Essek seine Teilnahme beantragen, Berichte zusammenstelle
 
 ---
 
-## Szene 2 – Die Audienz bei Leylas
+## Szene 2 – Die Audienz bei Leylas (NICHT GESPIELT)
+
+> **NICHT GESPIELT – historische Prep.** Diese Szene wurde am 01.10.2026 nicht gespielt und ist kein Kanon. Die Audienz wird über `CURRENT_WORK.md` neu geplant. Gespielter Stand: `02-Recap.md` und `00-Kampagnenstatus.md`.
 
 ### Auf einen Blick
 
@@ -289,7 +291,9 @@ Vertrauliche Anhörung allein löst keine Flucht aus. Erfährt er vom Leitungsen
 
 ---
 
-## Szene 3 – Suchberichte und Materialausgabe
+## Szene 3 – Suchberichte und Materialausgabe (NICHT GESPIELT)
+
+> **NICHT GESPIELT – historische Prep.** Diese Szene wurde am 01.10.2026 nicht gespielt und ist kein Kanon. Die Audienz wird über `CURRENT_WORK.md` neu geplant. Gespielter Stand: `02-Recap.md` und `00-Kampagnenstatus.md`.
 
 ### Auf einen Blick
 
@@ -408,7 +412,9 @@ Flüchtet Essek, bleiben Originalakten, Suchkräfte und Materialakte verfügbar.
 
 ---
 
-## Szene 4 – Am ausgesparten Wartungszugang
+## Szene 4 – Am ausgesparten Wartungszugang (NICHT GESPIELT)
+
+> **NICHT GESPIELT – historische Prep.** Diese Szene wurde am 01.10.2026 nicht gespielt und ist kein Kanon. Die Audienz wird über `CURRENT_WORK.md` neu geplant. Gespielter Stand: `02-Recap.md` und `00-Kampagnenstatus.md`.
 
 ### Auf einen Blick
 

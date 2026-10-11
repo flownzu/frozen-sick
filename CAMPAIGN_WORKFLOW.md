@@ -366,6 +366,18 @@ Ziel:
 
 Session-Dokumente werden aus HEAD, relevanten Dossiers und der bestätigten Planung gebaut. Mit dem Build übernimmt das Session-Dokument die konkrete Prep-Ownership von `CURRENT_WORK.md`.
 
+### Nur die nächste Session
+
+Ein Session-Dokument entsteht nur für die nächste zu spielende Session. Kreative Vorgriffe auf spätere Sessions landen in `CURRENT_WORK.md` in einem Abschnitt „Vorgemerkt: …“, typisiert als IDEA oder DESIGN / PROPOSAL, und nicht als Build. Anlass (11.10.2026): Ein vorgezogener Build setzte eine Szene voraus, die nie gespielt wurde.
+
+### Teilweise gespielte Builds
+
+Bleiben Szenen eines Builds ungespielt, bleiben sie im Session-Dokument stehen, weil es historische Prep ist. Beim Session-Commit erhalten sie in der Überschrift den Zusatz `(NICHT GESPIELT)` und darunter einen Hinweis, wo der gespielte Stand steht. Wird ihr Material weiterverwendet, geht es über `CURRENT_WORK.md` in einen neuen Build und wird dort gegen den gespielten Stand geprüft.
+
+### Treffer in `sessions/`
+
+`sessions/` ist nie Quelle für gespielten Kanon. Was gespielt wurde, steht in `02-Recap.md`, `00-Kampagnenstatus.md` und den Dossiers. Ein Such-Treffer in einem Session-Dokument wird erst verwendet, nachdem Lifecycle und die Kennzeichnung der Szene geprüft sind.
+
 ### Dateinamen
 
 Neue Session-Dokumente werden als `sessions/JJJJ-MM-TT-<Titel-in-Bindestrichen>.md` angelegt. Das Datum ist das Erstellungs- bzw. geplante Spieldatum, damit die Dateien chronologisch sortieren. Handouts tragen den Präfix `HANDOUT-`.
@@ -472,7 +484,7 @@ Wenn der DM sinngemäß sagt **„Committe die Session“**:
 5. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich **Definition, Struktur, Aktlogik oder langfristige Planung** verändert hat; mutable Runtime-Stände gehören nicht dort hinein.
 6. Aktives Session-Dokument auf **COMMITTED** setzen.
 7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
-8. Ungespielte Session-Prep niemals nachträglich als geschehen deklarieren.
+8. Ungespielte Session-Prep niemals nachträglich als geschehen deklarieren. Ungespielte Szenen erhalten den Zusatz `(NICHT GESPIELT)` (Abschnitt 7, „Teilweise gespielte Builds“).
 9. Die Änderungen als ein Git-Commit festschreiben, dessen Message die Session benennt.
 
 ### Zwei Eingangswege
