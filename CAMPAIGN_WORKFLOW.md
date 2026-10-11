@@ -659,7 +659,7 @@ Checklisten eignen sich für Ablauf-Beats, aufdeckbare Hinweise und andere Dinge
 Das Seitenpanel liest das Session-Dokument des Active Builds und bietet daraus am Tisch Szenenstart, NPC-Schnellzugriff und Protokoll an. Damit das funktioniert, halten Session-Dokumente ab dem 10.10.2026 diese Form ein (Vorlage: `sessions/_TEMPLATE.md`):
 
 - **Szene:** Überschrift `## Szene <N> – <Titel>`. Unter ihr stehen alle Unterabschnitte der Szene als `###`.
-- **Foundry-Zeile:** in „Auf einen Blick“ optional `- **Foundry:** Szene „<Szenenname in Foundry>“ · Musik „<Playlist>“ · Dunkelheit <0–1>`. Jeder Teil darf fehlen. Beim Szenenstart wechselt das Panel die Spielerkarte, startet die Playlist und setzt die Dunkelheit.
+- **Foundry-Zeile:** in „Auf einen Blick“ optional `- **Foundry:** Szene „<Szenenname in Foundry>“ · Musik „<Playlist>“ · Dunkelheit <0–1>`. Jeder Teil darf fehlen. Beim Szenenstart wechselt das Panel zuerst nur die Ansicht des DM auf die Karte, startet die Playlist und setzt die Dunkelheit. Die Spieler holt der DM mit „Spieler hierher holen“ nach.
 - **NPC-Block:** je relevantem NPC ein eigener Abschnitt `### NPC – <Name>`, darunter zuerst `- **Dossier:** [<Name>](../npcs/<Datei>.md)`, dann Haltung und Stimme. Die Gesprächsschnipsel des NPCs stehen **in diesem Block**, nicht in einem getrennten Abschnitt „Dialoghilfe“: je Situation eine fette Zeile, darunter der Schnipsel als Blockquote, optional eine Zeile `*Regie:* …`. Das Panel zeigt den Block bis zur nächsten `###`-Überschrift vollständig an.
 - **Live-Notizen:** jede Szene endet mit `### Live-Notizen`. Das Panel hängt dort unter `- **Protokoll:**` die Mitschrift mit Uhrzeit an. Ohne gestartete Szene landet sie in „Sessionweite Notizen“.
 
