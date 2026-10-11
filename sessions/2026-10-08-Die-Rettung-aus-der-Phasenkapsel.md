@@ -45,6 +45,7 @@ Fortsetzung an der Prep-Grenze des Vorgängerbuilds: Die Gruppe hat die temporal
 - **Start / Trigger:** Die Gruppe geht mit Hofauftrag hinein.
 - **Ziel / Konflikt:** [Ryxxars](../18-SC-Ryxxar.md) Arbeitsplatz finden und das Feld erfassen, ohne hineinzugeraten.
 - **Szene endet,** wenn die Gruppe weiß, wo das Feld beginnt und dass Ryxxar hier gearbeitet hat.
+- **Foundry:** Szene „Der Anker – Tunnel unter Rosohna“ · Dunkelheit 0,8
 
 ### Vorlesetext
 
@@ -111,6 +112,7 @@ Sobald die Feldgrenze steht, ist der Kontakt der nächste Schritt. Falls die Gru
 - **Start / Trigger:** Die Gruppe nimmt Kontakt auf.
 - **Ziel / Konflikt:** Information gewinnen, obwohl jede Frage Zeit kostet.
 - **Szene endet,** wenn die Gruppe weiß, was [Ryxxar](../18-SC-Ryxxar.md) über das Feld herausgefunden hat.
+- **Foundry:** Szene „Der Anker – Tunnel unter Rosohna“ · Dunkelheit 0,8
 
 ### Vorlesetext
 
@@ -125,20 +127,50 @@ Sobald die Feldgrenze steht, ist der Kontakt der nächste Schritt. Falls die Gru
 
 ### NPC – Ryxxar
 
+- **Dossier:** [Ryxxar](../18-SC-Ryxxar.md)
 - **Motivation:** herauskommen, aber vor allem: seine Arbeit soll nicht umsonst gewesen sein.
 - **Haltung:** erleichtert, hektisch, sofort im Arbeitsmodus. Er fragt nicht zuerst nach sich.
 - **Weiß:** wie sich das Feld verhält, was er gemessen hat, dass Essek die Sperrung angeordnet hat.
 - **Weiß nicht:** wie lange er fort ist. `OPEN QUESTION` — nicht beantworten.
+- **Stimme:** schnell und sachlich, springt von Messwert zu Messwert, benutzt Fachwörter ohne Erklärung. Jede Antwort kommt etwa eine Minute nach der Frage.
 
-> „Ihr habt den Messsatz gefunden? Gut. Blatt sieben, die untere Reihe. Die Werte schwanken nicht zufällig, das hat einen Takt."
+**Erste Antwort**
 
-> „Fragt kurz. Jedes Mal dauert es eine Minute, und ich weiß nicht, wie viel davon bei mir vergeht."
+> „Ihr habt den Messsatz gefunden? Gut. Blatt sieben, die untere Reihe. Die Werte schwanken nicht zufällig, das hat einen Takt.“
 
-> *Auf die Frage nach seinem Zustand:* „Mir ist kalt und ich habe Hunger, aber ich bin ganz. Fragt etwas Nützlicheres."
+**Wenn die Gruppe lange Fragen stellt**
 
-> *Auf die Frage nach Essek:* „Er hat den Abschnitt gesperrt. Mit einer Begründung, die nicht stimmt — ich war drin, ich habe gemessen, und was er aufgeschrieben hat, passt nicht zu dem, was hier ist." *Was er daraus schließen kann, bleibt `OPEN QUESTION`.*
+> „Fragt kurz. Jedes Mal dauert es eine Minute, und ich weiß nicht, wie viel davon bei mir vergeht.“
 
-> *Wenn die Gruppe ihn drängt, sich still zu halten:* „Ich sitze seit ich weiß nicht wie lange in einem Gang, in dem meine eigene Uhr lügt. Ich halte mich nicht still."
+**Auf die Frage nach seinem Zustand**
+
+> „Mir ist kalt und ich habe Hunger, aber ich bin ganz. Fragt etwas Nützlicheres.“
+
+**Auf die Frage nach Essek**
+
+> „Er hat den Abschnitt gesperrt. Mit einer Begründung, die nicht stimmt — ich war drin, ich habe gemessen, und was er aufgeschrieben hat, passt nicht zu dem, was hier ist.“
+
+*Regie:* Was er daraus schließen kann, bleibt `OPEN QUESTION` (Prep-Grenze 5). Er nennt den Widerspruch, keinen Täter.
+
+**Wenn Teclis die Überlagerung beschreibt**
+
+> „Zwei Gänge, gegeneinander verschoben? Um wie viel? Schreibt es auf, Strich für Strich. Das ist genau die Zahl, die mir fehlt.“
+
+*Regie:* Verbindet das Auge mit seinem Takt — der Ansatz für Bauform 1 in Szene 4.
+
+**Wenn die Gruppe sagt, wie lange er vermisst wird**
+
+> „…Zwei Wochen.“ *(Pause.)* „Gut. Nein. Sagt es mir nachher nochmal, wenn ich draußen bin. Jetzt nicht.“
+
+*Regie:* Er reagiert auf die Zahl, verrät aber nicht, wie lange es für ihn war.
+
+**Wenn die Gruppe fragt, wie sie ihn herausholt**
+
+> „Ich habe ein paar Ideen, und keine davon gefällt mir. Sagt mir, was ihr draußen habt — Werkzeug, Zauber, Leute. Dann sage ich euch, welche am wenigsten schlimm ist.“
+
+**Wenn die Gruppe ihn drängt, sich still zu halten**
+
+> „Ich sitze seit ich weiß nicht wie lange in einem Gang, in dem meine eigene Uhr lügt. Ich halte mich nicht still.“
 
 ### Secrets & Clues
 
@@ -186,9 +218,10 @@ Mit einem Ansatz geht es an die Feldgrenze; sobald die Gruppe das Feld manipulie
 
 - **Priorität:** CORE
 - **Ort:** Feldgrenze und die Nische dahinter, in der das Konstrukt ruht.
-- **Start / Trigger:** Die Gruppe beginnt, das Feld zu manipulieren, oder folgt der Zuleitung (Investigation DC 13) bis zur Nische. Das Konstrukt erwacht und stellt sich zwischen Gruppe und Feld.
+- **Start / Trigger:** Die Gruppe beginnt, das Feld zu manipulieren, oder folgt der Zuleitung bis zur Nische (Investigation, siehe Checks & Mechaniken). Das Konstrukt erwacht und stellt sich zwischen Gruppe und Feld.
 - **Ziel / Konflikt:** Das Konstrukt hält das Feld. Es ist gebaut, um Eindringlinge festzuhalten, nicht um sie zu töten.
 - **Szene endet,** wenn das Konstrukt auf 0 HP fällt, sein Akku leer ist (Burned Out) oder die Gruppe den Abschnitt verlässt.
+- **Foundry:** Szene „Der Anker – Tunnel unter Rosohna“ · Dunkelheit 0,8
 
 > **Entschieden (09.10.2026):** Die Kapsel hält kein Beacon, sondern ein dunamantisches Konstrukt, das [Essek](../npcs/Essek-Thelyss.md) mit eigener Kraft auflädt und regelmäßig nachladen muss. Planungsgrundlage: `CURRENT_WORK.md`, „Phasenfeld und Konstrukt“.
 
@@ -200,7 +233,7 @@ Mit einem Ansatz geht es an die Feldgrenze; sobald die Gruppe das Feld manipulie
 
 - [ ] Das Konstrukt erwacht und stellt sich vor das Feld. Zwei Phase Echoes spalten sich ab.
 - [ ] Erste Runde: Das Konstrukt schiebt Gegner an die Feldgrenze und zeigt so den *slow*-Randstreifen.
-- [ ] Die Gruppe kann erkennen, dass sich der Akku leeren lässt (Arcana DC 13 oder *detect magic*: Die Linien werden mit jeder Fähigkeit schwächer, die Speicherzellen in der Wand speisen nach).
+- [ ] Die Gruppe kann erkennen, dass sich der Akku leeren lässt (Arcana oder *detect magic*, siehe Checks & Mechaniken: Die Linien werden mit jeder Fähigkeit schwächer, die Speicherzellen in der Wand speisen nach).
 - [ ] Spätestens ab Runde 2: Ein Charakter fällt auf 0 HP und wird in Stasis versetzt, nicht getötet. Daran ist erkennbar, dass das Konstrukt festhalten soll.
 - [ ] Ende: Das Konstrukt erstarrt (0 HP) oder brennt aus. Das Feld beginnt zu flackern, Ryxxars Stimme kommt nur noch mit Sekunden Verzögerung durch.
 
@@ -216,7 +249,7 @@ Mit einem Ansatz geht es an die Feldgrenze; sobald die Gruppe das Feld manipulie
 
 Beide Actors liegen in Foundry im Ordner „Foundry MCP Creatures“, mit Token, Ring, Legendary Actions, Battery-Tracker, JB2A-Animationen und Effekten. Die Battery-Charges werden über die Uses von „Dunamantic Battery“ verbraucht. Stasis, Prone (Implosion), Stasis (Safeguard) und Phase Drag gehen als Effekte auf das Ziel; Stasis würfelt den Con-Save am Zugende selbst. Split Echo beschwört ein Phase Echo; löscht der DM auf dem Konstrukt den Effekt „Summon: Split Echo“, verschwinden alle Echoes (bei 0 HP oder Burned Out). Von Hand: der Push von Gravity Slam, das Maximum von zwei Echoes, deren Initiative und der *slow*-Randstreifen.
 
-**Encounter Objective:** Das Feld wird instabil, wenn das Konstrukt auf 0 HP fällt **oder** Burned Out ist. Ein leeres, unbeschädigtes Konstrukt ist das bessere Beweisstück: Esseks Ladesignatur ist daran ablesbar (Arcana DC 15 nach dem Kampf).
+**Encounter Objective:** Das Feld wird instabil, wenn das Konstrukt auf 0 HP fällt **oder** Burned Out ist. Ein leeres, unbeschädigtes Konstrukt ist das bessere Beweisstück: Esseks Ladesignatur ist daran ablesbar (Arcana nach dem Kampf, siehe Checks & Mechaniken).
 
 **Uhr außerhalb des Kampfes:** Der Angriff auf das Konstrukt alarmiert Essek. Siehe Fraktion / Clock.
 
@@ -281,10 +314,16 @@ Raumskizze für die Battle-Map: [Der Anker – Raumskizze](2026-10-08-Der-Anker-
 - [ ] **Eingebrochener Schacht,** 15 ft. tief, 2d6 bludgeoning bei Sturz. Gravity Slam und Implosion können Charaktere hineinziehen.
 - [ ] **Ryxxars Arbeitsplatz.** Kisten und Messgerät geben half cover. Trifft eine Implosion den Platz, wird Ryxxars Messsatz beschädigt; Bauform 1 in Szene 4 braucht dann einen Schritt mehr.
 
+### Checks & Mechaniken
+
+- Investigation DC 13 – der Zuleitung bis zur Nische folgen → Erfolg: die Gruppe steht vor der Nische, bevor das Konstrukt erwacht, und wählt ihre Positionen | Fehlschlag: das Konstrukt erwacht, sobald jemand das Feld manipuliert | Fail Forward: der Kampf findet in beiden Fällen statt, nur die Ausgangslage unterscheidet sich.
+- Arcana DC 13 – den Akku erkennen (*detect magic* gelingt ohne Probe) → Erfolg: die Linien werden mit jeder Fähigkeit schwächer, die Speicherzellen speisen nach | Fehlschlag: erkennbar erst, wenn das Konstrukt an einer Zelle nachlädt.
+- Arcana DC 15 – die Ladesignatur nach dem Kampf lesen → Erfolg: ein einzelner Dunamant, frisch, vor wenigen Tagen nachgeladen | Fehlschlag: nur „kein Beacon“ ist sicher | Fail Forward: ein leeres, intaktes Konstrukt kann am Hof von Fachleuten nachgeprüft werden.
+
 ### Secrets & Clues
 
 - [ ] Das Konstrukt hält das Feld; ohne es ist die Kapsel instabil.
-- [ ] Die Ladung stammt von einem einzelnen Dunamanten, nicht von einem Beacon. Arcana DC 15: Die Signatur ist frisch, das Konstrukt wurde vor wenigen Tagen nachgeladen.
+- [ ] Die Ladung stammt von einem einzelnen Dunamanten, nicht von einem Beacon. Mit der Arcana-Probe nach dem Kampf: Die Signatur ist frisch, das Konstrukt wurde vor wenigen Tagen nachgeladen.
 - [ ] Gebaut zum Festhalten, nicht zum Töten: Stasis statt Tod ist an der Stasis Safeguard erkennbar.
 - [ ] Zusammen mit [Lioras](../15-SC-Liora.md) Rekonstruktion (ungenannter lokaler Berater mit dunamantischen Berechnungen für Phase III) und Esseks Sperrung des Abschnitts zeigt der Befund auf [Essek](../npcs/Essek-Thelyss.md). Beweislast ist es erst mit [Ryxxars](../18-SC-Ryxxar.md) Aussage.
 
@@ -326,6 +365,7 @@ Das Feld flackert. Ryxxars Antworten kommen fast ohne Verzögerung. Weiter mit S
 - **Start / Trigger:** Die Gruppe hat einen Ansatz und wendet ihn an.
 - **Ziel / Konflikt:** Durchbruch gegen Zeit, Material und Risiko.
 - **Szene endet,** wenn das Feld offen ist, ein Teilerfolg erreicht wurde oder die Gruppe abbricht.
+- **Foundry:** Szene „Der Anker – Tunnel unter Rosohna“ · Dunkelheit 0,8
 
 > **Hier liegt die eigentliche Prep-Grenze.** Die Mechanik ist nicht festgelegt. Wähle vor dem Spiel eine der drei Bauformen oder kombiniere zwei. Keine spontane Lösung durch einen einzelnen Dispel- oder Arcana-Wurf festsetzen.
 
@@ -333,7 +373,7 @@ Das Feld flackert. Ryxxars Antworten kommen fast ohne Verzögerung. Weiter mit S
 
 [Teclis](../16-SC-Teclis-Aenerion.md)' Auge plus [Ryxxars](../18-SC-Ryxxar.md) Takt. Schrittweise Annäherung über mehrere Versuche.
 
-- Arcana DC 14 pro Schritt, drei Schritte. Jeder Fehlschlag kostet einen Schritt Rückschlag, keinen Schaden.
+- Arcana DC 14 – einen Resonanzschritt setzen (drei nötig, zwei nach dem Anker) → Erfolg: ein Schritt vor | Fehlschlag: ein Schritt zurück, kein Schaden.
 - Verlangt Teclis' Mitwirkung und damit seine Entscheidung über den Einsatz des Auges.
 
 ### Bauform 2 – Energiezufuhr unterbrechen
@@ -350,13 +390,31 @@ Ryxxar baut aus dem, was er hat.
 - Keine Probe der Gruppe. Sie liefert Anweisungen, er trägt das Risiko.
 - Verlangt eine Entscheidung darüber, was er mitgenommen hat.
 
-### NPC – Ryxxar, aus dem Feld
+### NPC – Ryxxar
 
-> *Während der Arbeit:* „Noch nicht. Nochmal, zwei Striche weiter links."
+- **Dossier:** [Ryxxar](../18-SC-Ryxxar.md)
+- **Haltung:** spricht aus dem Feld heraus und arbeitet mit. Nach dem Anker kommen seine Antworten fast ohne Verzögerung.
+- **Stimme:** knappe Anweisungen, Zahlen statt Erklärungen. Lob gibt es nur als „Gut.“
 
-> *Bei Rückschlag:* „Das war falsch. Nicht schlimm, aber nicht nochmal."
+**Während der Arbeit**
 
-> *Bei Bauform 3, wenn die Gruppe zögert:* „Ihr könnt es von draußen nicht genauer machen, als ich es von hier aus kann. Lasst mich."
+> „Noch nicht. Nochmal, zwei Striche weiter links.“
+
+**Bei einem gelungenen Schritt**
+
+> „Da. Der Takt springt nicht mehr. Gut. Den nächsten genauso.“
+
+**Bei Rückschlag**
+
+> „Das war falsch. Nicht schlimm, aber nicht nochmal.“
+
+**Wenn das Konstrukt gefallen oder leer ist**
+
+> „Was immer ihr da draußen gemacht habt, meine Werte laufen anders. Ruhiger. Weiter, solange es so bleibt.“
+
+**Bei Bauform 3, wenn die Gruppe zögert**
+
+> „Ihr könnt es von draußen nicht genauer machen, als ich es von hier aus kann. Lasst mich.“
 
 ### Secrets & Clues
 
@@ -393,6 +451,7 @@ Ryxxar baut aus dem, was er hat.
 - **Start / Trigger:** [Ryxxar](../18-SC-Ryxxar.md) ist draußen, oder sein Material ist draußen.
 - **Ziel / Konflikt:** Was er mitbringt, und was es politisch wert ist.
 - **Szene endet** mit dem Übergang oder Cliffhanger.
+- **Foundry:** Szene „Der Anker – Tunnel unter Rosohna“ · Dunkelheit 0,8
 
 ### Vorlesetext
 
@@ -407,13 +466,32 @@ Ryxxar baut aus dem, was er hat.
 
 ### NPC – Ryxxar
 
-> *Zuerst:* „Wie lange?"
+- **Dossier:** [Ryxxar](../18-SC-Ryxxar.md)
+- **Haltung:** zählt zuerst, wer da ist. Dann will er sein Material zurück, bevor er über sich redet.
+- **Weiß nicht sicher:** wie viel Zeit für ihn vergangen ist (Prep-Grenze 1) und ob er Esseks Rolle belegen kann (Prep-Grenze 5).
+- **Stimme:** zuerst langsamer als im Feld, nach wenigen Sätzen wieder im Arbeitstempo.
 
-> *Auf die Antwort:* je nach entschiedenem Zeitverhältnis. Nicht vorwegnehmen.
+**Zuerst**
 
-> *Zur Gruppe:* „Ihr seid runtergekommen. Das hätte niemand müssen."
+> „Wie lange?“
 
-> *Zu seinem Befund:* „Ich kann euch sagen, was ich gemessen habe. Was es bedeutet, müsst ihr mit jemandem klären, der mehr über Dunamantie weiß als ich — und ich würde das nicht Thelyss fragen."
+*Regie:* Die Antwort hängt am entschiedenen Zeitverhältnis. Nicht vorwegnehmen.
+
+**Zur Gruppe**
+
+> „Ihr seid runtergekommen. Das hätte niemand müssen.“
+
+**Wenn ihn jemand stützen will**
+
+> „Ich kann stehen. Gebt mir lieber das Notizbuch. Und das halb volle Gefäß. Ist es noch zu?“
+
+**Zu seinem Befund**
+
+> „Ich kann euch sagen, was ich gemessen habe. Was es bedeutet, müsst ihr mit jemandem klären, der mehr über Dunamantie weiß als ich — und ich würde das nicht Thelyss fragen.“
+
+**Wenn die Gruppe den Hof informieren will**
+
+> „Dann bringt die Messreihen mit, nicht nur mich. Mir glaubt man, dass ich etwas gesehen habe. Den Zahlen muss man glauben, was es war.“
 
 ### Secrets & Clues
 
@@ -423,7 +501,7 @@ Ryxxar baut aus dem, was er hat.
 ### Checks & Mechaniken
 
 - Keine Probe für den garantierten Informationsgewinn.
-- Insight DC 12 auf Ryxxar → ob er mehr zurückhält, als er sagt. Ergebnis hängt an der noch offenen Frage, was er tatsächlich weiß.
+- Insight DC 12 auf Ryxxar – ob er mehr zurückhält, als er sagt → Erfolg: eine verlässliche Einschätzung, ob er etwas zurückhält; was zutrifft, hängt an Prep-Grenze 5 | Fehlschlag: er wirkt erschöpft und offen, mehr nicht.
 
 ### Spielerwege & Fail Forward
 
