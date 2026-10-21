@@ -6,7 +6,7 @@
 >
 > **Lifecycle:** –
 >
-> **Handoff für die nächste Sitzung:** Designfragen am 09.10.2026 geklärt; als Nächstes `/session-prep` für die Audienz.
+> **Handoff für die nächste Sitzung:** `/session-prep` für die Audienz läuft seit 21.10.2026 (Abschnitt „Session-Prep Audienz“); danach `/session-build`.
 >
 > **Last committed session:** [SESSION – Die Audienz und Ryxxars Spur](sessions/2026-10-01-Die-Audienz-und-Ryxxars-Spur.md) (Recap: „Die Nacht vor der Audienz“)
 
@@ -22,7 +22,7 @@ Am 11.10.2026 wurde der vorgezogene Rettungs-Build zurück in die Planung geholt
 
 ## Fortsetzungspunkt
 
-Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Vereth.md) und den Wachen [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk die [Lucid Bastion](orte/Rosohna.md) betreten; die Audienz hat noch nicht begonnen. [Essek](npcs/Essek-Thelyss.md) nimmt auf eigenen Vorschlag mit [Leylas’](npcs/Leylas-Kryn.md) Erlaubnis teil; er war seit seinem Besuch nicht mehr bei der Gruppe. Die Gruppe will ihn beobachten und fragen, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Message kontaktiert hat, ihn aber ohne handfeste Beweise nicht beschuldigen. Ryxxars Warnung kennt nur die Gruppe. Alle haben eine volle Rast hinter sich und eine eigene Kopie von [Lioras](15-SC-Liora.md) Unterlagen. Esseks Suchberichte stehen aus.
+Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Vereth.md) und den Wachen [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk die [Lucid Bastion](orte/Rosohna.md) betreten; die Audienz hat noch nicht begonnen. [Essek](npcs/Essek-Thelyss.md) nimmt auf eigenen Vorschlag mit [Leylas’](npcs/Leylas-Kryn.md) Erlaubnis teil; er war seit seinem Besuch nicht mehr bei der Gruppe. Die Gruppe will ihn beobachten und fragen, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Sending kontaktiert hat, ihn aber ohne handfeste Beweise nicht beschuldigen. Ryxxars Warnung kennt nur die Gruppe. Alle haben eine volle Rast hinter sich und eine eigene Kopie von [Lioras](15-SC-Liora.md) Unterlagen. Esseks Suchberichte stehen aus.
 
 ## Angenommene Planung für die Audienz
 
@@ -42,6 +42,53 @@ Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Ve
 - **Kleine Audienz:** Weder [Quana Kryn](npcs/Quana-Kryn.md) noch [Deirta Thelyss](npcs/Deirta-Thelyss.md) sind anwesend. Quana ist stärker in den Krieg eingebunden; wo Deirta ist, ist offen, sie soll den Fokus nicht vom Treffen wegziehen.
 - **Abhängigkeit:** Wie großzügig Leylas ist, hängt vom Verlauf der Audienz ab, etwa davon, ob Quorra vollständig übergeben und [Essek](npcs/Essek-Thelyss.md) offen belastet wird.
 
+## Session-Prep Audienz (21.10.2026)
+
+Die ungespielten Szenen 2–4 im Dokument vom 01.10.2026 sind nur Material, nicht abgesegnet.
+
+### Vom DM entschieden
+
+- **Sending, nicht Message:** Die Gruppe hat [Ryxxar](18-SC-Ryxxar.md) per Sending erreicht (Korrektur in HEAD, Recap und Rosohna-Dossier committet). Die Frage an Essek lautet also, warum er Ryxxar nie per Sending gerufen hat.
+- **[Leylas](npcs/Leylas-Kryn.md) weiß vom Beacon.** [Taz’na](npcs/Tazna-Bel-Vereth.md) hat es ihr beim Organisieren der Audienz in der Nacht berichtet. Folge: Spricht Leylas den Beacon in der Audienz an, erfährt Essek davon, auch wenn die Gruppe schweigt.
+- **Essek übergibt die Suchberichte direkt in der Audienz.**
+- **Malriks Sending kommt direkt nach der Audienz** (Variante B, Cliffhanger). Variante A (mitten in der Audienz, vor Leylas und Essek) gefällt dem DM ebenfalls; bleibt als Alternative im Build.
+- **Build-Format:** viele situationsabhängige Dialogschnipsel; Würfelproben mit Ergebnis pro Würfelbereich (als dauerhafte Präferenz in `CAMPAIGN_MEMORY.md`).
+- **Esseks Antwort auf die Sending-Frage:** Er weicht zuerst fachlich aus. Erst wenn die Charaktere ihn unter Druck setzen, lügt er („habe ihn gerufen, keine Antwort“).
+- **Leylas spricht den Beacon an, wenn alle versammelt sind,** also vor Essek, nicht allein mit ihm.
+- **Kein Faith-Einstieg über abgefangene Meldungen:** Die Bright Queen gibt so etwas nicht weiter, und Faith weiß ohnehin, dass sie gesucht wird.
+- **Malriks Identitätsnachweis** kommt aus Teclis' Vergangenheit mit Yurek Windkeeper. Wortlaut und Malriks übrige Erwiderungen sind angenommen (siehe unten).
+- **Essek beim Beacon:** sichtlich schockiert; selbst er hat der Assembly so etwas nicht zugetraut. Er fängt sich schnell wieder. Wer den Moment mitbekommt, entscheidet ein Wurf.
+- **Faith:** bleibt in dieser Session ohne eigenen Einstieg.
+- **Leylas und die Expedition (Richtung, „evtl.“):** Leylas kann den Beacon mit der verschollenen Expedition verbinden und der Gruppe davon erzählen. Dabei bekommt [Nym](12-SC-Nym-Lueltar.md) Flashbacks, die Lücken in seiner Erinnerung füllen.
+
+### DESIGN / PROPOSAL – nicht abgestimmt
+
+- **Cold Open im Vorraum:** Teclis' Detect Magic zeigt vor allem die Schutzzauber und das Luxon-Licht der Bastion. Essek trägt eine Transmutationsaura (er schwebt), keine Verzauberung auf irgendwem. Er kommt mit dem Aktenbündel.
+- **Esseks Schock, zwei Würfe:** Perception, ob man den Moment sieht (bis 11: nichts; 12–16: er hält kurz inne; 17+: die Hand mit der Feder bleibt stehen, das Gesicht verliert für einen Atemzug die Fassung). Danach Insight, wie man ihn liest (bis 13: Kalkül möglich; 14+: echt, er wusste es nicht).
+- **Nyms Flashback:** Die Bastion beherbergt die Beacons der Dynasty, die sich seit Zadash erholen. Damit ist sie ein Luxon-Resonanzort, an dem Nyms Erinnerungen zurückkehren können (siehe Nym-Dossier). Neue Fragmente aus der Zeit vor dem Schiff: Eis und die Ruinen Aeors, der Fund des Beacons, die Gesichter der Kryn-Delegation, Nasim als Kollege unter ihnen. Leylas weiß: Die Expedition brach nach Eiselcross auf, ihr Schiff kehrte nie zurück, sie gilt als verschollen.
+- **Esseks Ausweichen:** „Die Tunnel unter der Stadt sind von Phasenresten durchzogen. Fernmagie dort ist unzuverlässig; ein ausbleibendes Sending hätte mir nichts gesagt.“ Unter Druck die Lüge, prüfbar mit Insight in Bereichen. Erfährt er, dass die Gruppe eine Antwort bekam, springt er auf Stufe 3 (Fluchtvorbereitung); sonst bleibt er auf Stufe 1–2.
+- **Malriks Identitätsnachweis (Sending, angenommen):** „Windkeepers Bericht über den Wald bei Syngorn trägt Euren Namen. Ihr wart jung. Genügt das? Antwort nur über diesen Weg.“ Malrik kennt den Vorfall aus den Unterlagen der Arcana Pansophical, nicht aus einem Gespräch mit Teclis.
+- **Esseks Reaktion auf den Beacon:** echte Überraschung, danach präzises Nachfragen. Sein Misstrauen gegenüber der Assembly wächst (Lighttrapper hat ihm den Beacon verschwiegen).
+- **Esseks Kenntnisstufen** aus der alten Prep als lokale Clock: Misstrauen → Kontrollverlust → Entdeckung.
+- **Suchberichte** enthalten den gesperrten Wartungszugang („Phasenreste, Freigabe durch Untersuchungsleitung“) als Saat für die Rettung.
+- **Malriks Erwiderung (angenommen)** je nach Teclis' Antwort: Frage nach dem Wer, Identitätsnachweis über Windkeepers Bericht, Zögern, Hinweis auf Leylas. Auslöser: Der Einbruch in die Halls ist im Empire bekannt, Malrik wusste vom Reiseziel der Gruppe.
+
+### OPEN QUESTION
+
+- Wie viel der Flashback freigibt: nur Aeor und den Fund, oder auch Namen der Delegation?
+
+### Expedition – Zeitlinie (vom DM am 21.10.2026 angenommen, nicht gesetzt)
+
+- **Kein Bericht vom Fund:** Nasim hielt als Maulwurf die Verbindung der Delegation nach Rosohna in der Hand (etwa als derjenige, der die Sendings absetzte). Die Assembly griff unmittelbar nach dem Fund zu. Eine Meldung über den Fund ging nie hinaus.
+- **Was Rosohna erfuhr:** Das Massaker war als Überfall getarnt. Die Dynasty kennt nur ein Bild: Die Expedition suchte Aeors Beacon, verschwand auf See, Überfall vermutet, keine Überlebenden, kein Fund bekannt. Ob ein Wrack gefunden wurde, ist OPEN QUESTION.
+- **Der Moment in der Audienz:** Leylas kennt das Ziel der Expedition. Hört sie von einem Beacon in Zadash, schließt sie selbst: „Sie haben ihn gefunden.“ Dafür braucht sie keinen früheren Bericht.
+- **Leylas erkennt Nym nicht (DM, 21.10.2026).** Sie hat ihn schon bei der ersten Audienz nicht erkannt. Sie kannte die Delegation nur als Liste, nicht persönlich. Nym gilt in Rosohna als mit der Expedition verschollen. Er hat sich nach seiner Rückkehr nie gemeldet, weil er sich nicht erinnerte.
+- **Was Nym schon weiß und was neu ist:** Nym weiß (Backstory), dass er Teil der Delegation war und Nasim ihn verraten hat. Die Vision in Xhorhas zeigte das Schiff und den Mord. Neu wären das Eis, die Ruinen Aeors und der Fund selbst, also die Lücke zwischen Aufbruch und Schiffsdeck.
+- **Inhalt des Flashbacks, an die DM-Wahrheit im Nym-Dossier angebunden** (Experimente während des Transports): (1) Eis, Ruinen Aeors, der Fund. (2) Der Beacon reagiert auf Nym anders als auf alle anderen: das Summen verändert sich, die Luft vibriert nur um ihn. Nasim sieht es und notiert etwas. (3) Laderaum des Schiffs, der Beacon in der Nähe, der schwarzmetallische Dolch als Fokus, kalte Protokollstimmen („keine Vorleben, keine Referenz“). Die Grenze bildet der Mord, den Nym schon aus Xhorhas kennt.
+- **Quorra erkennt das Protokoll, meldet sich aber nicht von selbst** (DM, 21.10.2026). Hört er Nyms Beschreibung, erkennt er ein frühes Versuchsprotokoll über ein „Subjekt ohne Vorleben“ in der Nähe des Beacons, der später seinen Resonator speiste. Den Namen kennt er nicht. Seine Reaktion lässt sich bemerken (Perception/Insight in Bereichen). Er spricht nur, wenn ihn jemand fragt.
+- **Leylas nennt Nasim nicht** (DM, 21.10.2026), sondern spricht nur von „einer Delegation“.
+- **Zeitpunkt der Expedition** (DM, 21.10.2026): einige Zeit zurück, kurz vor Beginn der Kampagne. Leylas nennt keine Zahl. Vorschlag für ihre Zeitangabe: „Einige Zeit danach begannen die Beacons zu verstummen.“
+
 ## Angenommene Planung – Malriks Kontakt (Dwendal-Linie)
 
 Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwendal.md) Comeback“.
@@ -49,7 +96,8 @@ Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwen
 - **Message von [Malrik](npcs/Malrik-Dornell.md) an [Teclis](16-SC-Teclis-Aenerion.md)** (Sending, 25 Wörter, Teclis kann mit bis zu 25 Wörtern antworten):
   > „Lebe noch. Untergetaucht. Jemand, der tot sein sollte, will eure Beweise sehen. Sagt niemandem davon. Antwort nur über diesen Weg.“
 - Malrik nennt weder Dwendal noch einen Ort, weil er nicht weiß, wer mithört. Die Gruppe soll selbst darauf kommen, wer gemeint ist; eine Verwechslung mit [Ryxxar](18-SC-Ryxxar.md) ist möglich.
-- **Offen:** Zeitpunkt bzw. Auslöser der Nachricht und was Malrik auf Teclis' Antwort erwidert.
+- **Zeitpunkt (DM, 21.10.2026):** direkt nach der Audienz; Variante „mitten in der Audienz“ bleibt Alternative. Siehe „Session-Prep Audienz“.
+- **Malriks Erwiderungen (DM, 21.10.2026 angenommen):** die vier Varianten in „Session-Prep Audienz“ (Frage nach dem Wer, Identitätsnachweis über Windkeepers Bericht, Zögern, Hinweis auf Leylas).
 
 ## Planungsrichtung – Esseks Ende in Rosohna (09.10.2026)
 
@@ -179,7 +227,7 @@ Nicht abgestimmt. Nach der Audienz frei neu planen oder verwerfen.
 
 - **Prämisse des Entwurfs:** Die Gruppe hat die temporale Anomalie am ausgesparten Wartungszugang bestätigt. Das wurde **nicht gespielt** (Szene 4 vom 01.10.2026 blieb ungespielt).
 - **Hinter der Absperrung:** [Ryxxars](18-SC-Ryxxar.md) aufgebauter Messsatz, ein Notizbuch mit abgebrochener Messreihe, ein halb gefülltes Probengefäß. Die Gruppe bestimmt die Feldgrenze. [Teclis](16-SC-Teclis-Aenerion.md)' Auge nimmt die Überlagerung wahr, ohne Probe und ohne Aufenthaltsort.
-- **Kontakt durch das Feld:** Message kommt mit etwa einer Minute Verzögerung an. Ryxxar liefert Messwerte und einen Takt des Feldes. Esseks schriftliche Begründung der Sperrung widerspricht dem Befund.
+- **Kontakt durch das Feld:** Sending kommt mit etwa einer Minute Verzögerung an. Ryxxar liefert Messwerte und einen Takt des Feldes. Esseks schriftliche Begründung der Sperrung widerspricht dem Befund.
 - **Der Anker:** der Encounter oben.
 - **Das Öffnen, drei Bauformen:** (1) Resonanz angleichen über Teclis' Auge und Ryxxars Takt, Arcana DC 14 pro Schritt, drei Schritte, zwei nach dem Anker; (2) Energiezufuhr unterbrechen, also das Konstrukt; (3) Ryxxar bricht von innen auf und trägt das Risiko.
 - **Was herauskommt:** Ryxxars Zustand, Befund ordnen, entscheiden, wer davon erfährt. Mögliche Cliffhanger: Ryxxar spricht, oder [Essek](npcs/Essek-Thelyss.md) ist fort.
@@ -200,13 +248,12 @@ Ergänzend zu den sessionübergreifenden Fragen unten (Entdeckung, Aufenthaltsor
 
 ## IDEA – Faith an den Hauptplot binden (09.10.2026)
 
-Vom DM als Idee angenommen, nicht gesetzt. Für `/session-prep` und spätere Sessions.
+Vom DM als Idee angenommen, nicht gesetzt. Am 21.10.2026 in der Begründung korrigiert.
 
-- **Warum die Assembly Faith jagt:** Über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md) weiß die [Assembly](fraktionen/Cerberus-Assembly.md) von der geflügelten Herald, die dem Kult entkommen ist. Das beantwortet den gespielten offenen Faden aus [Salsvault](orte/Eiselcross.md) („Subjekt mit Flügeln“) und vom Angriff auf See (geflügelter Tiefling, lebend gesucht).
-- **Faith als Testfall für [VESTRIS](10-Projekt-VESTRIS-Dossier.md):** Sie hat ihre Bindung gewechselt, von Asmodeus zur [Matron of Ravens](religion/Raven-Queen.md). Für Divine Echo ist interessant, was nach einer Trennung von ihr übrig bleibt oder zurückkommt.
-- **Kult und Asmodeus** können über Folker an Faith herantreten, ohne einen eigenen Nebenplot.
-- **Izzy als Spiegel:** Sie taucht auf, weil die Jagd auf geflügelte Tieflinge oder ehemalige Kultmitglieder auch sie getroffen hat, und hält Faith vor, was sie mit aller Wahrscheinlichkeit erwartet. Vom DM besonders gewünscht.
-- **Kleiner Einstieg in der Audienz:** Faith bekommt von außen gespiegelt, dass sie gesucht wird, etwa weil [Quorra](npcs/Vaeril-Quorra.md) oder [Lioras](15-SC-Liora.md) Akten ein Zielprofil enthalten, das auf sie passt.
+- **Warum die Assembly Faith sucht (DM, 21.10.2026):** nur, weil sie in [Salsvault](orte/Eiselcross.md) Assembly-Agenten ausgeschaltet hat. Die Agenten hatten vorher eine Nachricht mit ihrer Personenbeschreibung abgesetzt („Subjekt mit Flügeln“). Von Kult oder Herald weiß bei der [Assembly](fraktionen/Cerberus-Assembly.md) niemand. Die frühere Idee, die Assembly kenne Faith über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md), ist damit verworfen.
+- **Faith als Testfall für [VESTRIS](10-Projekt-VESTRIS-Dossier.md):** Sie hat ihre Bindung gewechselt, von Asmodeus zur [Matron of Ravens](religion/Raven-Queen.md). Die Assembly weiß das nicht; die Idee trägt nur, wenn sie es erfährt.
+- **Izzy als Spiegel:** Vom DM besonders gewünscht. OPEN QUESTION: Der bisherige Anlass (Jagd auf ehemalige Kultmitglieder) entfällt, ein neuer fehlt.
+- **Kleiner Einstieg in der Audienz:** siehe „Session-Prep Audienz“. Quorra kennt Faith nicht und liefert kein Zielprofil, das auf sie passt.
 
 ## Offene sessionübergreifende Fragen
 
