@@ -33,7 +33,7 @@ Unterkunft der Gruppe bei der ersten Ankunft. Dort fand sie Noras Abschiedsbrief
 
 ### Taz’nas geschütztes Haus
 
-Haus innerhalb Rosohnas, zu dem Taz’na die Gruppe nach der Rückkehr führte. Dort erfuhr Taz’na vom [Luxon Beacon](../artefakte/Luxon-Beacons.md) in [Zadash](Zadash.md), dort besuchte [Essek](../npcs/Essek-Thelyss.md) die Gruppe, und von dort aus erreichte die Gruppe [Ryxxar](../18-SC-Ryxxar.md) per Message.
+Haus innerhalb Rosohnas, zu dem Taz’na die Gruppe nach der Rückkehr führte. Dort erfuhr Taz’na vom [Luxon Beacon](../artefakte/Luxon-Beacons.md) in [Zadash](Zadash.md), dort besuchte [Essek](../npcs/Essek-Thelyss.md) die Gruppe, und von dort aus erreichte die Gruppe [Ryxxar](../18-SC-Ryxxar.md) per Sending.
 
 ### Tunnelanlagen unter Rosohna
 

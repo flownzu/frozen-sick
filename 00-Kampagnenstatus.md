@@ -27,7 +27,7 @@ Akt V – Rückkehr nach [Rosohna](orte/Rosohna.md) / Wahrheit unter Druck.
 - [Taz’na](npcs/Tazna-Bel-Vereth.md) brach kurz nach [Esseks](npcs/Essek-Thelyss.md) Besuch auf, um die Audienz zu organisieren, und kehrte in der Nacht mit der Zusage zurück: [Leylas](npcs/Leylas-Kryn.md) empfängt die Gruppe und [Quorra](npcs/Vaeril-Quorra.md).
 - Essek hatte sich als Leiter der Spurensicherung in den Tunnelanlagen selbst bei Leylas für die Audienz vorgeschlagen; sie hat seine Teilnahme gestattet. Die Gruppe weiß das.
 - [Liora](15-SC-Liora.md) und [Teclis](16-SC-Teclis-Aenerion.md) fertigten Abschriften von Lioras Unterlagen an; jedes Gruppenmitglied besitzt eine eigene Kopie. Alle Charaktere hielten eine volle Rast.
-- Die Gruppe beschloss, Esseks Teilnahme mitzutragen und ihn bei der Audienz zu beobachten, insbesondere bei der Frage, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Message kontaktiert hat. Ohne handfeste Beweise will sie ihn nicht beschuldigen. Den Beschluss teilte sie Taz’na mit; von Ryxxars Warnung erzählte sie ihr nichts.
+- Die Gruppe beschloss, Esseks Teilnahme mitzutragen und ihn bei der Audienz zu beobachten, insbesondere bei der Frage, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Sending kontaktiert hat. Ohne handfeste Beweise will sie ihn nicht beschuldigen. Den Beschluss teilte sie Taz’na mit; von Ryxxars Warnung erzählte sie ihr nichts.
 - Mit Taz’na, Quorra, [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk ging die Gruppe zur [Lucid Bastion](orte/Rosohna.md) und trat ein. Essek ging nicht mit; seit seinem Besuch hat die Gruppe ihn nicht gesehen. Vor dem Eintritt wirkte Teclis Gift of Alacrity auf Liora und Detect Magic, um eine mögliche magische Manipulation durch Essek zu bemerken. Die Session endete beim Eintritt.
 
 ## Aktive Gruppe
@@ -62,7 +62,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 - [Vaeril Quorra](npcs/Vaeril-Quorra.md) – lebender Zeuge, belasteter Forscher und Schlüssel zu [VESTRIS](10-Projekt-VESTRIS-Dossier.md) / Divine Echo.
 - [Essek Thelyss](npcs/Essek-Thelyss.md) – nimmt auf eigenen Vorschlag mit [Leylas’](npcs/Leylas-Kryn.md) Erlaubnis an der Audienz teil.
-- [Ryxxar](18-SC-Ryxxar.md) – ehemaliger SC; nach der Zusammenarbeit mit Essek in den Tunneln weiterhin vermisst. Die Gruppe erreichte ihn mit Message und erhielt eine um eine Minute verzögerte Warnung vor Essek. Sein Aufenthaltsort ist der Gruppe nicht bekannt.
+- [Ryxxar](18-SC-Ryxxar.md) – ehemaliger SC; nach der Zusammenarbeit mit Essek in den Tunneln weiterhin vermisst. Die Gruppe erreichte ihn mit Sending und erhielt eine um eine Minute verzögerte Warnung vor Essek. Sein Aufenthaltsort ist der Gruppe nicht bekannt.
 
 ---
 
@@ -102,7 +102,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 - [Quorra](npcs/Vaeril-Quorra.md) besitzt relevantes Insiderwissen.
 - [Nasim](npcs/Nasim-Wisetree.md) war direkt mit dem Projekt und [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit verbunden. Er war [Alias](13-SC-Alia.md) früherer Kontakt und Auftraggeber und hatte ihr aufgetragen, Nym zu beobachten und bei Bedarf zu beseitigen; das legte er im Resonatorraum offen.
 - Die Cerberus Assembly behandelt Menschen als Subjekte, Assets und verwertbares Material.
-- [Essek](npcs/Essek-Thelyss.md) führt die Tunneluntersuchungen unter [Rosohna](orte/Rosohna.md) an; [Ryxxar](18-SC-Ryxxar.md) arbeitete dort eng mit ihm zusammen. Die Gruppe hat inzwischen eine um eine Minute verzögerte Antwort Ryxxars auf Message erhalten, in der er vor Essek warnt.
+- [Essek](npcs/Essek-Thelyss.md) führt die Tunneluntersuchungen unter [Rosohna](orte/Rosohna.md) an; [Ryxxar](18-SC-Ryxxar.md) arbeitete dort eng mit ihm zusammen. Die Gruppe hat inzwischen eine um eine Minute verzögerte Antwort Ryxxars auf Sending erhalten, in der er vor Essek warnt.
 - [Liora](15-SC-Liora.md) hat die Forschungsrekonstruktion mit der Gruppe geteilt: Ein ungenannter lokaler Berater stellte Zugänge und dunamantische Berechnungen für Phase III bereit. Die Divine-Bloodline-Hypothese wurde nicht bestätigt; aus Vergleichsreihen entstanden populationsbezogene Zielprofile.
 - Die geteilten Graukiel-Akten dokumentieren 39 Tote nach gezielter, chronurgisch beschleunigter Aktivierung und acht anschließend abgeführte Überlebende mit abweichendem Profil. Deren weiterer Verbleib sowie die vollständige Phase-V-Zielliste sind unbekannt.
 
@@ -112,7 +112,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 - [Essek Thelyss](npcs/Essek-Thelyss.md) war in Phase III von [VESTRIS](10-Projekt-VESTRIS-Dossier.md) unter [Rosohna](orte/Rosohna.md) ein zentraler Ermöglicher bzw. Mitwisser. Er half über Zugang, Wissen, Orte und Zeitfenster, ohne [Lighttrappers](19-Folker-Lighttrapper-Backstory.md) vollständiges Endziel zu kennen.
 - Seine Motivation lag in Hybris, Neugier und dem Wunsch, Luxon-Resonanz zu verstehen bzw. zu entmythologisieren – nicht in Loyalität zu Lighttrapper.
-- [Ryxxars](18-SC-Ryxxar.md) Untersuchungen unter Rosohna brachten ihn gefährlich nahe an Esseks Rolle. Er ist in einer zeitlichen Phasenkapsel gefangen. Bei der gespielten Kontaktaufnahme verursachte das Phasenfeld eine Verzögerung von einer Minute bis zum Eingang seiner Antwort. Das begründet keine allgemeine Regel für Message oder Zeitmagie.
+- [Ryxxars](18-SC-Ryxxar.md) Untersuchungen unter Rosohna brachten ihn gefährlich nahe an Esseks Rolle. Er ist in einer zeitlichen Phasenkapsel gefangen. Bei der gespielten Kontaktaufnahme verursachte das Phasenfeld eine Verzögerung von einer Minute bis zum Eingang seiner Antwort. Das begründet keine allgemeine Regel für Sending oder Zeitmagie.
 - Essek wusste nichts vom Beacon im Besitz der [Assembly](fraktionen/Cerberus-Assembly.md) und hat auch bei seinem Besuch nichts davon erfahren.
 - Der Zadash-Beacon wurde von der Assembly aus dem Labor sichergestellt und befindet sich vorerst im persönlichen Besitz [Lighttrappers](19-Folker-Lighttrapper-Backstory.md). Seit der Zerstörung des Resonators erholen sich die Beacons der [Dynasty](fraktionen/Kryn-Dynasty.md); der Schaden ist nicht dauerhaft. Details: [Luxon Beacons](artefakte/Luxon-Beacons.md).
 - VESTRIS ist über reine Laborforschung hinaus: Phase V zielt auf Reaktivierung, Ziellisten und selektive Anwendung von Divine Echo.
@@ -149,7 +149,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 **Status:** [Essek](npcs/Essek-Thelyss.md) hat die Gruppe besucht und wurde deutlich zur Rede gestellt. Danach wandte er sich als Leiter der Spurensicherung in den Tunnelanlagen direkt an [Leylas](npcs/Leylas-Kryn.md) und erhielt die Erlaubnis, der Audienz beizuwohnen. Die zugesagten Suchberichte stehen weiter aus. Seit seinem Besuch hat die Gruppe ihn nicht gesehen.
 
-**Druck:** Die Gruppe will bei der Audienz beobachten, wie er reagiert, insbesondere auf die Frage, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Message kontaktiert hat. Sie hat nach seinem Abgang Ryxxars Warnung erhalten. Zusammen mit [Quorra](npcs/Vaeril-Quorra.md) und den Forschungsakten erhöht dies den Verdacht gegen Essek, ohne seine konkrete Beteiligung bereits zu beweisen. Essek kennt den Beacon-Fund weiterhin nicht.
+**Druck:** Die Gruppe will bei der Audienz beobachten, wie er reagiert, insbesondere auf die Frage, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Sending kontaktiert hat. Sie hat nach seinem Abgang Ryxxars Warnung erhalten. Zusammen mit [Quorra](npcs/Vaeril-Quorra.md) und den Forschungsakten erhöht dies den Verdacht gegen Essek, ohne seine konkrete Beteiligung bereits zu beweisen. Essek kennt den Beacon-Fund weiterhin nicht.
 
 ## Imperiale Machtordnung
 
@@ -193,7 +193,7 @@ Das Fractured Eye of Ioun macht ihn selbst zum Teil der metaphysischen Erzählun
 
 ## Ryxxar
 
-[Ryxxar](18-SC-Ryxxar.md) bleibt nach seinem Verschwinden vor ein bis zwei Wochen unauffindbar, konnte aber mit Message erreicht werden. Seine Antwort kam durch das Phasenfeld eine Minute verzögert und warnte vor [Essek](npcs/Essek-Thelyss.md). Die Gruppe hat die Warnung bisher für sich behalten, auch gegenüber [Taz’na](npcs/Tazna-Bel-Vereth.md); handfeste Beweise für eine konkrete Tat Esseks fehlen.
+[Ryxxar](18-SC-Ryxxar.md) bleibt nach seinem Verschwinden vor ein bis zwei Wochen unauffindbar, konnte aber mit Sending erreicht werden. Seine Antwort kam durch das Phasenfeld eine Minute verzögert und warnte vor [Essek](npcs/Essek-Thelyss.md). Die Gruppe hat die Warnung bisher für sich behalten, auch gegenüber [Taz’na](npcs/Tazna-Bel-Vereth.md); handfeste Beweise für eine konkrete Tat Esseks fehlen.
 
 ---
 

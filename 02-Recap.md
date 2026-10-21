@@ -444,7 +444,7 @@
 
 ## Kurzfassung
 
-[Liora](15-SC-Liora.md) teilte ihre aufbereiteten Forschungsunterlagen mit der Gruppe. Kurz darauf erschien [Essek](npcs/Essek-Thelyss.md) im geschützten Haus. Die Charaktere stellten ihn deutlich zur Rede; das Gespräch verlief nicht so, wie er es sich erhofft hatte. Nach seinem Weggang erreichte die Gruppe [Ryxxar](18-SC-Ryxxar.md) per Message. Seine Antwort kam um eine Minute verzögert an und warnte vor Essek.
+[Liora](15-SC-Liora.md) teilte ihre aufbereiteten Forschungsunterlagen mit der Gruppe. Kurz darauf erschien [Essek](npcs/Essek-Thelyss.md) im geschützten Haus. Die Charaktere stellten ihn deutlich zur Rede; das Gespräch verlief nicht so, wie er es sich erhofft hatte. Nach seinem Weggang erreichte die Gruppe [Ryxxar](18-SC-Ryxxar.md) per Sending. Seine Antwort kam um eine Minute verzögert an und warnte vor Essek.
 
 ## Wichtige Szenen
 
@@ -452,7 +452,7 @@
 - [Essek](npcs/Essek-Thelyss.md) wollte bei der Anhörung vor der [Bright Queen](npcs/Leylas-Kryn.md) anwesend sein. Die Gruppe erklärte, dass diese Entscheidung der Bright Queen obliegt; sie sagte ihm die Teilnahme nicht zu.
 - Essek versprach Hilfe bei der Suche nach [Ryxxar](18-SC-Ryxxar.md), insbesondere die Bereitstellung der Berichte über bisherige Suchaktionen. Eine Übergabe der Berichte fand nach dem bestätigten Spielbericht noch nicht statt.
 - Vor seinem Abschied bedankte Essek sich nochmals für die heldenhaften Taten der Charaktere in [Zadash](orte/Zadash.md). Vom dort verwendeten [Luxon Beacon](artefakte/Luxon-Beacons.md) erfuhr er nichts.
-- Anschließend suchte die Gruppe nach Möglichkeiten, Ryxxar zu finden. Die Kontaktaufnahme erfolgte mit Message, wie vom DM berichtet. Ryxxars Antwort gelangte durch das Phasenfeld eine Minute verzögert zu den Charakteren und enthielt eine Warnung vor Essek. Der genaue Wortlaut ist nicht überliefert.
+- Anschließend suchte die Gruppe nach Möglichkeiten, Ryxxar zu finden. Die Kontaktaufnahme erfolgte mit Sending (vom DM am 21.10.2026 korrigiert; zuvor als Message notiert). Ryxxars Antwort gelangte durch das Phasenfeld eine Minute verzögert zu den Charakteren und enthielt eine Warnung vor Essek. Der genaue Wortlaut ist nicht überliefert.
 
 ## Neue Erkenntnisse
 
@@ -481,7 +481,7 @@
 - Taz’na fragte die Gruppe, ob sie Esseks Teilnahme für sinnvoll hält. Die Anwesenden wollten das nicht ohne Absprache mit den übrigen Gruppenmitgliedern entscheiden.
 - Von der Kontaktaufnahme mit [Ryxxar](18-SC-Ryxxar.md) und seiner Warnung erzählte die Gruppe Taz’na nichts.
 - Alle Charaktere hielten eine volle Rast.
-- Am nächsten Morgen erhielt jedes Gruppenmitglied eine eigene Kopie der Akten. Die Gruppe beschloss, dass Esseks Anwesenheit ihr nützt: Sie will beobachten, wie er handelt und reagiert, insbesondere auf die Frage, warum er nie per Message Kontakt zu Ryxxar aufgenommen hat, während das der Gruppe gelang. Ohne handfeste Beweise will sie Essek nicht beschuldigen, da ihr seine Stellung in der [Dynastie](fraktionen/Kryn-Dynasty.md) bewusst ist. Ihre Entscheidung, Esseks Teilnahme mitzutragen, teilte sie Taz’na mit.
+- Am nächsten Morgen erhielt jedes Gruppenmitglied eine eigene Kopie der Akten. Die Gruppe beschloss, dass Esseks Anwesenheit ihr nützt: Sie will beobachten, wie er handelt und reagiert, insbesondere auf die Frage, warum er nie per Sending Kontakt zu Ryxxar aufgenommen hat, während das der Gruppe gelang. Ohne handfeste Beweise will sie Essek nicht beschuldigen, da ihr seine Stellung in der [Dynastie](fraktionen/Kryn-Dynasty.md) bewusst ist. Ihre Entscheidung, Esseks Teilnahme mitzutragen, teilte sie Taz’na mit.
 - Die Gruppe brach mit Taz’na, Quorra und den beiden Taz’na gegenüber loyalen Wachen der [Aurora Watch](fraktionen/Aurora-Watch.md), [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk, zur [Lucid Bastion](orte/Rosohna.md) auf. Essek war seit seinem Besuch nicht mehr bei der Gruppe und ging nicht mit.
 - Vor dem Betreten der Bastion wirkte Teclis Gift of Alacrity auf Liora. Außerdem wirkte er Detect Magic, um eine mögliche magische Manipulation durch Essek zu bemerken.
 - Vor dem Gebäude drehte Taz’na sich noch einmal um und fragte, ob alle wirklich bereit seien. Dann traten sie ein.
