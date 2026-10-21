@@ -27,6 +27,7 @@ Aktive Szene, falls angegeben: $ARGUMENTS
 - `02-Recap.md`, `00-Kampagnenstatus.md`, `01-Kampagnen-Masterplan.md` und die Dossiers werden heute **nicht** angefasst. Auch nicht schnell zwischendurch.
 - Kein Git-Commit, außer ich verlange ihn.
 - Lege ich am Tisch etwas fest, notierst du es in den Live-Notizen mit `am Tisch gesetzt` – nicht in den Dossiers.
+- Brauchst du einen Namen, nimm ihn aus der passenden Liste unter `namen/` (Übersicht `26-Namen.md`).
 - Erfindest du einen Namen, einen Ort oder ein Detail, kennzeichne es als improvisiert, damit beim Session-Commit unterscheidbar bleibt, was entschieden und was nur schnell erfunden wurde.
 - Frage nicht nach Bestätigung für Mitschrift-Einträge. Schreib sie und mach weiter.
 

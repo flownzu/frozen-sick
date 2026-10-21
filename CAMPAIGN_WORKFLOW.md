@@ -112,8 +112,9 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
 - Religionsdossiers unter [`religion/`](religion/), eine Datei pro Gottheit; Übersicht in [`23-Religion.md`](23-Religion.md)
 - Geschichtsdossiers unter [`geschichte/`](geschichte/), eine Datei pro Zeitalter oder Schlüsselthema; Übersicht in [`24-Geschichte.md`](24-Geschichte.md)
 - Artefaktdossiers unter [`artefakte/`](artefakte/); Übersicht in [`25-Artefakte.md`](25-Artefakte.md)
+- Namenslisten für improvisierte NPCs unter [`namen/`](namen/), eine Datei pro Kultur; Übersicht in [`26-Namen.md`](26-Namen.md). Werkzeug, kein Kanon.
 
-Die Übersichten `20`–`25` sind reine Navigation. Sie listen die Dossiers ihres Ordners und tragen selbst keine fachliche Wahrheit.
+Die Übersichten `20`–`26` sind reine Navigation. Sie listen die Dateien ihres Ordners und tragen selbst keine fachliche Wahrheit.
 
 ### Session-Ebene
 
@@ -179,6 +180,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Was ist über eine Gottheit und ihre Bindungen in der Kampagne wahr? | Dossier unter `religion/` |
 | Was ist über die Weltgeschichte vor dem Divergenzpunkt wahr? | Dossier unter `geschichte/` (gespielte Ereignisse: `02`) |
 | Was ist über ein bedeutendes Artefakt wahr? | Dossier unter `artefakte/` (SC-eigene Gegenstände: SC-Dossier) |
+| Welche Namen passen für einen improvisierten NPC einer Kultur? | Liste unter `namen/` (Werkzeug, kein Kanon) |
 | Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | D&D-Beyond-Bogen, live abgerufen (IDs in `README.md`) |
 | Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |
 | Was ist die stabile Kampagnenprämisse? | `README.md` |
@@ -480,7 +482,7 @@ Wenn der DM sinngemäß sagt **„Committe die Session“**:
 1. Nur tatsächlich Geschehenes aus Session-Notizen / Gespräch extrahieren.
 2. `02-Recap.md` ergänzen.
 3. `00-Kampagnenstatus.md` auf den neuen HEAD bringen, einschließlich aktueller Front-/Clock-Stände.
-4. Dauerhafte Veränderungen in betroffenen SC-/NPC-/Fraktions-/Orts-/VESTRIS-/Lighttrapper-Dossiers aktualisieren.
+4. Dauerhafte Veränderungen in betroffenen SC-/NPC-/Fraktions-/Orts-/VESTRIS-/Lighttrapper-Dossiers aktualisieren. Am Tisch vergebene Namen aus den Listen unter `namen/` streichen.
 5. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich **Definition, Struktur, Aktlogik oder langfristige Planung** verändert hat; mutable Runtime-Stände gehören nicht dort hinein.
 6. Aktives Session-Dokument auf **COMMITTED** setzen.
 7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
@@ -727,6 +729,8 @@ Nach dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **
 Die Migration von Google Drive in dieses Repository am 07.10.2026 war ein reiner Formatwechsel: Dateinamen, Markdown-Struktur und Git-Commits sind neu, die Architektur und die Verantwortlichkeiten der Dokumente sind unverändert.
 
 Am 08.10.2026 hat der DM eine Architekturänderung ausdrücklich beschlossen: Das NPC-Dossier wurde in Einzeldossiers unter `npcs/` aufgeteilt, Fraktions- und Ortsdossiers kamen als eigene Fachquellen hinzu, und die Wissensbasis wurde durchgängig verlinkt. Anlass war die Nutzung als lokaler Obsidian-Vault am Spieltisch, in dem man sich von Szene zu Figur, Fraktion und Ort durchklicken können soll. Die Verantwortungen der übrigen Dokumente sind unverändert.
+
+Am 21.10.2026 hat der DM die Namenslisten unter `namen/` beschlossen: eine Liste pro Kultur für improvisierte NPCs am Tisch, mit Übersicht `26-Namen.md`. Sie sind Werkzeug, keine Fachquelle, und tragen keine Wahrheit über die Welt.
 
 Ebenfalls am 08.10.2026 beschloss der DM, Orte, Fraktionen, Religion, Geschichte und Artefakte Exandrias vorsorglich als Soft Canon zu übernehmen (Abschnitt 4 und 12) und den Divergenzpunkt auf den Kriegsausbruch zu legen.
 

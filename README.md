@@ -78,6 +78,7 @@ Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon is
 | Götter und Glaube | [`religion/`](religion/), Übersicht [`23-Religion.md`](23-Religion.md) |
 | Weltgeschichte vor dem Divergenzpunkt | [`geschichte/`](geschichte/), Übersicht [`24-Geschichte.md`](24-Geschichte.md) |
 | Artefakte | [`artefakte/`](artefakte/), Übersicht [`25-Artefakte.md`](25-Artefakte.md) |
+| Namenslisten für improvisierte NPCs | [`namen/`](namen/), Übersicht [`26-Namen.md`](26-Namen.md) |
 | Spielbare Session-Prep | [`sessions/`](sessions/) |
 | Arbeitsregeln | [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) |
 | Dauerhafte kreative DM-Präferenzen | [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) |
