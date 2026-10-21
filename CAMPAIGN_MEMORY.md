@@ -23,6 +23,7 @@ Arbeitsregeln, Beispiele, Lore, Plotpunkte, Figurenfakten und offene Fragen geh�
 - **Immersion durch konkrete Wahrnehmung.** Bei Szenenbeschreibungen sind räumliche Details, Licht, Geräusche, Gerüche, Temperatur, Bewegung, sichtbare Magie, Architektur und auffällige Personen willkommen, damit die Spieler sich tatsächlich vor Ort fühlen können.
 - **Klare Trennung der Textsorten.** Operative DM-Information und Vorlese-/Szenenbeschreibung sollen nicht ineinanderlaufen: erst klar, was spielmechanisch bzw. narrativ passiert; atmosphärische Beschreibung dort, wo sie den Spielern hilft, die Szene zu erleben.
 - **Konkrete NPC-Dialoghilfe direkt in der Szene.** Session-Dokumente sollen bei relevanten NPCs nicht nur Haltung, Motivation und operative Stichpunkte enthalten, sondern mehrere situationsabhängige Gesprächsschnipsel, die am Tisch direkt verwendet oder angepasst werden können. An diesen Stellen darf die Prep bewusst ausführlicher sein.
+- **Würfelproben mit Ergebnisbereichen.** An Stellen, an denen Spieler voraussichtlich würfeln wollen (Insight, Persuasion, Perception, Investigation usw.), steht die Probe direkt in der Szene, mit konkretem Ergebnis je Würfelbereich (z. B. bis 11 / 12–16 / 17–21 / 22+) statt nur einer einzelnen DC.
 
 - **D&D-Begriffe auf Englisch.** Stat Blocks, Regelbegriffe und Spielwerte stehen auf Englisch, wie in Foundry: HP, AC, Save DC, Skills (Stealth, Perception), Conditions, Damage Types, Feature- und Action-Namen. Der übrige Text bleibt Deutsch.
 
