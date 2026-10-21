@@ -73,9 +73,6 @@ Die ungespielten Szenen 2–4 im Dokument vom 01.10.2026 sind nur Material, nich
 - **Suchberichte** enthalten den gesperrten Wartungszugang („Phasenreste, Freigabe durch Untersuchungsleitung“) als Saat für die Rettung.
 - **Malriks Erwiderung (angenommen)** je nach Teclis' Antwort: Frage nach dem Wer, Identitätsnachweis über Windkeepers Bericht, Zögern, Hinweis auf Leylas. Auslöser: Der Einbruch in die Halls ist im Empire bekannt, Malrik wusste vom Reiseziel der Gruppe.
 
-### OPEN QUESTION
-
-- Wie viel der Flashback freigibt: nur Aeor und den Fund, oder auch Namen der Delegation?
 
 ### Expedition – Zeitlinie (vom DM am 21.10.2026 angenommen, nicht gesetzt)
 
@@ -84,8 +81,24 @@ Die ungespielten Szenen 2–4 im Dokument vom 01.10.2026 sind nur Material, nich
 - **Der Moment in der Audienz:** Leylas kennt das Ziel der Expedition. Hört sie von einem Beacon in Zadash, schließt sie selbst: „Sie haben ihn gefunden.“ Dafür braucht sie keinen früheren Bericht.
 - **Leylas erkennt Nym nicht (DM, 21.10.2026).** Sie hat ihn schon bei der ersten Audienz nicht erkannt. Sie kannte die Delegation nur als Liste, nicht persönlich. Nym gilt in Rosohna als mit der Expedition verschollen. Er hat sich nach seiner Rückkehr nie gemeldet, weil er sich nicht erinnerte.
 - **Was Nym schon weiß und was neu ist:** Nym weiß (Backstory), dass er Teil der Delegation war und Nasim ihn verraten hat. Die Vision in Xhorhas zeigte das Schiff und den Mord. Neu wären das Eis, die Ruinen Aeors und der Fund selbst, also die Lücke zwischen Aufbruch und Schiffsdeck.
-- **Inhalt des Flashbacks, an die DM-Wahrheit im Nym-Dossier angebunden** (Experimente während des Transports): (1) Eis, Ruinen Aeors, der Fund. (2) Der Beacon reagiert auf Nym anders als auf alle anderen: das Summen verändert sich, die Luft vibriert nur um ihn. Nasim sieht es und notiert etwas. (3) Laderaum des Schiffs, der Beacon in der Nähe, der schwarzmetallische Dolch als Fokus, kalte Protokollstimmen („keine Vorleben, keine Referenz“). Die Grenze bildet der Mord, den Nym schon aus Xhorhas kennt.
-- **Quorra erkennt das Protokoll, meldet sich aber nicht von selbst** (DM, 21.10.2026). Hört er Nyms Beschreibung, erkennt er ein frühes Versuchsprotokoll über ein „Subjekt ohne Vorleben“ in der Nähe des Beacons, der später seinen Resonator speiste. Den Namen kennt er nicht. Seine Reaktion lässt sich bemerken (Perception/Insight in Bereichen). Er spricht nur, wenn ihn jemand fragt.
+- **Ablauf des Flashbacks (DM, 21.10.2026):** Er reißt Nym kurz aus der Szene, in Schnipseln:
+  1. **Das Schiff auf der Hinfahrt nach Eiselcross.** Nym erkennt Nasim. An Bord sind weitere Drow, und Nym merkt, dass er offenbar im Auftrag der Dynasty unterwegs ist.
+  2. **Schneesturm.** Die Delegation, dick eingepackt, stößt auf eine Ruine tief im Eis. Sie erinnert Nym an Salsvault, ist aber älter.
+  3. **Runde Kammer in der Ruine.** Der Beacon sitzt auf einem Sockel und reagiert auf Nym.
+  4. **Abbruch.** Die Erinnerung reißt plötzlich ab, Nym wird in die Realität zurückgerissen. Vorschlag: Er war einen Moment ohnmächtig.
+  - Laderaum, Dolch und Protokollstimmen gehören nicht in diesen Flashback. Sie bleiben für eine spätere Resonanzszene.
+  - **Vorlesetext (DM, 21.10.2026 angenommen, offen für alle vorgelesen):**
+    > Das Licht im Saal wird für einen Herzschlag zu hell. Dann riecht es nach Teer und nassem Tauwerk.
+    >
+    > Du stehst an der Reling eines Schiffs. Graues Wasser, Gischt auf den Lippen, Kälte in den Fingern. Neben dir lehnt ein Mann mit silbernem Haar über einer Karte und rechnet halblaut. Du kennst sein Gesicht. Nasim. Er sieht auf und nickt dir zu, wie einem Kollegen. Hinter euch rollen Drow in dunklen Mänteln Kisten über das Deck. Auf einer Plane erkennst du das Siegel der Krone von Rosohna.
+    >
+    > Weiß. Wind, der durch drei Lagen Wolle schneidet. Ihr geht hintereinander, an einem Seil, und du siehst nur den Rücken vor dir. Dann bleibt der Vordermann stehen. Aus dem Eis ragt eine Mauer, glatt wie geschliffen, älter als alles, was ihr in Salsvault gesehen habt. Jemand ruft etwas, der Sturm nimmt die Worte mit.
+    >
+    > Stille. Eine runde Kammer, die Wände von Reif überzogen. In der Mitte ein Sockel, darauf ein grauer Dodekaeder, kaum größer als ein Kopf. Er summt. Als du einen Schritt näher kommst, ändert sich der Ton. Er wird tiefer, und die Luft beginnt zu zittern, nur um dich herum. Die anderen bleiben stehen und sehen dich an.
+    >
+    > Dann ist da nichts mehr.
+  - **Am Tisch (angenommen):** Nym erstarrt, knickt ein, ist höchstens eine Runde ohnmächtig. Leylas: „Lasst ihm Raum.“ Taz’na kniet sich neben ihn. Essek rührt sich nicht und schreibt nichts mit. Bei Perception 15+ sieht man, dass er auf die Wand schaut, hinter der die Beacons der Bastion liegen, nicht auf Nym. Das ist ein Hinweis auf sein Fachwissen, kein Schuldbeweis.
+- **Quorra erkennt das Protokoll, meldet sich aber nicht von selbst** (DM, 21.10.2026). Erzählt Nym, dass der Beacon auf ihn reagiert hat, erkennt Quorra darin ein frühes Versuchsprotokoll über ein „Subjekt ohne Vorleben“ in der Nähe des Beacons, der später seinen Resonator speiste. Den Namen kennt er nicht. Seine Reaktion lässt sich bemerken (Perception/Insight in Bereichen). Er spricht nur, wenn ihn jemand fragt.
 - **Leylas nennt Nasim nicht** (DM, 21.10.2026), sondern spricht nur von „einer Delegation“.
 - **Zeitpunkt der Expedition** (DM, 21.10.2026): einige Zeit zurück, kurz vor Beginn der Kampagne. Leylas nennt keine Zahl. Vorschlag für ihre Zeitangabe: „Einige Zeit danach begannen die Beacons zu verstummen.“
 
