@@ -2,11 +2,11 @@
 
 > **PLANNING STATE – NOT CANON**
 >
-> **Active Build:** keiner – neuer Build für die Audienz steht aus
+> **Active Build:** [sessions/2026-11-05-Die-Audienz-in-der-Lucid-Bastion.md](sessions/2026-11-05-Die-Audienz-in-der-Lucid-Bastion.md)
 >
-> **Lifecycle:** –
+> **Lifecycle:** PREP
 >
-> **Handoff für die nächste Sitzung:** `/session-prep` für die Audienz läuft seit 21.10.2026 (Abschnitt „Session-Prep Audienz“); danach `/session-build`.
+> **Handoff für die nächste Sitzung:** Build für die Audienz steht (21.10.2026), Spiel am 05.11.2026. Danach `/session-commit` oder `/nachtragen`, dann die Rettung neu planen.
 >
 > **Last committed session:** [SESSION – Die Audienz und Ryxxars Spur](sessions/2026-10-01-Die-Audienz-und-Ryxxars-Spur.md) (Recap: „Die Nacht vor der Audienz“)
 
@@ -18,99 +18,35 @@ Am 08.10.2026 wurde die Wissensbasis umgebaut: NPC-Einzeldossiers, Fraktions-, O
 
 Am 09.10.2026 wurden die Designfragen durchgegangen und entschieden (Abschnitt unten). Nächster Strang: neuer Build für die Audienz über `/session-prep`.
 
+Am 21.10.2026 wurde die Audienz geplant und gebaut (Active Build oben).
+
 Am 11.10.2026 wurde der vorgezogene Rettungs-Build zurück in die Planung geholt (Abschnitt „Vorgemerkt: Rettung aus der Phasenkapsel“). Er setzte eine Szene voraus, die nie gespielt wurde, und liegt zeitlich hinter der Audienz.
 
 ## Fortsetzungspunkt
 
 Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Vereth.md) und den Wachen [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk die [Lucid Bastion](orte/Rosohna.md) betreten; die Audienz hat noch nicht begonnen. [Essek](npcs/Essek-Thelyss.md) nimmt auf eigenen Vorschlag mit [Leylas’](npcs/Leylas-Kryn.md) Erlaubnis teil; er war seit seinem Besuch nicht mehr bei der Gruppe. Die Gruppe will ihn beobachten und fragen, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Sending kontaktiert hat, ihn aber ohne handfeste Beweise nicht beschuldigen. Ryxxars Warnung kennt nur die Gruppe. Alle haben eine volle Rast hinter sich und eine eigene Kopie von [Lioras](15-SC-Liora.md) Unterlagen. Esseks Suchberichte stehen aus.
 
-## Angenommene Planung für die Audienz
+## Active Build: Die Audienz in der Lucid Bastion
 
-### Waffenkammer-Gegenstände und Belohnung
+> **Active Build:** [sessions/2026-11-05-Die-Audienz-in-der-Lucid-Bastion.md](sessions/2026-11-05-Die-Audienz-in-der-Lucid-Bastion.md) · **Lifecycle:** PREP · geplant für 05.11.2026
 
-- **Leihgabe bleibt bei der Gruppe.** [Leylas](npcs/Leylas-Kryn.md) fordert die Gegenstände aus der Waffenkammer nicht zurück, weil der Auftrag aus ihrer Sicht weiterläuft. Sie bleiben Eigentum der [Dynastie](fraktionen/Kryn-Dynasty.md), die Gruppe trägt sie, solange sie für die Dynastie arbeitet. Damit ist die Gruppe enger an [Rosohna](orte/Rosohna.md) gebunden.
-- **Dimensional Shackles:** stammen laut DM aus der Waffenkammer. Sie bleiben an [Quorra](npcs/Vaeril-Quorra.md) und gehen mit seiner Übergabe aus dem Besitz der Gruppe. Eine ausdrückliche Rückforderung ist nicht vorgesehen.
-- **[Liora](15-SC-Liora.md) erhält Zugang zur Waffenkammer.** Sie ist als Einzige der Gruppe nie dort gewesen, weil sie erst in [Zadash](orte/Zadash.md) dazukam. Es ist ihr erster Kontakt mit Leylas: Leylas prüft sie zuerst und erkennt sie dann als Teil des Einsatzteams an. Der Gegenstand ist eine Leihgabe der Krone wie bei den anderen. Liora wählt aus:
-  - Amulet of Proof against Detection and Location
-  - Ring of Mind Shielding
-  - Pearl of Power
-  - Stone of Good Luck
-- **Kein Sondergegenstand für [Faith](14-SC-Faith.md).** Ihr Spotlight soll über die Divine-Echo-Achse kommen.
-- **Sold der Krone:** 250 gp pro Kopf. Die Summe wird mit einer Entschuldigung überreicht: Die Krone hat wegen des laufenden Krieges gerade massive Ausgaben.
-- **Siegel und Schreiben der Bright Queen:** Die Gruppe erhält beides. Es weist sie als Beauftragte der Dynastie aus und öffnet ihr Türen in Rosohna, etwa zu Archiven, Wachen und der Spurensicherung in den Tunneln.
-- **Offen:** Welche weiteren Gegenstände außer den Shackles aus der Waffenkammer stammen, weiß der DM nicht sicher (vermutlich eines der Arcane Grimoires sowie Wand of the War Mage +1 oder Cloak of Protection).
-- **Kleine Audienz:** Weder [Quana Kryn](npcs/Quana-Kryn.md) noch [Deirta Thelyss](npcs/Deirta-Thelyss.md) sind anwesend. Quana ist stärker in den Krieg eingebunden; wo Deirta ist, ist offen, sie soll den Fokus nicht vom Treffen wegziehen.
-- **Abhängigkeit:** Wie großzügig Leylas ist, hängt vom Verlauf der Audienz ab, etwa davon, ob Quorra vollständig übergeben und [Essek](npcs/Essek-Thelyss.md) offen belastet wird.
+Die konkrete Prep der Audienz (Belohnung, Esseks Sending-Frage, Beacon und Nyms Flashback, Suchberichte, Malriks Sending) steht ab jetzt nur im Session-Dokument. Änderungen dort vornehmen, nicht hier.
 
-## Session-Prep Audienz (21.10.2026)
+### Sessionübergreifend – Expedition nach Eiselcross (vom DM am 21.10.2026 angenommen, nicht gesetzt)
 
-Die ungespielten Szenen 2–4 im Dokument vom 01.10.2026 sind nur Material, nicht abgesegnet.
+- **Kein Bericht vom Fund:** [Nasim](npcs/Nasim-Wisetree.md) hielt als Maulwurf die Verbindung der Delegation nach [Rosohna](orte/Rosohna.md) in der Hand. Die [Assembly](fraktionen/Cerberus-Assembly.md) griff unmittelbar nach dem Fund zu; eine Meldung ging nie hinaus.
+- **Was Rosohna erfuhr:** Das Massaker war als Überfall getarnt. Für die Dynasty suchte die Expedition Aeors Beacon und verschwand auf See; Überlebende oder ein Fund sind nicht bekannt.
+- **Zeitpunkt:** einige Zeit zurück, kurz vor Beginn der Kampagne. Einige Zeit danach verstummten die Beacons.
+- **[Leylas](npcs/Leylas-Kryn.md) erkennt [Nym](12-SC-Nym-Lueltar.md) nicht.** Sie kannte die Delegation nur als Liste. Nym gilt in Rosohna als mit der Expedition verschollen.
+- Für eine spätere Resonanzszene vorgemerkt: Laderaum, Dolch und Protokollstimmen (Experimente während des Transports).
 
-### Vom DM entschieden
+### Offene Fragen nach dem Build
 
-- **Sending, nicht Message:** Die Gruppe hat [Ryxxar](18-SC-Ryxxar.md) per Sending erreicht (Korrektur in HEAD, Recap und Rosohna-Dossier committet). Die Frage an Essek lautet also, warum er Ryxxar nie per Sending gerufen hat.
-- **[Leylas](npcs/Leylas-Kryn.md) weiß vom Beacon.** [Taz’na](npcs/Tazna-Bel-Vereth.md) hat es ihr beim Organisieren der Audienz in der Nacht berichtet. Folge: Spricht Leylas den Beacon in der Audienz an, erfährt Essek davon, auch wenn die Gruppe schweigt.
-- **Essek übergibt die Suchberichte direkt in der Audienz.**
-- **Malriks Sending kommt direkt nach der Audienz** (Variante B, Cliffhanger). Variante A (mitten in der Audienz, vor Leylas und Essek) gefällt dem DM ebenfalls; bleibt als Alternative im Build.
-- **Build-Format:** viele situationsabhängige Dialogschnipsel; Würfelproben mit Ergebnis pro Würfelbereich (als dauerhafte Präferenz in `CAMPAIGN_MEMORY.md`).
-- **Esseks Antwort auf die Sending-Frage:** Er weicht zuerst fachlich aus. Erst wenn die Charaktere ihn unter Druck setzen, lügt er („habe ihn gerufen, keine Antwort“).
-- **Leylas spricht den Beacon an, wenn alle versammelt sind,** also vor Essek, nicht allein mit ihm.
-- **Kein Faith-Einstieg über abgefangene Meldungen:** Die Bright Queen gibt so etwas nicht weiter, und Faith weiß ohnehin, dass sie gesucht wird.
-- **Malriks Identitätsnachweis** kommt aus Teclis' Vergangenheit mit Yurek Windkeeper. Wortlaut und Malriks übrige Erwiderungen sind angenommen (siehe unten).
-- **Essek beim Beacon:** sichtlich schockiert; selbst er hat der Assembly so etwas nicht zugetraut. Er fängt sich schnell wieder. Wer den Moment mitbekommt, entscheidet ein Wurf.
-- **Faith:** bleibt in dieser Session ohne eigenen Einstieg.
-- **Leylas und die Expedition (Richtung, „evtl.“):** Leylas kann den Beacon mit der verschollenen Expedition verbinden und der Gruppe davon erzählen. Dabei bekommt [Nym](12-SC-Nym-Lueltar.md) Flashbacks, die Lücken in seiner Erinnerung füllen.
-
-### DESIGN / PROPOSAL – nicht abgestimmt
-
-- **Cold Open im Vorraum:** Teclis' Detect Magic zeigt vor allem die Schutzzauber und das Luxon-Licht der Bastion. Essek trägt eine Transmutationsaura (er schwebt), keine Verzauberung auf irgendwem. Er kommt mit dem Aktenbündel.
-- **Esseks Schock, zwei Würfe:** Perception, ob man den Moment sieht (bis 11: nichts; 12–16: er hält kurz inne; 17+: die Hand mit der Feder bleibt stehen, das Gesicht verliert für einen Atemzug die Fassung). Danach Insight, wie man ihn liest (bis 13: Kalkül möglich; 14+: echt, er wusste es nicht).
-- **Nyms Flashback:** Die Bastion beherbergt die Beacons der Dynasty, die sich seit Zadash erholen. Damit ist sie ein Luxon-Resonanzort, an dem Nyms Erinnerungen zurückkehren können (siehe Nym-Dossier). Neue Fragmente aus der Zeit vor dem Schiff: Eis und die Ruinen Aeors, der Fund des Beacons, die Gesichter der Kryn-Delegation, Nasim als Kollege unter ihnen. Leylas weiß: Die Expedition brach nach Eiselcross auf, ihr Schiff kehrte nie zurück, sie gilt als verschollen.
-- **Esseks Ausweichen:** „Die Tunnel unter der Stadt sind von Phasenresten durchzogen. Fernmagie dort ist unzuverlässig; ein ausbleibendes Sending hätte mir nichts gesagt.“ Unter Druck die Lüge, prüfbar mit Insight in Bereichen. Erfährt er, dass die Gruppe eine Antwort bekam, springt er auf Stufe 3 (Fluchtvorbereitung); sonst bleibt er auf Stufe 1–2.
-- **Malriks Identitätsnachweis (Sending, angenommen):** „Windkeepers Bericht über den Wald bei Syngorn trägt Euren Namen. Ihr wart jung. Genügt das? Antwort nur über diesen Weg.“ Malrik kennt den Vorfall aus den Unterlagen der Arcana Pansophical, nicht aus einem Gespräch mit Teclis.
-- **Esseks Reaktion auf den Beacon:** echte Überraschung, danach präzises Nachfragen. Sein Misstrauen gegenüber der Assembly wächst (Lighttrapper hat ihm den Beacon verschwiegen).
-- **Esseks Kenntnisstufen** aus der alten Prep als lokale Clock: Misstrauen → Kontrollverlust → Entdeckung.
-- **Suchberichte** enthalten den gesperrten Wartungszugang („Phasenreste, Freigabe durch Untersuchungsleitung“) als Saat für die Rettung.
-- **Malriks Erwiderung (angenommen)** je nach Teclis' Antwort: Frage nach dem Wer, Identitätsnachweis über Windkeepers Bericht, Zögern, Hinweis auf Leylas. Auslöser: Der Einbruch in die Halls ist im Empire bekannt, Malrik wusste vom Reiseziel der Gruppe.
-
-
-### Expedition – Zeitlinie (vom DM am 21.10.2026 angenommen, nicht gesetzt)
-
-- **Kein Bericht vom Fund:** Nasim hielt als Maulwurf die Verbindung der Delegation nach Rosohna in der Hand (etwa als derjenige, der die Sendings absetzte). Die Assembly griff unmittelbar nach dem Fund zu. Eine Meldung über den Fund ging nie hinaus.
-- **Was Rosohna erfuhr:** Das Massaker war als Überfall getarnt. Die Dynasty kennt nur ein Bild: Die Expedition suchte Aeors Beacon, verschwand auf See, Überfall vermutet, keine Überlebenden, kein Fund bekannt. Ob ein Wrack gefunden wurde, ist OPEN QUESTION.
-- **Der Moment in der Audienz:** Leylas kennt das Ziel der Expedition. Hört sie von einem Beacon in Zadash, schließt sie selbst: „Sie haben ihn gefunden.“ Dafür braucht sie keinen früheren Bericht.
-- **Leylas erkennt Nym nicht (DM, 21.10.2026).** Sie hat ihn schon bei der ersten Audienz nicht erkannt. Sie kannte die Delegation nur als Liste, nicht persönlich. Nym gilt in Rosohna als mit der Expedition verschollen. Er hat sich nach seiner Rückkehr nie gemeldet, weil er sich nicht erinnerte.
-- **Was Nym schon weiß und was neu ist:** Nym weiß (Backstory), dass er Teil der Delegation war und Nasim ihn verraten hat. Die Vision in Xhorhas zeigte das Schiff und den Mord. Neu wären das Eis, die Ruinen Aeors und der Fund selbst, also die Lücke zwischen Aufbruch und Schiffsdeck.
-- **Ablauf des Flashbacks (DM, 21.10.2026):** Er reißt Nym kurz aus der Szene, in Schnipseln:
-  1. **Das Schiff auf der Hinfahrt nach Eiselcross.** Nym erkennt Nasim. An Bord sind weitere Drow, und Nym merkt, dass er offenbar im Auftrag der Dynasty unterwegs ist.
-  2. **Schneesturm.** Die Delegation, dick eingepackt, stößt auf eine Ruine tief im Eis. Sie erinnert Nym an Salsvault, ist aber älter.
-  3. **Runde Kammer in der Ruine.** Der Beacon sitzt auf einem Sockel und reagiert auf Nym.
-  4. **Abbruch.** Die Erinnerung reißt plötzlich ab, Nym wird in die Realität zurückgerissen. Vorschlag: Er war einen Moment ohnmächtig.
-  - Laderaum, Dolch und Protokollstimmen gehören nicht in diesen Flashback. Sie bleiben für eine spätere Resonanzszene.
-  - **Vorlesetext (DM, 21.10.2026 angenommen, offen für alle vorgelesen):**
-    > Das Licht im Saal wird für einen Herzschlag zu hell. Dann riecht es nach Teer und nassem Tauwerk.
-    >
-    > Du stehst an der Reling eines Schiffs. Graues Wasser, Gischt auf den Lippen, Kälte in den Fingern. Neben dir lehnt ein Mann mit silbernem Haar über einer Karte und rechnet halblaut. Du kennst sein Gesicht. Nasim. Er sieht auf und nickt dir zu, wie einem Kollegen. Hinter euch rollen Drow in dunklen Mänteln Kisten über das Deck. Auf einer Plane erkennst du das Siegel der Krone von Rosohna.
-    >
-    > Weiß. Wind, der durch drei Lagen Wolle schneidet. Ihr geht hintereinander, an einem Seil, und du siehst nur den Rücken vor dir. Dann bleibt der Vordermann stehen. Aus dem Eis ragt eine Mauer, glatt wie geschliffen, älter als alles, was ihr in Salsvault gesehen habt. Jemand ruft etwas, der Sturm nimmt die Worte mit.
-    >
-    > Stille. Eine runde Kammer, die Wände von Reif überzogen. In der Mitte ein Sockel, darauf ein grauer Dodekaeder, kaum größer als ein Kopf. Er summt. Als du einen Schritt näher kommst, ändert sich der Ton. Er wird tiefer, und die Luft beginnt zu zittern, nur um dich herum. Die anderen bleiben stehen und sehen dich an.
-    >
-    > Dann ist da nichts mehr.
-  - **Am Tisch (angenommen):** Nym erstarrt, knickt ein, ist höchstens eine Runde ohnmächtig. Leylas: „Lasst ihm Raum.“ Taz’na kniet sich neben ihn. Essek rührt sich nicht und schreibt nichts mit. Bei Perception 15+ sieht man, dass er auf die Wand schaut, hinter der die Beacons der Bastion liegen, nicht auf Nym. Das ist ein Hinweis auf sein Fachwissen, kein Schuldbeweis.
-- **Quorra erkennt das Protokoll, meldet sich aber nicht von selbst** (DM, 21.10.2026). Erzählt Nym, dass der Beacon auf ihn reagiert hat, erkennt Quorra darin ein frühes Versuchsprotokoll über ein „Subjekt ohne Vorleben“ in der Nähe des Beacons, der später seinen Resonator speiste. Den Namen kennt er nicht. Seine Reaktion lässt sich bemerken (Perception/Insight in Bereichen). Er spricht nur, wenn ihn jemand fragt.
-- **Leylas nennt Nasim nicht** (DM, 21.10.2026), sondern spricht nur von „einer Delegation“.
-- **Zeitpunkt der Expedition** (DM, 21.10.2026): einige Zeit zurück, kurz vor Beginn der Kampagne. Leylas nennt keine Zahl. Vorschlag für ihre Zeitangabe: „Einige Zeit danach begannen die Beacons zu verstummen.“
-
-## Angenommene Planung – Malriks Kontakt (Dwendal-Linie)
-
-Rahmen: `01-Kampagnen-Masterplan.md`, Abschnitt „[Dwendals](npcs/Bertrand-Dwendal.md) Comeback“.
-
-- **Message von [Malrik](npcs/Malrik-Dornell.md) an [Teclis](16-SC-Teclis-Aenerion.md)** (Sending, 25 Wörter, Teclis kann mit bis zu 25 Wörtern antworten):
-  > „Lebe noch. Untergetaucht. Jemand, der tot sein sollte, will eure Beweise sehen. Sagt niemandem davon. Antwort nur über diesen Weg.“
-- Malrik nennt weder Dwendal noch einen Ort, weil er nicht weiß, wer mithört. Die Gruppe soll selbst darauf kommen, wer gemeint ist; eine Verwechslung mit [Ryxxar](18-SC-Ryxxar.md) ist möglich.
-- **Zeitpunkt (DM, 21.10.2026):** direkt nach der Audienz; Variante „mitten in der Audienz“ bleibt Alternative. Siehe „Session-Prep Audienz“.
-- **Malriks Erwiderungen (DM, 21.10.2026 angenommen):** die vier Varianten in „Session-Prep Audienz“ (Frage nach dem Wer, Identitätsnachweis über Windkeepers Bericht, Zögern, Hinweis auf Leylas).
+- Steht Nym auf der Liste der Delegation, und unter welchem Namen? (Im Build Prep-Grenze: Leylas lässt die Liste heraussuchen.)
+- Wurde ein Wrack der Expedition gefunden?
+- Welche weiteren Gegenstände außer den Shackles stammen aus der Waffenkammer (vermutlich ein Arcane Grimoire sowie Wand of the War Mage +1 oder Cloak of Protection)?
+- Wo [Deirta Thelyss](npcs/Deirta-Thelyss.md) während der Audienz ist.
+- Treffen mit [Malrik](npcs/Malrik-Dornell.md) und Leylas’ Reaktion auf einen lebenden [Dwendal](npcs/Bertrand-Dwendal.md): erst nach Teclis’ tatsächlicher Antwort planen.
 
 ## Planungsrichtung – Esseks Ende in Rosohna (09.10.2026)
 
@@ -266,7 +202,7 @@ Vom DM als Idee angenommen, nicht gesetzt. Am 21.10.2026 in der Begründung korr
 - **Warum die Assembly Faith sucht (DM, 21.10.2026):** nur, weil sie in [Salsvault](orte/Eiselcross.md) Assembly-Agenten ausgeschaltet hat. Die Agenten hatten vorher eine Nachricht mit ihrer Personenbeschreibung abgesetzt („Subjekt mit Flügeln“). Von Kult oder Herald weiß bei der [Assembly](fraktionen/Cerberus-Assembly.md) niemand. Die frühere Idee, die Assembly kenne Faith über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md), ist damit verworfen.
 - **Faith als Testfall für [VESTRIS](10-Projekt-VESTRIS-Dossier.md):** Sie hat ihre Bindung gewechselt, von Asmodeus zur [Matron of Ravens](religion/Raven-Queen.md). Die Assembly weiß das nicht; die Idee trägt nur, wenn sie es erfährt.
 - **Izzy als Spiegel:** Vom DM besonders gewünscht. OPEN QUESTION: Der bisherige Anlass (Jagd auf ehemalige Kultmitglieder) entfällt, ein neuer fehlt.
-- **Kleiner Einstieg in der Audienz:** siehe „Session-Prep Audienz“. Quorra kennt Faith nicht und liefert kein Zielprofil, das auf sie passt.
+- **Kein Einstieg in der Audienz** (DM, 21.10.2026). Quorra kennt Faith nicht und liefert kein Zielprofil, das auf sie passt.
 
 ## Offene sessionübergreifende Fragen
 
@@ -274,7 +210,6 @@ Vom DM als Idee angenommen, nicht gesetzt. Am 21.10.2026 in der Begründung korr
 - **IDEA:** Bei der späteren Suche/Rettung Ryxxars kann [Teclis](16-SC-Teclis-Aenerion.md)’ Fractured Eye of Ioun auf das Phasenfeld reagieren. Kein direktes „Ryxxar-GPS“: Das Auge macht die temporale Anomalie bzw. Überlagerung wahrnehmbar und liefert der Gruppe einen Ansatz, sie zu verfolgen oder zu öffnen.
 - Bei weiterer Verfolgung [Esseks](npcs/Essek-Thelyss.md): genaue Lage des vorbereiteten Rückzugsorts, Route an die [Menagerie Coast](orte/Menagerie-Coast.md) und mögliche neue Identität oder Kontakte. [Nicodranas](orte/Nicodranas.md) bleibt mögliches späteres Ziel, kein erreichter Aufenthaltsort.
 - [Leylas’](npcs/Leylas-Kryn.md) Haltung zu Essek: Nach DM-Einschätzung hat sie bisher keinen Grund, ihm die Teilnahme zu verwehren. Das ist nicht als DM-Wahrheit gesetzt.
-- **Für die Audienz prüfen:** Seit 09.10.2026 ist gesetzt, dass der Zadash-Beacon von einer verschollenen Dynasty-Expedition stammt, zu der [Nym](12-SC-Nym-Lueltar.md) gehörte. Offen: Was weiß die Dynasty über Ziel und Verbleib der Expedition, und kann Leylas den Beacon in Zadash mit ihr verbinden?
 - Folgen der tatsächlichen Entscheidungen bei Leylas und Esseks tatsächlicher weiterer Wissensstand entstehen erst im Spiel.
 
 ## Offene Designfragen – Handoff 08.10.2026
@@ -313,4 +248,4 @@ Die offenen Fäden in den SC-Dossiers sind bewusst offen und nicht Teil dieses D
 
 ## Nächster Schritt
 
-`/session-prep` für die Audienz in der [Lucid Bastion](orte/Rosohna.md) starten. Für die Audienz relevant aus dem Durchgang vom 09.10.2026: Essek ist Shadowhand, die Beacons der Dynasty erholen sich seit Zadash, die Audienz bleibt klein (ohne Quana und Deirta), Datum 17. Fessuran 835 PD. Erst danach die vorgemerkte Rettung gegen den neuen Stand neu planen.
+Audienz am 05.11.2026 spielen (Active Build). Danach die Session committen und die vorgemerkte Rettung gegen den dann gespielten Stand neu planen, insbesondere Esseks erreichte Kenntnisstufe.
