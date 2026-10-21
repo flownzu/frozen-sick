@@ -3,23 +3,26 @@ description: Schnell einen Namen für einen improvisierten NPC aus den Namenslis
 argument-hint: "<Kultur/Volk, Geschlecht, Alter, Beschreibung>"
 model: haiku
 context: fork
-allowed-tools: Read, Glob, Grep
+agent: namensgeber
+allowed-tools: Bash(head:*)
 ---
 
 Gesucht: ein Name für diesen NPC: $ARGUMENTS
 
-**Quelle.** Lies `26-Namen.md` und daraus die eine Liste unter `namen/`, die zur Beschreibung passt. Passt keine Kultur eindeutig, nimm die naheliegendste und sag in einem Halbsatz, warum. Bei gemischter Herkunft (z. B. Halb-Ork im Empire) gelten die Klangregeln beider Listen, wie sie dort stehen.
+Alle Namenslisten stehen unten, jede mit ihrem Dateinamen.
 
-**Bauen.** Nimm Namen aus der Liste oder bilde neue nach den Regeln im Abschnitt „Klang“ derselben Liste. Beschreibung nutzen: Alter, Stand, Beruf und Wesen bestimmen, ob ein Familienname, ein Hausname, ein Titel oder ein Bei- oder Spitzname dazugehört. Ein alter Gelehrter der Kryn bekommt eher Haus und Anrede, ein Goblin-Laufbursche einen Spitznamen.
+**Liste wählen.** Nimm die Liste, die zur Beschreibung passt. Passt keine eindeutig, nimm die naheliegendste. Bei gemischter Herkunft (z. B. Halb-Ork im Empire) gelten die Klangregeln beider Listen.
 
-**Nicht verwenden.** Namen mit einem Dossier unter `npcs/` und Figuren der Mighty Nein.
+**Bauen.** Nimm Namen aus der Liste oder bilde neue nach ihren Klangregeln. Alter, Stand, Beruf und Wesen bestimmen, ob Familienname, Hausname, Titel oder Spitzname dazugehören.
 
-**Antwort.** Nur das hier, ohne Einleitung:
+**Antwort.** Nur das:
 
-1. **Name** – ein Halbsatz zur Wahl (welche Liste, welcher Bestandteil)
+1. **Name** – ein Halbsatz zur Wahl
 2. **Name** – …
 3. **Name** – …
 
-Danach eine Zeile: `Improvisiert – beim Session-Commit aus namen/<Datei> streichen.`
+Improvisiert – beim Session-Commit aus `<Dateiname wie unten>` streichen.
 
-Schreib in keine Datei.
+---
+
+!`head -n 200 namen/*.md`
