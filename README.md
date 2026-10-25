@@ -53,6 +53,8 @@ Online wird in Foundry VTT gespielt: Welt `frozen-sick` unter `https://dnd.flown
 
 Der Zugriff besteht nur, solange die Welt läuft und der DM als GM im Browser eingeloggt ist. Er ist in Claude Code nur für dieses Projekt eingerichtet.
 
+Für Aufgaben im Browser (Setup-Seite, Module installieren, als GM einloggen) stehen die Passwörter in den Umgebungsvariablen `FOUNDRY_ADMIN_PASSWORD` und `FOUNDRY_GM_PASSWORD` der Cloud-Umgebung. Passwörter werden nie im Chat oder im Repo abgelegt.
+
 - Foundry ist ein Spielwerkzeug, keine Quelle. Was in Foundry steht, ist kein Kanon; für Figuren und Plot bleiben die Dossiers maßgeblich, für SC-Spielwerte D&D Beyond.
 - In Foundry wird nur auf Anweisung des DM geschrieben. Lesen ist jederzeit erlaubt.
 - Werte, die nur für Foundry angelegt werden (z. B. ein Statblock für einen improvisierten NPC), werden in der Foundry-Biografie als Vorschlag gekennzeichnet und nicht ins Dossier übernommen, solange der DM sie nicht festlegt.
