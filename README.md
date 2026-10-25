@@ -49,7 +49,7 @@ Der Bogen ist maßgeblich für Spielwerte (Stats, Klasse, Zauber, Inventar, Ress
 
 ## Foundry VTT
 
-Online wird in Foundry VTT gespielt: Welt `frozen-sick` unter `https://dnd.flownzu.com` (Foundry 13, dnd5e 5.3). Claude hat über den MCP-Server `foundry-mcp` lesenden und schreibenden Zugriff: Actors, NPCs, Journals, Szenen, Tokens, Kompendien, Playlists und Würfelanfragen.
+Online wird in Foundry VTT gespielt: Welt `frozen-sick` unter `https://dnd.flownzu.com` (Foundry 14, dnd5e 6). Claude hat über den MCP-Server `foundry-mcp` lesenden und schreibenden Zugriff: Actors, NPCs, Journals, Szenen, Tokens, Kompendien, Playlists und Würfelanfragen.
 
 Der Zugriff besteht nur, solange die Welt läuft und der DM als GM im Browser eingeloggt ist. Er ist in Claude Code nur für dieses Projekt eingerichtet.
 
