@@ -69,6 +69,7 @@ Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon is
 |---|---|
 | Aktueller Kampagnenzustand / HEAD | [`00-Kampagnenstatus.md`](00-Kampagnenstatus.md) |
 | Laufende Planung | [`CURRENT_WORK.md`](CURRENT_WORK.md) |
+| Lose Ideen | Ideen-Board: [GitHub Issues](https://github.com/flownzu/frozen-sick/issues), Project „Frozen Sick Planung“ (Workflow Abschnitt 16) |
 | Langfristige Roadmap, Fronten und Endgame | [`01-Kampagnen-Masterplan.md`](01-Kampagnen-Masterplan.md) |
 | Tatsächlich gespielte Historie | [`02-Recap.md`](02-Recap.md) |
 | Projektlogik und DM-Wahrheit zu VESTRIS | [`10-Projekt-VESTRIS-Dossier.md`](10-Projekt-VESTRIS-Dossier.md) |

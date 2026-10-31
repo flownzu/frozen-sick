@@ -48,6 +48,8 @@ Die wiederkehrenden Rituale dieses Workflows liegen als Slash-Commands in `.clau
 | `/encounter` | Encounter gegen das XP-Budget bauen | – |
 | `/was-wenn` | Konsequenzen ableiten, ohne etwas festzulegen | 4 |
 | `/widerspruch` | Wissensbasis auf Inkonsistenzen prüfen | 3, 11 |
+| `/idee` | eine lose Idee als Ticket aufs Ideen-Board legen | 16 |
+| `/ideen` | Ideen-Board nach Labels filtern | 16 |
 
 Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, wenn der DM ihn in eigenen Worten anstößt – „Committe die Session“ bleibt gleichwertig zu `/session-commit`.
 
@@ -75,6 +77,11 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
   - offene Fragen
   - nächster Planungsschritt
   - **PLANNING STATE – NOT CANON**
+
+- Ideen-Board in den GitHub Issues des Repositorys (Abschnitt 16)
+  - lose Plot-Ideen ohne aktiven Planungsstrang, als Tickets mit Labels
+  - verworfene Ideen mit Begründung
+  - **IDEA / DESIGN – NOT CANON**
 
 ### Langfristige Kampagnenstruktur
 
@@ -157,6 +164,7 @@ Außerhalb einer Planungssession wird nicht bei jeder Anfrage der volle Bootstra
 |---|---|
 | Frage, Brainstorming, Ideen ohne Persistenz | was die Frage berührt; `00` sobald der aktuelle Stand eine Rolle spielt |
 | Kreativer Text (Szenen, Vorlesetext, NPC-Stimmen) | `CAMPAIGN_MEMORY.md` + zuständige Fachquelle |
+| Idee ablegen oder suchen (`/idee`, `/ideen`) | Abschnitt 16; zuständige Dossiers nur für Bezüge und Voraussetzungen |
 | Schreiben in eine Datei der Wissensbasis | zuständigen Workflow-Abschnitt (Commit: 8, Session-Commit: 9, Build: 7, `CURRENT_WORK`: 5), Abschnitt 4 und Zielrouting |
 | Planung, Session-Prep | voller Bootstrap wie oben |
 | Live am Spieltisch | Abschnitt 14 und was `/live` nennt |
@@ -173,6 +181,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Was ist tatsächlich passiert? | `02-Recap.md` |
 | Wohin entwickelt sich die Kampagne langfristig? | `01-Kampagnen-Masterplan.md` |
 | Was planen wir gerade konkret? | `CURRENT_WORK.md` bzw. nach Build das aktive Session-Dokument |
+| Welche losen Ideen liegen bereit, welche wurden verworfen? | Ideen-Board, GitHub Issues (Abschnitt 16); nie Kanon |
 | Was ist über VESTRIS fachlich wahr? | `10-Projekt-VESTRIS-Dossier.md` |
 | Was ist über eine Figur fachlich wahr? | jeweiliges SC-Dossier, `19` oder das Dossier unter `npcs/` |
 | Was ist über eine Fraktion oder Institution fachlich wahr (Struktur, Mittel, Mitglieder, Verhältnis zur Gruppe)? | Dossier unter `fraktionen/` |
@@ -267,6 +276,7 @@ Sie beginnt immer deutlich mit:
 - ein zweiter Recap;
 - kopierte NPC-/SC-Profile;
 - ungefilterte Chatprotokolle;
+- lose Ideen ohne aktiven Strang; sie gehören aufs Ideen-Board (Abschnitt 16);
 - die Behauptung, geplante Ereignisse seien bereits geschehen.
 
 ### Automatische Synchronisation
@@ -333,7 +343,8 @@ Für die Session mindestens prüfen:
 - greifbarer Informationsgewinn, Hebel oder Konsequenz;
 - Reaktion mindestens einer Fraktion;
 - Fail Forward;
-- möglicher Übergang / Cliffhanger.
+- möglicher Übergang / Cliffhanger;
+- passende offene Tickets vom Ideen-Board (Abschnitt 16).
 
 Das sind Leitplanken, kein lineares Skript.
 
@@ -370,7 +381,7 @@ Session-Dokumente werden aus HEAD, relevanten Dossiers und der bestätigten Plan
 
 ### Nur die nächste Session
 
-Ein Session-Dokument entsteht nur für die nächste zu spielende Session. Kreative Vorgriffe auf spätere Sessions landen in `CURRENT_WORK.md` in einem Abschnitt „Vorgemerkt: …“, typisiert als IDEA oder DESIGN / PROPOSAL, und nicht als Build. Anlass (11.10.2026): Ein vorgezogener Build setzte eine Szene voraus, die nie gespielt wurde.
+Ein Session-Dokument entsteht nur für die nächste zu spielende Session. Kreative Vorgriffe auf spätere Sessions landen in `CURRENT_WORK.md` in einem Abschnitt „Vorgemerkt: …“, typisiert als IDEA oder DESIGN / PROPOSAL, und nicht als Build. Anlass (11.10.2026): Ein vorgezogener Build setzte eine Szene voraus, die nie gespielt wurde. „Vorgemerkt“ ist für Vorgriffe, an denen schon konkret geplant wird; lose Ideen ohne Termin gehören aufs Ideen-Board (Abschnitt 16).
 
 ### Teilweise gespielte Builds
 
@@ -487,7 +498,8 @@ Wenn der DM sinngemäß sagt **„Committe die Session“**:
 6. Aktives Session-Dokument auf **COMMITTED** setzen.
 7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
 8. Ungespielte Session-Prep niemals nachträglich als geschehen deklarieren. Ungespielte Szenen erhalten den Zusatz `(NICHT GESPIELT)` (Abschnitt 7, „Teilweise gespielte Builds“).
-9. Die Änderungen als ein Git-Commit festschreiben, dessen Message die Session benennt.
+9. Offene Tickets des Ideen-Boards mit Bezug zur Session prüfen (Abschnitt 16): verwendete und hinfällige zum Schließen vorschlagen, `Idee fürs Board` aus den Live-Notizen als Ticket anlegen.
+10. Die Änderungen als ein Git-Commit festschreiben, dessen Message die Session benennt.
 
 ### Zwei Eingangswege
 
@@ -712,6 +724,7 @@ Begründung: Am Tisch ist nicht entscheidbar, was gespielter Kanon wird und was 
 ### Harte Grenzen im Live-Modus
 
 - Keine Änderung an Source-of-Truth-Dokumenten. Auch kein Git-Commit, außer der DM verlangt ihn ausdrücklich.
+- Keine Tickets auf dem Ideen-Board anlegen oder ändern. Ideen gehen mit `Idee fürs Board` in die Live-Notizen.
 - Keine neue DM-Wahrheit setzen. Wenn der DM am Tisch etwas festlegt, wandert es in die Live-Notizen mit dem Vermerk `am Tisch gesetzt`, nicht in die Dossiers.
 - Improvisierte Fakten werden als improvisiert gekennzeichnet, damit beim Session-Commit erkennbar ist, was bewusst entschieden und was nur schnell erfunden wurde.
 - Antworten kurz halten. Am Tisch zählt Tempo; ausführliche Analyse gehört in die Prep.
@@ -736,6 +749,80 @@ Ebenfalls am 08.10.2026 beschloss der DM, Orte, Fraktionen, Religion, Geschichte
 
 Am 10.10.2026 legte der DM ein festes Format für Session-Dokumente fest (Abschnitt 13, „Format für das Seitenpanel“). Anlass war das Seitenpanel am Spieltisch, das Szenen, NPC-Blöcke mit Gesprächsschnipseln und Live-Notizen direkt aus dem Session-Dokument liest. Die Verantwortungen der Dokumente sind unverändert.
 
+Am 31.10.2026 beschloss der DM das Ideen-Board in den GitHub Issues (Abschnitt 16). Anlass: Lose Ideen lagen verteilt in `CURRENT_WORK.md` und einzelnen Dossiers und waren beim Planen nicht nach Figur, Ort oder Art auffindbar. Das Board trägt keine Wahrheit; die Verantwortungen der übrigen Dokumente sind unverändert.
+
 Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
 
 > **Use the system before redesigning the system.**
+
+---
+
+## 16. Ideen-Board (GitHub Issues)
+
+> Commands: `/idee` zum Anlegen, `/ideen` zum Filtern
+
+Lose Plot-Ideen ohne aktiven Planungsstrang liegen als Tickets in den GitHub Issues dieses Repositorys (`flownzu/frozen-sick`, privat). Der DM sieht sie als Board im GitHub-Project „Frozen Sick Planung“; neue Issues kommen über die Auto-add-Regel des Projects automatisch dorthin. Vom DM am 31.10.2026 beschlossen.
+
+### Was das Board ist und was nicht
+
+- Das Board beantwortet nur: **Welche Ideen liegen bereit?** Es ist keine Kanon- und keine Wahrheitsquelle.
+- Jedes Ticket ist `IDEA` oder `DESIGN / PROPOSAL`, nie stärker. Ein offenes, geplantes oder geschlossenes Ticket macht nichts zu Kanon oder DM TRUTH. Was daraus gesetzt wird, läuft über Abschnitt 8 in die zuständige Fachquelle.
+- Fakten über Figuren, Orte, Fraktionen und VESTRIS stehen weiter in den Dossiers. Ein Ticket verlinkt auf das Dossier und kopiert es nicht.
+- Dossiers und `CURRENT_WORK.md` verweisen auf ein Ticket mit vollem Link, `[#<Nummer>](https://github.com/flownzu/frozen-sick/issues/<Nummer>)`, statt die Idee zu wiederholen. Der Inhalt einer Idee steht genau an einer Stelle.
+
+### Was aufs Board gehört
+
+- Szenen-, Encounter-, Twist-, Arc- und Nebenplot-Ideen ohne festen Termin;
+- Ideen, die beim Planen, Spielen oder Nachtragen auftauchen und nicht in die nächste Session gehören;
+- verworfene Ideen, als geschlossenes Ticket mit Begründung, damit sie nicht neu vorgeschlagen werden.
+
+Nicht aufs Board gehört, was schon in Planung ist: Der aktive Strang und „Vorgemerkt“-Blöcke mit ausgearbeiteter Prep bleiben in `CURRENT_WORK.md` (Abschnitt 5 und 7). Ebenfalls nicht aufs Board gehören `DESIGN / PROPOSAL`-Abschnitte über die mögliche Hintergrundwahrheit einer Figur, etwa die SC-Dossiers; sie sind Fachdetail und bleiben im Dossier.
+
+### Lebenszyklus
+
+| Zustand | Bedeutung |
+|---|---|
+| offen, `status:offen` | Idee liegt bereit |
+| offen, `status:in-planung` | in den aktiven Strang übernommen; der Inhalt steht jetzt in `CURRENT_WORK.md` bzw. im Session-Dokument, das Ticket wird nicht parallel gepflegt |
+| geschlossen als *completed* | verwendet; Abschlusskommentar nennt Session-Dokument oder Recap-Eintrag |
+| geschlossen als *not planned* | abgelehnt oder durch das Spiel hinfällig; Abschlusskommentar mit einer Zeile Begründung |
+
+Übernahme in die Planung: Inhalt verdichtet nach `CURRENT_WORK.md` schreiben, dort auf das Ticket verlinken, Ticket auf `status:in-planung` setzen und kommentieren. Fällt eine Idee aus der Planung wieder heraus, geht sie mit dem dann aktuellen Stand zurück auf `status:offen`.
+
+Status ändert Claude nur auf Anweisung des DM oder als vom DM bestätigten Schritt in `/session-prep`, `/session-commit` und `/nachtragen`.
+
+### Labels
+
+Feste Vokabel, damit sich Tags nicht auffächern. Labels entstehen beim ersten Gebrauch.
+
+- **Bezug** – Präfix nach Dossierordner, Slug ist der Dateiname ohne `.md` in Kleinbuchstaben:
+  - `sc:<name>` für SC, ohne Nummer und Präfix, z. B. `sc:faith`, `sc:nym-lueltar`
+  - `npc:<datei>`, z. B. `npc:essek-thelyss`; Lighttrapper ist `npc:folker-lighttrapper`
+  - `ort:<datei>`, `fraktion:<datei>`, `religion:<datei>`, `artefakt:<datei>`, `geschichte:<datei>`
+  - `thema:vestris` für das Projekt selbst
+- **Art** – genau eins: `art:szene`, `art:encounter`, `art:twist`, `art:arc`, `art:nebenplot`
+- **Typ** – genau eins: `typ:idea`, `typ:proposal`
+- **Status** – genau eins, solange offen: `status:offen`, `status:in-planung`
+
+Ein neues Label außerhalb dieser Präfixe nur auf Ansage des DM; dann wird es hier ergänzt.
+
+### Ticket-Inhalt
+
+Vorlage: `.github/ISSUE_TEMPLATE/idee.md`. Titel kurz und konkret. Im Text:
+
+- **Idee** – konkret, im Stil von `CAMPAIGN_MEMORY.md`, Formulierungen des DM übernehmen;
+- **Voraussetzungen** – was im Spiel noch gelten muss, damit die Idee funktioniert (wer lebt, wo die Gruppe ist, was sie noch nicht weiß);
+- **Bezüge** – Links auf die Dossiers;
+- **Herkunft** – Datum und Anlass, mit „(DM, Datum)“ bei Aussagen des DM;
+- **Offene Fragen** – als `OPEN QUESTION`.
+
+Links in Tickets zeigen auf Dateien im Repository (`https://github.com/flownzu/frozen-sick/blob/main/<Pfad>`).
+
+### Einbindung in die Abläufe
+
+- **Session-Planung (Abschnitt 6, Phase C):** offene Tickets nach den Labels der Figuren, Orte und Fraktionen der nächsten Session filtern und passende vorschlagen. Übernommen wird nur, was der DM annimmt.
+- **Session-Commit und Nachtragen (Abschnitt 9):** offene Tickets mit Bezug zur gespielten Session gegen den neuen Stand prüfen. Verwendete und hinfällig gewordene Tickets dem DM zum Schließen vorschlagen, verletzte Voraussetzungen benennen.
+- **Live (Abschnitt 14):** Am Tisch entsteht kein Ticket. Ideen gehen in die Live-Notizen mit dem Vermerk `Idee fürs Board` und werden beim Session-Commit angelegt.
+- **Widerspruchsprüfung:** offene Tickets, deren Voraussetzungen dem HEAD widersprechen, oder Ideen, die zugleich im Ticket und in einer Datei ausgeschrieben stehen.
+
+Ein Ticket ist kein fachlicher Commit und braucht keinen Git-Commit. Ändern sich dabei Dateien (Verweis in `CURRENT_WORK.md`, Dossier), gelten die Git-Regeln wie sonst.

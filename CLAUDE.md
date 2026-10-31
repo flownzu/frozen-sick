@@ -35,6 +35,8 @@ Die wiederkehrenden Rituale des Workflows liegen in `.claude/commands/`:
 | `/encounter` | Encounter gegen das XP-Budget bauen |
 | `/was-wenn` | Konsequenzen ableiten, ohne etwas festzulegen |
 | `/widerspruch` | Wissensbasis auf Inkonsistenzen prüfen |
+| `/idee` | eine lose Idee als Ticket aufs Ideen-Board (GitHub Issues) legen |
+| `/ideen` | Ideen-Board nach Labels filtern |
 
 Die Commands sind Einstiegspunkte, keine eigene Regelquelle. Stößt der DM denselben Ablauf in eigenen Worten an („Committe die Session“), gilt er unverändert.
 
@@ -47,6 +49,7 @@ Die Commands sind Einstiegspunkte, keine eigene Regelquelle. Stößt der DM dens
 - **Nach dem Spiel nur den bestätigten Verlauf übernehmen.** Ungespielte Prep wird niemals nachträglich als geschehen deklariert.
 - **`sessions/` ist keine Kanonquelle.** Gespielter Stand steht in `02-Recap.md`, `00-Kampagnenstatus.md` und den Dossiers. Ein Treffer in einem Session-Dokument kann ungespielte Prep sein; erst Lifecycle und Szenen-Kennzeichnung `(NICHT GESPIELT)` prüfen.
 - **Session-Dokumente nur für die nächste Session.** Vorgriffe auf spätere Sessions gehören als „Vorgemerkt: …“ in `CURRENT_WORK.md`.
+- **Lose Ideen gehören aufs Ideen-Board** (GitHub Issues, `CAMPAIGN_WORKFLOW.md` Abschnitt 16). Ein Ticket ist immer `IDEA` oder `DESIGN / PROPOSAL`, nie Kanon, und kopiert keine Dossier-Fakten.
 - **Zeitstand:** Divergenzpunkt ist der Kriegsausbruch zwischen Empire und Dynasty (kanonisch 3. Fessuran 835 PD). Davor gilt veröffentlichter Kanon als Soft Canon, danach eigene Continuity. Die Mighty Nein existieren nicht, auch nicht ihre Mitglieder einzeln. Details: `CAMPAIGN_WORKFLOW.md` Abschnitt 12.
 - **Sprache:** Die Wissensbasis ist auf Deutsch. Neue Inhalte ebenfalls auf Deutsch schreiben.
 - **Spielwerte der SC** kommen live von D&D Beyond. Bogen-IDs und Abrufweg stehen in `README.md`, Abschnitt „Charakterbögen“.

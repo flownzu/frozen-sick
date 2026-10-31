@@ -15,6 +15,7 @@ Prüfe die Wissensbasis auf Widersprüche. Eingrenzung, falls angegeben: $ARGUME
 6. **Tote Verweise.** Markdown-Links auf nicht existierende Dateien, Verweise auf Workflow-Abschnitte mit falscher Nummer, Command-Tabellen die nicht zu `.claude/commands/` passen, Dossiers unter `npcs/`, `fraktionen/` oder `orte/` ohne Eintrag in ihrer Übersicht `20`–`22` und umgekehrt.
 7. **Typisierungsdrift.** Etwas, das als `DESIGN / PROPOSAL` oder `OPEN QUESTION` eingeführt wurde, wird an anderer Stelle als gesetzt behandelt.
 8. **Linkregeln verletzt.** Wikilinks, Links auf Überschriften-Anker oder Links in Überschriften und Vorlesetext (Abschnitt 13, „Verlinkung“).
+9. **Ideen-Board veraltet.** Ein offenes Ticket (GitHub Issues, Abschnitt 16) setzt etwas voraus, das `00-Kampagnenstatus.md` oder `02-Recap.md` widerspricht; ein Ticket auf `status:in-planung`, dessen Inhalt in `CURRENT_WORK.md` fehlt; eine Idee, die zugleich im Ticket und in einer Datei ausgeschrieben steht.
 
 Für mechanische Prüfungen (Links, Abschnittsnummern, Command-Tabellen, Lifecycle-Felder) nutze `grep` und kleine Shell-Schleifen statt alles zu lesen. Für inhaltliche Widersprüche musst lesen — dann gezielt, nicht das ganze Repo.
 

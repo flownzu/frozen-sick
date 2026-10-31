@@ -19,6 +19,7 @@ Schwerpunkt, falls angegeben: $ARGUMENTS
 - Reaktion mindestens einer Fraktion
 - Fail Forward
 - möglicher Übergang / Cliffhanger
+- passende offene Tickets vom Ideen-Board: nach den Labels der Figuren, Orte und Fraktionen der Session filtern (wie `/ideen`) und Treffer kurz vorschlagen. Nehme ich eines an, wandert der Inhalt nach `CURRENT_WORK.md` und das Ticket auf `status:in-planung` (Abschnitt 16).
 
 Das sind Leitplanken, kein lineares Skript.
 

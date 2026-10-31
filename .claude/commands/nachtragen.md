@@ -41,7 +41,7 @@ Zeig mir die extrahierte Liste, getrennt nach CANON, Spielerwissen, DM TRUTH, im
 
 ## Schritt 4 – Schreiben
 
-Dann exakt wie Abschnitt 9: `02-Recap.md` ergänzen, `00-Kampagnenstatus.md` auf den neuen HEAD, betroffene Dossiers aktualisieren, `01-Kampagnen-Masterplan.md` nur bei Strukturänderung, Spotlight-Verlauf fortschreiben, Lifecycle des Session-Dokuments auf `COMMITTED`, `CURRENT_WORK.md` auf den nächsten Strang.
+Dann exakt wie Abschnitt 9: `02-Recap.md` ergänzen, `00-Kampagnenstatus.md` auf den neuen HEAD, betroffene Dossiers aktualisieren, `01-Kampagnen-Masterplan.md` nur bei Strukturänderung, Spotlight-Verlauf fortschreiben, Lifecycle des Session-Dokuments auf `COMMITTED`, `CURRENT_WORK.md` auf den nächsten Strang. Danach die offenen Tickets des Ideen-Boards mit Bezug zur Session prüfen und mir verwendete oder hinfällige zum Schließen vorschlagen (Abschnitt 16).
 
 Frag dabei ausdrücklich, wer diesmal ein Spotlight hatte — aus einem mündlichen Bericht geht das selten von selbst hervor.
 

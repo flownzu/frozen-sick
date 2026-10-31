@@ -15,6 +15,7 @@ Führe den Session-Commit nach `CAMPAIGN_WORKFLOW.md` Abschnitt 9 aus.
 5. Lifecycle des Session-Dokuments auf `COMMITTED` setzen und den Post-Session-Abschnitt mit dem bestätigten Verlauf füllen.
 6. Den **Spotlight-Verlauf** in `00-Kampagnenstatus.md` fortschreiben: Wer hatte diesmal eine Szene oder Entscheidung von Gewicht? Nur echte Spotlights eintragen, nicht jede Wortmeldung.
 7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
+8. Ideen-Board (Abschnitt 16): offene Tickets mit Bezug zur Session gegen den neuen Stand prüfen. Verwendete (*completed*) und hinfällige (*not planned*) schlägst du mir zum Schließen vor, verletzte Voraussetzungen benennst du. Notizen mit `Idee fürs Board` legst du nach Bestätigung als Ticket an.
 
 **Harte Grenzen.**
 

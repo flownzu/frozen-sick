@@ -38,7 +38,7 @@ Die konkrete Prep der Audienz (Belohnung, Esseks Sending-Frage, Beacon und Nyms 
 - **Was Rosohna erfuhr:** Das Massaker war als Überfall getarnt. Für die Dynasty suchte die Expedition Aeors Beacon und verschwand auf See; Überlebende oder ein Fund sind nicht bekannt.
 - **Zeitpunkt:** einige Zeit zurück, kurz vor Beginn der Kampagne. Einige Zeit danach verstummten die Beacons.
 - **[Leylas](npcs/Leylas-Kryn.md) erkennt [Nym](12-SC-Nym-Lueltar.md) nicht.** Sie kannte die Delegation nur als Liste. Nym gilt in Rosohna als mit der Expedition verschollen.
-- Für eine spätere Resonanzszene vorgemerkt: Laderaum, Dolch und Protokollstimmen (Experimente während des Transports).
+- Resonanzszene für Nym (Laderaum, Dolch, Protokollstimmen): Ideen-Board [#3](https://github.com/flownzu/frozen-sick/issues/3).
 
 ### Offene Fragen nach dem Build
 
@@ -195,14 +195,9 @@ Ergänzend zu den sessionübergreifenden Fragen unten (Entdeckung, Aufenthaltsor
 - [Kharnes](17-SC-Kharne.md) Spieler will bewusst im Hintergrund bleiben. Er spielte vorher [Ryxxar](18-SC-Ryxxar.md); ob er Ryxxar nach der Rettung wieder übernimmt, ist offen.
 - Folge für die Planung: Die Rettung Ryxxars kann sein Wiedereinstieg sein, muss aber auch funktionieren, wenn er bei Kharne bleibt.
 
-## IDEA – Faith an den Hauptplot binden (09.10.2026)
+## Ideen-Board
 
-Vom DM als Idee angenommen, nicht gesetzt. Am 21.10.2026 in der Begründung korrigiert.
-
-- **Warum die Assembly Faith sucht (DM, 21.10.2026):** nur, weil sie in [Salsvault](orte/Eiselcross.md) Assembly-Agenten ausgeschaltet hat. Die Agenten hatten vorher eine Nachricht mit ihrer Personenbeschreibung abgesetzt („Subjekt mit Flügeln“). Von Kult oder Herald weiß bei der [Assembly](fraktionen/Cerberus-Assembly.md) niemand. Die frühere Idee, die Assembly kenne Faith über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md), ist damit verworfen.
-- **Faith als Testfall für [VESTRIS](10-Projekt-VESTRIS-Dossier.md):** Sie hat ihre Bindung gewechselt, von Asmodeus zur [Matron of Ravens](religion/Raven-Queen.md). Die Assembly weiß das nicht; die Idee trägt nur, wenn sie es erfährt.
-- **Izzy als Spiegel:** Vom DM besonders gewünscht. OPEN QUESTION: Der bisherige Anlass (Jagd auf ehemalige Kultmitglieder) entfällt, ein neuer fehlt.
-- **Kein Einstieg in der Audienz** (DM, 21.10.2026). Quorra kennt Faith nicht und liefert kein Zielprofil, das auf sie passt.
+Lose Ideen ohne aktiven Strang liegen seit 31.10.2026 als Tickets in den [GitHub Issues](https://github.com/flownzu/frozen-sick/issues) (Workflow Abschnitt 16). Von hier migriert: [#1 Faith an den Hauptplot binden](https://github.com/flownzu/frozen-sick/issues/1), [#3 Resonanzszene für Nym](https://github.com/flownzu/frozen-sick/issues/3).
 
 ## Offene sessionübergreifende Fragen
 
@@ -237,7 +232,7 @@ Vom DM als Idee angenommen, nicht gesetzt. Am 21.10.2026 in der Begründung korr
 - [x] **Oliver Schreiber:** nicht eingeweiht, ahnt aber, dass etwas nicht stimmt; hält still und beobachtet (DM, 09.10.2026) → [Oliver Schreiber](npcs/Oliver-Schreiber.md)
 - [x] **Syrinlya:** Übernahme durch die Assembly nach dem Ausbruch in Palebank, während die Gruppe nach Salsvault unterwegs war; Gulrim schuftete einen Monat für sie und floh mit Weißbarts Hilfe nach Uthodurn (DM, 09.10.2026) → [Gulrim Shalebrow](npcs/Gulrim-Shalebrow.md), [Eiselcross](orte/Eiselcross.md)
 - [x] **Star Razor:** liegt zerbrochen in Molaesmyr (DM, 09.10.2026) → [Vestiges of Divergence](artefakte/Vestiges-of-Divergence.md)
-- [x] **Querverbindungen:** Dairon/Laisa und Astrid/Eadwulf/Lioras Eltern bleiben bewusst offen (DM, 09.10.2026). IDEA: Dairon könnte im Zuge der Cobalt-Soul-Verfolgung verschleppt worden sein → [Dairon](npcs/Dairon.md)
+- [x] **Querverbindungen:** Dairon/Laisa und Astrid/Eadwulf/Lioras Eltern bleiben bewusst offen (DM, 09.10.2026). Idee zu Dairons Verschleppung auf dem Ideen-Board, [#2](https://github.com/flownzu/frozen-sick/issues/2) → [Dairon](npcs/Dairon.md)
 
 ### D. Widersprüche in der Wissensbasis
 
