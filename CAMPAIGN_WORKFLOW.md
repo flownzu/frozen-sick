@@ -772,6 +772,10 @@ Lose Plot-Ideen ohne aktiven Planungsstrang liegen als Tickets in den GitHub Iss
 
 ### Was aufs Board gehört
 
+Nur **konkrete Ideen mit etwas Struktur**: Es steht fest, wer beteiligt ist, was passiert und wodurch es ausgelöst wird, mit mindestens einem greifbaren Ablauf oder Bild. Ein bloßer Wunsch wie „Figur X soll mehr Gewicht bekommen“ ist noch kein Ticket; er bleibt als `OPEN QUESTION` im aktiven Strang oder im SC-Dossier, bis eine konkrete Idee daraus wird (DM, 31.10.2026).
+
+Dazu gehören:
+
 - Szenen-, Encounter-, Twist-, Arc- und Nebenplot-Ideen ohne festen Termin;
 - Ideen, die beim Planen, Spielen oder Nachtragen auftauchen und nicht in die nächste Session gehören;
 - verworfene Ideen, als geschlossenes Ticket mit Begründung, damit sie nicht neu vorgeschlagen werden.

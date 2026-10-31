@@ -19,4 +19,3 @@
 ## Kampagnenbezug
 
 - Das [Valley Archive](../orte/Zadash.md) ist der Ort, an dem [Teclis](../16-SC-Teclis-Aenerion.md) [Laisa Torven](Laisa-Torven.md) fand. Eine Verbindung zwischen Dairon und Laisa ist nicht gesetzt (bewusst offen, DM 09.10.2026).
-- Idee zu einer Verschleppung im Zuge der Cobalt-Soul-Verfolgung: Ideen-Board, [#2](https://github.com/flownzu/frozen-sick/issues/2). Nicht gesetzt.
