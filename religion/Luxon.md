@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| **Quelle** | Published Exandria canon – soft canon |
-| **Gruppe** | Lesser Idol |
+| **Quelle** | Published Exandria canon – campaign modified |
+| **Gruppe** | Gottheit (Kampagne); im Soft Canon Lesser Idol |
 | **Weitere Namen** | „das Licht“ |
 | **Bereiche** | Licht, Wiedergeburt, Möglichkeit |
 | **Gesinnung** | Neutral |
@@ -18,6 +18,8 @@ Gottheit des Lichts, der Wiedergeburt und der Möglichkeit, verehrt von der [Kry
 
 ## Kampagnenbezug
 
+- **DM-Wahrheit (31.10.2026):** Der Luxon ist in dieser Kampagne eindeutig eine Gottheit. Abweichung vom Soft Canon, der ihn als Lesser Idol führt.
+- **IDEA (DM, 31.10.2026):** Vielleicht ist der Luxon die einzige wirklich wahre Gottheit, uralt und älter als die anderen Götter. Nicht gesetzt.
 - Staatsglaube der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md); Ritual und Prüfung im Tempel des Luxon in [Jigow](../orte/Jigow.md) durch [Vurelis Xol’Daeth](../npcs/Vurelis-Xol-Daeth.md).
 - Bei der ersten Audienz sprach [Leylas](../npcs/Leylas-Kryn.md) über die verstummten Beacons. Im Resonator der Halls of Erudition in [Zadash](../orte/Zadash.md) war ein [Luxon Beacon](../artefakte/Luxon-Beacons.md) gefangen.
 - **DM-Wahrheit:** VESTRIS Phase III lief in luxon-resonanten Strukturen unter [Rosohna](../orte/Rosohna.md); siehe [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md).
