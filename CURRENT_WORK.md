@@ -206,7 +206,7 @@ Vom DM als Richtung genannt, nicht gesetzt.
 - **Power Level (DM, 31.10.2026):** nah an den kanonischen Vestiges. Ein reiner Flavor-Gegenstand ist kein Vestige. Jede Stufe hat eine erkennbare mechanische Identität, die zur Spielweise des SC passt.
 - **Gottheiten je SC (DM, 31.10.2026):** [Nym](12-SC-Nym-Lueltar.md) → [Luxon](religion/Luxon.md), [Kharne](17-SC-Kharne.md) → [Stormlord](religion/Stormlord.md). Weitere Zuordnungen sind Vorschläge.
 - [Kharne](17-SC-Kharne.md) oder [Ryxxar](18-SC-Ryxxar.md): Offen ist, welche der beiden Figuren sein Spieler weiterspielt. Für beide wird vorbereitet.
-- Konkrete Kandidaten liegen als Ticket auf dem [Ideen-Board](https://github.com/flownzu/frozen-sick/issues): Alia [#4](https://github.com/flownzu/frozen-sick/issues/4), Kharne [#5](https://github.com/flownzu/frozen-sick/issues/5), Nym [#6](https://github.com/flownzu/frozen-sick/issues/6), Faith [#7](https://github.com/flownzu/frozen-sick/issues/7), Liora [#8](https://github.com/flownzu/frozen-sick/issues/8). Ryxxar ist in Abstimmung.
+- Konkrete Kandidaten liegen als Ticket auf dem Ideen-Board, gebündelt im Epic [#9](https://github.com/flownzu/frozen-sick/issues/9): Alia [#4](https://github.com/flownzu/frozen-sick/issues/4), Kharne [#5](https://github.com/flownzu/frozen-sick/issues/5), Nym [#6](https://github.com/flownzu/frozen-sick/issues/6), Faith [#7](https://github.com/flownzu/frozen-sick/issues/7), Liora [#8](https://github.com/flownzu/frozen-sick/issues/8). Ryxxar ist in Abstimmung.
 
 ## IDEA – Faith an den Hauptplot binden (09.10.2026)
 

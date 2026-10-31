@@ -804,11 +804,15 @@ Feste Vokabel, damit sich Tags nicht auffächern. Labels entstehen beim ersten G
   - `npc:<datei>`, z. B. `npc:essek-thelyss`; Lighttrapper ist `npc:folker-lighttrapper`
   - `ort:<datei>`, `fraktion:<datei>`, `religion:<datei>`, `artefakt:<datei>`, `geschichte:<datei>`
   - `thema:vestris` für das Projekt selbst
-- **Art** – genau eins: `art:szene`, `art:encounter`, `art:twist`, `art:arc`, `art:nebenplot`
+- **Art** – genau eins: `art:szene`, `art:encounter`, `art:twist`, `art:arc`, `art:nebenplot`, `art:epic`
 - **Typ** – genau eins: `typ:idea`, `typ:proposal`
 - **Status** – genau eins, solange offen: `status:offen`, `status:in-planung`
 
 Ein neues Label außerhalb dieser Präfixe nur auf Ansage des DM; dann wird es hier ergänzt.
+
+### Epics
+
+Ein Epic bündelt zusammengehörige Tickets als Sub-Issues, z. B. „Vestiges für alle SC“. Es trägt `art:epic` und hält nur Überblick und Verweise. Regeln, die schon in `CURRENT_WORK.md` oder einer Fachquelle stehen, verlinkt es, statt sie zu wiederholen. Das Epic wird geschlossen, wenn alle Sub-Issues geschlossen sind oder der Strang aufgegeben wird.
 
 ### Ticket-Inhalt
 
