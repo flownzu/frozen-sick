@@ -195,6 +195,16 @@ Ergänzend zu den sessionübergreifenden Fragen unten (Entdeckung, Aufenthaltsor
 - [Kharnes](17-SC-Kharne.md) Spieler will bewusst im Hintergrund bleiben. Er spielte vorher [Ryxxar](18-SC-Ryxxar.md); ob er Ryxxar nach der Rettung wieder übernimmt, ist offen.
 - Folge für die Planung: Die Rettung Ryxxars kann sein Wiedereinstieg sein, muss aber auch funktionieren, wenn er bei Kharne bleibt.
 
+## Planungsrichtung – Vestiges für alle SC (31.10.2026)
+
+Vom DM als Richtung genannt, nicht gesetzt.
+
+- Jeder SC bekommt mit der Zeit ein [Vestige of Divergence](artefakte/Vestiges-of-Divergence.md), so wie [Teclis](16-SC-Teclis-Aenerion.md) das Fractured Eye of Ioun.
+- **Zeitpunkt:** im Arc, in dem der SC sein Spotlight hat.
+- **Bindung:** Jedes Vestige ist an eine bestimmte Gottheit gebunden. Die Gottheit passt zum Gegenstand und zum Charakter. Teclis' Auge und [Ioun](religion/Knowing-Mentor.md) sind der Referenzfall.
+- Das ist eine Abweichung vom Soft Canon, in dem nicht jedes Vestige an eine Gottheit gebunden ist. Wird sie gesetzt, gehört sie ins Artefaktdossier (Quelle `campaign modified`).
+- Kandidaten je SC sind in Abstimmung. Konkrete Kandidaten kommen als Ticket aufs [Ideen-Board](https://github.com/flownzu/frozen-sick/issues).
+
 ## IDEA – Faith an den Hauptplot binden (09.10.2026)
 
 Vom DM als Idee angenommen, nicht gesetzt. Am 21.10.2026 in der Begründung korrigiert.
