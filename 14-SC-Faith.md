@@ -34,6 +34,8 @@ Unmittelbar danach blieb Faith alleine in Salsvault zurück, um weiter Untote zu
 
 Später auf See wird diese Jagd weiter bestätigt: Ein Angriffstrupp der Assembly suchte explizit nach einem Winged Tiefling, den man lebend in seine Gewalt bringen wollte. Damit ist Faith seit den frühen Kampagnenphasen nicht bloß zufällig in den Konflikt geraten, sondern als identifizierbares Ziel im Netz der Assembly erfasst worden. Gleichzeitig macht der Masterplan sie zur idealen Trägerin eines personalisierten Dilemmas: nicht nur Glaube als Kosmetik, sondern Glaube als Kampfplatz zwischen alter Prägung, neuer Bindung und eigener Moral.
 
+**DM-Wahrheit (21.10.2026, gesetzt 31.10.2026):** Die [Assembly](fraktionen/Cerberus-Assembly.md) sucht Faith ausschließlich wegen der Vorfälle in [Salsvault](orte/Eiselcross.md), wo sie Assembly-Agenten getötet hat. Die Agenten hatten vorher die Nachricht mit ihrer Personenbeschreibung abgesetzt („Subjekt mit Flügeln“). Von Faiths Kult, ihrer Rolle als Herald und ihrem Wechsel vom [Lord of the Hells](religion/Lord-of-the-Hells.md) zur [Matron of Ravens](religion/Raven-Queen.md) weiß bei der Assembly niemand. Eine Verbindung über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit Asmodeus besteht nicht.
+
 ---
 
 # DESIGN / PROPOSAL – mögliche VESTRIS-Verknüpfung
@@ -125,6 +127,6 @@ Faith eskaliert eher geradlinig als hintergründig. Unter Druck wird sie in der 
 
 - Taucht Izzy wieder auf – und wenn ja, als was: Verbündete, Warnung, Zielscheibe oder unbequemer Spiegel?
 - Wie reagiert Faith, wenn [Divine Echo](10-Projekt-VESTRIS-Dossier.md) nicht abstrakt erklärt, sondern an ihr selbst spürbar wird – etwa durch Schweigen, Ausbleiben von Magie oder einen verstörend verzerrten Kontakt zur Matron?
-- Ist das Interesse der [Assembly](fraktionen/Cerberus-Assembly.md) am „Subjekt mit Flügeln“ bloß operative Beutelogik – oder steckt bereits ein tieferes Resonanzprofil dahinter?
+- Erfährt die [Assembly](fraktionen/Cerberus-Assembly.md) von Faiths Bindungswechsel – und wird aus der Jagd wegen Salsvault dann ein tieferes Interesse? (Bisher sucht sie Faith nur wegen Salsvault, siehe DM-Wahrheit oben.)
 - Wird Faith in zukünftigen Akten eher Schutzfigur für andere Aussteiger und Opfer – oder selbst zum Brennpunkt theologischer und metaphysischer Eskalation?
 - Falls Izzy zurückkehrt: Ist sie noch die Person, die Faith einst den Weg aus der Indoktrination gewiesen hat, oder hat auch sie inzwischen einen Preis bezahlt?
