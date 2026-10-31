@@ -203,7 +203,9 @@ Vom DM als Richtung genannt, nicht gesetzt.
 - **Zeitpunkt:** im Arc, in dem der SC sein Spotlight hat.
 - **Bindung:** Jedes Vestige ist an eine bestimmte Gottheit gebunden. Die Gottheit passt zum Gegenstand und zum Charakter. Teclis' Auge und [Ioun](religion/Knowing-Mentor.md) sind der Referenzfall.
 - Das ist eine Abweichung vom Soft Canon, in dem nicht jedes Vestige an eine Gottheit gebunden ist. Wird sie gesetzt, gehört sie ins Artefaktdossier (Quelle `campaign modified`).
-- Kandidaten je SC sind in Abstimmung. Konkrete Kandidaten kommen als Ticket aufs [Ideen-Board](https://github.com/flownzu/frozen-sick/issues).
+- **Gottheiten je SC (DM, 31.10.2026):** [Nym](12-SC-Nym-Lueltar.md) → [Luxon](religion/Luxon.md), [Kharne](17-SC-Kharne.md) → [Stormlord](religion/Stormlord.md). Weitere Zuordnungen sind Vorschläge.
+- [Kharne](17-SC-Kharne.md) oder [Ryxxar](18-SC-Ryxxar.md): Offen ist, welche der beiden Figuren sein Spieler weiterspielt. Für beide wird vorbereitet.
+- Konkrete Kandidaten liegen als Ticket auf dem [Ideen-Board](https://github.com/flownzu/frozen-sick/issues): Alia [#4](https://github.com/flownzu/frozen-sick/issues/4). Für die übrigen SC sind die Kandidaten noch in Abstimmung.
 
 ## IDEA – Faith an den Hauptplot binden (09.10.2026)
 
