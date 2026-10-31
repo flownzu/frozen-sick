@@ -194,14 +194,6 @@ Ergänzend zu den sessionübergreifenden Fragen unten (Entdeckung, Aufenthaltsor
 - [Kharnes](17-SC-Kharne.md) Spieler will bewusst im Hintergrund bleiben. Er spielte vorher [Ryxxar](18-SC-Ryxxar.md); ob er Ryxxar nach der Rettung wieder übernimmt, ist offen.
 - Folge für die Planung: Die Rettung Ryxxars kann sein Wiedereinstieg sein, muss aber auch funktionieren, wenn er bei Kharne bleibt.
 
-## Ideen-Board
-
-Lose Ideen ohne aktiven Strang liegen in den [GitHub Issues](https://github.com/flownzu/frozen-sick/issues) (Workflow Abschnitt 16), nicht hier. Am 31.10.2026 von hier verschoben:
-
-- Vestiges für alle SC, mit Rahmen und Tickets je SC: Epic [#9](https://github.com/flownzu/frozen-sick/issues/9)
-- Faith an den Hauptplot binden: als Kontext in [#7](https://github.com/flownzu/frozen-sick/issues/7)
-- Resonanzszene für Nym: [#3](https://github.com/flownzu/frozen-sick/issues/3)
-
 ## Offene sessionübergreifende Fragen
 
 - [Ryxxars](18-SC-Ryxxar.md) genaue Entdeckung, physischer Aufenthaltsort innerhalb der Phasenanlage, Ablauf der Gefangensetzung und konkrete Befreiungsmechanik.

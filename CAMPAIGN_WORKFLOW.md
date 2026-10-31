@@ -812,7 +812,7 @@ Ein neues Label außerhalb dieser Präfixe nur auf Ansage des DM; dann wird es h
 
 ### Epics
 
-Ein Epic bündelt zusammengehörige Tickets als Sub-Issues, z. B. „Vestiges für alle SC“. Es trägt `art:epic` und hält den Rahmen des Ideenstrangs, also vom DM genannte Leitplanken, die noch nicht gesetzt sind, sowie den Überblick über die Sub-Issues. In `CURRENT_WORK.md` steht dazu nur ein Verweis. Was in einer Fachquelle gesetzt ist, verlinkt das Epic, statt es zu wiederholen. Das Epic wird geschlossen, wenn alle Sub-Issues geschlossen sind oder der Strang aufgegeben wird.
+Ein Epic bündelt zusammengehörige Tickets als Sub-Issues, z. B. „Vestiges für alle SC“. Es trägt `art:epic` und hält den Rahmen des Ideenstrangs, also vom DM genannte Leitplanken, die noch nicht gesetzt sind, sowie den Überblick über die Sub-Issues. In `CURRENT_WORK.md` steht dazu nichts, solange kein Ticket daraus in Planung ist. Was in einer Fachquelle gesetzt ist, verlinkt das Epic, statt es zu wiederholen. Das Epic wird geschlossen, wenn alle Sub-Issues geschlossen sind oder der Strang aufgegeben wird.
 
 ### Ticket-Inhalt
 
