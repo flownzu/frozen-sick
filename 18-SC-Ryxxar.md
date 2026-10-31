@@ -7,6 +7,7 @@
 | **Primärkonflikt** | Anerkennung und Neugier vs. Verantwortung und die Folgen seiner Experimente |
 | **Aktuelle Funktion** | Vermisst seit ein bis zwei Wochen; zuvor [Essek](npcs/Essek-Thelyss.md) bei den Untersuchungen der Tunnelanlagen unter Rosohna eng zugeteilt. |
 | **Operativer Wert** | Analyse, Alchemie, Tüftelei, Mustererkennung, instinktive Problemlösung |
+| **Klasse** | Artificer (Alchemist): braut Tränke, um sie selbst zu trinken oder mit *Catapult* auf Gegner zu schleudern (DM, 31.10.2026) |
 | **DM-Hinweis** | Aktuell vermisst; der weitere Ryxxar-/Essek-Arc wird im Masterplan geführt. |
 
 # 1. Kurzprofil
