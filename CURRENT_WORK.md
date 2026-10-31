@@ -38,7 +38,6 @@ Die konkrete Prep der Audienz (Belohnung, Esseks Sending-Frage, Beacon und Nyms 
 - **Was Rosohna erfuhr:** Das Massaker war als Überfall getarnt. Für die Dynasty suchte die Expedition Aeors Beacon und verschwand auf See; Überlebende oder ein Fund sind nicht bekannt.
 - **Zeitpunkt:** einige Zeit zurück, kurz vor Beginn der Kampagne. Einige Zeit danach verstummten die Beacons.
 - **[Leylas](npcs/Leylas-Kryn.md) erkennt [Nym](12-SC-Nym-Lueltar.md) nicht.** Sie kannte die Delegation nur als Liste. Nym gilt in Rosohna als mit der Expedition verschollen.
-- Resonanzszene für Nym (Laderaum, Dolch, Protokollstimmen): Ideen-Board [#3](https://github.com/flownzu/frozen-sick/issues/3).
 
 ### Offene Fragen nach dem Build
 
@@ -195,27 +194,13 @@ Ergänzend zu den sessionübergreifenden Fragen unten (Entdeckung, Aufenthaltsor
 - [Kharnes](17-SC-Kharne.md) Spieler will bewusst im Hintergrund bleiben. Er spielte vorher [Ryxxar](18-SC-Ryxxar.md); ob er Ryxxar nach der Rettung wieder übernimmt, ist offen.
 - Folge für die Planung: Die Rettung Ryxxars kann sein Wiedereinstieg sein, muss aber auch funktionieren, wenn er bei Kharne bleibt.
 
-## Planungsrichtung – Vestiges für alle SC (31.10.2026)
+## Ideen-Board
 
-Vom DM als Richtung genannt, nicht gesetzt.
+Lose Ideen ohne aktiven Strang liegen in den [GitHub Issues](https://github.com/flownzu/frozen-sick/issues) (Workflow Abschnitt 16), nicht hier. Am 31.10.2026 von hier verschoben:
 
-- Jeder SC bekommt mit der Zeit ein [Vestige of Divergence](artefakte/Vestiges-of-Divergence.md), so wie [Teclis](16-SC-Teclis-Aenerion.md) das Fractured Eye of Ioun.
-- **Zeitpunkt:** im Arc, in dem der SC sein Spotlight hat.
-- **Bindung:** Jedes Vestige ist an eine bestimmte Gottheit gebunden. Die Gottheit passt zum Gegenstand und zum Charakter. Teclis' Auge und [Ioun](religion/Knowing-Mentor.md) sind der Referenzfall.
-- Das ist eine Abweichung vom Soft Canon, in dem nicht jedes Vestige an eine Gottheit gebunden ist. Wird sie gesetzt, gehört sie ins Artefaktdossier (Quelle `campaign modified`).
-- **Power Level (DM, 31.10.2026):** nah an den kanonischen Vestiges. Ein reiner Flavor-Gegenstand ist kein Vestige. Jede Stufe hat eine erkennbare mechanische Identität, die zur Spielweise des SC passt.
-- **Gottheiten je SC (DM, 31.10.2026):** [Nym](12-SC-Nym-Lueltar.md) → [Luxon](religion/Luxon.md), [Kharne](17-SC-Kharne.md) → [Stormlord](religion/Stormlord.md). Weitere Zuordnungen sind Vorschläge.
-- [Kharne](17-SC-Kharne.md) oder [Ryxxar](18-SC-Ryxxar.md): Offen ist, welche der beiden Figuren sein Spieler weiterspielt. Für beide wird vorbereitet.
-- Konkrete Kandidaten liegen als Ticket auf dem Ideen-Board, gebündelt im Epic [#9](https://github.com/flownzu/frozen-sick/issues/9): Alia [#4](https://github.com/flownzu/frozen-sick/issues/4), Kharne [#5](https://github.com/flownzu/frozen-sick/issues/5), Nym [#6](https://github.com/flownzu/frozen-sick/issues/6), Faith [#7](https://github.com/flownzu/frozen-sick/issues/7), Liora [#8](https://github.com/flownzu/frozen-sick/issues/8). Ryxxar ist in Abstimmung.
-
-## IDEA – Faith an den Hauptplot binden (09.10.2026)
-
-Vom DM als Idee angenommen, nicht gesetzt. Am 21.10.2026 in der Begründung korrigiert.
-
-- **Warum die Assembly Faith sucht (DM, 21.10.2026):** nur, weil sie in [Salsvault](orte/Eiselcross.md) Assembly-Agenten ausgeschaltet hat. Die Agenten hatten vorher eine Nachricht mit ihrer Personenbeschreibung abgesetzt („Subjekt mit Flügeln“). Von Kult oder Herald weiß bei der [Assembly](fraktionen/Cerberus-Assembly.md) niemand. Die frühere Idee, die Assembly kenne Faith über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md), ist damit verworfen.
-- **Faith als Testfall für [VESTRIS](10-Projekt-VESTRIS-Dossier.md):** Sie hat ihre Bindung gewechselt, von Asmodeus zur [Matron of Ravens](religion/Raven-Queen.md). Die Assembly weiß das nicht; die Idee trägt nur, wenn sie es erfährt.
-- **Izzy als Spiegel:** Vom DM besonders gewünscht. OPEN QUESTION: Der bisherige Anlass (Jagd auf ehemalige Kultmitglieder) entfällt, ein neuer fehlt.
-- **Kein Einstieg in der Audienz** (DM, 21.10.2026). Quorra kennt Faith nicht und liefert kein Zielprofil, das auf sie passt.
+- Vestiges für alle SC, mit Rahmen und Tickets je SC: Epic [#9](https://github.com/flownzu/frozen-sick/issues/9)
+- Faith an den Hauptplot binden: als Kontext in [#7](https://github.com/flownzu/frozen-sick/issues/7)
+- Resonanzszene für Nym: [#3](https://github.com/flownzu/frozen-sick/issues/3)
 
 ## Offene sessionübergreifende Fragen
 
