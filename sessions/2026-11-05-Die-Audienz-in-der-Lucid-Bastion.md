@@ -378,12 +378,13 @@ Essek flieht nicht während der Audienz und greift niemanden an. Ohne konkreten 
 - [ ] Nyms Flashback (Vorlesetext unten), kurze Ohnmacht.
 - [ ] Reaktionen im Raum. Essek schaut zur Wand mit den Beacons.
 - [ ] Wenn Nym erzählt, dass der Beacon auf ihn reagiert hat: Quorras Reaktion (nur auf Nachfrage).
+- [ ] Sobald klar ist, dass Aeors Beacon in Zadash missbraucht wurde und das die Beacons verstummen ließ: Leylas’ Sorge um die Consecution.
 
 ### NPC – Leylas Kryn
 
 - **Dossier:** [Leylas Kryn](../npcs/Leylas-Kryn.md)
-- **Motivation in dieser Szene:** Verstehen, woher der Beacon kam und wo er jetzt ist.
-- **Was weiß der NPC?** Die Krone schickte vor einiger Zeit eine Delegation nach Eiselcross, um den Beacon Aeors zu suchen. Ihr Schiff kehrte nie zurück; man vermutete einen Überfall. Vom Fund wusste niemand. Einige Zeit danach begannen die Beacons zu verstummen.
+- **Motivation in dieser Szene:** Verstehen, woher der Beacon kam und wo er jetzt ist. Sobald sie begreift, dass es Aeors Beacon war: herausfinden, ob die Assembly die Beacons erneut zum Schweigen bringen kann.
+- **Was weiß der NPC?** Die Krone schickte vor einiger Zeit eine Delegation nach Eiselcross, um den Beacon Aeors zu suchen. Ihr Schiff kehrte nie zurück; man vermutete einen Überfall. Vom Fund wusste niemand. Einige Zeit danach begannen die Beacons zu verstummen. Solange sie schwiegen, starben gebundene Kryn; ob deren Seelen zurückgekehrt sind, zeigt sich erst in Jahren, wenn die Kinder dieser Zeit in die Anamnesis kommen oder nicht. Sie fürchtet einen zweiten Angriff auf den Luxon, diesmal im Krieg.
 - **Was verschweigt oder versteht der NPC nicht?** Sie nennt keine Namen aus der Delegation. Sie erkennt Nym nicht.
 - **Stimme:** Wird leiser, nicht lauter, wenn es ernst wird.
 
@@ -426,6 +427,28 @@ Essek flieht nicht während der Audienz und greift niemanden an. Ohne konkreten 
 *Regie:* Sie sieht ihn lange an. Sie erkennt ihn nicht.
 
 > „Ich lasse die Liste der Delegation heraussuchen.“
+
+**Wenn klar ist, dass Aeors Beacon missbraucht wurde**
+
+*Auslöser:* Nyms Flashback ist vorbei, und der Zusammenhang liegt auf dem Tisch: Es war der Beacon der Delegation, und sein Missbrauch in Zadash ließ die übrigen verstummen. Das kann Esseks Satz „Wer einen auszehrt, stört alle“ sein, eine Erklärung der Gruppe oder Leylas’ eigener Schluss.
+
+*Regie:* Sie sieht zur Wand, hinter der die Beacons der Bastion stehen.
+
+> „Wir haben diesen Beacon gesucht, damit er bei uns ist. Und sie haben ihn benutzt, um die übrigen zum Schweigen zu bringen.“
+
+> „Solange sie geschwiegen haben, sind Kryn gestorben. Alte, Kranke, Wachen an der Grenze. Alle gebunden. Sie haben ihr Leben lang darauf vertraut, dass sie zurückkehren.“
+
+> „Ob sie zurückgekehrt sind, werden wir erst wissen, wenn die Kinder dieser Zeit alt genug sind, um sich zu erinnern. Oder wenn sie es nicht tun.“
+
+**Wenn die Gruppe fragt, ob die Gefahr vorbei ist**
+
+> „Die Beacons erholen sich. Man spürt es in diesem Raum. Aber die Assembly hat ihn noch. Was sie einmal getan hat, kann sie wieder tun. Und diesmal sterben meine Leute an einer Front.“
+
+**Wenn die Gruppe Divine Echo erklärt oder erwähnt**
+
+> „Eine Waffe gegen das Band zwischen Gläubigem und Gott. Und sie haben sie an einem Stück des Luxon erprobt.“
+
+*Regie:* Leiser, nicht lauter.
 
 ### NPC – Essek Thelyss
 
@@ -553,7 +576,7 @@ Auslöser: Leylas sagt „Sie haben ihn gefunden.“ Nym ist in der Bastion, nah
 ### Fraktion / Clock
 
 - Essek: Misstrauen gegenüber der Assembly wächst. Kein Stufenwechsel.
-- [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md): Leylas weiß jetzt, dass die Assembly ihren verlorenen Beacon besitzt. Konsequenz außerhalb dieser Session.
+- [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md): Leylas weiß jetzt, dass die Assembly ihren verlorenen Beacon besitzt. Sie sieht darin eine akute Bedrohung für die Consecution während des Krieges. Konsequenz außerhalb dieser Session.
 
 ### Übergang
 
