@@ -41,16 +41,36 @@ Jede Szene enthält die Informationen dort, wo sie am Tisch gebraucht werden. De
 - **Szene endet, wenn:**
 - **Foundry:** Szene „<Szenenname in Foundry>“ · Musik „<Playlist>“ · Dunkelheit <0–1>
 
-### Vorlesetext / Szenenbeschreibung
+### Ablauf
 
-> Optionaler atmosphärischer Text für den Einstieg in die Szene.
+- [ ] **<Beat 1, z. B. Ankunft>**
 
-### Ablauf / Beats
+> <Vorlesetext für den Einstieg: Licht, Geräusche, Gerüche, auffällige Personen.>
 
-- [ ] <Beat 1>
-- [ ] <Beat 2>
-- [ ] <Beat 3>
-- [ ] <Optionaler Beat>
+*Regie:* <Was der DM tut oder beachtet.>
+
+<NPC>:
+
+> „<Was der NPC hier ohnehin sagt>“
+
+- [ ] **<Beat 2, z. B. Auftritt eines NPC>**
+
+> <Kurzer Vorlesetext für den Auftritt.>
+
+**<Skill> auf <Ziel>:**
+- **bis 11:** <Ergebnis>
+- **12–16:** <Ergebnis>
+- **17+:** <Ergebnis>
+
+*Regie:* <Reaktionen auf Fragen der Gruppe im NPC-Block.>
+
+- [ ] **<Beat 3>** (<optional: Bedingung, z. B. wenn die Gruppe X anspricht>)
+
+**a) <Weg A>.** <Reaktion und Folge.>
+
+**b) <Weg B>.** <Reaktion und Folge.>
+
+- [ ] **<Übergang>** → Szene <N+1>
 
 ### NPC – <Name>
 
@@ -62,13 +82,13 @@ Jede Szene enthält die Informationen dort, wo sie am Tisch gebraucht werden. De
 - **Was verändert seine Haltung?**
 - **Stimme:**
 
-**<Situation, z. B. Begrüßung>**
+**<Situation, z. B. Wenn die Gruppe X anspricht>**
 
 > „<Gesprächsschnipsel>“
 
 *Regie:* <optional: Geste, Pause, Reaktion>
 
-**<Situation, z. B. Wenn die Gruppe X anspricht>**
+**<Situation, z. B. Wenn die Gruppe Y fragt>**
 
 > „<Gesprächsschnipsel>“
 
@@ -78,6 +98,8 @@ Jede Szene enthält die Informationen dort, wo sie am Tisch gebraucht werden. De
 - [ ] <Alternative Quelle für denselben wichtigen Hinweis, falls nötig>
 
 ### Checks & Mechaniken
+
+Nur für Proben ohne festen Moment im Ablauf, Encounter-Mechaniken und Stat Blocks. Entfällt, wenn alles im Ablauf steht.
 
 - <Skill / Situation> – DC <X> → Erfolg: <Folge> | Fehlschlag / Preis: <Folge> | Fail Forward: <wie es weitergeht>
 - Encounter Objective / besondere Regel nur, wenn in dieser Szene relevant.

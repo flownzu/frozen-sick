@@ -418,8 +418,7 @@ Session-Dokumente sind **szenenzentriert** aufgebaut. Außerhalb der Szenen blei
 Jede vorbereitete Szene enthält direkt an Ort und Stelle die Informationen, die der DM dort benötigt:
 
 - kompakter Block „Auf einen Blick“ mit Ort, Trigger, Konflikt und Endbedingung;
-- Vorlesetext / Szenenbeschreibung, wenn sinnvoll;
-- **abhakbare Ablauf-Beats**;
+- **Ablauf**: die Szene in Spielreihenfolge, gegliedert in abhakbare Beats (siehe unten);
 - NPC-Quick-References für die in dieser Szene auftretenden NPCs;
 - Secrets & Clues, möglichst abhakbar;
 - Checks, DCs, Encounter-Mechaniken und ggf. Stat Blocks;
@@ -430,6 +429,18 @@ Jede vorbereitete Szene enthält direkt an Ort und Stelle die Informationen, die
 - kurze Live-Notizen zur Szene.
 
 Globale Sammelkapitel für NPCs, Secrets & Clues, DCs, Fail Forward, Spotlights oder Fraktionsreaktionen werden vermieden, wenn die Information einer konkreten Szene zugeordnet werden kann. Dadurch soll der DM während einer laufenden Szene möglichst nicht im Dokument springen müssen.
+
+#### Der Abschnitt „Ablauf“
+
+Der Ablauf erzählt die Szene von oben nach unten so, wie sie am Tisch passiert. Vorlesetext und Beats stehen nicht getrennt nebeneinander, sondern sind ineinander gefädelt (DM, 05.11.2026):
+
+- Jeder Beat ist eine Checklisten-Zeile mit fettem Kurztitel, z. B. `- [ ] **Essek kommt**`, optional mit Bedingung in Klammern („wenn die Gruppe es anspricht“, „nur auf Nachfrage“).
+- Darunter in Spielreihenfolge: Vorlesetext als Blockquote, wer was sagt (Sprecher in einer kurzen Zeile, z. B. „Taz’na:“, dann der Satz als Blockquote), `*Regie:*`-Zeilen für Gesten, Pausen und DM-Hinweise, und die Probe genau an der Stelle, an der sie fällig wird, mit Ergebnisbereichen.
+- Auch Auftritte und Übergänge bekommen einen kurzen Vorlesetext, nicht nur der Szeneneinstieg.
+- Verzweigungen, die zum Kern der Szene gehören, stehen als benannte Wege im Ablauf (a/b/c), jeweils mit Reaktion und Folge.
+- Was ohnehin passiert, steht nur im Ablauf. Die NPC-Blöcke behalten Profil, Haltung, Stimme und die **reaktiven** Schnipsel („Wenn die Gruppe …“); der Ablauf verweist bei Bedarf darauf. Proben, die im Ablauf stehen, werden nicht in „Checks & Mechaniken“ wiederholt; der Abschnitt bleibt nur für Proben ohne festen Moment.
+- Secrets & Clues bleiben als kurze abhakbare Liste dessen, was die Gruppe erfahren kann.
+- NPCs sprechen nur dort von sich aus, wo es zu ihrer Figur passt. Stille Figuren bekommen Regie statt Text.
 
 Der Cold Open ist keine Sonderstruktur, sondern normalerweise die erste Szene und folgt demselben Aufbau.
 
@@ -686,7 +697,8 @@ Das Seitenpanel liest das Session-Dokument des Active Builds und bietet daraus a
 
 - **Szene:** Überschrift `## Szene <N> – <Titel>`. Unter ihr stehen alle Unterabschnitte der Szene als `###`.
 - **Foundry-Zeile:** in „Auf einen Blick“ optional `- **Foundry:** Szene „<Szenenname in Foundry>“ · Musik „<Playlist>“ · Dunkelheit <0–1>`. Jeder Teil darf fehlen. Beim Szenenstart wechselt das Panel zuerst nur die Ansicht des DM auf die Karte, startet die Playlist und setzt die Dunkelheit. Die Spieler holt der DM mit „Spieler hierher holen“ nach.
-- **NPC-Block:** je relevantem NPC ein eigener Abschnitt `### NPC – <Name>`, darunter zuerst `- **Dossier:** [<Name>](../npcs/<Datei>.md)`, dann Haltung und Stimme. Die Gesprächsschnipsel des NPCs stehen **in diesem Block**, nicht in einem getrennten Abschnitt „Dialoghilfe“: je Situation eine fette Zeile, darunter der Schnipsel als Blockquote, optional eine Zeile `*Regie:* …`. Das Panel zeigt den Block bis zur nächsten `###`-Überschrift vollständig an.
+- **NPC-Block:** je relevantem NPC ein eigener Abschnitt `### NPC – <Name>`, darunter zuerst `- **Dossier:** [<Name>](../npcs/<Datei>.md)`, dann Haltung und Stimme. Die reaktiven Gesprächsschnipsel des NPCs stehen **in diesem Block**, nicht in einem getrennten Abschnitt „Dialoghilfe“: je Situation eine fette Zeile, darunter der Schnipsel als Blockquote, optional eine Zeile `*Regie:* …`. Was der NPC ohnehin sagt, steht im Ablauf (Abschnitt 7).
+- **Ablauf:** Der Abschnitt heißt `### Ablauf`; das Panel bietet seine Checklisten-Zeilen zum Abhaken an. Das Panel zeigt den Block bis zur nächsten `###`-Überschrift vollständig an.
 - **Live-Notizen:** jede Szene endet mit `### Live-Notizen`. Das Panel hängt dort unter `- **Protokoll:**` die Mitschrift mit Uhrzeit an. Ohne gestartete Szene landet sie in „Sessionweite Notizen“.
 
 Ältere Dokumente ohne NPC-Blöcke funktionieren eingeschränkt: Das Panel bietet dann nur die in der Szene verlinkten Dossiers und den Szenentext an.
