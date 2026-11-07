@@ -2040,6 +2040,10 @@ War die Clock schon früh auf 2 (Essek seit dem Nachmittag fort):
 
 *Regie:* **Prep-Grenze:** Welche Anordnungen Leylas trifft (Fahndung, Anklage, was mit Haus Thelyss geschieht), ist nicht vorbereitet. Hier endet die Session.
 
+- [ ] **Stufenaufstieg auf 7** (nach Spielende)
+
+*Regie:* Nur wenn Ryxxar gerettet wurde. Meilenstein „Abschluss von Akt V“ laut Masterplan. Erst nach der letzten Szene ansagen, nicht vorher. Übernimmt Christopher Ryxxar, kommt dessen Bogen von Stufe 4 auf 7.
+
 ### NPC – Leylas Kryn
 
 - **Dossier:** [Leylas Kryn](../npcs/Leylas-Kryn.md)
