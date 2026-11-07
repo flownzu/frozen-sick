@@ -2,7 +2,7 @@
 
 > **PLANNING STATE – NOT CANON**
 >
-> **Active Build:** [sessions/2026-11-08-Die-Audienz-in-der-Lucid-Bastion.md](sessions/2026-11-08-Die-Audienz-in-der-Lucid-Bastion.md)
+> **Active Build:** [sessions/2026-11-08-Die-Audienz-und-die-Phasenkapsel.md](sessions/2026-11-08-Die-Audienz-und-die-Phasenkapsel.md)
 >
 > **Lifecycle:** PREP
 >
@@ -26,9 +26,9 @@ Am 11.10.2026 wurde der vorgezogene Rettungs-Build zurück in die Planung geholt
 
 Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Vereth.md) und den Wachen [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk die [Lucid Bastion](orte/Rosohna.md) betreten; die Audienz hat noch nicht begonnen. [Essek](npcs/Essek-Thelyss.md) nimmt auf eigenen Vorschlag mit [Leylas’](npcs/Leylas-Kryn.md) Erlaubnis teil; er war seit seinem Besuch nicht mehr bei der Gruppe. Die Gruppe will ihn beobachten und fragen, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Sending kontaktiert hat, ihn aber ohne handfeste Beweise nicht beschuldigen. Ryxxars Warnung kennt nur die Gruppe. Alle haben eine volle Rast hinter sich und eine eigene Kopie von [Lioras](15-SC-Liora.md) Unterlagen. Esseks Suchberichte stehen aus.
 
-## Active Build: Die Audienz in der Lucid Bastion
+## Active Build: Die Audienz und die Phasenkapsel
 
-> **Active Build:** [sessions/2026-11-08-Die-Audienz-in-der-Lucid-Bastion.md](sessions/2026-11-08-Die-Audienz-in-der-Lucid-Bastion.md) · **Lifecycle:** PREP · geplant für 08.11.2026 (vom 05.11. vertagt)
+> **Active Build:** [sessions/2026-11-08-Die-Audienz-und-die-Phasenkapsel.md](sessions/2026-11-08-Die-Audienz-und-die-Phasenkapsel.md) · **Lifecycle:** PREP · geplant für 08.11.2026 (vom 05.11. vertagt)
 
 Die konkrete Prep (Audienz, Abstieg, Anker, Ryxxars Rettung, Einsturz, Malriks Sending, Esseks Brief) steht ab jetzt nur im Session-Dokument. Änderungen dort vornehmen, nicht hier.
 

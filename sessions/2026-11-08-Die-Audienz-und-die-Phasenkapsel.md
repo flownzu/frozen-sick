@@ -1,4 +1,4 @@
-# SESSION – Die Audienz in der Lucid Bastion
+# SESSION – Die Audienz und die Phasenkapsel
 
 > **PREP – NOT CANON**
 >
