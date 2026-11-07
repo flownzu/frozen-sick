@@ -1283,7 +1283,7 @@ Die Schreiberin, als sie das Siegel sieht:
 
 Inhalt:
 - Ein **Dienstsiegel von Phase III** aus Messing, mit Personalnummer. Ein Beweisstück, das direkt in die Anlage unter Rosohna zeigt.
-- Eine **Spell Bottle** (*Explorer’s Guide to Wildemount* S. 269, **legendary, requires attunement**; in Foundry unter „DDB Items“): speichert einen Zauber bis Grad 5. Wer sie hält, kann ihn wirken, mit Slot-Grad, DC und Angriffsbonus des ursprünglichen Wirkers. Leer kann man sie als Reaction öffnen, wenn innerhalb von 60 ft gezaubert wird: Zauber bis Grad 3 werden ohne Probe eingefangen, höhere mit Intelligence-Check gegen DC 10 + Grad. Darin ist noch ein Zauber: **Haste**, blauer Dunst in der Flasche.
+- Eine **angeknackste Spell Bottle** (nach *Explorer’s Guide to Wildemount* S. 269, angepasst; in Foundry als „Spell Bottle (angeknackst)“ im Ordner „Beute – Audienz und Phasenkapsel“). Kein Attunement. Speichert einen Zauber bis Grad 5; wer sie hält, wirkt ihn mit den Werten des ursprünglichen Wirkers. Leer als Reaction öffnen fängt einen Zauber innerhalb von 60 ft ein (bis Grad 3 ohne Probe, höher mit Intelligence-Check gegen DC 10 + Grad). **5 Charges, keine Erholung:** Freisetzen oder Einfangen kostet je 1, Hineinwirken nichts; bei 0 zerspringt sie. Darin ist noch ein Zauber: **Haste**, blauer Dunst in der Flasche.
 
 - [ ] **Liora erkennt die Anlage**
 
