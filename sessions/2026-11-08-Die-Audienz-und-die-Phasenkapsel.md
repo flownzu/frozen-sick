@@ -1283,7 +1283,7 @@ Die Schreiberin, als sie das Siegel sieht:
 
 Inhalt:
 - Ein **Dienstsiegel von Phase III** aus Messing, mit Personalnummer. Ein Beweisstück, das direkt in die Anlage unter Rosohna zeigt.
-- Eine **Spell Bottle** (*Explorer’s Guide to Wildemount*, rare): Sie speichert einen Zauber bis Grad 5 und gibt ihn als Action wieder frei, mit den Werten des ursprünglichen Wirkers. Darin ist noch ein Zauber: **Haste**. Wortlaut vor dem Spiel im Foundry-Kompendium prüfen.
+- Eine **Spell Bottle** (*Explorer’s Guide to Wildemount* S. 269, **legendary, requires attunement**; in Foundry unter „DDB Items“): speichert einen Zauber bis Grad 5. Wer sie hält, kann ihn wirken, mit Slot-Grad, DC und Angriffsbonus des ursprünglichen Wirkers. Leer kann man sie als Reaction öffnen, wenn innerhalb von 60 ft gezaubert wird: Zauber bis Grad 3 werden ohne Probe eingefangen, höhere mit Intelligence-Check gegen DC 10 + Grad. Darin ist noch ein Zauber: **Haste**, blauer Dunst in der Flasche.
 
 - [ ] **Liora erkennt die Anlage**
 
@@ -1747,14 +1747,14 @@ Ryxxar, zuerst:
 
 *Regie:* Für ihn waren es Minuten. Die Antwort „zwei Wochen“ trifft ihn. Er braucht einen Moment.
 
-*Regie:* **Christopher entscheidet selbst**, ob er Ryxxar wieder übernimmt. Bis die Gruppe aus der Anlage heraus ist, spielt der DM Ryxxar. Den Wechsel im ruhigen Moment danach anbieten (Szene 15 oder 16).
+*Regie:* Ryxxars Bogen in Foundry steht auf Stufe 4 (die Gruppe ist auf 6). Als NPC reicht er so; für eine Übernahme durch Christopher vorher auf D&D Beyond hochstufen. **Christopher entscheidet selbst**, ob er Ryxxar wieder übernimmt. Bis die Gruppe aus der Anlage heraus ist, spielt der DM Ryxxar. Den Wechsel im ruhigen Moment danach anbieten (Szene 15 oder 16).
 
 - [ ] **Beute und Beweise**
 
 *Regie:* Wenige Minuten. Was die Gruppe jetzt einsteckt, hat sie. Was liegen bleibt, liegt gleich unter dem Einsturz.
 
 - **Ryxxars Notizbuch und das halb volle Probengefäß.** Er will beides zuerst.
-- **Die Speicherkristalle** (wenn heil): Esseks Ladesignatur, also ein Beweisstück. Homebrew-Beute: **Esseks Speicherkristall** (uncommon, attunement nein). Einmal pro Long Rest als Action: einen verbrauchten Spell Slot bis Grad 3 zurückgewinnen. Zwei Stück, wenn beide heil sind.
+- **Die Speicherkristalle** (wenn heil): Esseks Ladesignatur, also ein Beweisstück. Homebrew-Beute: **Esseks Speicherkristall** (uncommon, kein Attunement; in Foundry als Item im Ordner „Beute – Audienz und Phasenkapsel“). Einmal pro Long Rest als Action: einen verbrauchten Spell Slot bis Grad 3 zurückgewinnen. Zwei Stück, wenn beide heil sind.
 - **Ein Stück des Messingrings** oder eine Platte des Konstrukts, wenn jemand daran denkt: Phase-III-Bauteil, von Essek umgebaut.
 
 **Arcana 15+ auf Konstrukt oder Kristalle:** Ein einzelner Dunamant, frisch, vor wenigen Tagen nachgeladen.
