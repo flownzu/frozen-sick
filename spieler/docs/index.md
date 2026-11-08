@@ -2,7 +2,7 @@
 
 Hier steht, was eure Charaktere bisher erlebt und erfahren haben. Nicht mehr und nicht weniger: Was die Gruppe nicht weiß, steht auch hier nicht.
 
-<div id="lesezeichen"></div>
+<div id="bookmark"></div>
 
 ## Wo ihr gerade steht
 

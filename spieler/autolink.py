@@ -1,11 +1,11 @@
-# Verlinkt in docs/ die erste Nennung jedes Lexikon-Eintrags pro Seite.
-# Idempotent: Seiten, die schon auf einen Eintrag verlinken, bleiben für diesen Eintrag unverändert.
-# Neue Lexikon-Einträge hier in ALIASE ergänzen (längste Schreibweise zuerst).
+# Links the first mention of each glossary (Lexikon) entry per page in docs/.
+# Idempotent: pages that already link to an entry stay unchanged for that entry.
+# Add new glossary entries to ALIASES (longest spelling first).
 import os, re, pathlib
 
 DOCS = pathlib.Path(__file__).parent / "docs"
 
-ALIASE = {
+ALIASES = {
     "lexikon/orte/Palebank-Village.md": ["Palebank Village", "Palebank"],
     "lexikon/orte/Eiselcross.md": ["Eiselcross", "Salsvault", "Syrinlya"],
     "lexikon/orte/Graukiel.md": ["Graukiel"],
@@ -47,45 +47,45 @@ ALIASE = {
 }
 
 LINK = re.compile(r"\[[^\]]*\]\([^)]*\)")
-# (Ziel, Alias) global nach Länge sortiert, damit „Luxon Beacon“ vor „Luxon“ greift
-PAARE = sorted(((z, a) for z, al in ALIASE.items() for a in al), key=lambda p: -len(p[1]))
+# (target, alias) sorted globally by length so that "Luxon Beacon" wins over "Luxon"
+PAIRS = sorted(((t, a) for t, al in ALIASES.items() for a in al), key=lambda p: -len(p[1]))
 
 
-def verlinke(seite: pathlib.Path) -> bool:
-    rel_seite = seite.relative_to(DOCS).as_posix()
-    zeilen = seite.read_text(encoding="utf-8").split("\n")
-    text = "\n".join(zeilen)
-    erledigt = {z for z in ALIASE if z == rel_seite or f"({os.path.relpath(DOCS / z, seite.parent).replace(os.sep, '/')})" in text}
-    geaendert = False
-    for i, zeile in enumerate(zeilen):
-        if zeile.startswith("#"):
+def autolink(page: pathlib.Path) -> bool:
+    rel_page = page.relative_to(DOCS).as_posix()
+    lines = page.read_text(encoding="utf-8").split("\n")
+    text = "\n".join(lines)
+    done = {t for t in ALIASES if t == rel_page or f"({os.path.relpath(DOCS / t, page.parent).replace(os.sep, '/')})" in text}
+    changed = False
+    for i, line in enumerate(lines):
+        if line.startswith("#"):
             continue
-        for ziel, alias in PAARE:
-            if ziel in erledigt:
+        for target, alias in PAIRS:
+            if target in done:
                 continue
-            href = os.path.relpath(DOCS / ziel, seite.parent).replace(os.sep, "/")
-            muster = re.compile(r"(?<![\w’])" + re.escape(alias) + r"(s|’)?(?![\w’])")
-            teile, pos, neu = [], 0, None
-            for m in LINK.finditer(zeile):
-                teile.append((zeile[pos:m.start()], True))
-                teile.append((m.group(0), False))
+            href = os.path.relpath(DOCS / target, page.parent).replace(os.sep, "/")
+            pattern = re.compile(r"(?<![\w’])" + re.escape(alias) + r"(s|’)?(?![\w’])")
+            parts, pos, new = [], 0, None
+            for m in LINK.finditer(line):
+                parts.append((line[pos:m.start()], True))
+                parts.append((m.group(0), False))
                 pos = m.end()
-            teile.append((zeile[pos:], True))
-            for j, (stueck, frei) in enumerate(teile):
-                if frei and (t := muster.search(stueck)):
-                    teile[j] = (stueck[:t.start()] + f"[{t.group(0)}]({href})" + stueck[t.end():], False)
-                    neu = "".join(s for s, _ in teile)
+            parts.append((line[pos:], True))
+            for j, (chunk, free) in enumerate(parts):
+                if free and (t := pattern.search(chunk)):
+                    parts[j] = (chunk[:t.start()] + f"[{t.group(0)}]({href})" + chunk[t.end():], False)
+                    new = "".join(s for s, _ in parts)
                     break
-            if neu:
-                zeile = zeilen[i] = neu
-                erledigt.add(ziel)
-                geaendert = True
-    if geaendert:
-        seite.write_text("\n".join(zeilen), encoding="utf-8")
-    return geaendert
+            if new:
+                line = lines[i] = new
+                done.add(target)
+                changed = True
+    if changed:
+        page.write_text("\n".join(lines), encoding="utf-8")
+    return changed
 
 
 if __name__ == "__main__":
-    for seite in sorted(DOCS.rglob("*.md")):
-        if verlinke(seite):
-            print("verlinkt:", seite.relative_to(DOCS).as_posix())
+    for page in sorted(DOCS.rglob("*.md")):
+        if autolink(page):
+            print("linked:", page.relative_to(DOCS).as_posix())
