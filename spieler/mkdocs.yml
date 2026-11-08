@@ -65,3 +65,46 @@ nav:
       - recap/16-Die-Nacht-vor-der-Audienz.md
   - Lexikon:
       - lexikon/index.md
+      - Orte:
+          - 'Palebank Village': lexikon/orte/Palebank-Village.md
+          - 'Eiselcross': lexikon/orte/Eiselcross.md
+          - 'Graukiel': lexikon/orte/Graukiel.md
+          - 'Jigow': lexikon/orte/Jigow.md
+          - 'Xhorhas': lexikon/orte/Xhorhas.md
+          - 'Rosohna': lexikon/orte/Rosohna.md
+          - 'Zadash': lexikon/orte/Zadash.md
+          - 'Alfield': lexikon/orte/Alfield.md
+          - 'Rexxentrum': lexikon/orte/Rexxentrum.md
+      - Fraktionen:
+          - 'Cerberus Assembly': lexikon/fraktionen/Cerberus-Assembly.md
+          - 'Volstrucker': lexikon/fraktionen/Volstrucker.md
+          - 'Shadow Network': lexikon/fraktionen/Shadow-Network.md
+          - 'Kryn Dynasty': lexikon/fraktionen/Kryn-Dynasty.md
+          - 'Aurora Watch': lexikon/fraktionen/Aurora-Watch.md
+          - 'Dwendalian Empire': lexikon/fraktionen/Dwendalian-Empire.md
+          - 'Cobalt Soul': lexikon/fraktionen/Cobalt-Soul.md
+          - 'Arcana Pansophical': lexikon/fraktionen/Arcana-Pansophical.md
+      - Glaube:
+          - 'Der Luxon': lexikon/religion/Luxon.md
+          - 'Die Matron of Ravens': lexikon/religion/Raven-Queen.md
+          - 'Ioun, der Knowing Mentor': lexikon/religion/Knowing-Mentor.md
+      - Personen:
+          - 'Taz’na Bel’Vereth': lexikon/personen/Tazna-Bel-Vereth.md
+          - 'Leylas Kryn, die Bright Queen': lexikon/personen/Leylas-Kryn.md
+          - 'Essek Thelyss': lexikon/personen/Essek-Thelyss.md
+          - 'Vaeril Quorra': lexikon/personen/Vaeril-Quorra.md
+          - 'Nasim Wisetree': lexikon/personen/Nasim-Wisetree.md
+          - 'Folker Lighttrapper': lexikon/personen/Folker-Lighttrapper.md
+          - 'Malrik Dornell': lexikon/personen/Malrik-Dornell.md
+          - 'Laisa Torven': lexikon/personen/Laisa-Torven.md
+          - 'Pumat Sol': lexikon/personen/Pumat-Sol.md
+          - 'Vurelis Xol’Daeth': lexikon/personen/Vurelis-Xol-Daeth.md
+          - 'The Buyer': lexikon/personen/The-Buyer.md
+          - 'Ferol Sal': lexikon/personen/Ferol-Sal.md
+          - 'König Bertrand Dwendal': lexikon/personen/Bertrand-Dwendal.md
+          - 'Biz’nuk und Tiz’nuk': lexikon/personen/Biznuk-und-Tiznuk.md
+          - 'Mauzi': lexikon/personen/Mauzi.md
+      - Themen:
+          - 'Frozen Sick': lexikon/themen/Frozen-Sick.md
+          - 'Projekt VESTRIS': lexikon/themen/Projekt-VESTRIS.md
+          - 'Luxon Beacons': lexikon/themen/Luxon-Beacons.md

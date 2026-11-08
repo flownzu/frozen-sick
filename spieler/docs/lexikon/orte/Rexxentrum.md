@@ -1,0 +1,12 @@
+# Rexxentrum
+
+*Hauptstadt des [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md).*
+
+## Allgemein bekannt
+
+- Größte Stadt Wildemounts, eine Metropole aus Türmen und Schornsteinen. Politisches Zentrum und Zentrum arkaner Studien mit der Soltryce Academy.
+- Sitz des Königs und der meisten Mitglieder der [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md).
+
+## Was die Gruppe gehört hat
+
+Über [Malrik](../personen/Malrik-Dornell.md) erfuhr Teclis, dass König [Dwendal](../personen/Bertrand-Dwendal.md) der Assembly unbequeme Fragen stellte. Kurz darauf wurde das Attentat auf ihn bekannt.

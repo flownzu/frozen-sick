@@ -1,0 +1,17 @@
+# Taz’na Bel’Vereth
+
+*Drow aus einer angesehenen Familie der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md). Verbündete der Gruppe.*
+
+## Was die Gruppe über sie weiß
+
+- Entschlossen, mutig und tief im Glauben an den [Luxon](../religion/Luxon.md) verwurzelt. Sie dient der Dynasty, ist aber nicht blind für deren Fehler.
+- Ihr Bruder gilt als verschollen.
+
+## Was die Gruppe mit ihr erlebt hat
+
+- Auf See griff sie mit Kryn-Kriegern in den Kampf gegen die [Assembly](../fraktionen/Cerberus-Assembly.md) ein, überbrachte eine Botschaft der [Bright Queen](Leylas-Kryn.md) und brachte die Gruppe auf den Weg nach [Rosohna](../orte/Rosohna.md).
+- In [Jigow](../orte/Jigow.md) verabschiedete sie sich, um nach ihrem Bruder zu suchen.
+- Bei der Rückkehr nach Rosohna übernahm sie gegenüber der [Aurora Watch](../fraktionen/Aurora-Watch.md) die Verantwortung für die Gruppe und [Quorra](Vaeril-Quorra.md) und brachte alle in ein geschütztes Haus. Unterwegs versuchte sie, mögliche Verfolger abzuschütteln.
+- Dort erfuhr sie vom [Luxon Beacon](../themen/Luxon-Beacons.md) in [Zadash](../orte/Zadash.md) und erzählte der Gruppe von Ryxxars Verschwinden.
+- Sie erwirkte die Audienz bei der Bright Queen und führte die Gruppe mit Quorra zur Lucid Bastion.
+- Von Ryxxars Warnung vor [Essek](Essek-Thelyss.md) hat die Gruppe ihr nichts erzählt.

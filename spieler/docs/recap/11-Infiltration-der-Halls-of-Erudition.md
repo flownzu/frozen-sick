@@ -2,9 +2,9 @@
 
 ## Kurzfassung
 
-- Zum Wachwechsel beginnt die Gruppe ihre Infiltration der Halls of Erudition über Lioras Identifikationskristall.
+- Zum Wachwechsel beginnt die Gruppe ihre Infiltration der [Halls of Erudition](../lexikon/orte/Zadash.md) über Lioras Identifikationskristall.
 - Durch stille Korridore, magische Sensoraugen und verborgene Zugänge dringt sie bis in den Kern des geheimen Komplexes vor.
-- Dort wartet Nasim Wisetree bereits und macht die Auseinandersetzung sofort persönlich – vor allem für Nym und Alia.
+- Dort wartet [Nasim Wisetree](../lexikon/personen/Nasim-Wisetree.md) bereits und macht die Auseinandersetzung sofort persönlich – vor allem für Nym und Alia.
 - Nach dem harten Kampf destabilisiert sich der Resonator, und Teclis zahlt einen hohen Preis, um die Katastrophe nicht völlig außer Kontrolle geraten zu lassen.
 
 ## Wichtige Szenen
@@ -14,11 +14,11 @@
 - Konfrontation mit Nasim Wisetree und den Crimson Helmed Horrors im Resonatorraum.
 - Nasim legt offen, dass er Alias Auftraggeber war und ihr aufgetragen hatte, Nym zu beobachten und bei Bedarf zu beseitigen. Damit versucht er, die Gruppe gegeneinander auszuspielen.
 - Mit Nasims Fall setzt der Notfallmechanismus seiner Ausrüstung den Resonator in kritische Instabilität.
-- Das Fractured Eye of Ioun ersetzt eines von Teclis’ Augen und ermöglicht es ihm, den kollabierenden Reaktor zumindest teilweise zu stabilisieren.
+- Das Fractured Eye of [Ioun](../lexikon/religion/Knowing-Mentor.md) ersetzt eines von Teclis’ Augen und ermöglicht es ihm, den kollabierenden Reaktor zumindest teilweise zu stabilisieren.
 
 ## Was die Gruppe erfahren hat
 
-- Im Zentrum der Kammer befindet sich kein normaler Kern, sondern ein gefangener Luxon Beacon.
+- Im Zentrum der Kammer befindet sich kein normaler Kern, sondern ein gefangener [Luxon Beacon](../lexikon/themen/Luxon-Beacons.md).
 - Der Resonator verbindet Dunamantie, Sporenleitungen und graviturge Apparaturen zu einer erschreckenden Maschine.
 - Nasim ist nicht nur ein Gegner der Gruppe, sondern direkt mit Nyms Vergangenheit verknüpft.
 - Die Gruppe weiß nun, dass Alia ursprünglich in Nasims Auftrag auf Nym angesetzt war.

@@ -2,10 +2,10 @@
 
 ## Kurzfassung
 
-- Mit der Destabilisierung des Resonators bricht Quorras verborgenes Phasenlabor in die Realität zurück.
+- Mit der Destabilisierung des Resonators bricht [Quorras](../lexikon/personen/Vaeril-Quorra.md) verborgenes Phasenlabor in die Realität zurück.
 - Zwischen Versuchsliegen, Prototypen und Spuren gescheiterter Experimente findet die Gruppe schließlich Vaeril Quorra.
 - Quorra wird befreit, belastende Unterlagen werden gesichert und die Gruppe schlägt den vorbereiteten Fluchtweg durch die Kanalisation ein.
-- Über den Kalkschuppen entkommt sie aus Zadash und zieht sich mit Quorra in den Untergrund Richtung Alfield zurück.
+- Über den Kalkschuppen entkommt sie aus [Zadash](../lexikon/orte/Zadash.md) und zieht sich mit Quorra in den Untergrund Richtung [Alfield](../lexikon/orte/Alfield.md) zurück.
 
 ## Wichtige Szenen
 
@@ -17,8 +17,8 @@
 
 ## Was die Gruppe erfahren hat
 
-- Quorra selbst ist nicht nur Zeuge, sondern Teil eines erschütternden Forschungsapparats der Assembly.
-- Die gesicherten Unterlagen belegen den Missbrauch des Luxon Beacons und die VESTRIS-Forschung.
+- Quorra selbst ist nicht nur Zeuge, sondern Teil eines erschütternden Forschungsapparats der [Assembly](../lexikon/fraktionen/Cerberus-Assembly.md).
+- Die gesicherten Unterlagen belegen den Missbrauch des [Luxon Beacons](../lexikon/themen/Luxon-Beacons.md) und die [VESTRIS](../lexikon/themen/Projekt-VESTRIS.md)-Forschung.
 - Der vorbereitete Fluchtweg über die Kanalisation erweist sich als entscheidend für das Überleben der Gruppe.
 
 ## Danach

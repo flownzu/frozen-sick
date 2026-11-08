@@ -1,0 +1,7 @@
+# Biz’nuk und Tiz’nuk
+
+*Zwei Wachen der [Aurora Watch](../fraktionen/Aurora-Watch.md) in [Rosohna](../orte/Rosohna.md).*
+
+## Was die Gruppe erlebt hat
+
+Die beiden sind [Taz’na](Tazna-Bel-Vereth.md) treu. Sie begleiteten die Gruppe, Taz’na und [Quorra](Vaeril-Quorra.md) als Leibwache zur Lucid Bastion.

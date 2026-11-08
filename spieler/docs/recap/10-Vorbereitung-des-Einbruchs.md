@@ -2,7 +2,7 @@
 
 ## Kurzfassung
 
-- Laisa Torven besucht die Gruppe persönlich und liefert ihnen neue Informationen zu den alten Entwässerungskanälen unter Zadash.
+- [Laisa Torven](../lexikon/personen/Laisa-Torven.md) besucht die Gruppe persönlich und liefert ihnen neue Informationen zu den alten Entwässerungskanälen unter [Zadash](../lexikon/orte/Zadash.md).
 - Einen sicheren Weg hinein kann sie nicht bieten, wohl aber eine glaubwürdige Route hinaus.
 - Liora und Faith untersuchen noch einmal den Hausmeisterraum und den verborgenen Mechanismus im Komplex.
 - Mit Laisas Karte der Kanalisation steht am Ende ein belastbarer Plan für Zugang, Flucht und Orientierung.

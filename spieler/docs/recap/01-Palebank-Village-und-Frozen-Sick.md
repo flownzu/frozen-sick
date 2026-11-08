@@ -2,8 +2,8 @@
 
 ## Kurzfassung
 
-- Die Gruppe trifft sich erstmals in Palebank Village, das von der Krankheit Frozen Sick heimgesucht wird.
-- Schnell verdichten sich die Hinweise darauf, dass die Ursache der Seuche nicht in der Stadt selbst, sondern weit entfernt in Eiselcross liegt.
+- Die Gruppe trifft sich erstmals in [Palebank Village](../lexikon/orte/Palebank-Village.md), das von der Krankheit [Frozen Sick](../lexikon/themen/Frozen-Sick.md) heimgesucht wird.
+- Schnell verdichten sich die Hinweise darauf, dass die Ursache der Seuche nicht in der Stadt selbst, sondern weit entfernt in [Eiselcross](../lexikon/orte/Eiselcross.md) liegt.
 - Zwischen den Charakteren entstehen die ersten Dynamiken und Spannungen, während sie sich auf eine gefährliche Expedition vorbereiten.
 - Ryxxar infiziert sich mit der Seuche, wodurch aus dem Auftrag eine akute Rettungsmission wird.
 

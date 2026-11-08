@@ -4,8 +4,8 @@
 
 - Vor der Weiterreise kommt es zum bewegenden Abschied von Kapitän Weißbart und der Silbernen Lady.
 - Die Gruppe tarnt ihr erbeutetes Schiff, um auf See weniger Aufmerksamkeit zu erregen.
-- Nach zwei entbehrungsreichen Wochen auf dem Wasser legen sie an der abgelegenen Siedlung Graukiel an.
-- Dort finden sie keine Bewohner, sondern Spuren eines stillen, systematischen Verschwindens – und Hinweise auf einen möglichen Testlauf der Assembly.
+- Nach zwei entbehrungsreichen Wochen auf dem Wasser legen sie an der abgelegenen Siedlung [Graukiel](../lexikon/orte/Graukiel.md) an.
+- Dort finden sie keine Bewohner, sondern Spuren eines stillen, systematischen Verschwindens – und Hinweise auf einen möglichen Testlauf der [Assembly](../lexikon/fraktionen/Cerberus-Assembly.md).
 
 ## Wichtige Szenen
 
@@ -13,12 +13,12 @@
 - Das erbeutete Schiff wird mit einem alten Ersatzsegel getarnt.
 - Die Vorräte werden knapp, weshalb die Gruppe an der Ostküste Wildemounts in Graukiel anlegt.
 - Die Siedlung wirkt nicht zerstört, sondern gezielt entleert; kristalline Rückstände und eine flächige Chronurgy-Aura machen den Ort unheimlich.
-- Ein verbranntes Pergamentfragment aus einem getarnten Beobachtungslager deutet darauf hin, dass Graukiel als geeigneter Ort für eine „Anwendung“ eingestuft wurde; zudem nimmt die Gruppe die graue Katze Mauzi mit.
+- Ein verbranntes Pergamentfragment aus einem getarnten Beobachtungslager deutet darauf hin, dass Graukiel als geeigneter Ort für eine „Anwendung“ eingestuft wurde; zudem nimmt die Gruppe die graue Katze [Mauzi](../lexikon/personen/Mauzi.md) mit.
 
 ## Was die Gruppe erfahren hat
 
 - In Graukiel scheint etwas gezielt ausgelöst oder getestet worden zu sein.
-- Das gefundene Pergamentfragment war Teil einer Shadow-Network-Kommunikation.
+- Das gefundene Pergamentfragment war Teil einer [Shadow-Network](../lexikon/fraktionen/Shadow-Network.md)-Kommunikation.
 - Die Assembly beobachtete die Siedlung offenbar schon vor ihrem Verschwinden.
 
 ## Danach

@@ -3,12 +3,14 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-# Leck-Prüfung: keine Links in die Wissensbasis, keine epistemischen Typen, keine Meta-Vermerke
-if grep -rnE '\]\((\.\./)*(npcs|orte|fraktionen|religion|geschichte|artefakte|sessions)/|\]\([0-9]{2}-|DM TRUTH|DM-Wahrheit|OPEN QUESTION|PROPOSAL|SOFT CANON|NICHT GESPIELT|NOT CANON' docs; then
+# Leck-Prüfung: keine epistemischen Typen, keine Meta-Vermerke.
+# Links aus docs/ hinaus (in die Wissensbasis) lässt der Build mit --strict scheitern.
+if grep -rnE 'DM TRUTH|DM-Wahrheit|OPEN QUESTION|PROPOSAL|SOFT CANON|NICHT GESPIELT|NOT CANON|Session-Prep' docs; then
   echo "Abbruch: Treffer oben prüfen." >&2
   exit 1
 fi
 
+python verlinken.py
 python -m mkdocs build --strict --clean
 
 tar -C site -cf - . | ssh root@192.168.178.63 '
