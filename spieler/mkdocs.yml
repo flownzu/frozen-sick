@@ -1,0 +1,67 @@
+# Spieler-Chronik – CAMPAIGN_WORKFLOW.md Abschnitt 17
+# Nur Inhalte aus docs/ werden veröffentlicht. Neue Seiten in die nav eintragen,
+# sonst bricht der Build (--strict) ab.
+site_name: Frozen Sick – Chronik
+site_url: https://dnd.flownzu.com/chronik/
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: de
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Helles Design
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Dunkles Design
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+
+plugins:
+  - search:
+      lang: de
+
+markdown_extensions:
+  - toc:
+      permalink: true
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+
+nav:
+  - Start: index.md
+  - Recap:
+      - recap/01-Palebank-Village-und-Frozen-Sick.md
+      - recap/02-Salsvault-und-die-Quelle-der-Seuche.md
+      - recap/03-Syrinlya-Schmuggel-und-Angriff-auf-See.md
+      - recap/04-Abschied-Tarnung-und-das-Raetsel-von-Graukiel.md
+      - recap/05-Jigow-und-die-ersten-Wahrheiten-ueber-VESTRIS.md
+      - recap/06-Durch-Xhorhas-Nyms-Vision-und-die-Ankunft-in-Rosohna.md
+      - recap/07-Rosohna-und-der-Auftrag-der-Bright-Queen.md
+      - recap/08-Durch-die-Tiefpfade-der-Penumbra-nach-Zadash.md
+      - recap/09-Schattenkontakte-und-Heist-Planung-in-Zadash.md
+      - recap/10-Vorbereitung-des-Einbruchs.md
+      - recap/11-Infiltration-der-Halls-of-Erudition.md
+      - recap/12-Quorra-Beweise-und-die-Flucht-aus-Zadash.md
+      - recap/13-Die-Stimme-im-Stein.md
+      - recap/14-Rueckkehr-nach-Rosohna-und-Ryxxars-Verschwinden.md
+      - recap/15-Esseks-Besuch-und-Ryxxars-verzoegerte-Warnung.md
+      - recap/16-Die-Nacht-vor-der-Audienz.md
+  - Lexikon:
+      - lexikon/index.md

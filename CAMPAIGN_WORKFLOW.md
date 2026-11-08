@@ -132,6 +132,12 @@ Die Übersichten `20`–`26` sind reine Navigation. Sie listen die Dateien ihres
   - [`sessions/_TEMPLATE.md`](sessions/_TEMPLATE.md) als Vorlage für neue Session-Builds
   - Handouts für Spieler liegen ebenfalls hier, mit Präfix `HANDOUT-`
 
+### Spieler-Ebene
+
+- [`spieler/`](spieler/)
+  - Spieler-Chronik unter `dnd.flownzu.com/chronik/`: Recap und Lexikon aus Sicht der Gruppe
+  - abgeleitete Ansicht, keine Fachquelle (Abschnitt 17)
+
 ### Meta-Ebene
 
 - `CAMPAIGN_WORKFLOW.md`
@@ -192,6 +198,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Welche Namen passen für einen improvisierten NPC einer Kultur? | Liste unter `namen/` (Werkzeug, kein Kanon) |
 | Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | D&D-Beyond-Bogen, live abgerufen (IDs in `README.md`) |
 | Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |
+| Was dürfen die Spieler online nachlesen? | `spieler/` (Abschnitt 17); abgeleitet aus `02`, `00` und den Dossiers, nie selbst Quelle |
 | Was ist die stabile Kampagnenprämisse? | `README.md` |
 
 ### Konfliktregeln
@@ -511,6 +518,7 @@ Wenn der DM sinngemäß sagt **„Committe die Session“**:
 8. Ungespielte Session-Prep niemals nachträglich als geschehen deklarieren. Ungespielte Szenen erhalten den Zusatz `(NICHT GESPIELT)` (Abschnitt 7, „Teilweise gespielte Builds“).
 9. Offene Tickets des Ideen-Boards mit Bezug zur Session prüfen (Abschnitt 16): verwendete und hinfällige zum Schließen vorschlagen, `Idee fürs Board` aus den Live-Notizen als Ticket anlegen.
 10. Die Änderungen als ein Git-Commit festschreiben, dessen Message die Session benennt.
+11. Spieler-Chronik nachziehen (Abschnitt 17): neuen Recap-Abschnitt und Lexikon-Änderungen in Spielerfassung vorschlagen, nach Freigabe des DM schreiben, committen und veröffentlichen.
 
 ### Zwei Eingangswege
 
@@ -763,6 +771,8 @@ Am 10.10.2026 legte der DM ein festes Format für Session-Dokumente fest (Abschn
 
 Am 31.10.2026 beschloss der DM das Ideen-Board in den GitHub Issues (Abschnitt 16). Anlass: Lose Ideen lagen verteilt in `CURRENT_WORK.md` und einzelnen Dossiers und waren beim Planen nicht nach Figur, Ort oder Art auffindbar. Das Board trägt keine Wahrheit; die Verantwortungen der übrigen Dokumente sind unverändert.
 
+Am 08.11.2026 beschloss der DM die Spieler-Chronik unter `spieler/` (Abschnitt 17). Anlass: Nach ausgefallenen Spielabenden fiel es den Spielern schwer, sich an frühere Sessions zu erinnern. Die Chronik ist eine abgeleitete Spieleransicht und trägt keine Wahrheit; die Verantwortungen der übrigen Dokumente sind unverändert.
+
 Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
 
 > **Use the system before redesigning the system.**
@@ -846,3 +856,34 @@ Links in Tickets zeigen auf Dateien im Repository (`https://github.com/flownzu/f
 - **Widerspruchsprüfung:** offene Tickets, deren Voraussetzungen dem HEAD widersprechen, oder Ideen, die zugleich im Ticket und in einer Datei ausgeschrieben stehen.
 
 Ein Ticket ist kein fachlicher Commit und braucht keinen Git-Commit. Ändern sich dabei Dateien (Verweis in `CURRENT_WORK.md`, Dossier), gelten die Git-Regeln wie sonst.
+
+---
+
+## 17. Spieler-Chronik
+
+Die Spieler können unter `https://dnd.flownzu.com/chronik/` nachlesen, was ihre Charaktere erlebt und erfahren haben. Die Seite ist mit einem Gruppen-Passwort geschützt (Caddy-Basic-Auth auf dem Pi). Vom DM am 08.11.2026 beschlossen.
+
+### Was die Chronik ist und was nicht
+
+- Sie ist eine **abgeleitete Spieleransicht**. Wahr ist weiter, was in `02`, `00` und den Dossiers steht. Ein Widerspruch wird in der Fachquelle geklärt und dann in die Chronik übertragen, nie umgekehrt.
+- Sie ist die einzige erlaubte Doppelung von Inhalten: bewusst, weil die Fachquellen DM-Wahrheit, Soft Canon und Spielerwissen mischen und nicht ungefiltert hinaus dürfen.
+- Sie enthält nur, was die Charaktere am Tisch erlebt oder erfahren haben, dazu Allgemeinwissen, das in Exandria jeder kennt (etwa dass Rosohna die Hauptstadt der Dynastie ist). Kein DM TRUTH, kein Soft Canon, den die Gruppe nicht erfahren hat, keine Planung, keine offenen Fragen, keine Spielwerte von NPCs oder Gegnern, keine Meta-Vermerke („vom DM korrigiert“, „nicht gespielt“).
+- Wissen einzelner SC steht nur drin, wenn es am Tisch offen ausgespielt wurde. Was ein SC heimlich weiß, bleibt draußen.
+
+### Aufbau
+
+- `spieler/mkdocs.yml` – Seitenkonfiguration (MkDocs Material)
+- `spieler/docs/index.md` – Startseite mit dem aktuellen Stand in wenigen Sätzen
+- `spieler/docs/recap/` – eine Seite pro Recap-Kapitel aus `02`, nummeriert in Spielreihenfolge
+- `spieler/docs/lexikon/{orte,fraktionen,religion,personen,themen}/` – kurze Einträge „Was wir wissen“, eine Datei pro Eintrag, Dateiname wie das zugehörige Dossier
+- `spieler/veroeffentlichen.sh` – baut die Seite und lädt sie auf den Pi (`/srv/chronik`)
+
+Der Generator liest nur `spieler/docs/`. Links aus der Chronik zeigen nur auf andere Chronik-Seiten, nie auf Dateien der Wissensbasis.
+
+### Pflege
+
+- Neue Inhalte entstehen beim Session-Commit (Abschnitt 9, Schritt 11) oder auf Ansage des DM.
+- Claude schlägt den Text vor, der DM gibt ihn frei. Ohne Freigabe wird nichts veröffentlicht.
+- Ein Lexikon-Eintrag entsteht erst, wenn die Gruppe der Figur, dem Ort oder der Fraktion am Tisch begegnet ist. Er wächst mit dem, was die Gruppe erfährt; Irrtümer der Gruppe dürfen als „Die Gruppe vermutet …“ drinstehen, nicht als Tatsache.
+- Vor jeder Veröffentlichung prüft Claude den Text nach dem Maßstab von `/spielerwissen` und durchsucht `spieler/docs/` nach Links in die Wissensbasis, nach epistemischen Typen (`DM TRUTH`, `OPEN QUESTION`, `PROPOSAL`) und nach Meta-Vermerken.
+- Änderungen an `spieler/` werden committet wie jede andere Änderung; der Git-Commit macht sie nicht zu Kanon.

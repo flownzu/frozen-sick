@@ -25,3 +25,5 @@ Führe den Session-Commit nach `CAMPAIGN_WORKFLOW.md` Abschnitt 9 aus.
 - Spielerwissen und DM-Wahrheit getrennt eintragen.
 
 Schreibe zum Schluss einen Git-Commit, dessen Message die Session benennt, z. B. `Session-Commit: <Titel> – Recap + HEAD aktualisiert`. Fasse mir danach in wenigen Zeilen zusammen, welche Dateien sich geändert haben und welche Fäden jetzt offen sind.
+
+Danach die Spieler-Chronik (Abschnitt 17): Schlag mir den neuen Recap-Abschnitt in Spielerfassung und die Lexikon-Änderungen vor, nenne dabei, was du gegenüber `02` weggelassen hast. Nach meiner Freigabe schreiben, prüfen, committen und mit `spieler/veroeffentlichen.sh` hochladen.

@@ -56,3 +56,5 @@ Gibt es für die erzählte Session **kein** Dokument unter `sessions/`, wird kei
 - Wenn meine Erzählung dem bestehenden HEAD widerspricht, zeig mir den Widerspruch, statt ihn aufzulösen. Gespielter Kanon schlägt frühere Planung — aber nur, wenn ich das bestätige.
 
 Zum Schluss ein Git-Commit pro nachgetragener Session, Message mit dem Session-Titel. Danach in wenigen Zeilen: was sich geändert hat, welche Fäden offen sind, und ob `CURRENT_WORK.md` einen neuen Arbeitsstrang braucht.
+
+Danach die Spieler-Chronik (Abschnitt 17): neuen Recap-Abschnitt und Lexikon-Änderungen in Spielerfassung vorschlagen, nach meiner Freigabe schreiben, prüfen, committen und mit `spieler/veroeffentlichen.sh` hochladen.

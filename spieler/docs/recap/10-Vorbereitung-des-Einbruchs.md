@@ -1,0 +1,27 @@
+# 📚 Vorbereitung des Einbruchs
+
+## Kurzfassung
+
+- Laisa Torven besucht die Gruppe persönlich und liefert ihnen neue Informationen zu den alten Entwässerungskanälen unter Zadash.
+- Einen sicheren Weg hinein kann sie nicht bieten, wohl aber eine glaubwürdige Route hinaus.
+- Liora und Faith untersuchen noch einmal den Hausmeisterraum und den verborgenen Mechanismus im Komplex.
+- Mit Laisas Karte der Kanalisation steht am Ende ein belastbarer Plan für Zugang, Flucht und Orientierung.
+
+## Wichtige Szenen
+
+- Laisa erklärt die alten Entwässerungskanäle als mögliche Exfiltrationsroute.
+- Liora und Faith prüfen erneut den Hausmeisterraum und den versteckten Zugang in die tieferen Bereiche.
+- Am späten Nachmittag trifft Laisa mit einer Kanalisationskarte in der Buchbinderei ein.
+- Die Gruppe koordiniert auf dieser Grundlage ihren finalen Ablauf für den bevorstehenden Einbruch.
+
+## Was die Gruppe erfahren hat
+
+- Die Kanalisation ist langsam, schmutzig und riskant, aber als Fluchtweg verlässlich genug.
+- Der verborgene Mechanismus im Hausmeisterraum bestätigt, dass ein Zugriff auf die unteren Bereiche praktisch möglich ist.
+- Mit der Karte sind Schleusen, Wartungsgänge und der geplante Ausstieg deutlich besser einschätzbar.
+
+## Danach
+
+- Der Plan für den Einbruch wird konkret und einsatzbereit.
+- Der spätere Fluchtweg ist nun Teil der Mission statt bloß Hoffnung.
+- Die Gruppe kann den Beginn der Infiltration auf den Wachwechsel timen.
