@@ -24,7 +24,9 @@ Der Konflikt ist kein einfaches „Empire gegen Dynasty“. Beide Seiten besitze
 
 ## Spielsystem
 
-**D&D 5e, Regelstand 2014.** Nicht die 2024er Revision – bei Regelfragen, Zaubern, Stat Blocks und Encounter-Budgets gilt durchgehend die 2014er Fassung.
+**D&D 5e, Regelstand 2024** (Player’s Handbook 2024, Dungeon Master’s Guide 2024, Monster Manual 2025). Gilt ab der Session „Die Audienz und die Phasenkapsel“ (Umstieg beschlossen am 08.11.2026). Bei Regelfragen, Zaubern, Conditions, Stat Blocks und Encounter-Budgets gilt die 2024er Fassung. Neue Stat Blocks und Eigenbauten folgen dem 2024er Format.
+
+SC-Bögen stellen die Spieler selbst um. Ein Bogen, der ganz oder teilweise im 2014er Stand bleibt (Species, Background, Subklasse, einzelne Features), ist am Tisch zulässig: Dann gelten die Features so, wie sie auf dem Bogen stehen, die allgemeinen Regeln aber nach 2024.
 
 Das aktuelle Gruppenlevel gehört als Runtime-Stand nach `00-Kampagnenstatus.md`, nicht hierher.
 

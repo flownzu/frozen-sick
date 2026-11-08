@@ -28,3 +28,5 @@ Hinweis: Der Cobalt-Cookie ist ein Account-Credential. Er gehört nicht ins Repo
 - Charakter-IDs der sechs SC → `README.md`, Abschnitt „Charakterbögen“; Abruf live, kein Cache im Repo
 
 - Spieldaten hinterlegt: D&D 5e 2014, Gruppenlevel 6 → `README.md` und `00-Kampagnenstatus.md`
+
+- Regelstand auf D&D 5e 2024 umgestellt (08.11.2026) → `README.md`, `/encounter`
