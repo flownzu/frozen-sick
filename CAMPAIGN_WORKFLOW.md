@@ -876,7 +876,8 @@ Die Spieler können unter `https://dnd.flownzu.com/chronik/` nachlesen, was ihre
 - `spieler/docs/index.md` – Startseite mit dem aktuellen Stand in wenigen Sätzen
 - `spieler/docs/recap/` – eine Seite pro Recap-Kapitel aus `02`, nummeriert in Spielreihenfolge
 - `spieler/docs/lexikon/{orte,fraktionen,religion,personen,themen}/` – kurze Einträge „Was wir wissen“, eine Datei pro Eintrag, Dateiname wie das zugehörige Dossier
-- `spieler/veroeffentlichen.sh` – baut die Seite und lädt sie auf den Pi (`/srv/chronik`)
+- `spieler/verlinken.py` – verlinkt die erste Nennung jedes Lexikon-Eintrags pro Seite; neue Einträge dort in `ALIASE` ergänzen und in `mkdocs.yml` unter `nav` eintragen
+- `spieler/veroeffentlichen.sh` – prüft, verlinkt, baut mit `--strict` und lädt die Seite auf den Pi (`/srv/chronik`)
 
 Der Generator liest nur `spieler/docs/`. Links aus der Chronik zeigen nur auf andere Chronik-Seiten, nie auf Dateien der Wissensbasis.
 
