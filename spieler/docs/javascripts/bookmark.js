@@ -53,23 +53,36 @@
   function onStartPage(slot) {
     var saved = load();
     if (!saved || !saved.path) return;
-    var box = document.createElement("div");
-    box.className = "admonition tip";
-    var heading = document.createElement("p");
-    heading.className = "admonition-title";
-    heading.textContent = "Weiterlesen";
-    var line = document.createElement("p");
-    var link = document.createElement("a");
-    link.href = saved.path + RESUME_HASH;
-    link.textContent = saved.title || "Zum zuletzt gelesenen Kapitel";
-    line.appendChild(link);
     var percent = Math.round((saved.share || 0) * 100);
-    if (percent > 0 && percent < 100) {
-      line.appendChild(document.createTextNode(" (zu " + percent + " % gelesen)"));
-    }
-    box.appendChild(heading);
-    box.appendChild(line);
-    slot.appendChild(box);
+    // The whole card is one link; styling in stylesheets/bookmark.css.
+    var card = document.createElement("a");
+    card.className = "bookmark-card";
+    card.href = saved.path + RESUME_HASH;
+    var label = document.createElement("span");
+    label.className = "bookmark-label";
+    label.textContent = "Weiterlesen, wo du aufgehört hast";
+    var title = document.createElement("span");
+    title.className = "bookmark-title";
+    title.textContent = saved.title || "Zum zuletzt gelesenen Kapitel";
+    var bar = document.createElement("span");
+    bar.className = "bookmark-bar";
+    var fill = document.createElement("span");
+    fill.style.width = percent + "%";
+    bar.appendChild(fill);
+    var foot = document.createElement("span");
+    foot.className = "bookmark-foot";
+    var info = document.createElement("span");
+    info.textContent = percent >= 100 ? "Zu Ende gelesen" : percent + " % gelesen";
+    var button = document.createElement("span");
+    button.className = "bookmark-button";
+    button.textContent = "Weiterlesen →";
+    foot.appendChild(info);
+    foot.appendChild(button);
+    card.appendChild(label);
+    card.appendChild(title);
+    card.appendChild(bar);
+    card.appendChild(foot);
+    slot.appendChild(card);
   }
 
   function init() {

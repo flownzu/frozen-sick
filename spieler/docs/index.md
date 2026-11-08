@@ -1,8 +1,8 @@
 # Frozen Sick – Chronik
 
-Hier steht, was eure Charaktere bisher erlebt und erfahren haben. Nicht mehr und nicht weniger: Was die Gruppe nicht weiß, steht auch hier nicht.
-
 <div id="bookmark"></div>
+
+Hier steht, was eure Charaktere bisher erlebt und erfahren haben. Nicht mehr und nicht weniger: Was die Gruppe nicht weiß, steht auch hier nicht.
 
 ## Wo ihr gerade steht
 

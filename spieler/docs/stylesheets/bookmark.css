@@ -1,0 +1,64 @@
+/* "Weiterlesen" card on the start page, filled by javascripts/bookmark.js. */
+.md-typeset a.bookmark-card {
+  display: block;
+  margin: 1.2em 0 2em;
+  padding: 1.1em 1.3em;
+  border-radius: 0.8em;
+  border: 2px solid var(--md-accent-fg-color);
+  background: var(--md-accent-fg-color--transparent);
+  color: var(--md-typeset-color);
+  text-decoration: none;
+  box-shadow: 0 0.3em 1.2em rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.md-typeset a.bookmark-card:hover,
+.md-typeset a.bookmark-card:focus-visible {
+  color: var(--md-typeset-color);
+  transform: translateY(-2px);
+  box-shadow: 0 0.5em 1.6em rgba(0, 0, 0, 0.18);
+}
+.bookmark-card .bookmark-label {
+  display: block;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+.bookmark-card .bookmark-title {
+  display: block;
+  margin: 0.25em 0 0.8em;
+  font-size: 1.45em;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.bookmark-card .bookmark-bar {
+  display: block;
+  height: 0.45em;
+  border-radius: 1em;
+  background: var(--md-default-fg-color--lightest);
+  overflow: hidden;
+}
+.bookmark-card .bookmark-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 1em;
+  background: var(--md-accent-fg-color);
+}
+.bookmark-card .bookmark-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.8em;
+  font-size: 0.85em;
+  color: var(--md-default-fg-color--light);
+}
+.bookmark-card .bookmark-button {
+  padding: 0.45em 1.1em;
+  border-radius: 2em;
+  background: var(--md-accent-fg-color);
+  color: var(--md-accent-bg-color);
+  font-weight: 700;
+}

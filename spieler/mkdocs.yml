@@ -39,6 +39,9 @@ plugins:
 extra_javascript:
   - javascripts/bookmark.js
 
+extra_css:
+  - stylesheets/bookmark.css
+
 markdown_extensions:
   - toc:
       permalink: true
