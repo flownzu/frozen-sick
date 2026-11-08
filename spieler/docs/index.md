@@ -14,3 +14,4 @@ Zuletzt: [Die Nacht vor der Audienz](recap/16-Die-Nacht-vor-der-Audienz.md)
 
 - **[Recap](recap/01-Palebank-Village-und-Frozen-Sick.md)**: alle bisherigen Abende in Reihenfolge, von [Palebank](lexikon/orte/Palebank-Village.md) bis heute
 - **[Lexikon](lexikon/index.md)**: Orte, Fraktionen, Glaube und Personen, so wie eure Charaktere sie kennen
+- **[Regeln 2024](regeln/index.md)**: was sich mit den Regeln von 2024 am Tisch ändert

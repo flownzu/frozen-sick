@@ -115,3 +115,10 @@ nav:
           - 'Frozen Sick': lexikon/themen/Frozen-Sick.md
           - 'Projekt VESTRIS': lexikon/themen/Projekt-VESTRIS.md
           - 'Luxon Beacons': lexikon/themen/Luxon-Beacons.md
+  - Regeln 2024:
+      - regeln/index.md
+      - regeln/kampf.md
+      - regeln/waffen.md
+      - regeln/zauber.md
+      - regeln/zustaende-und-rasten.md
+      - regeln/charaktere.md
