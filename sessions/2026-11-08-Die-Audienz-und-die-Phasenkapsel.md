@@ -1670,7 +1670,7 @@ Beide Actors liegen in Foundry im Ordner „Foundry MCP Creatures“, mit Token,
 
 ### Terrain
 
-Raumskizze: [Der Anker – Raumskizze](2026-10-08-Der-Anker-Raumskizze.png) (22 × 16 Felder à 5 ft).
+Raum: 22 × 16 Felder à 5 ft.
 
 - **Feldwand mit Randstreifen** (siehe „Das Feld“). Das Feld selbst liegt als JB2A-Tiles über der Karte; Region „Feldgrenze (slow)“ mit Effekt beim Betreten. Den Sog würfelt der DM von Hand.
 - **Messingring** am Fuß der Feldwand (nicht auf der Karte, beschreiben). Erreichbar nur im Randstreifen.
