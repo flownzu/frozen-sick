@@ -1,0 +1,65 @@
+# Publishes the player chronicle on every push to main that touches spieler/
+# (CAMPAIGN_WORKFLOW.md section 17). Builds with Zensical, joins the tailnet as an
+# ephemeral node tagged tag:ci and uploads via Tailscale SSH to the Pi.
+#
+# Needs (Settings → Secrets and variables → Actions):
+#   secrets   TS_OAUTH_CLIENT_ID, TS_OAUTH_SECRET  – Tailscale OAuth client (scope auth_keys, tag:ci)
+#   variable  PI_HOST                               – Tailscale name of the Pi, e.g. "pi"
+# Without them the job only builds and skips the upload.
+name: Chronik veröffentlichen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "spieler/**"
+      - ".github/workflows/chronik.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: chronik
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HAS_TAILSCALE: ${{ secrets.TS_OAUTH_CLIENT_ID != '' && vars.PI_HOST != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Zensical
+        run: pip install -r spieler/requirements.txt
+
+      - name: Build
+        run: bash spieler/build.sh
+
+      - name: Skip upload without Tailscale setup
+        if: env.HAS_TAILSCALE != 'true'
+        run: echo "::warning::TS_OAUTH_CLIENT_ID / TS_OAUTH_SECRET or PI_HOST missing – built only, not published."
+
+      - name: Join tailnet
+        if: env.HAS_TAILSCALE == 'true'
+        uses: tailscale/github-action@v4
+        with:
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
+          tags: tag:ci
+
+      - name: Upload to the Pi
+        if: env.HAS_TAILSCALE == 'true'
+        env:
+          SKIP_BUILD: "1"
+          SSH_TARGET: root@${{ vars.PI_HOST }}
+          # Fresh runner every time, so there is no known_hosts; the connection runs
+          # inside the tailnet, which already authenticates the Pi.
+          SSH_OPTS: -o StrictHostKeyChecking=accept-new -o ConnectTimeout=30
+        run: bash spieler/publish.sh

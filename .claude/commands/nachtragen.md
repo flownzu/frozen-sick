@@ -57,4 +57,4 @@ Gibt es für die erzählte Session **kein** Dokument unter `sessions/`, wird kei
 
 Zum Schluss ein Git-Commit pro nachgetragener Session, Message mit dem Session-Titel. Danach in wenigen Zeilen: was sich geändert hat, welche Fäden offen sind, und ob `CURRENT_WORK.md` einen neuen Arbeitsstrang braucht.
 
-Danach die Spieler-Chronik (Abschnitt 17): neuen Recap-Abschnitt und Lexikon-Änderungen in Spielerfassung vorschlagen, nach meiner Freigabe schreiben, prüfen, committen und mit `spieler/publish.sh` hochladen.
+Danach die Spieler-Chronik (Abschnitt 17): neuen Recap-Abschnitt und Lexikon-Änderungen in Spielerfassung vorschlagen, nach meiner Freigabe schreiben, prüfen, committen und pushen; die GitHub Action veröffentlicht die Chronik.

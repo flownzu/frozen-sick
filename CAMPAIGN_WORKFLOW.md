@@ -878,14 +878,17 @@ Die Spieler können unter `https://dnd.flownzu.com/chronik/` nachlesen, was ihre
 - `spieler/docs/recap/` – eine Seite pro Recap-Kapitel aus `02`, nummeriert in Spielreihenfolge
 - `spieler/docs/lexikon/{orte,fraktionen,religion,personen,themen}/` – kurze Einträge „Was wir wissen“, eine Datei pro Eintrag, Dateiname wie das zugehörige Dossier
 - `spieler/autolink.py` – verlinkt die erste Nennung jedes Lexikon-Eintrags pro Seite; neue Einträge dort in `ALIASES` ergänzen und in `mkdocs.yml` unter `nav` eintragen
-- `spieler/publish.sh` – prüft, verlinkt, baut mit `--strict` und lädt die Seite auf den Pi (`/srv/chronik`)
+- `spieler/build.sh` – Leck-Prüfung, Auto-Verlinkung, Build mit `--strict` nach `site/`
+- `spieler/publish.sh` – baut und lädt die Seite per SSH auf den Pi (`/srv/chronik`); manueller Weg, falls die Action nicht läuft
+- `spieler/requirements.txt` – festgelegte Zensical-Version
+- `.github/workflows/chronik.yml` – GitHub Action: veröffentlicht bei jedem Push auf `main`, der `spieler/` ändert. Sie baut, tritt über Tailscale als kurzlebiger Knoten (`tag:ci`) dem Tailnet bei und lädt per Tailscale SSH hoch. Braucht die Secrets `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_SECRET` und die Variable `PI_HOST`; fehlen sie, baut sie nur.
 
 Der Generator liest nur `spieler/docs/`. Links aus der Chronik zeigen nur auf andere Chronik-Seiten, nie auf Dateien der Wissensbasis.
 
 ### Pflege
 
 - Neue Inhalte entstehen beim Session-Commit (Abschnitt 9, Schritt 11) oder auf Ansage des DM.
-- Claude schlägt den Text vor, der DM gibt ihn frei. Ohne Freigabe wird nichts veröffentlicht.
+- Claude schlägt den Text vor, der DM gibt ihn frei. Ohne Freigabe wird nichts veröffentlicht. Weil jeder Push auf `main` mit Änderungen an `spieler/` sofort veröffentlicht, ist der Git-Commit zugleich die Veröffentlichung: Änderungen an `spieler/docs/` werden erst nach der Freigabe committet und gepusht.
 - Ein Lexikon-Eintrag entsteht erst, wenn die Gruppe der Figur, dem Ort oder der Fraktion am Tisch begegnet ist. Er wächst mit dem, was die Gruppe erfährt; Irrtümer der Gruppe dürfen als „Die Gruppe vermutet …“ drinstehen, nicht als Tatsache.
 - Vor jeder Veröffentlichung prüft Claude den Text nach dem Maßstab von `/spielerwissen` und durchsucht `spieler/docs/` nach Links in die Wissensbasis, nach epistemischen Typen (`DM TRUTH`, `OPEN QUESTION`, `PROPOSAL`) und nach Meta-Vermerken.
 - Änderungen an `spieler/` werden committet wie jede andere Änderung; der Git-Commit macht sie nicht zu Kanon.
