@@ -11,7 +11,9 @@ if grep -rnE 'DM TRUTH|DM-Wahrheit|OPEN QUESTION|PROPOSAL|SOFT CANON|NICHT GESPI
 fi
 
 python verlinken.py
-python -m mkdocs build --strict --clean
+# Zensical liest mkdocs.yml direkt (pip install zensical).
+rm -rf site
+zensical build --strict
 
 tar -C site -cf - . | ssh root@192.168.178.63 '
   set -e

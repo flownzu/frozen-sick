@@ -872,8 +872,9 @@ Die Spieler können unter `https://dnd.flownzu.com/chronik/` nachlesen, was ihre
 
 ### Aufbau
 
-- `spieler/mkdocs.yml` – Seitenkonfiguration (MkDocs Material)
-- `spieler/docs/index.md` – Startseite mit dem aktuellen Stand in wenigen Sätzen
+- `spieler/mkdocs.yml` – Seitenkonfiguration; gebaut wird mit Zensical (Nachfolger von MkDocs Material), das diese Datei direkt liest
+- `spieler/docs/index.md` – Startseite mit dem aktuellen Stand in wenigen Sätzen; der Platzhalter `<div id="lesezeichen"></div>` bleibt stehen
+- `spieler/docs/javascripts/lesezeichen.js` – merkt sich im Browser des Lesers (localStorage) das zuletzt gelesene Recap-Kapitel samt Leseposition; die Startseite bietet dann „Weiterlesen“ an
 - `spieler/docs/recap/` – eine Seite pro Recap-Kapitel aus `02`, nummeriert in Spielreihenfolge
 - `spieler/docs/lexikon/{orte,fraktionen,religion,personen,themen}/` – kurze Einträge „Was wir wissen“, eine Datei pro Eintrag, Dateiname wie das zugehörige Dossier
 - `spieler/verlinken.py` – verlinkt die erste Nennung jedes Lexikon-Eintrags pro Seite; neue Einträge dort in `ALIASE` ergänzen und in `mkdocs.yml` unter `nav` eintragen

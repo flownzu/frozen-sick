@@ -1,4 +1,5 @@
 # Spieler-Chronik – CAMPAIGN_WORKFLOW.md Abschnitt 17
+# Gebaut mit Zensical (zensical build --strict), das diese Datei direkt liest.
 # Nur Inhalte aus docs/ werden veröffentlicht. Neue Seiten in die nav eintragen,
 # sonst bricht der Build (--strict) ab.
 site_name: Frozen Sick – Chronik
@@ -34,6 +35,9 @@ theme:
 plugins:
   - search:
       lang: de
+
+extra_javascript:
+  - javascripts/lesezeichen.js
 
 markdown_extensions:
   - toc:

@@ -2,6 +2,8 @@
 
 Hier steht, was eure Charaktere bisher erlebt und erfahren haben. Nicht mehr und nicht weniger: Was die Gruppe nicht weiß, steht auch hier nicht.
 
+<div id="lesezeichen"></div>
+
 ## Wo ihr gerade steht
 
 Ihr seid in Rosohna, der Hauptstadt der [Kryn Dynasty](lexikon/fraktionen/Kryn-Dynasty.md). Mit [Vaeril Quorra](lexikon/personen/Vaeril-Quorra.md), [Taz’na Bel’Vereth](lexikon/personen/Tazna-Bel-Vereth.md) und den beiden Wachen [Biz’nuk](lexikon/personen/Biznuk-und-Tiznuk.md) und Tiz’nuk habt ihr die [Lucid Bastion](lexikon/orte/Rosohna.md) betreten. Die Audienz bei der [Bright Queen](lexikon/personen/Leylas-Kryn.md) steht unmittelbar bevor, und [Essek Thelyss](lexikon/personen/Essek-Thelyss.md) wird daran teilnehmen. Ryxxar hat euch per Sending vor ihm gewarnt; Taz’na weiß davon nichts.
