@@ -496,3 +496,47 @@
 - Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Vereth.md), [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk die [Lucid Bastion](orte/Rosohna.md) betreten. Die Audienz hat noch nicht begonnen.
 - Taz’na weiß von [Esseks](npcs/Essek-Thelyss.md) Teilnahme und vom Beschluss der Gruppe, sie mitzutragen. Von [Ryxxars](18-SC-Ryxxar.md) Warnung weiß sie nichts.
 - Esseks versprochene Suchberichte wurden weiterhin nicht übergeben. Gespräch über die Warnung, Audienz, Suchberichte und Wartungszugang aus der Prep wurden nicht gespielt.
+
+---
+
+# Die Audienz und die Phasenkapsel
+
+## Kurzfassung
+
+Vor der [Bright Queen](npcs/Leylas-Kryn.md) berichtete die Gruppe von [Zadash](orte/Zadash.md), [Graukiel](orte/Graukiel.md), Phase III und [Folker Lighttrapper](19-Folker-Lighttrapper-Backstory.md). Beim Thema Beacon erinnerte sich [Nym](12-SC-Nym-Lueltar.md) an die verschollene Delegation. Die Gruppe brachte [Essek](npcs/Essek-Thelyss.md) mit der Frage zu Fall, warum er Ryxxar nie per Sending gerufen hatte. Er log, wurde bloßgestellt und verhaftet. In seinen Gemächern fand die Gruppe Belege dafür, dass er fliehen wollte und Phase III ermöglicht hat. Danach stieg sie durch Ryxxars Abzweig in die Tunnel unter [Rosohna](orte/Rosohna.md), besiegte das dunamantische Konstrukt, das die Phasenkapsel bewachte, und holte [Ryxxar](18-SC-Ryxxar.md) heraus. Er war bewusstlos. Die Anlage stürzte ein, die Gruppe entkam. Nach einem Bericht bei Leylas verbringt sie die Nacht in der [Lucid Bastion](orte/Rosohna.md).
+
+Gespielt am 08.11.2026 (bis in den Kampf am Anker) und am 19.11.2026 (Fortsetzung bis zum Ende).
+
+## Wichtige Szenen
+
+- **Im Vorraum** wirkte [Teclis](16-SC-Teclis-Aenerion.md) Detect Magic und spürte die ungeheure Macht der [Luxon Beacons](artefakte/Luxon-Beacons.md) in der Bastion. Sie pulsierten unregelmäßig, als würden sie sich von etwas erholen. Dann traf Essek ein.
+- **Der Bericht:** Die Gruppe erzählte von Zadash, Graukiel, Phase III und dem lokalen Berater, von Folker Lighttrapper und von [Nasim Wisetree](npcs/Nasim-Wisetree.md), den Leylas kennt.
+- **Der Beacon:** Leylas fragte nach dem Beacon und verband ihn mit einer verschollenen Delegation. Nym hatte einen Flashback und kam wieder zu sich. Leylas äußerte ihre Sorge um die Consecution.
+- **Die Sending-Frage:** Getrieben vor allem von [Faith](14-SC-Faith.md), stellte die Gruppe Essek vor der Königin zur Rede. Unter Druck log er. Die Gruppe legte offen, was sie wusste, und Leylas zog die Sache an sich. **Essek wurde verhaftet**, und die Gruppe übernahm die Suche nach Ryxxar. Leylas weiß jetzt von Graukiel, Folker und dem Beacon.
+- **Anordnungen:** Essek übergab seine Suchberichte. [Quorra](npcs/Vaeril-Quorra.md) kam in die Obhut der Bright Queen. Sie will ihn befragen, über ihn urteilen und [Liora](15-SC-Liora.md) von seinem Schicksal berichten. Liora erhielt einen *Stone of Luck*, alle Gruppenmitglieder bekamen je 250 GM Sold.
+- **Esseks Gemächer:** Auf Leylas’ Anordnung durchsuchte die Gruppe Esseks Räume, ohne [Taz’na](npcs/Tazna-Bel-Vereth.md). Sie fand einen unsignierten Briefentwurf („Majestät, ich hole zurück, was Euch genommen wurde. Urteilt danach über mich.“), gepackte Koffer und ein verschlossenes Notizbuch. Das Notizbuch belegt, dass Essek Phase III ermöglicht hat. Die Funde gab die Gruppe direkt an Leylas.
+- **Der Abstieg:** Die Gruppe versuchte ein Sending an Ryxxar. Taz’na blieb oben. Durch das Lagerhaus mit dem frisch vermauerten Zugang ging es zur Gabelung, dann durch Ryxxars Abzweig bis in den Schacht unter dem Raum der Kapsel. So umging die Gruppe Esseks Sperre. Im Schacht wirkte Teclis Detect Magic, und Nym rief einen Hound of Ill Omen.
+- **Der Anker:** In dem Gewölbe stand eine pulsierende Wand aus blauem Licht. Ein dunamantisches Konstrukt erwachte, zog Gegner zum Feld und rief Phasen-Echos. Liora fiel auf 0 HP und wurde vom Konstrukt in Stasis versetzt statt getötet. Die Gruppe besiegte das Konstrukt. Es blieb eingefroren in der Luft hängen.
+- **Das Feld bricht:** Ohne das Konstrukt verlor das Feld seinen Takt und brach nach kurzer Zeit nach außen auf. Ryxxar wurde gegen die Wand geschleudert und blieb bewusstlos.
+- **Der Einsturz:** Ohne das Feld trug die Anlage nicht mehr. Die Gruppe trug Ryxxar hinaus und entkam ins Lagerhaus, bevor die Tunnel einstürzten.
+- **Beute:** Aus dem Konstrukt barg die Gruppe einen kleinen Kristall, der noch schwach leuchtet. Von Ryxxars Arbeitsplatz rettete sie einen halb verbrannten Zettel, den sie mit Mending wiederherstellte. Darauf stehen eine Messreihe zu Phase III, der Vermerk „Mit T. abgleichen, bevor das in den Bericht geht“ und Ryxxars Verdacht, dass jemand vor ihm am Feld Spuren beseitigt hat.
+- **Malriks Sending:** Im Lagerhaus erreichte Teclis ein Sending von [Malrik](npcs/Malrik-Dornell.md): „Lebe noch. Untergetaucht. Jemand, der tot sein sollte, will sehen, was ihr aus Zadash geholt habt. Sagt niemandem davon. Antwort nur über diesen Weg.“ Teclis antwortete nicht und behielt die Nachricht für sich.
+- **Bericht und Nacht:** Die Gruppe erstattete der Bright Queen Bericht. Leylas hörte zu, ohne zu unterbrechen, und verschob ihre Entscheidungen auf den nächsten Tag. Danach wurde die Gruppe in den Krankenflügel und in private Gemächer der Bastion gebracht, wo sie die Nacht verbringt. Die Charaktere steigen auf Stufe 7 auf.
+
+## Neue Erkenntnisse
+
+- Essek hat Ryxxar nie per Sending gerufen und darüber vor der Königin gelogen. Ryxxar saß in einer zeitlichen Phasenkapsel unter Rosohna, bewacht von einem Konstrukt.
+- Esseks Notizbuch belegt, dass er Phase III ermöglicht hat. Nach den Koffern wollte er fliehen. Was er mit „zurückholen“ meint, ist offen.
+- Die Anlage am Feld besteht aus umgebauten Bauteilen von Phase III. Nach Ryxxars Zettel hat jemand vor ihm dort Spuren beseitigt, und Ryxxar wollte seine Zahlen mit Essek abgleichen.
+- Die Luxon Beacons der Lucid Bastion sind ungeheuer mächtig und scheinen sich von etwas zu erholen.
+- Malrik lebt und ist untergetaucht. Jemand, „der tot sein sollte“, will sehen, was die Gruppe aus Zadash mitgebracht hat.
+
+## Folgen zu diesem Zeitpunkt
+
+- Essek ist in Haft. Leylas’ weitere Anordnungen zu ihm und zum Haus Thelyss stehen aus.
+- Quorra ist in der Obhut der Bright Queen. Befragung und Urteil stehen aus.
+- Ryxxar ist gerettet, aber noch bewusstlos. Er hat noch mit niemandem gesprochen.
+- Die Tunnelanlage unter Rosohna ist eingestürzt, Konstrukt und Anlage sind verschüttet.
+- Teclis hat Malrik nicht geantwortet und der Gruppe nichts davon erzählt.
+- Die Gruppe verbringt die Nacht in der Lucid Bastion und ist auf Stufe 7.
+- Aus der Prep nicht gespielt: Esseks Flucht und sein versiegelter Brief (Essek ist in Haft), Esseks Sperre und der Untersuchungsposten, das ruhige Öffnen des Feldes über Takt oder Ring, Ryxxars Erwachen und Taz’na am Ausgang.

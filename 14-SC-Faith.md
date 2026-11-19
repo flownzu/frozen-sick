@@ -36,6 +36,8 @@ Später auf See wird diese Jagd weiter bestätigt: Ein Angriffstrupp der Assembl
 
 **DM-Wahrheit (21.10.2026, gesetzt 31.10.2026):** Die [Assembly](fraktionen/Cerberus-Assembly.md) sucht Faith ausschließlich wegen der Vorfälle in [Salsvault](orte/Eiselcross.md), wo sie Assembly-Agenten getötet hat. Die Agenten hatten vorher die Nachricht mit ihrer Personenbeschreibung abgesetzt („Subjekt mit Flügeln“). Von Faiths Kult, ihrer Rolle als Herald und ihrem Wechsel vom [Lord of the Hells](religion/Lord-of-the-Hells.md) zur [Matron of Ravens](religion/Raven-Queen.md) weiß bei der Assembly niemand. Eine Verbindung über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit Asmodeus besteht nicht.
 
+In der Audienz vor der [Bright Queen](npcs/Leylas-Kryn.md) am 17. Fessuran 835 PD war Faith die treibende Kraft, als die Gruppe [Essek](npcs/Essek-Thelyss.md) mit der Sending-Frage stellte und bloßstellte. Essek wurde daraufhin verhaftet.
+
 ---
 
 # DESIGN / PROPOSAL – mögliche VESTRIS-Verknüpfung

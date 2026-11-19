@@ -30,7 +30,8 @@ Die Kryn halten die Beacons für Bruchstücke der körperlichen Gestalt des [Lux
 
 ## Kampagnenbezug
 
-- Im Resonator der Halls of Erudition in [Zadash](../orte/Zadash.md) war ein Beacon gefangen und wurde ausgezehrt, um das Phasenlabor zu stabilisieren. Laut DM-Wahrheit weiß [Essek](../npcs/Essek-Thelyss.md) nichts davon.
+- Im Resonator der Halls of Erudition in [Zadash](../orte/Zadash.md) war ein Beacon gefangen und wurde ausgezehrt, um das Phasenlabor zu stabilisieren. [Essek](../npcs/Essek-Thelyss.md) erfuhr davon erst in der Audienz am 17. Fessuran 835 PD, als [Leylas](../npcs/Leylas-Kryn.md) den Beacon vor allen ansprach.
+- In derselben Audienz spürte [Teclis](../16-SC-Teclis-Aenerion.md) mit Detect Magic die ungeheure Macht der Beacons der Lucid Bastion; sie pulsierten unregelmäßig, als würden sie sich von etwas erholen.
 - Bei der ersten Audienz sprach [Leylas](../npcs/Leylas-Kryn.md) über die verstummten Beacons.
 
 ## DM-Wahrheit – der Zadash-Beacon

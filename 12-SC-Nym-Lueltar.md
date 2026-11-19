@@ -54,6 +54,10 @@ In [Zadash](orte/Zadash.md) wird die Linie endgültig physisch. Im Resonatorraum
 - Nyms Linie wird dadurch offiziell zur personalisierten Antagonistenachse innerhalb der Kampagne.
 - Die Halls verbinden seinen persönlichen Faden direkt mit [Quorra](npcs/Vaeril-Quorra.md), dem Beacon-Missbrauch und der technischen Seite von VESTRIS.
 
+## Lucid Bastion: die Delegation
+
+In der Audienz am 17. Fessuran 835 PD sprach die [Bright Queen](npcs/Leylas-Kryn.md) über den Zadash-Beacon und eine verschollene Delegation. Dabei hatte Nym einen Flashback und kam danach wieder zu sich. Ob er auf der Liste der Delegation steht, ist offen.
+
 ---
 
 # Hinter dem Vorhang

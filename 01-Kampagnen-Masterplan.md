@@ -103,7 +103,7 @@ Der Akt soll keine bestimmte Enthüllung oder politische Entscheidung erzwingen.
 Die Gruppe steigt nicht über XP auf, sondern wenn ein Akt oder ein großer Arc abgeschlossen ist. Die gespielten Aufstiege stehen in `02-Recap.md`, die aktuelle Stufe in `00-Kampagnenstatus.md`.
 
 - **Stufe 6:** nach dem Sieg über [Nasim](npcs/Nasim-Wisetree.md) in Akt IV (gespielt).
-- **Stufe 7:** zum Abschluss von Akt V, wenn die Gruppe [Ryxxar](18-SC-Ryxxar.md) gerettet hat; am Ende der Session, nicht mitten im Spieltag (DM, 07.11.2026). Noch nicht gespielt.
+- **Stufe 7:** zum Abschluss von Akt V, wenn die Gruppe [Ryxxar](18-SC-Ryxxar.md) gerettet hat; am Ende der Session, nicht mitten im Spieltag (DM, 07.11.2026). Gespielt (19.11.2026).
 
 ## Späterer Horizont – Lighttrapper und Phase V
 

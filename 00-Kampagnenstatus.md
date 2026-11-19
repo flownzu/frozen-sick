@@ -12,27 +12,28 @@ Konkrete Zukunftsplanung und offene Designentscheidungen gehören nicht hierher,
 
 ## Position
 
-Die Gruppe hat in [Rosohna](orte/Rosohna.md) die Lucid Bastion betreten, um vor der [Bright Queen](npcs/Leylas-Kryn.md) angehört zu werden. Bei ihr sind [Vaeril Quorra](npcs/Vaeril-Quorra.md), [Taz’na Bel’Vereth](npcs/Tazna-Bel-Vereth.md) und die beiden Taz’na gegenüber loyalen Wachen der [Aurora Watch](fraktionen/Aurora-Watch.md), [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk. Die Audienz hat noch nicht begonnen.
+Die Gruppe verbringt die Nacht in der Lucid Bastion in [Rosohna](orte/Rosohna.md), im Krankenflügel und in privaten Gemächern, in die man sie nach ihrem Bericht bei der [Bright Queen](npcs/Leylas-Kryn.md) geleitet hat. [Ryxxar](18-SC-Ryxxar.md) ist aus der Phasenkapsel gerettet, aber noch bewusstlos. Die Tunnelanlage unter der Stadt ist eingestürzt.
 
 ## Datum
 
-**17. Fessuran 835 PD** (Herbst). Der Krieg zwischen [Empire](fraktionen/Dwendalian-Empire.md) und [Dynasty](fraktionen/Kryn-Dynasty.md) brach am 3. Fessuran 835 PD aus, dem kanonischen Datum; seither sind zwei Wochen vergangen (DM, 09.10.2026). Kalender: Exandrian, 11 Monate, Fessuran hat 29 Tage.
+**17. Fessuran 835 PD** (Herbst), Nacht. Der Krieg zwischen [Empire](fraktionen/Dwendalian-Empire.md) und [Dynasty](fraktionen/Kryn-Dynasty.md) brach am 3. Fessuran 835 PD aus, dem kanonischen Datum; seither sind zwei Wochen vergangen (DM, 09.10.2026). Kalender: Exandrian, 11 Monate, Fessuran hat 29 Tage. Die Weltzeit in Foundry steht noch auf dem Morgen des 17. Fessuran.
 
 ## Aktueller Akt
 
-Akt V – Rückkehr nach [Rosohna](orte/Rosohna.md) / Wahrheit unter Druck.
+Akt V – Rückkehr nach [Rosohna](orte/Rosohna.md) / Wahrheit unter Druck. Ryxxar ist gerettet, der Meilenstein-Aufstieg auf Stufe 7 ist gespielt.
 
 ## Unmittelbar letzter gespielter Stand
 
-- [Taz’na](npcs/Tazna-Bel-Vereth.md) brach kurz nach [Esseks](npcs/Essek-Thelyss.md) Besuch auf, um die Audienz zu organisieren, und kehrte in der Nacht mit der Zusage zurück: [Leylas](npcs/Leylas-Kryn.md) empfängt die Gruppe und [Quorra](npcs/Vaeril-Quorra.md).
-- Essek hatte sich als Leiter der Spurensicherung in den Tunnelanlagen selbst bei Leylas für die Audienz vorgeschlagen; sie hat seine Teilnahme gestattet. Die Gruppe weiß das.
-- [Liora](15-SC-Liora.md) und [Teclis](16-SC-Teclis-Aenerion.md) fertigten Abschriften von Lioras Unterlagen an; jedes Gruppenmitglied besitzt eine eigene Kopie. Alle Charaktere hielten eine volle Rast.
-- Die Gruppe beschloss, Esseks Teilnahme mitzutragen und ihn bei der Audienz zu beobachten, insbesondere bei der Frage, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Sending kontaktiert hat. Ohne handfeste Beweise will sie ihn nicht beschuldigen. Den Beschluss teilte sie Taz’na mit; von Ryxxars Warnung erzählte sie ihr nichts.
-- Mit Taz’na, Quorra, [Biz’nuk](npcs/Biznuk-und-Tiznuk.md) und Tiz’nuk ging die Gruppe zur [Lucid Bastion](orte/Rosohna.md) und trat ein. Essek ging nicht mit; seit seinem Besuch hat die Gruppe ihn nicht gesehen. Vor dem Eintritt wirkte Teclis Gift of Alacrity auf Liora und Detect Magic, um eine mögliche magische Manipulation durch Essek zu bemerken. Die Session endete beim Eintritt.
+- In der Audienz brachte die Gruppe [Essek](npcs/Essek-Thelyss.md) mit der Sending-Frage zu Fall. Er log, wurde bloßgestellt und **verhaftet**. Die Gruppe leitet seither die Suche nach Ryxxar. [Leylas](npcs/Leylas-Kryn.md) weiß von [Graukiel](orte/Graukiel.md), [Folker Lighttrapper](19-Folker-Lighttrapper-Backstory.md) und dem [Beacon](artefakte/Luxon-Beacons.md).
+- [Quorra](npcs/Vaeril-Quorra.md) ist in der Obhut der Bright Queen. Sie will ihn befragen und danach über ihn urteilen; [Liora](15-SC-Liora.md) hat sie zugesagt, ihr von seinem Schicksal zu berichten.
+- In Esseks Gemächern fand die Gruppe einen unsignierten Briefentwurf, gepackte Koffer und ein Notizbuch, das belegt, dass Essek Phase III ermöglicht hat. Die Funde liegen bei Leylas.
+- Durch Ryxxars Abzweig erreichte die Gruppe die Phasenkapsel, besiegte das dunamantische Konstrukt und holte Ryxxar heraus. Das Feld brach aus, Ryxxar wurde bewusstlos geschleudert. Die Gruppe entkam dem Einsturz durchs Lagerhaus.
+- Im Lagerhaus erreichte [Teclis](16-SC-Teclis-Aenerion.md) ein Sending von [Malrik](npcs/Malrik-Dornell.md). Er antwortete nicht und behielt es für sich.
+- Die Gruppe erstattete Leylas Bericht. Sie hörte zu und verschob ihre Entscheidungen auf den nächsten Tag. Die Session endete mit der Nacht in der Bastion und dem Aufstieg auf Stufe 7.
 
 ## Aktive Gruppe
 
-**Gruppenlevel 6** (sechs Charaktere). System und Regelstand: siehe `README.md`.
+**Gruppenlevel 7** (sechs Charaktere). System und Regelstand: siehe `README.md`.
 
 - [Nym Lueltar](12-SC-Nym-Lueltar.md)
 - [Alia](13-SC-Alia.md)
@@ -47,22 +48,22 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 | SC | Letztes Spotlight | Wie lange her |
 |---|---|---|
-| [Liora](15-SC-Liora.md) | Abschriften ihrer Unterlagen für alle (schwach gewichtet); davor VESTRIS-Rekonstruktion | letzte Session |
-| [Teclis](16-SC-Teclis-Aenerion.md) | Abschriften von Lioras Unterlagen (schwach gewichtet) | letzte Session |
+| [Faith](14-SC-Faith.md) | Treibende Kraft beim Bloßstellen [Esseks](npcs/Essek-Thelyss.md) vor der Bright Queen | letzte Session |
+| [Nym](12-SC-Nym-Lueltar.md) | Flashback zur verschollenen Delegation vor [Leylas](npcs/Leylas-Kryn.md) | letzte Session |
+| [Teclis](16-SC-Teclis-Aenerion.md) | Malriks Sending, allein und verschwiegen; Detect Magic auf die Beacons der Bastion | letzte Session |
+| [Liora](15-SC-Liora.md) | Leylas prüft sie, Stone of Luck; Zusage zu Quorras Schicksal (schwach gewichtet) | letzte Session |
 | [Kharne](17-SC-Kharne.md) | Erreichte am Tor, dass die Audienzfrage nach oben ging | Rückkehr nach [Rosohna](orte/Rosohna.md); **bewusst im Hintergrund** (Wunsch des Spielers) – Abstand zählt nicht als Lücke |
-| [Nym](12-SC-Nym-Lueltar.md) | Konfrontation mit [Nasim](npcs/Nasim-Wisetree.md) | [Zadash](orte/Zadash.md) |
-| [Alia](13-SC-Alia.md) | Nasim legte ihre Assembly-Vergangenheit offen | Zadash |
-| [Faith](14-SC-Faith.md) | Tötung [Ferol Sals](npcs/Ferol-Sal.md) in [Salsvault](orte/Eiselcross.md) | **lange her** |
+| [Alia](13-SC-Alia.md) | [Nasim](npcs/Nasim-Wisetree.md) legte ihre Assembly-Vergangenheit offen | [Zadash](orte/Zadash.md) – **jetzt am längsten ohne eigene Szene** |
 
-> „Die Nacht vor der Audienz“ hatte laut DM keine echten Spotlights; Liora und Teclis am ehesten.
->
-> **Erste Einschätzung**, aus `02-Recap.md` abgeleitet und vom DM nicht bestätigt. Faith ist nach diesem Stand am längsten ohne eigene Szene; ihre Divine-Echo-Achse liegt thematisch bereit. Korrigieren, wo die Einschätzung nicht stimmt.
+> „Die Audienz und die Phasenkapsel“: Faith vom DM als besonders treibend benannt. Nym, Teclis und Liora aus den gespielten Szenen abgeleitet.
 
 ## Unmittelbar relevante Figuren
 
-- [Vaeril Quorra](npcs/Vaeril-Quorra.md) – lebender Zeuge, belasteter Forscher und Schlüssel zu [VESTRIS](10-Projekt-VESTRIS-Dossier.md) / Divine Echo.
-- [Essek Thelyss](npcs/Essek-Thelyss.md) – nimmt auf eigenen Vorschlag mit [Leylas’](npcs/Leylas-Kryn.md) Erlaubnis an der Audienz teil.
-- [Ryxxar](18-SC-Ryxxar.md) – ehemaliger SC; nach der Zusammenarbeit mit Essek in den Tunneln weiterhin vermisst. Die Gruppe erreichte ihn mit Sending und erhielt eine um eine Minute verzögerte Warnung vor Essek. Sein Aufenthaltsort ist der Gruppe nicht bekannt.
+- [Ryxxar](18-SC-Ryxxar.md) – ehemaliger SC, aus der Phasenkapsel gerettet, noch bewusstlos. Ob sein Spieler ihn wieder übernimmt, ist offen.
+- [Essek Thelyss](npcs/Essek-Thelyss.md) – in Haft. Leylas’ weitere Anordnungen zu ihm und zum Haus Thelyss stehen aus.
+- [Vaeril Quorra](npcs/Vaeril-Quorra.md) – in der Obhut der Bright Queen; Befragung und Urteil stehen aus.
+- [Leylas Kryn](npcs/Leylas-Kryn.md) – kennt jetzt den vollen Bericht der Gruppe und entscheidet am nächsten Tag.
+- [Malrik Dornell](npcs/Malrik-Dornell.md) – hat sich per Sending bei Teclis gemeldet; noch ohne Antwort.
 
 ---
 
@@ -84,12 +85,19 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 - [Quorra](npcs/Vaeril-Quorra.md) ist zugleich Täter, Mitwisser, Opfer der Assembly-Strukturen und möglicher Kronzeuge.
 - Seine Aussage und die gesicherten Daten können die Beweislage gegen [VESTRIS](10-Projekt-VESTRIS-Dossier.md) fundamental verändern.
 - Für [Liora](15-SC-Liora.md) ist Quorra persönlich belastet, da seine Forschung mit dem Tod ihrer Eltern verknüpft ist.
+- Seit der Audienz ist er in der Obhut der [Bright Queen](npcs/Leylas-Kryn.md).
 
 ## Essek
 
-- Die Spieler wissen konkret, dass [Essek](npcs/Essek-Thelyss.md) die Sicherstellung [Quorras](npcs/Vaeril-Quorra.md) befohlen hat.
-- [Ryxxars](18-SC-Ryxxar.md) Warnung belastet Essek in den Augen der Gruppe. Seine Beteiligung an [VESTRIS](10-Projekt-VESTRIS-Dossier.md) oder Ryxxars Verschwinden ist damit noch nicht unabhängig bewiesen.
-- Essek wurde persönlich zur Rede gestellt und versprach Suchberichte, die bisher nicht übergeben wurden. Er hat sich selbst bei [Leylas](npcs/Leylas-Kryn.md) für die Audienz vorgeschlagen und nimmt mit ihrer Erlaubnis teil. Seine tatsächliche Rolle in Phase III bleibt DM-Wahrheit. Er weiß weiterhin nichts vom [Luxon Beacon](artefakte/Luxon-Beacons.md) in [Zadash](orte/Zadash.md).
+- [Essek](npcs/Essek-Thelyss.md) hat [Ryxxar](18-SC-Ryxxar.md) nie per Sending gerufen und darüber vor der Bright Queen gelogen. Er wurde bloßgestellt und verhaftet.
+- Sein Notizbuch belegt, dass er Phase III ermöglicht hat. Gepackte Koffer zeigen, dass er fliehen wollte. Sein Briefentwurf („Majestät, ich hole zurück, was Euch genommen wurde. Urteilt danach über mich.“) liegt mit dem Notizbuch bei Leylas.
+- Den Beacon hat Leylas in der Audienz vor allen angesprochen; Essek weiß seither davon.
+
+## Die Phasenkapsel unter Rosohna
+
+- Ryxxar war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt. Die Anlage besteht aus umgebauten Bauteilen von Phase III.
+- Die Gruppe besiegte das Konstrukt. Das Feld brach danach aus, die Anlage und der größte Teil der Tunnel stürzten ein. Ryxxar ist gerettet, aber noch bewusstlos.
+- Die Gruppe barg einen kleinen, noch schwach leuchtenden Kristall aus dem Konstrukt und einen mit Mending wiederhergestellten Zettel Ryxxars (Messreihe zu Phase III, „Mit T. abgleichen“, Verdacht, dass vor ihm Spuren beseitigt wurden).
 
 ---
 
@@ -99,23 +107,25 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 - Luxon-Resonanz und Dunamantie sind zentral für das Projekt.
 - Divine Echo hängt mit der Störung bzw. Trennung göttlicher Bindung zusammen.
 - In [Zadash](orte/Zadash.md) wurde ein [Luxon Beacon](artefakte/Luxon-Beacons.md) zur Stabilisierung eines Phasenlabors missbraucht.
+- Die Beacons der Lucid Bastion sind ungeheuer mächtig und scheinen sich von etwas zu erholen (Teclis’ Detect Magic).
 - [Quorra](npcs/Vaeril-Quorra.md) besitzt relevantes Insiderwissen.
 - [Nasim](npcs/Nasim-Wisetree.md) war direkt mit dem Projekt und [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit verbunden. Er war [Alias](13-SC-Alia.md) früherer Kontakt und Auftraggeber und hatte ihr aufgetragen, Nym zu beobachten und bei Bedarf zu beseitigen; das legte er im Resonatorraum offen.
 - Die Cerberus Assembly behandelt Menschen als Subjekte, Assets und verwertbares Material.
-- [Essek](npcs/Essek-Thelyss.md) führt die Tunneluntersuchungen unter [Rosohna](orte/Rosohna.md) an; [Ryxxar](18-SC-Ryxxar.md) arbeitete dort eng mit ihm zusammen. Die Gruppe hat inzwischen eine um eine Minute verzögerte Antwort Ryxxars auf Sending erhalten, in der er vor Essek warnt.
-- [Liora](15-SC-Liora.md) hat die Forschungsrekonstruktion mit der Gruppe geteilt: Ein ungenannter lokaler Berater stellte Zugänge und dunamantische Berechnungen für Phase III bereit. Die Divine-Bloodline-Hypothese wurde nicht bestätigt; aus Vergleichsreihen entstanden populationsbezogene Zielprofile.
+- [Essek](npcs/Essek-Thelyss.md) hat Phase III ermöglicht (Notizbuch), Ryxxar in der Phasenkapsel festgehalten und wollte fliehen. Was er mit „zurückholen“ meint, weiß die Gruppe nicht.
+- [Liora](15-SC-Liora.md) hat die Forschungsrekonstruktion mit der Gruppe geteilt: Ein lokaler Berater stellte Zugänge und dunamantische Berechnungen für Phase III bereit. Die Divine-Bloodline-Hypothese wurde nicht bestätigt; aus Vergleichsreihen entstanden populationsbezogene Zielprofile.
 - Die geteilten Graukiel-Akten dokumentieren 39 Tote nach gezielter, chronurgisch beschleunigter Aktivierung und acht anschließend abgeführte Überlebende mit abweichendem Profil. Deren weiterer Verbleib sowie die vollständige Phase-V-Zielliste sind unbekannt.
+- Nach Ryxxars Zettel hat jemand vor ihm an der Anlage Spuren beseitigt.
+- **Nur Teclis:** [Malrik](npcs/Malrik-Dornell.md) lebt, ist untergetaucht und schreibt, jemand, „der tot sein sollte“, wolle sehen, was die Gruppe aus Zadash geholt hat.
 
 ---
 
 # DM-WAHRHEIT – NOCH NICHT VOLL OFFENGELEGT
 
-- [Essek Thelyss](npcs/Essek-Thelyss.md) war in Phase III von [VESTRIS](10-Projekt-VESTRIS-Dossier.md) unter [Rosohna](orte/Rosohna.md) ein zentraler Ermöglicher bzw. Mitwisser. Er half über Zugang, Wissen, Orte und Zeitfenster, ohne [Lighttrappers](19-Folker-Lighttrapper-Backstory.md) vollständiges Endziel zu kennen.
+- [Essek Thelyss](npcs/Essek-Thelyss.md) war in Phase III von [VESTRIS](10-Projekt-VESTRIS-Dossier.md) unter [Rosohna](orte/Rosohna.md) ein zentraler Ermöglicher bzw. Mitwisser. Er half über Zugang, Wissen, Orte und Zeitfenster, ohne [Lighttrappers](19-Folker-Lighttrapper-Backstory.md) vollständiges Endziel zu kennen. Dass er Phase III ermöglicht hat, ist durch sein Notizbuch inzwischen offengelegt; Motiv und Grenzen seines Wissens nicht.
 - Seine Motivation lag in Hybris, Neugier und dem Wunsch, Luxon-Resonanz zu verstehen bzw. zu entmythologisieren – nicht in Loyalität zu Lighttrapper.
-- [Ryxxars](18-SC-Ryxxar.md) Untersuchungen unter Rosohna brachten ihn gefährlich nahe an Esseks Rolle. Er ist in einer zeitlichen Phasenkapsel gefangen. Bei der gespielten Kontaktaufnahme verursachte das Phasenfeld eine Verzögerung von einer Minute bis zum Eingang seiner Antwort. Das begründet keine allgemeine Regel für Sending oder Zeitmagie.
-- Essek wusste nichts vom Beacon im Besitz der [Assembly](fraktionen/Cerberus-Assembly.md) und hat auch bei seinem Besuch nichts davon erfahren.
 - Der Zadash-Beacon wurde von der Assembly aus dem Labor sichergestellt und befindet sich vorerst im persönlichen Besitz [Lighttrappers](19-Folker-Lighttrapper-Backstory.md). Seit der Zerstörung des Resonators erholen sich die Beacons der [Dynasty](fraktionen/Kryn-Dynasty.md); der Schaden ist nicht dauerhaft. Details: [Luxon Beacons](artefakte/Luxon-Beacons.md).
 - VESTRIS ist über reine Laborforschung hinaus: Phase V zielt auf Reaktivierung, Ziellisten und selektive Anwendung von Divine Echo.
+- Mit „jemand, der tot sein sollte“ meint [Malrik](npcs/Malrik-Dornell.md) [Dwendal](npcs/Bertrand-Dwendal.md). Wie er überlebt hat und wo er ist, bleibt offen.
 
 ---
 
@@ -135,21 +145,21 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 ## VESTRIS / Cerberus Assembly
 
-**Status:** [Zadash](orte/Zadash.md) als Laborstandort wurde schwer getroffen; das Gesamtprojekt lebt weiter.
+**Status:** [Zadash](orte/Zadash.md) als Laborstandort wurde schwer getroffen; das Gesamtprojekt lebt weiter. Mit Esseks Verhaftung ist der Ermöglicher von Phase III in Rosohna ausgeschaltet, die Anlage unter der Stadt ist verschüttet.
 
 **Druck:** Verlust von [Quorra](npcs/Vaeril-Quorra.md) und Daten erzwingt Reaktion, Vertuschung oder Beschleunigung anderer Projektstränge.
 
 ## Kryn Dynasty / Rosohna
 
-**Status:** [Leylas](npcs/Leylas-Kryn.md) hat die Audienz gewährt. Die Gruppe hat mit [Quorra](npcs/Vaeril-Quorra.md), [Taz’na](npcs/Tazna-Bel-Vereth.md) und zwei Wachen der [Aurora Watch](fraktionen/Aurora-Watch.md) die [Lucid Bastion](orte/Rosohna.md) betreten; die Audienz hat noch nicht begonnen.
+**Status:** [Leylas](npcs/Leylas-Kryn.md) hat den vollen Bericht der Gruppe gehört, Essek verhaften lassen, Quorra in ihre Obhut genommen und die Gruppe mit Sold ausgestattet; Liora erhielt einen Stone of Luck.
 
-**Druck:** [Essek](npcs/Essek-Thelyss.md) nimmt mit Leylas’ Erlaubnis teil. Die Gruppe will ihn beobachten und ihn ohne handfeste Beweise nicht beschuldigen.
+**Druck:** Leylas’ Entscheidungen zu Essek, Haus Thelyss und Quorra stehen für den nächsten Tag aus. Ihr Shadowhand hat sie belogen; wem am Hof sie noch traut, ist offen.
 
 ## Essek Thelyss
 
-**Status:** [Essek](npcs/Essek-Thelyss.md) hat die Gruppe besucht und wurde deutlich zur Rede gestellt. Danach wandte er sich als Leiter der Spurensicherung in den Tunnelanlagen direkt an [Leylas](npcs/Leylas-Kryn.md) und erhielt die Erlaubnis, der Audienz beizuwohnen. Die zugesagten Suchberichte stehen weiter aus. Seit seinem Besuch hat die Gruppe ihn nicht gesehen.
+**Status:** [Essek](npcs/Essek-Thelyss.md) ist in Haft. Er wurde in der Audienz bloßgestellt; sein Notizbuch, die Koffer und der Briefentwurf liegen bei Leylas. Vom Beacon weiß er seit der Audienz.
 
-**Druck:** Die Gruppe will bei der Audienz beobachten, wie er reagiert, insbesondere auf die Frage, warum er [Ryxxar](18-SC-Ryxxar.md) nie per Sending kontaktiert hat. Sie hat nach seinem Abgang Ryxxars Warnung erhalten. Zusammen mit [Quorra](npcs/Vaeril-Quorra.md) und den Forschungsakten erhöht dies den Verdacht gegen Essek, ohne seine konkrete Beteiligung bereits zu beweisen. Essek kennt den Beacon-Fund weiterhin nicht.
+**Druck:** Wie Leylas mit ihm verfährt, ob er als Dunamant in Haft bleibt und wie [Den Thelyss](fraktionen/Den-Thelyss.md) reagiert, ist offen.
 
 ## Imperiale Machtordnung
 
@@ -159,9 +169,15 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 ## Informationskrieg
 
-**Status:** [Quorra](npcs/Vaeril-Quorra.md) und die Forschungsunterlagen sind bei der Gruppe; [Liora](15-SC-Liora.md) hat ihre Rekonstruktion intern geteilt; jedes Gruppenmitglied besitzt eine eigene Kopie. [Taz’na](npcs/Tazna-Bel-Vereth.md) weiß vom [Luxon Beacon](artefakte/Luxon-Beacons.md), [Essek](npcs/Essek-Thelyss.md) nicht. [Ryxxars](18-SC-Ryxxar.md) Warnung ist nur der Gruppe bekannt; weder Taz’na noch [Leylas](npcs/Leylas-Kryn.md) wissen davon.
+**Status:** Leylas kennt jetzt Graukiel, Folker, den Beacon und Esseks Rolle. Quorra ist bei ihr, ebenso Esseks Notizbuch und Briefentwurf. Die Gruppe behält ihre Kopien von Lioras Unterlagen, Ryxxars Zettel und den Kristall aus dem Konstrukt. Ryxxar selbst hat noch nicht ausgesagt.
 
 **Druck:** Wer die Beweise kontrolliert, entscheidet mit darüber, wer [VESTRIS](10-Projekt-VESTRIS-Dossier.md) entlarven, vertuschen oder instrumentalisieren kann.
+
+## Dwendal-Linie
+
+**Status:** Erster Kontakt: [Malrik](npcs/Malrik-Dornell.md) hat sich per Sending bei Teclis gemeldet. Teclis hat nicht geantwortet und niemandem davon erzählt.
+
+**Druck:** Malrik wartet auf eine Antwort, die nur über Sending kommen kann.
 
 ---
 
@@ -169,7 +185,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 ## Nym
 
-[Nasim](npcs/Nasim-Wisetree.md) ist besiegt, doch die Wahrheit über die Experimente, [Nyms](12-SC-Nym-Lueltar.md) Rückkehr und seine Luxon-Fehlkopplung bleibt offen.
+Vor [Leylas](npcs/Leylas-Kryn.md) hatte [Nym](12-SC-Nym-Lueltar.md) einen Flashback zur verschollenen Delegation. [Nasim](npcs/Nasim-Wisetree.md) ist besiegt, doch die Wahrheit über die Experimente, Nyms Rückkehr und seine Luxon-Fehlkopplung bleibt offen.
 
 ## Alia
 
@@ -177,15 +193,15 @@ Seit dem Resonatorraum weiß die Gruppe, auch [Nym](12-SC-Nym-Lueltar.md), dass 
 
 ## Faith
 
-[Faiths](14-SC-Faith.md) gewählte göttliche Bindung ist durch die bekannte Divine-Echo-Logik unmittelbar thematisch betroffen. Izzy bleibt eine offene persönliche Verbindung aus ihrer Vorgeschichte.
+[Faith](14-SC-Faith.md) trieb das Bloßstellen [Esseks](npcs/Essek-Thelyss.md) vor der Bright Queen voran. Ihre gewählte göttliche Bindung ist durch die bekannte Divine-Echo-Logik unmittelbar thematisch betroffen. Izzy bleibt eine offene persönliche Verbindung aus ihrer Vorgeschichte.
 
 ## Liora
 
-[Liora](15-SC-Liora.md) hat ihre aufbereiteten Forschungsunterlagen mit der Gruppe geteilt und mit [Teclis](16-SC-Teclis-Aenerion.md) Kopien für alle angefertigt. [Quorra](npcs/Vaeril-Quorra.md) bleibt physisch erreichbar; ihr Konflikt zwischen persönlicher Abrechnung und seinem Wert als Zeuge besteht fort.
+[Quorra](npcs/Vaeril-Quorra.md) ist in der Obhut der Bright Queen. Sie will ihn befragen und über ihn urteilen und hat [Liora](15-SC-Liora.md) zugesagt, ihr von seinem Schicksal zu berichten. Liora erhielt einen Stone of Luck. Im Kampf am Anker fiel sie auf 0 HP. Ihr Konflikt zwischen persönlicher Abrechnung und Quorras Wert als Zeuge besteht fort.
 
 ## Teclis
 
-Das Fractured Eye of Ioun macht ihn selbst zum Teil der metaphysischen Erzählung. Seine Spannung bleibt AP-Prinzipien vs. Einsatz grauer, aber wirksamer Mittel.
+[Malrik](npcs/Malrik-Dornell.md) hat sich per Sending bei [Teclis](16-SC-Teclis-Aenerion.md) gemeldet. Teclis hat nicht geantwortet und die Nachricht für sich behalten; daran hängt seine Spannung zwischen der Arcana Pansophical und der frischen Zusammenarbeit mit der Krone. Das Fractured Eye of Ioun macht ihn selbst zum Teil der metaphysischen Erzählung.
 
 ## Kharne
 
@@ -193,7 +209,7 @@ Das Fractured Eye of Ioun macht ihn selbst zum Teil der metaphysischen Erzählun
 
 ## Ryxxar
 
-[Ryxxar](18-SC-Ryxxar.md) bleibt nach seinem Verschwinden vor ein bis zwei Wochen unauffindbar, konnte aber mit Sending erreicht werden. Seine Antwort kam durch das Phasenfeld eine Minute verzögert und warnte vor [Essek](npcs/Essek-Thelyss.md). Die Gruppe hat die Warnung bisher für sich behalten, auch gegenüber [Taz’na](npcs/Tazna-Bel-Vereth.md); handfeste Beweise für eine konkrete Tat Esseks fehlen.
+[Ryxxar](18-SC-Ryxxar.md) ist aus der Phasenkapsel gerettet, aber noch bewusstlos. Er hat noch nicht erfahren, dass zwei Wochen vergangen sind, und noch nicht ausgesagt. Ob sein früherer Spieler ihn wieder übernimmt, ist offen.
 
 ---
 

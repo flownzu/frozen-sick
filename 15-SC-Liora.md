@@ -52,6 +52,10 @@ Besonders relevant ist, dass der spätere Zugriff auf [Quorra](npcs/Vaeril-Quorr
 
 Mit [Quorras](npcs/Vaeril-Quorra.md) Befreiung und den gesicherten Unterlagen kippt Lioras Geschichte in eine neue Phase. Ihr Feind ist nicht länger bloß ein Phantom hinter Papier und Siegeln. Er ist greifbar, verwundet, panisch und zugleich ein möglicher Zeuge. Damit wird Lioras innerer Konflikt plötzlich akut: Will sie Quorra vernichten, weil er Teil der Maschine war, oder braucht sie ihn lebend, weil nur über ihn Wahrheit, Beweisführung und die Zerschlagung von [VESTRIS](10-Projekt-VESTRIS-Dossier.md) möglich werden?
 
+## Die Audienz und die Phasenkapsel
+
+In der Audienz am 17. Fessuran 835 PD prüfte die [Bright Queen](npcs/Leylas-Kryn.md) Liora und gab ihr einen Stone of Luck. Quorra kam in die Obhut der Königin; sie will ihn befragen, über ihn urteilen und Liora von seinem Schicksal berichten. Die Entscheidung über Quorra liegt damit vorerst nicht mehr bei Liora. Im Kampf gegen das Konstrukt unter Rosohna fiel Liora auf 0 HP und wurde in Stasis gehalten, bis das Konstrukt fiel.
+
 ---
 
 # Hinter dem Vorhang

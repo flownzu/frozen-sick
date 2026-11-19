@@ -2,9 +2,9 @@
 
 > **PREP – NOT CANON**
 >
-> **Lifecycle:** PREP
+> **Lifecycle:** COMMITTED
 >
-> **Canonical outcome:** not yet committed
+> **Canonical outcome:** am 08.11.2026 (bis in den Kampf am Anker) und 19.11.2026 (Fortsetzung) gespielt, committed als „Die Audienz und die Phasenkapsel“ in Recap / HEAD / Dossiers. Abweichend von der Prep wurde Essek in der Audienz verhaftet (improvisierte Szene 5a: seine Gemächer), das Feld brach nach dem Sieg über das Konstrukt von selbst aus, Ryxxar blieb bewusstlos. Nicht gespielt: Szenen 7, 9, 13, 16 und Esseks Sperre aus Szene 11.
 
 Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbereitete Ereignisse sind kein gespielter Kanon. Nach der Session zählt ausschließlich, was tatsächlich am Tisch passiert ist.
 
@@ -86,7 +86,7 @@ Startet bei 0, auf Weg 1 bei 1. Fehlschläge an den Hindernissen und Lärm erhö
 
 ### Ablauf
 
-- [ ] **Ankunft im Vorraum**
+- [x] **Ankunft im Vorraum**
 
 > Hinter dem Tor wird es still. Der Lärm der Stadt bleibt draußen, zusammen mit dem grünen Schein der Laternen. Hier drinnen ist das Licht weißer, kühler; es kommt aus schmalen Kristallen, die in die Säulen eingelassen sind, und es wirft keine harten Schatten. Der Boden ist dunkler Stein, so glatt poliert, dass eure Stiefel darauf leise quietschen. Es riecht nach kaltem Stein und einem Hauch Weihrauch.
 >
@@ -94,7 +94,7 @@ Startet bei 0, auf Weg 1 bei 1. Fehlschläge an den Hindernissen und Lärm erhö
 
 *Regie:* Einer der Wachen lässt sich die Namen nennen und schreibt sie auf eine Wachstafel. Waffen bleiben bei der Gruppe, solange Taz’na bürgt. Sie sagt dazu nur: „Sie gehören zu mir.“ Quorra steht still zwischen Biz’nuk und Tiz’nuk und sieht auf den Boden.
 
-- [ ] **Teclis’ Detect Magic** (Konzentration bis 10 Minuten; die Audienz beginnt nach etwa fünf)
+- [x] **Teclis’ Detect Magic** (Konzentration bis 10 Minuten; die Audienz beginnt nach etwa fünf)
 
 Für Teclis:
 
@@ -109,7 +109,7 @@ Für Teclis:
 
 *Regie:* Teclis kennt den Ursprung nicht. Es sind die Beacons der Bastion.
 
-- [ ] **Taz’na wendet sich an die Gruppe**
+- [x] **Taz’na wendet sich an die Gruppe**
 
 *Regie:* Sie tritt dicht an die Gruppe heran, mit dem Rücken zu den Wachen, und spricht leise.
 
@@ -144,7 +144,7 @@ Essek:
 
 *Regie:* Spricht die Gruppe ihn an, Antworten im NPC-Block (letztes Gespräch, Ryxxar). Geht die Gruppe ihn hart an, weicht er auf die Audienz aus, und Taz’na bittet leise, zu warten.
 
-- [ ] **Der Ruf in die Halle**
+- [x] **Der Ruf in die Halle**
 
 > Die hohe Doppeltür schwingt nach innen auf, lautlos. Ein Hofbeamter in dunklem Violett steht in der Öffnung, eine Hand auf dem Türflügel. „Die Königin empfängt euch.“
 
@@ -216,6 +216,21 @@ Essek:
 - **Ausgang der Szene:**
 - **Wichtige Zusagen / Entscheidungen:**
 - **Improvisierte Fakten / NPCs / Konsequenzen:**
+- **Protokoll:**
+  - 11:42 – Protokoll gestartet (Spielwelt: 17. Fessuran 835, 08:53)
+  - 12:56 – Die Gruppe hat Essek bloß gestelt vor der BQ, er wurde festgenommen, die gruppe hat jetzt die Kontrolle über die Suche. Die BQ weiß von allem Graukiel, Folker, Beacon etc
+  - 12:56 – ✓ Ablauf: Graukiel (wenn die Gruppe es anspricht)
+  - 12:56 – ✓ Ablauf: Phase III und der lokale Berater (wenn die Gruppe es anspricht)
+  - 12:56 – ✓ Ablauf: Die Delegation
+  - 12:56 – ✓ Ablauf: Nyms Flashback
+  - 12:56 – ✓ Ablauf: Leylas fragt nach dem Beacon
+  - 12:56 – ✓ Ablauf: Leylas’ Sorge um die Consecution
+  - 12:57 – ✓ Ablauf: Die Frage
+  - 12:57 – ✓ Ablauf: Nachgehakt: „Habt Ihr es versucht oder nicht?“
+  - 12:57 – ✓ Ablauf: Unter Druck: die Lüge
+  - 12:57 – ✓ Ablauf: Die Gruppe entscheidet, was sie offenlegt
+  - 12:57 – ✓ Ablauf: Leylas zieht die Sache an sich → Szene 5
+  - 12:57 – ✓ Ablauf: Essek übergibt die Suchberichte
 
 ---
 
@@ -232,7 +247,7 @@ Essek:
 
 ### Ablauf
 
-- [ ] **Eintritt in die Halle**
+- [x] **Eintritt in die Halle**
 
 > Die Halle ist höher als breit. Das weiße Licht kommt von oben, aus einer Kuppel, in der Kristalle wie Sterne sitzen. Am Ende des Raums, auf einer flachen Stufe, sitzt die Bright Queen. Sie trägt kein Gold; ihr Gewand ist dunkel, und an ihr leuchtet nur der feine Schimmer ihrer Haut, als stünde sie ein wenig zu nah an einer Lampe, die es nicht gibt. Rechts von ihr sitzt ein Schreiber an einem Pult, die Feder bereits in der Tinte.
 >
@@ -242,7 +257,7 @@ Leylas:
 
 > „Ihr habt getan, worum ich euch gebeten habe, und mehr. Quorra lebt, und er steht in meiner Halle. Erzählt mir, was in Zadash geschehen ist. Von Anfang an, und in eurer Reihenfolge.“
 
-- [ ] **Der Bericht**
+- [x] **Der Bericht**
 
 *Regie:* Die Spieler bestimmen Reihenfolge und Umfang. Leylas lässt ausreden und fragt nach, was selbst gesehen und was aus den Akten entnommen ist. Der Schreiber schreibt mit, Essek auch. Alia und Nym können vom Resonatorraum und von Nasim berichten, Kharne vom Sicherstellungsbefehl am Tor. Niemand muss private Geheimnisse offenlegen.
 
@@ -322,7 +337,7 @@ Wenn Leylas Quorra nach dem Helfer fragt:
 
 > „Darf ich fragen, wo genau unter der Stadt? Ich habe die Tunnelanlagen vermessen. Wenn es Spuren gibt, finde ich sie.“
 
-- [ ] **Leylas kommt auf den Beacon** → Szene 3
+- [x] **Leylas kommt auf den Beacon** → Szene 3
 
 *Regie:* Spätestens wenn der Bericht zu Ende ist. Spricht die Gruppe den Beacon vorher selbst an, sofort Szene 3.
 
@@ -442,7 +457,7 @@ Wenn die Gruppe sagt, dass die Assembly ihn mitgenommen hat:
 
 > „Dann haben sie ihn noch.“
 
-- [ ] **Essek fängt sich**
+- [x] **Essek fängt sich**
 
 *Regie:* Für einen Moment ohne Stimme, dann zu kontrolliert. Er legt die Feder ab.
 
@@ -502,7 +517,7 @@ Leylas steht nicht auf, beugt sich aber vor:
 - **bis 14:** Essek sitzt still.
 - **15+:** Er sieht nicht auf Nym, sondern auf die Wand, hinter der die Beacons der Bastion liegen.
 
-- [ ] **Nym kommt zu sich**
+- [x] **Nym kommt zu sich**
 
 Leylas:
 
@@ -797,6 +812,8 @@ Leylas:
 - **Ausgang der Szene:**
 - **Esseks Stufe und Informationsweg:**
 - **Wichtige Zusagen / Entscheidungen:**
+- **Protokoll:**
+  - 12:57 – Szene begonnen
 
 ---
 
@@ -925,7 +942,7 @@ Leihgabe der Krone, eine Wahl:
 
 *Regie:* Die Shackles bleiben an Quorra.
 
-- [ ] **Leylas beendet die Audienz** → Szene 6
+- [x] **Leylas beendet die Audienz** → Szene 6
 
 ### NPC – Leylas Kryn
 
@@ -979,6 +996,122 @@ Leihgabe der Krone, eine Wahl:
 - **Esseks Zuständigkeiten nach der Audienz:**
 - **Lioras Gegenstand:**
 - **Wichtige Zusagen / Entscheidungen:**
+- **Protokoll:**
+  - 12:57 – Szene begonnen
+  - 12:57 – ✓ Ablauf: Die Beweise
+  - 12:57 – ↺ wieder offen: Ablauf: Die Beweise
+  - 12:57 – ✓ Ablauf: Die Beweise
+  - 12:57 – ✓ Ablauf: Taz’na bekommt Quorra
+  - 12:57 – ↺ wieder offen: Ablauf: Taz’na bekommt Quorra
+  - 12:57 – ✓ Ablauf: Esseks Zuständigkeit (nur wenn die Warnung offengelegt wurde oder die Gruppe die Suche neu verteilen lässt)
+  - 12:57 – ✓ Ablauf: Leylas prüft Liora
+  - 12:58 – ✓ Ablauf: Sold, Siegel und Leihgaben
+
+---
+
+## Szene 5a – Esseks Gemächer (improvisiert)
+
+### Auf einen Blick
+
+- **Priorität:** OPTIONAL (live ergänzt, nicht vorbereitet)
+- **Ort:** Esseks Turmgemächer in der [Lucid Bastion](../orte/Rosohna.md): unten Wohngeschoss, oben Arbeitszimmer, verbunden über eine Wendeltreppe.
+- **Foundry:** Szene „Esseks Gemächer – Lucid Bastion“
+- **Start / Trigger:** [Essek](../npcs/Essek-Thelyss.md) ist nach der Audienz in Haft. Die Gruppe will seine Räume durchsuchen; [Leylas](../npcs/Leylas-Kryn.md) ordnet es an.
+- **Ziel / Konflikt:** Essek hatte keine Zeit aufzuräumen. Die Gruppe findet, dass er fliehen wollte, und einen zweiten Weg zu [Ryxxar](../18-SC-Ryxxar.md).
+- **Szene endet, wenn:** Die Gruppe die Räume verlässt → Szene 6, mit Esseks Karte als zusätzlicher Quelle.
+
+### Ablauf
+
+- [ ] **Vor der Tür**
+
+> Ein Diener in den Farben des Hauses Thelyss steht vor der Tür, die Hände vor dem Bauch gefaltet. Er sieht das Siegel der Königin, dann euch, dann wieder das Siegel. Er tritt beiseite, langsam, als könnte er es sich noch anders überlegen.
+
+*Regie:* [Taz’na](../npcs/Tazna-Bel-Vereth.md) und zwei Wachen der Aurora Watch begleiten die Gruppe. Der Diener protestiert, hält aber niemanden auf.
+
+> „Die Herrin Deirta wird davon erfahren.“
+
+Arcana DC 14 an der Tür → Erfolg: Ein Alarmzauber liegt auf der Schwelle; er lässt sich umgehen oder bewusst auslösen. | Fehlschlag: Die Gruppe löst ihn beim Eintreten aus. Ob Essek es in der Zelle spürt, entscheidet der DM.
+
+- [ ] **Das Wohngeschoss**
+
+> Der untere Raum ist rund und warm. Ein langer Tresen zieht sich an der Wand entlang, darauf Kräuter, Glaskolben, eine Kanne, die noch nach Tee riecht. Ein Tisch mit Stühlen, Sessel, Regale voller Bücher. Über allem liegt ein schwaches Summen, als würde der Raum leise schwingen. Auf einem runden Podest in der Mitte steht ein Gestell aus Messing und Glas. Darin kreisen drei kleine Kugeln langsam umeinander, ohne dass etwas sie bewegt.
+
+*Regie:* Das Gestell ist ein dunamantisches Messgerät.
+
+Arcana DC 15 am Gestell → Erfolg: Eine der Kugeln kreist langsamer als die anderen. Sie ist auf einen Punkt unter der Stadt geeicht und zeigt grob die Richtung, in der Ryxxar liegt. | Fehlschlag: Ein Messgerät, mehr nicht.
+
+- [x] **Das Arbeitszimmer**
+
+> Die Treppe führt in einen zweiten runden Raum, kühler, heller. Ein Sternrohr aus Messing ist auf das schmale Fenster gerichtet, obwohl über Rosohna nie die Sonne aufgeht. Schreibpulte stehen an der Wand, darauf Papiere in exakten Stapeln. Kartenrollen stecken in Fächern. In einer Nische ein schmales Bett, kaum benutzt.
+
+- [x] **Der Briefentwurf** (ohne Probe)
+
+> Auf dem mittleren Pult liegt ein Blatt, die Feder daneben, die Tinte kaum trocken. Mehrere Zeilen sind gestrichen, sauber, mit einem einzigen Strich. Übrig geblieben ist ein Satz.
+
+**Der Entwurf:**
+
+> „Majestät, ich hole zurück, was Euch genommen wurde. Urteilt danach über mich.“
+
+*Regie:* Nicht unterschrieben. Essek hatte nach der Audienz beschlossen zu gehen, um den Beacon selbst von der Assembly zurückzuholen.
+
+- [x] **Die Kartenfächer**
+
+Investigation DC 12 an den Kartenfächern → Erfolg: Esseks eigene Vermessung der Tunnel, ausführlicher als die Suchberichte. Der gesperrte Seitengang mit dem Schild „Instabile Phasenreste“ ist weiter eingezeichnet als in der offiziellen Fassung. | Fehlschlag: Kopien der Suchberichte, die die Gruppe schon kennt.
+
+Investigation DC 16 an den Kartenfächern → Erfolg: Hinter der Sperre führt eine Linie in eine Kammer. Daneben ein einziges Wort in Esseks Schrift: „Kapsel“. | Fehlschlag: Die Linie endet an der Sperre.
+
+*Regie:* Das ist ein zweiter Weg zu Ryxxar, über den Untersuchungsposten (Szene 7) und durch die Sperre, neben dem Lagerhaus (Szene 8). Die Gefahr unten bleibt dieselbe.
+
+- [x] **Das verschlossene Notizbuch**
+
+*Regie:* In der Schublade des Pults. Thieves’ Tools oder Sleight of Hand DC 15, oder Leylas’ Wachen brechen die Schublade auf.
+
+Arcana DC 13 am Notizbuch → Erfolg: Dunamantische Resonanzmessungen über Monate. Einige Daten passen zu den Phase-III-Zeiträumen aus Lioras Akten. | Fehlschlag: Messreihen, zu dicht, um sie hier zu verstehen.
+
+*Regie:* Kein Name der Assembly, kein Lighttrapper. Esseks Verbindung zu ihm bleibt offen.
+
+### NPC – Taz’na Bel’Vereth
+
+- **Dossier:** [Taz’na](../npcs/Tazna-Bel-Vereth.md)
+- **Motivation in dieser Szene:** Verstehen, wie weit Esseks Verrat reicht, und Ryxxar finden.
+- **Haltung / Verhalten gegenüber der Gruppe:** Arbeitet mit, lässt der Gruppe die Führung.
+
+**Beim Briefentwurf**
+
+> „Er wollte gehen. Heute Nacht noch, wenn ihr nicht gewesen wärt.“
+
+**Bei Esseks Karte**
+
+> „Diese Fassung hat er uns nie gegeben.“
+
+**Wenn die Gruppe die Kammer mit „Kapsel“ findet**
+
+> „Dann wusste er die ganze Zeit, wo er ist.“
+
+### Secrets & Clues
+
+- [x] Essek wollte fliehen, um den Beacon selbst zurückzuholen.
+- [x] Esseks Karte zeigt den Weg hinter der Sperre bis zur Kammer „Kapsel“.
+- [ ] Das Messgerät zeigt grob die Richtung zu Ryxxar.
+- [x] Esseks Messungen passen zu den Zeiträumen von Phase III.
+
+### Spielerwege & Fail Forward
+
+- Wenn die Gruppe die Kartenfächer übersieht → Taz’na zieht eine Rolle heraus: „Das ist seine Hand. Und das hier kenne ich nicht.“
+- Wenn die Gruppe Essek mit den Funden konfrontieren will → möglich. Wie er in Haft reagiert, ist nicht vorbereitet.
+
+### Übergang
+
+- **Regulärer Übergang:** Die Gruppe nimmt die Funde mit → Szene 6, Esseks Karte liegt mit auf dem Tisch.
+
+*Regie:* **Prep-Grenze:** Leylas’ weitere Anordnungen zu Essek und Haus Thelyss, ob Essek als Dunamant in Haft bleibt, und Deirtas Reaktion sind nicht vorbereitet.
+
+### Live-Notizen
+
+- **Ausgang der Szene:** Die Gruppe übergibt die Funde (Brief, Notizbuch) direkt an Leylas.
+- **Was gefunden wurde:** Der Briefentwurf. Gepackte Koffer mit Kleidung: Essek wollte fliehen. Das Notizbuch belegt, dass Essek derjenige war, der Phase III ermöglicht hat (abweichend von der Prep, die keinen Beleg vorsah).
+- **Alarm ausgelöst:**
+- **Improvisierte Fakten / NPCs / Konsequenzen:** Taz’na war nicht dabei.
 
 ---
 
@@ -1084,10 +1217,13 @@ Leihgabe der Krone, eine Wahl:
 - **Gewählter Weg:**
 - **Ausgang, an dem Taz’na wartet:**
 - **Wichtige Zusagen / Entscheidungen:**
+- **Protokoll:**
+  - 16:54 – ✓ Ablauf: Ein Sending an Ryxxar (wenn die Gruppe es versucht)
+  - 16:54 – ✓ Ablauf: Taz’na bleibt oben
 
 ---
 
-## Szene 7 – Über den Untersuchungsposten
+## Szene 7 – Über den Untersuchungsposten (NICHT GESPIELT)
 
 ### Auf einen Blick
 
@@ -1160,7 +1296,7 @@ Die Schreiberin, als sie das Siegel sieht:
 
 ### Ablauf
 
-- [ ] **Das Lagerhaus**
+- [x] **Das Lagerhaus**
 
 > Das Lagerhaus steht leer. Die Tore hängen schief in den Angeln, im Dach fehlen Schindeln, und auf dem Boden liegt eine Schicht aus Staub und Taubendreck, unberührt bis auf eine einzelne Spur von Stiefeln, die zur Rückwand führt. Dort, wo die Akten den Zugang verzeichnen, ist eine Fläche frisch vermauert. Der Mörtel ist heller als der Stein drumherum.
 
@@ -1173,7 +1309,7 @@ Die Schreiberin, als sie das Siegel sieht:
 **Survival oder Investigation auf die Spur:**
 - **12+:** Ein einzelner Mensch, schweres Gepäck, nur hinein, nicht heraus.
 
-- [ ] **Der Gang nach unten**
+- [x] **Der Gang nach unten**
 
 > Hinter der Luke führt eine eiserne Leiter in die Tiefe. Unten beginnt ein gemauerter Gang, breit genug für einen Karren, mit Schienen im Boden, die irgendwann einmal Wagen getragen haben. Die Luft ist kalt und steht. In regelmäßigen Abständen sitzen kleine Messingplatten in den Wänden, jede mit einem eingravierten Zeichen. Eine davon glimmt schwach, als ihr vorbeigeht.
 
@@ -1189,7 +1325,7 @@ Die Schreiberin, als sie das Siegel sieht:
 
 *Regie:* Liora kann die Glyphen mit ihren Akten abgleichen: Es sind Standardmarken von Phase III.
 
-- [ ] **Die Gabelung**
+- [x] **Die Gabelung**
 
 > Nach einer Weile teilt sich der Gang. Geradeaus laufen die Schienen weiter, in einen Abschnitt, in dem die Luft merkwürdig flimmert. Links zweigt ein schmaler, niedriger Stollen ab, halb verschüttet. An der Wand daneben, zwischen Ruß und Wasserflecken, hat jemand mit Kreide etwas hingekritzelt.
 
@@ -1235,7 +1371,7 @@ Die Schreiberin, als sie das Siegel sieht:
 
 ---
 
-## Szene 9 – Durch die Phasenreste
+## Szene 9 – Durch die Phasenreste (NICHT GESPIELT)
 
 ### Auf einen Blick
 
@@ -1342,7 +1478,7 @@ Inhalt:
 
 ### Ablauf
 
-- [ ] **Die Engstelle**
+- [x] **Die Engstelle**
 
 > Der Stollen wird mit jedem Schritt niedriger. Nach einer Weile müsst ihr gebückt gehen, dann auf Knien. Dann versperrt Geröll den Weg bis auf einen Spalt, durch den gerade ein schlanker Körper passt. An einem Felsen hängt ein Stofffetzen, braun, wie von einem Ärmel.
 
@@ -1352,7 +1488,7 @@ Inhalt:
 
 *Regie:* Kleine Charaktere ohne Probe. Alternativ den Schutt wegräumen (Athletics, gemeinsam): kommt jeder durch, aber laut. **Clock +1.**
 
-- [ ] **Die instabile Decke**
+- [x] **Die instabile Decke**
 
 > Hinter dem Spalt wird der Stollen wieder höher. Die Decke ist hier gerissen, Wurzeln aus weißem Pilzgeflecht hängen aus den Spalten, und von irgendwo rieselt beständig feiner Sand.
 
@@ -1360,7 +1496,7 @@ Inhalt:
 - **Erfolg:** Die Gruppe geht vorsichtig darunter durch.
 - **Fehlschlag:** Steinschlag. Die vorderste Person 2d6 bludgeoning (Dex Save DC 13 für die Hälfte). **Clock +1.**
 
-- [ ] **Der Schacht**
+- [x] **Der Schacht**
 
 > Der Stollen endet in einem senkrechten Schacht, rund und unregelmäßig, als wäre der Boden über euch eingebrochen. Fünfzehn Fuß über euch ist eine Öffnung, durch die kaltes, blaues Licht fällt. Ihr hört ein tiefes Summen, gleichmäßig, wie ein Herzschlag aus Metall. Und dazwischen, sehr leise, ein Geräusch, als würde jemand in sehr großer Entfernung schnell sprechen.
 
@@ -1375,7 +1511,7 @@ Inhalt:
 ### Secrets & Clues
 
 - [ ] Ryxxar ist diesen Weg gegangen (Stofffetzen).
-- [ ] Der Abzweig umgeht Esseks Sperre.
+- [x] Der Abzweig umgeht Esseks Sperre.
 
 ### Spielerwege & Fail Forward
 
@@ -1389,10 +1525,15 @@ Inhalt:
 
 - **Alarm-Clock nach dieser Szene:**
 - **Schaden:**
+- **Protokoll:**
+  - Gruppe über den Versorgungsgang (Ryxxars Abzweig) unten im Schacht angekommen.
+  - Teclis wirkt Detect Magic im Schacht.
+  - Foundry: Prototyp-Token des Actors „Dire Wolf“ auf Too-Many-Tokens-Bild (DireWolfSummer 14) umgestellt.
+  - Nym ruft den Hound of Ill Omen. Foundry: Dire-Wolf-Token in „Der Anker“ zu „Hound of Ill Omen“, Medium, freundlich, 3 Temp HP.
 
 ---
 
-## Szene 11 – Esseks Sperre und der Raum dahinter
+## Szene 11 – Esseks Sperre und der Raum dahinter (TEILWEISE GESPIELT: Sperre nicht, Zugang über den Schacht)
 
 ### Auf einen Blick
 
@@ -1546,7 +1687,7 @@ Bei Clock 2 oder mehr stattdessen:
 
 ### Ablauf
 
-- [ ] **Das Konstrukt erwacht**
+- [x] **Das Konstrukt erwacht**
 
 > Die Statue in der Nische löst sich von der Wand. Dunkler Stein, in Platten gefügt, durchzogen von Linien, die in einem kalten Blau aufglimmen. Um ihr rechtes Handgelenk dreht sich ein Ring aus Runen, langsam, im selben Takt, in dem die Feldwand pulsiert. Sie setzt keinen Fuß auf den Boden. Sie schwebt eine Handbreit darüber, und der Staub unter ihr fällt nach oben. Für einen Moment flackert neben ihr eine zweite Gestalt, dieselbe, eine Sekunde versetzt.
 
@@ -1580,7 +1721,7 @@ Für die Person im Feld:
 
 ### Das Feld
 
-- **Randstreifen (5 ft um die Feldwand):** wirkt wie *slow*: half speed, −2 AC, no reactions, only one attack.
+- **Randstreifen (5 ft um die Feldwand):** wirkt wie *slow* (2024): half speed, −2 to AC and Dexterity saving throws, no reactions, on its turn an action or a Bonus Action (not both), no more than one attack.
 - **Sog:** Wer seinen Zug im Randstreifen beginnt, macht einen Strength Save gegen DC 13. Bei Fehlschlag wird er 5 ft zur Feldwand gezogen. Wer die Feldwand erreicht, ist im Feld.
 - **Im Feld:** Wer drin ist, kommt nicht heraus und ist für den Kampf draußen fort. Er landet in derselben Schleife wie Ryxxar: Die Kapsel schleudert ihren Inhalt fortlaufend eine Minute nach vorn und fängt ihn wieder auf. Zwischen den Sprüngen bleiben kurze Momente. Wer im Feld ist, kann einmal pro Runde einem Takt-Schritt draußen Advantage geben, weil er den Takt von innen sieht.
 - **Gravity Slam** kann Gegner in den Randstreifen stoßen.
@@ -1606,66 +1747,69 @@ Für die Person im Feld:
 
 ### Encounter
 
-**Budget (DMG 2014, sechs SC auf Stufe 6):** Easy 1,800 / Medium 3,600 / Hard 5,400 / Deadly 8,400. Large-Party-Korrektur: Bei drei bis sechs Gegnern sinkt der Multiplikator von ×2 auf ×1.5.
+**Budget (DMG 2024, sechs SC auf Stufe 6):** Low 3,600 / Moderate 6,000 / High 8,400. Kein Multiplikator.
 
 | Gegner | Anzahl | CR | XP |
 |---|---|---|---|
 | Dunamantic Construct (Homebrew) | 1 | 7 | 2,900 |
 | Phase Echo (Homebrew) | 2 | 2 | 900 |
-| **Summe** | | | 3,800 × 1.5 = **5,700 adjusted → Hard** |
+| **Summe** | | | **3,800 → knapp über Low** |
+
+*Regie:* Nach reiner 2024er Rechnung ist das leicht. Die Schwere kommt aus dem Feld: Wer hineingerät, fällt für den Kampf aus, und Stasis Pulse und Stasis Safeguard nehmen weitere SC vom Brett. Der Kampf läuft schon (Stand in Foundry); die Gegnerwerte bleiben deshalb unverändert. Läuft er zu glatt, darf Split Echo ein drittes Echo bringen (+450 XP).
 
 Beide Actors liegen in Foundry im Ordner „Foundry MCP Creatures“, mit Token, Ring, Legendary Actions, Battery-Tracker, JB2A-Animationen und Effekten. Die Battery-Charges werden über die Uses von „Dunamantic Battery“ verbraucht. Stasis, Prone (Implosion), Stasis (Safeguard) und Phase Drag gehen als Effekte auf das Ziel; Stasis würfelt den Con-Save am Zugende selbst. Split Echo beschwört ein Phase Echo; löscht der DM auf dem Konstrukt den Effekt „Summon: Split Echo“, verschwinden alle Echoes (bei 0 HP oder Burned Out). Von Hand: der Push von Gravity Slam, das Maximum von zwei Echoes, deren Initiative, der Sog im Randstreifen und der Messingring.
 
 ### Stat Block – Dunamantic Construct
 
-*Large construct, unaligned*
+*Large Construct, Unaligned*
 
-- **AC** 17 (natural armor) · **HP** 178 (17d10 + 85) · **Speed** 30 ft., fly 30 ft. (hover)
-- **STR** 20 (+5) · **DEX** 10 (+0) · **CON** 20 (+5) · **INT** 6 (−2) · **WIS** 14 (+2) · **CHA** 1 (−5)
-- **Saving Throws** Con +8, Wis +5
-- **Damage Resistances** force · **Damage Immunities** poison, psychic
-- **Condition Immunities** charmed, exhaustion, frightened, paralyzed, petrified, poisoned
-- **Senses** darkvision 120 ft., passive Perception 12 · **Languages** understands the commands of its creator but can't speak
-- **Challenge** 7 (2,900 XP) · **Proficiency Bonus** +3
+- **AC** 17 · **Initiative** +0 (10) · **HP** 178 (17d10 + 85) · **Speed** 30 ft., Fly 30 ft. (hover)
+- **Str** 20 (+5, save +5) · **Dex** 10 (+0, save +0) · **Con** 20 (+5, save +8) · **Int** 6 (−2, save −2) · **Wis** 14 (+2, save +5) · **Cha** 1 (−5, save −5)
+- **Resistances** Force
+- **Immunities** Poison, Psychic; Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned
+- **Senses** Darkvision 120 ft.; Passive Perception 12 · **Languages** understands the commands of its creator but can't speak
+- **CR** 7 (XP 2,900; PB +3)
 
-**Dunamantic Battery.** Starts with 4 charges (maximum 6). Stasis Pulse, Implosion and Split Echo each cost 1 charge. At 0 charges the construct is *Burned Out*: no Stasis Pulse, Implosion, Phase Step or Split Echo, all Phase Echoes dissipate, the field begins to flicker.
+**Traits**
 
-**Dunamantic Bond.** *Dispel magic* cast on the construct removes 2 charges, plus 1 for each slot level above 3rd. Stasis Pulse counts as a 5th-level spell for *counterspell*.
-
-**Anchor.** At 0 HP the construct freezes in place. The field becomes unstable but does not open by itself. The construct never moves more than 120 feet from the field.
+- **Dunamantic Battery.** The construct starts with 4 charges (maximum 6). Stasis Pulse, Implosion and Split Echo each cost 1 charge. At 0 charges the construct is *Burned Out*: no Stasis Pulse, Implosion, Phase Step or Split Echo, all Phase Echoes dissipate, the field begins to flicker.
+- **Dunamantic Bond.** *Dispel Magic* cast on the construct removes 2 charges, plus 1 for each spell slot level above 3. Stasis Pulse can be interrupted by *Counterspell* as if it were a spell: the construct makes the Constitution saving throw (+8); on a failure the pulse fails and the charge isn't expended.
+- **Anchor.** At 0 HP the construct freezes in place. The field becomes unstable but does not open by itself. The construct never moves more than 120 feet from the field.
 
 **Actions**
 
-- **Multiattack.** Two Gravity Slams, or one Gravity Slam and Stasis Pulse.
-- **Gravity Slam.** *Melee Weapon Attack:* +8 to hit, reach 10 ft., one target. *Hit:* 12 (2d6 + 5) bludgeoning damage. A Large or smaller target is moved up to 10 feet toward or away from the construct.
-- **Stasis Pulse (1 charge).** One creature within 60 ft. makes a DC 16 Constitution saving throw. On a failure it is frozen in time for up to 1 minute: incapacitated, speed 0, immune to all damage. It repeats the save at the end of each of its turns.
-- **Implosion (Recharge 5–6, 1 charge).** 15-ft.-radius sphere centered on a point within 60 ft., DC 16 Strength saving throw. On a failure: 22 (4d10) force damage, pulled to the center and knocked prone. On a success: half damage, no pull.
+- **Multiattack.** The construct makes two Gravity Slam attacks, or one Gravity Slam attack and uses Stasis Pulse.
+- **Gravity Slam.** *Melee Attack Roll:* +8, reach 10 ft. *Hit:* 12 (2d6 + 5) Bludgeoning damage. If the target is a Large or smaller creature, the construct moves it up to 10 feet straight toward or away from itself.
+- **Stasis Pulse (1 charge).** *Constitution Saving Throw:* DC 16, one creature the construct can see within 60 feet. *Failure:* The target is frozen in time for up to 1 minute: it has the Incapacitated condition, its Speed is 0, and it has Immunity to all damage. It repeats the save at the end of each of its turns, ending the effect on itself on a success.
+- **Implosion (Recharge 5–6, 1 charge).** *Strength Saving Throw:* DC 16, each creature in a 15-foot-radius Sphere centered on a point within 60 feet. *Failure:* 22 (4d10) Force damage, and the target is pulled to the center and has the Prone condition. *Success:* Half damage only.
 
-**Bonus Action**
+**Bonus Actions**
 
 - **Recharge.** While adjacent to an intact storage cell, the construct regains 1 charge.
 
-**Reaction**
+**Reactions**
 
-- **Stasis Safeguard.** When a creature within 60 ft. drops to 0 HP, the construct places it in stasis: unconscious, stable, can't take damage or regain HP. Ends when the construct drops to 0 HP, is Burned Out, or after 1 hour.
+- **Stasis Safeguard.** *Trigger:* A creature within 60 feet drops to 0 HP. *Response:* The construct places it in stasis: Unconscious, stable, it can't take damage or regain HP. Ends when the construct drops to 0 HP, is Burned Out, or after 1 hour.
 
-**Legendary Actions (3 per round)**
+**Legendary Actions**
 
-- **Phase Step (Costs 1).** Teleports up to 30 feet to an unoccupied space it can see.
-- **Legendary Slam (Costs 2).** One Gravity Slam against a creature it hasn't hit since the end of its last turn.
-- **Split Echo (Costs 2 and 1 charge).** If fewer than two Phase Echoes exist, a new one appears adjacent to the construct.
+*Legendary Action Uses:* 3. Immediately after another creature's turn, the construct can expend uses to take one of the following actions. It regains all expended uses at the start of each of its turns. (Die Kosten von 2 Uses sind Eigenbau; das 2024er Format kennt sie nicht mehr, Foundry kann sie abbilden.)
+
+- **Phase Step (1 use).** The construct teleports up to 30 feet to an unoccupied space it can see.
+- **Legendary Slam (2 uses).** The construct makes one Gravity Slam attack against a creature it hasn't hit since the end of its last turn.
+- **Split Echo (2 uses, 1 charge).** If fewer than two Phase Echoes exist, a new one appears in an unoccupied space adjacent to the construct.
 
 ### Stat Block – Phase Echo
 
-*Medium construct, unaligned.* Ein flackerndes Abbild des Konstrukts, eine Sekunde versetzt.
+*Medium Construct, Unaligned.* Ein flackerndes Abbild des Konstrukts, eine Sekunde versetzt.
 
-- **AC** 15 · **HP** 52 (8d8 + 16) · **Speed** 30 ft., fly 30 ft. (hover)
-- **STR** 12 (+1) · **DEX** 16 (+3) · **CON** 14 (+2) · **INT** 3 (−4) · **WIS** 10 (+0) · **CHA** 1 (−5)
-- **Damage Immunities** poison, psychic · **Condition Immunities** charmed, exhaustion, frightened, poisoned
-- **Senses** darkvision 60 ft., passive Perception 10 · **Challenge** 2 (450 XP)
+- **AC** 15 · **Initiative** +3 (13) · **HP** 52 (8d8 + 16) · **Speed** 30 ft., Fly 30 ft. (hover)
+- **Str** 12 (+1) · **Dex** 16 (+3) · **Con** 14 (+2) · **Int** 3 (−4) · **Wis** 10 (+0) · **Cha** 1 (−5)
+- **Immunities** Poison, Psychic; Charmed, Exhaustion, Frightened, Poisoned
+- **Senses** Darkvision 60 ft.; Passive Perception 10 · **CR** 2 (XP 450; PB +2)
 
-- **Bound Echo.** Dissipates when the construct drops to 0 HP or is Burned Out.
-- **Phase Strike.** *Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 12 (2d8 + 3) force damage, and the target's speed is reduced by 10 feet until the end of its next turn.
+- **Bound Echo.** The echo dissipates when the construct drops to 0 HP or is Burned Out.
+- **Phase Strike.** *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 12 (2d8 + 3) Force damage, and the target's Speed is reduced by 10 feet until the end of its next turn.
 - **Swap Places (Reaction, 1/round).** When the construct within 30 ft. is hit by an attack, the echo swaps places with it and becomes the target instead.
 
 ### Terrain
@@ -1711,14 +1855,21 @@ Raum: 22 × 16 Felder à 5 ft.
 
 ### Live-Notizen
 
-- **Wie das Feld geöffnet wurde:**
-- **Wer im Feld war:**
+- **Wie das Feld geöffnet wurde:** Konstrukt besiegt, danach brach das Feld nach wenigen Runden von selbst aus (am Tisch improvisiert, nicht Überlast durch vier Personen). Ryxxar gegen die Wand geschleudert, bewusstlos.
+- **Wer im Feld war:** Ryxxar
 - **Speicherkristalle heil:**
 - **Verbrauch / Schaden:**
+- **Protokoll:**
+  - Session aus Zeitgründen mitten im Kampf beendet. Kampf wird nächste Session fortgesetzt; Stand (Runde, HP, Effekte) liegt in Foundry, Szene „Der Anker – Tunnel unter Rosohna“.
+  - Die Implosion hat getroffene Spieler auf Prone gesetzt (in Foundry als Dauer-Effekt, vom DM von Hand entfernt).
+  - 19.11.2026: Fortsetzung des Kampfs. Konstrukt mitten im Kampf von 29/178 auf 42/260 HP angehoben, Recharge lädt Implosion sofort nach, Reichweite 45 ft.
+  - 18:53 – ✓ Ablauf: Das Konstrukt erwacht
+  - 18:53 – ✓ Ablauf: Erste Runde: der Sog
+  - 19:38 – ✓ Ablauf: Jemand fällt auf 0 HP
 
 ---
 
-## Szene 13 – Ryxxar
+## Szene 13 – Ryxxar (NICHT GESPIELT)
 
 ### Auf einen Blick
 
@@ -1872,6 +2023,8 @@ Ryxxar, zuerst:
 
 *Regie:* Bei 1 Fehlschlag: zusätzlich je 1 Level Exhaustion für die, die Ryxxar getragen haben, oder ein mitgenommenes Beweisstück geht verloren (Gruppe wählt).
 
+*Regel (2024):* Exhaustion zieht pro Level 2 von jedem D20 Test ab und 5 ft von der Speed. Eine Long Rest entfernt 1 Level.
+
 - [ ] **Verschüttet** (2 Fehlschläge)
 
 *Regie:* Die Gruppe schafft es nicht ganz. Jeder 3d6 bludgeoning und 1 Level Exhaustion. Sie stecken in einer Luftblase im Geröll. Nach einer Stunde, die sich wie zehn anfühlt, hören sie Hacken: Taz’nas Leute graben sie aus. Konstrukt und Anlage sind verschüttet, nur was die Gruppe am Körper trägt, ist gerettet. Ryxxars Aussage bleibt. Kein TPK.
@@ -1890,7 +2043,7 @@ Ryxxar, zuerst:
 
 ### Live-Notizen
 
-- **Erfolge / Fehlschläge:**
+- **Erfolge / Fehlschläge:** Flucht geschafft (Details offen)
 - **Verlorene Beweise / Beute:**
 - **Schaden / Exhaustion:**
 
@@ -1988,7 +2141,7 @@ Antwortet nicht: kein zweites Sending heute. In sieben Tagen fragt Malrik erneut
 
 ---
 
-## Szene 16 – Esseks Brief
+## Szene 16 – Esseks Brief (NICHT GESPIELT)
 
 ### Auf einen Blick
 
@@ -2119,10 +2272,10 @@ War die Clock schon früh auf 2 (Essek seit dem Nachmittag fort):
 
 Nach dem Spiel den Lifecycle auf PLAYED setzen und diesen Abschnitt als Rohmaterial für „Committe die Session“ verwenden. Nach erfolgreichem Merge in Recap/HEAD/Dossiers den Lifecycle auf COMMITTED setzen; das Session-Dokument bleibt historische Prep und wird nicht selbst zur Source of Truth.
 
-- **Tatsächliche Ereignisse:**
-- **Neue Spielerinformationen:**
-- **Neue oder veränderte DM-Wahrheiten:**
-- **NPC-/SC-Veränderungen:**
-- **Clocks / Fronten:**
-- **Offene Fäden:**
-- **Was aus der Prep NICHT passiert ist:**
+- **Tatsächliche Ereignisse:** Audienz mit Bericht, Beacon und Nyms Flashback. Essek bei der Sending-Frage der Lüge überführt (Faith treibend) und verhaftet. Quorra in Leylas’ Obhut, Stone of Luck für Liora, 250 GM für alle. Improvisierte Szene 5a: Esseks Gemächer mit Briefentwurf, Koffern und Notizbuch (Beleg für Phase III), an Leylas übergeben. Abstieg über Lagerhaus, Gabelung und Ryxxars Abzweig in den Schacht. Kampf am Anker, am 08.11. unterbrochen, am 19.11. fortgesetzt: Liora auf 0 HP, Konstrukt besiegt, Feld bricht von selbst aus, Ryxxar bewusstlos. Flucht vor dem Einsturz geschafft. Kristall aus dem Konstrukt, Ryxxars Zettel mit Mending wiederhergestellt. Malriks Sending (Zadash-Fassung), Teclis antwortet nicht. Bericht bei Leylas, Nacht in der Bastion, Stufe 7.
+- **Neue Spielerinformationen:** siehe `02-Recap.md`, „Die Audienz und die Phasenkapsel“.
+- **Neue oder veränderte DM-Wahrheiten:** Esseks Notizbuch belegt Phase III (abweichend von der Prep). Essek kennt den Beacon seit der Audienz.
+- **NPC-/SC-Veränderungen:** Essek in Haft; Quorra bei Leylas; Ryxxar gerettet, bewusstlos; Gruppe Stufe 7.
+- **Clocks / Fronten:** siehe `00-Kampagnenstatus.md`.
+- **Offene Fäden:** Leylas’ Entscheidungen zu Essek, Haus Thelyss und Quorra; Ryxxars Aussage und ob Christopher ihn übernimmt; Teclis’ Antwort an Malrik; der Kristall aus dem Konstrukt.
+- **Was aus der Prep NICHT passiert ist:** Esseks Flucht und versiegelter Brief (Szene 16), Esseks Sperre und Untersuchungsposten (Szenen 7, 11), Weg durch die Phasenreste (Szene 9), Takt- oder Ring-Öffnung des Feldes, Ryxxars Erwachen (Szene 13), Taz’na am Ausgang.

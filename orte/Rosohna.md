@@ -38,6 +38,7 @@ Haus innerhalb Rosohnas, zu dem Taz’na die Gruppe nach der Rückkehr führte. 
 ### Tunnelanlagen unter Rosohna
 
 - **Spielerwissen:** Essek leitet die Untersuchung der Tunnelanlagen. Ryxxar arbeitete dort als seine rechte Hand und verschwand vor ein bis zwei Wochen in den Tunneln. Laut [Lioras](../15-SC-Liora.md) Rekonstruktion lieferte ein ungenannter lokaler Berater Zugänge und dunamantische Berechnungen für die Tunnel unter Rosohna.
+- **Gespielt (17. Fessuran 835 PD):** Ein Zugang führt durch ein verlassenes Lagerhaus mit frisch vermauerter Rückwand, ein alter Versorgungsgang mit Phase-III-Glyphen zu einer Gabelung, links Ryxxars halb verschütteter Abzweig bis in einen Schacht. Dahinter lag ein Gewölbe mit einer Phasenkapsel aus umgebauten Phase-III-Bauteilen, bewacht von einem dunamantischen Konstrukt. Nach Ryxxars Rettung brach das Feld aus, und die Anlage stürzte ein. Die Gruppe entkam ins Lagerhaus.
 - **DM-Wahrheit:** VESTRIS Phase III lief in luxon-resonanten Tunnel- und Tiefenstrukturen unter Rosohna, ermöglicht durch Essek. Details im [VESTRIS-Dossier](../10-Projekt-VESTRIS-Dossier.md). Ryxxars aktueller Zustand steht im HEAD.
 
 ## Personen vor Ort

@@ -70,6 +70,10 @@ Der entscheidende Wendepunkt seiner bisherigen Kampagnenlinie geschieht im Reson
 
 Nach der Manifestation des Phasenlabors ist Teclis es, der [Quorra](npcs/Vaeril-Quorra.md) befreit und zusammen mit der Gruppe die belastenden Unterlagen sichert. Diese Handlung passt perfekt zu seiner Figur: Er greift nicht nach Ruhm, sondern nach Zugriff auf Wissen, Zeugen und Struktur. Mit Quorra, Logbüchern und Kalibrierungsdaten hält er nun genau jene Art Material in Reichweite, die seinen inneren Konflikt weiter schärfen kann: Wie viel Graubereich ist erlaubt, wenn endlich echte Beweise greifbar werden?
 
+## Rosohna: Beacons, Phasenkapsel und Malriks Rückkehr
+
+Im Vorraum der Lucid Bastion spürte Teclis mit Detect Magic die ungeheure Macht der [Luxon Beacons](artefakte/Luxon-Beacons.md) und dass sie sich von etwas zu erholen scheinen. Nach Ryxxars Rettung und dem Einsturz erreichte ihn im Lagerhaus ein Sending von [Malrik](npcs/Malrik-Dornell.md): Malrik lebt, ist untergetaucht, und jemand, „der tot sein sollte“, will sehen, was die Gruppe aus Zadash geholt hat. „Sagt niemandem davon.“ Teclis antwortete nicht und behielt die Nachricht für sich, während die Gruppe gerade im Auftrag der Bright Queen arbeitet.
+
 ---
 
 # DESIGN / INTERPRETATION – operative Verdichtung
