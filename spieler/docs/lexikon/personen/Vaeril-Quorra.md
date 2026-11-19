@@ -1,13 +1,14 @@
 # Vaeril Quorra
 
-*Drow-Arkanist, der für die [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) forschte. Lebender Zeuge, in der Obhut der Gruppe.*
+*Drow-Arkanist, der für die [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) forschte. Lebender Zeuge, in der Obhut der Bright Queen.*
 
 ## Was die Gruppe mit ihm erlebt hat
 
 - Die [Bright Queen](Leylas-Kryn.md) gab den Auftrag, ihn lebend zu fassen. Zuletzt war er in [Zadash](../orte/Zadash.md) gesehen worden.
 - Die Gruppe fand ihn im Phasenlabor unter den Halls of Erudition, panisch und geschwächt, mit einer dunamantischen Halskrause. Teclis befreite ihn.
 - Seine Logbücher, Protokolle und Kalibrierungsdaten hat die Gruppe gesichert.
-- Mit ihm floh die Gruppe aus Zadash und brachte ihn nach [Rosohna](../orte/Rosohna.md). Er bleibt bei der Gruppe und geht mit zur Audienz.
+- Mit ihm floh die Gruppe aus Zadash und brachte ihn nach [Rosohna](../orte/Rosohna.md). Er ging mit zur Audienz.
+- Seit der Audienz ist er in der Obhut der Bright Queen. Sie will ihn befragen, danach über ihn urteilen und Liora von seinem Schicksal berichten.
 
 ## Was die Gruppe über ihn weiß
 

@@ -15,9 +15,11 @@
 - Er versprach, die Berichte über die bisherige Suche nach Ryxxar zu übergeben. Übergeben hat er sie bisher nicht.
 - Er bedankte sich für die Taten der Gruppe in [Zadash](../orte/Zadash.md). Den [Luxon Beacon](../themen/Luxon-Beacons.md) dort erwähnte die Gruppe ihm gegenüber nicht.
 - Danach schlug er sich selbst bei der Bright Queen für die Audienz vor und erhielt ihre Erlaubnis.
+- In der Audienz fragte ihn die Gruppe, warum er Ryxxar nie per Sending gerufen hatte. Er log, wurde bloßgestellt und auf Anordnung der Bright Queen verhaftet. Seine Suchberichte übergab er.
+- In seinen Gemächern fand die Gruppe gepackte Koffer, einen unsignierten Briefentwurf („Majestät, ich hole zurück, was Euch genommen wurde. Urteilt danach über mich.“) und ein Notizbuch. Die Funde liegen bei der Bright Queen.
+- Ryxxar war in einer Phasenkapsel unter Rosohna gefangen, gebaut aus umgebauten Bauteilen von Phase III.
 
-## Was die Gruppe vermutet
+## Was die Gruppe weiß
 
-- Ryxxar warnte per Sending vor Essek. Einen handfesten Beweis für eine Tat gibt es noch nicht.
-- Die Gruppe fragt sich, warum Essek Ryxxar nie per Sending kontaktiert hat, obwohl ihr das gelang.
-- Lioras Akten erwähnen einen ungenannten lokalen Berater, der der [Assembly](../fraktionen/Cerberus-Assembly.md) unter Rosohna half.
+- Sein Notizbuch belegt, dass er Phase III von [Projekt VESTRIS](../themen/Projekt-VESTRIS.md) unter Rosohna ermöglicht hat. Lioras Akten nannten dafür einen ungenannten lokalen Berater der [Assembly](../fraktionen/Cerberus-Assembly.md).
+- Er wollte fliehen. Was er mit „zurückholen“ meint, weiß die Gruppe nicht.
