@@ -19,7 +19,15 @@
 ### Vorgemerkt
 
 - **Malrik:** Teclis hat nicht geantwortet. Laut Prep fragt Malrik in sieben Tagen erneut (etwa 24. Fessuran): „Verstanden. Ich frage in sieben Tagen erneut. Bis dahin: Vertraut nicht jedem am Hof.“ Treffen mit Malrik und Leylas’ Reaktion auf einen lebenden [Dwendal](npcs/Bertrand-Dwendal.md) erst nach Teclis’ tatsächlicher Antwort planen.
-- **Nicodranas / Menagerie Coast (DESIGN / PROPOSAL, DM 21.11.2026):** Wenn die Gruppe Esseks Kontakt (Ignazio Ostriani, Handelshaus in [Nicodranas](orte/Nicodranas.md), nur Prep) verfolgt, führt der Weg an die [Menagerie Coast](orte/Menagerie-Coast.md). Dort kann Izzy sein ([Faith](14-SC-Faith.md)), und Ryxxar trifft auf seine Vergangenheit in Nicodranas (Kopfgeld der Familie des verletzten Jungen). Wer Ostriani genau ist und wie weit seine Spur Richtung [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) reicht, ist offen.
+- **Nicodranas / Menagerie Coast (DESIGN / PROPOSAL, DM 21.11.2026):** Wenn die Gruppe Esseks Kontakt (Ignazio Ostriani, Handelshaus in [Nicodranas](orte/Nicodranas.md), nur Prep) verfolgt, führt der Weg an die [Menagerie Coast](orte/Menagerie-Coast.md). Ryxxar trifft dort auf seine Vergangenheit in Nicodranas (Kopfgeld der Familie des verletzten Jungen). Wer Ostriani genau ist und wie weit seine Spur Richtung [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) reicht, ist offen.
+- **Izzy in Nicodranas (DESIGN / PROPOSAL, vom DM am 21.11.2026 angenommen, nicht gesetzt):**
+  - Izzy ([Faith](14-SC-Faith.md)) kam von Tal’Dorei nach Wildemount, auf der Suche nach einer Heimat, und dabei durch [Graukiel](orte/Graukiel.md). Sie knüpfte dort Kontakte zu den Bewohnern.
+  - Jetzt ermittelt sie, wie das Dorf einfach ausgelöscht werden konnte. Bisher nimmt sie niemand ernst.
+  - **Izzys Theorie:** Ostriani und sein Handelshaus betreiben Menschenhandel. Wegen der Lage an der Ostküste seien die Bewohner nach [Eiselcross](orte/Eiselcross.md) verschifft worden und arbeiteten dort als Sklaven für die [Assembly](fraktionen/Cerberus-Assembly.md).
+  - Spielerwissen dagegen (Graukiel-Akten): 39 Tote nach chronurgisch beschleunigter Aktivierung, acht Überlebende mit abweichendem Profil abgeführt, Verbleib unbekannt. Die Gruppe weiß also mehr und anderes als Izzy.
+  - **OPEN QUESTION:** Wie viel an Izzys Theorie stimmt? Liefen etwa die acht Überlebenden über Ostrianis Haus, und wohin?
+  - Folge für die Planung: Izzys Ermittlung und Esseks Spur zu Ostriani führen aus zwei Richtungen zum selben Handelshaus.
+  - **IDEA, später:** etwas vom Asmodeus-Kult (Faiths Kollektiv) einstreuen. Vorerst nicht wichtig. Grenze: Die Assembly weiß nichts von Faiths Kult; keine Verbindung über Folkers Pakt (Faith-Dossier).
 
 ## Sessionübergreifend – Expedition nach Eiselcross (vom DM am 21.10.2026 angenommen, nicht gesetzt)
 
