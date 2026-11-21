@@ -35,8 +35,8 @@ Session-Prep läuft (21.11.2026). Arbeitstitel: „Der Morgen danach“, 18. Fes
 - **Kein Encounter:** Die Session bleibt rein sozial; das ist am Tisch üblich und erwartet.
 - **Kein forciertes Spotlight für Alia** in dieser Session. Alias Bekenntnis vor Leylas verworfen (Nasim hätte keine Unterlagen über Alia am Hof gelassen). Auch kein gezieltes Faith-Spotlight.
 
-**Planung tragfähig für `/session-build`.** Offen bleibt nur Kharnes Abgang (DM klärt mit Christopher; Tendenz: an die Front).
-- **Kharne:** Abgang bespricht der DM mit Christopher. Tendenz: Kharne geht an die Front, um der Bright Queen zu dienen.
+**Planung abgeschlossen, bereit für `/session-build`.**
+- **Kharne (DM, 21.11.2026):** Leylas schlägt vor, dass Kharne mit [Taz’na](npcs/Tazna-Bel-Vereth.md) und wenigen Ausgewählten nach [Bazzoxan](orte/Bazzoxan.md) geht, um [Verin](npcs/Verin-Thelyss.md) mit Esseks Taten zu konfrontieren und zu prüfen, ob er mit ihm unter einer Decke steckte. Damit ist Option (b) vergeben; die Gruppe konzentriert sich auf den Beacon. Kharnes Abschied am Ende der Session. Ob Kharne annimmt, entscheidet Christopher am Tisch; die Prep braucht einen kurzen Ausweg, falls er ablehnt.
 - **Der Kristall aus dem Konstrukt:** kein besonderer Kristall, sondern eine Art Akku, aeorianische Technologie, mit Esseks Signatur. Essek nutzte solche Akkus schon in Phase III, um seine Forschung anzutreiben. Damit ist er ein Beweisstück gegen Essek, das Ryxxar lesen kann. (Die Speicherkristalle aus der Prep, „Essek’s Storage Crystal“, wurden nicht mitgenommen.)
 
 ### Session-Skelett (DESIGN / PROPOSAL, nicht angenommen, soweit oben nicht entschieden)
