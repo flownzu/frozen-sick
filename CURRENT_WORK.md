@@ -25,9 +25,50 @@
   - Jetzt ermittelt sie, wie das Dorf einfach ausgelöscht werden konnte. Bisher nimmt sie niemand ernst.
   - **Izzys Theorie:** Ostriani und sein Handelshaus betreiben Menschenhandel. Wegen der Lage an der Ostküste seien die Bewohner nach [Eiselcross](orte/Eiselcross.md) verschifft worden und arbeiteten dort als Sklaven für die [Assembly](fraktionen/Cerberus-Assembly.md).
   - Spielerwissen dagegen (Graukiel-Akten): 39 Tote nach chronurgisch beschleunigter Aktivierung, acht Überlebende mit abweichendem Profil abgeführt, Verbleib unbekannt. Die Gruppe weiß also mehr und anderes als Izzy.
-  - **OPEN QUESTION:** Wie viel an Izzys Theorie stimmt? Liefen etwa die acht Überlebenden über Ostrianis Haus, und wohin?
+  - Izzys Theorie stimmt im Kern für die acht Überlebenden (DM, siehe Nicodranas-Arc unten).
   - Folge für die Planung: Izzys Ermittlung und Esseks Spur zu Ostriani führen aus zwei Richtungen zum selben Handelshaus.
-  - **IDEA, später:** etwas vom Asmodeus-Kult (Faiths Kollektiv) einstreuen. Vorerst nicht wichtig. Grenze: Die Assembly weiß nichts von Faiths Kult; keine Verbindung über Folkers Pakt (Faith-Dossier).
+  - **IDEA, später:** etwas vom Asmodeus-Kult (Faiths Kollektiv) einstreuen.
+
+## Vorgemerkt: Nicodranas-Arc (DESIGN / PROPOSAL, 21.11.2026 – nichts davon angenommen, soweit nicht als DM markiert)
+
+Voraussetzung: Die Gruppe hat in „Der Morgen danach“ den Namen Ostriani erhalten und entscheidet sich für Nicodranas (DM erwartet das). Erst nach dem Session-Commit gegen den gespielten Stand prüfen.
+
+### Ausgangslage in Nicodranas (aus Dossiers)
+
+- [Nicodranas](orte/Nicodranas.md) gehört zum [Clovis Concord](fraktionen/Clovis-Concord.md). Dort treffen sich Diplomaten von Empire und Concord, und die [Crownsguard](fraktionen/Crownsguard.md) patrouilliert mit kleiner Präsenz. **Sklaverei steht im Concord unter schwerer Strafe.**
+- Marquis [Zhafe Uludan](npcs/Zhafe-Uludan.md) ist eine Marionette seines Cousins [Athesias Uludan](npcs/Athesias-Uludan.md), Archmage der [Assembly](fraktionen/Cerberus-Assembly.md).
+- [Yussa Errenis](npcs/Yussa-Errenis.md) besitzt den Open Quay, hält Athesias für einen Narren und hält jedes Mittel für gerechtfertigt, das Gleichgewicht wahrt.
+- Das [Myriad](fraktionen/Myriad.md) hat an der Menagerie Coast den Großteil seiner Macht behalten.
+- [Eiselcross](orte/Eiselcross.md): Auf Foren liegt der Assembly-Posten Balenpost; Ausgrabungen in den Ruinen von Aeor laufen seit kurz vor 835 PD. Konkreter Anker für Izzys Theorie.
+- Ryxxar: Kopfgeld der reichen Familie des Jungen, der seinen Arm verlor; Joyburst als früherer Lehrmeister in Nicodranas ([Ryxxar](18-SC-Ryxxar.md)).
+
+### Skelett (2–3 Sessions, modular)
+
+- **Anreise:** per Teleport (DM). Malriks zweites Sending (etwa 24. Fessuran) fällt damit vermutlich in die Tage in Nicodranas.
+- **Ankunft unter Tarnung:** Nach Trents Propaganda gelten Kryn-Agenten im Umfeld des Empire als Attentäter. Leylas’ Siegel ist in Nicodranas eine Gefahr. Faith und Alia sind beide geflügelt; die Assembly hat ein „Subjekt mit Flügeln“ gemeldet. Crownsguard in der Stadt.
+- **Modul Joyburst:** Joybursts Werkstatt als Unterschlupf; Ryxxars Kopfgeld als Risiko. Wenn er erkannt wird, meldet die Familie es.
+- **Modul Izzy:** Izzy wird bei der Zhelezo oder im Palast des Marquis abgewiesen, oder sie beobachtet Ostrianis Haus, als die Gruppe es ebenfalls tut. Faith erkennt sie. Austausch: Izzy hat Kontakte und den Verdacht, die Gruppe hat die Graukiel-Akten (39 Tote). Faith muss ihr sagen, dass die meisten tot sind.
+- **Modul Handelshaus Ostriani:** Aufklärung, Kontaktaufnahme über Esseks Zeichen oder Einbruch in Kontor und Bücher. Alia (Einbruch) und Liora (Bücher) haben hier natürliche Stärken, nicht erzwingen.
+- **Modul Hafen / das Schiff:** das Transportschiff der Delegation (DM). Laderaum als Auslöser für Nyms Resonanzszene.
+- **Fraktionsreaktion:** Ostriani steht über den Marquis unter dem Schutz von Athesias. Wer gegen ihn vorgeht, ruft Zhelezo und Crownsguard auf den Plan. Das Myriad kann Ostrianis Beschützer oder sein Konkurrent sein, der ihn verkauft. Yussa als möglicher neutraler Hebel.
+- **Encounter-Kandidaten** (nur wenn sie sich aus den Spuren ergeben): Zhelezo oder Crownsguard nach einem Einbruch; Kopfgeldjäger der Familie; Ostrianis Leute im Hafen.
+- **Fail Forward:** Scheitert der Zugriff auf die Bücher, bleibt Izzy mit ihren Kontakten zu den Hafenarbeitern. Wird die Gruppe enttarnt, weiß die Assembly über Athesias, dass sie in Nicodranas ist.
+
+### Vom DM entschieden (21.11.2026)
+
+- **Anreise per Teleport** mit Mitteln der Dynasty. Keine Reise-Session; die Gruppe ist schnell wieder im Geschehen. Wer teleportiert und wohin genau: offen.
+- **Das Schiff:** Ein Schiff des Hauses Ostriani hat den Beacon von Eiselcross abtransportiert; auf ihm starb die Delegation und wurde Nym ermordet. Liegt es in Nicodranas, ist sein Laderaum der Auslöser für [#3](https://github.com/flownzu/frozen-sick/issues/3).
+- **Die acht Überlebenden aus Graukiel** kamen über Ostrianis Schiff nach Eiselcross und schuften dort für die Assembly. Izzys Vermutung beruht auf eigenen Nachforschungen und stimmt in diesem Kern.
+- **Ostriani** kennt nicht Lighttrapper selbst, sondern nur den nächsten Mittelsmann bzw. das Ziel von Lieferungen.
+- **Kein Treffen mit Malrik in Nicodranas:** zu riskant, Malrik und besonders Dwendal sind bekannt, und Nicodranas taugt nicht als Unterschlupf. Wo sich beide verstecken, ist offen.
+
+### Offene Fragen für den Arc
+
+- **OPEN QUESTION – Teleport:** Wer teleportiert die Gruppe (ein Dunamant der Dynasty, nicht Essek), wohin (in die Stadt oder an den Rand, etwa die Quoraska-Küste), und wie kommt die Gruppe zurück?
+- **OPEN QUESTION – Ostriani:** Wer ist er, und welcher Mittelsmann oder welches Lieferziel ist der nächste Schritt?
+- **OPEN QUESTION – Liegt das Schiff im Hafen**, oder ist es gerade auf See (etwa nach Eiselcross)?
+- **OPEN QUESTION – Versteck von Malrik und Dwendal.**
+- **OPEN QUESTION – Myriad:** Rolle im Arc, wenn überhaupt. Vorerst nicht wichtig. Grenze: Die Assembly weiß nichts von Faiths Kult; keine Verbindung über Folkers Pakt (Faith-Dossier).
 
 ## Sessionübergreifend – Expedition nach Eiselcross (vom DM am 21.10.2026 angenommen, nicht gesetzt)
 

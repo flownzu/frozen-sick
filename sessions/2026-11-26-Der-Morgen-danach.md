@@ -260,7 +260,13 @@ Leylas:
 
 > „Und das Attentat. Jemand hat ihren König getötet oder es so aussehen lassen. Wer das im Empire herausfindet und es beweisen kann, nimmt Trent Ikithon seinen Krieg.“
 
-*Regie:* Mittel, die Leylas anbietet: Zugang zu Essek und Quorra, ihr Siegel für Reisen innerhalb der Dynasty, weiterer Sold nach Bedarf. Kein Heer, keine offizielle Gesandtschaft.
+*Regie:* Mittel, die Leylas anbietet: Zugang zu Essek und Quorra, ihr Siegel für Reisen innerhalb der Dynasty, weiterer Sold nach Bedarf, und einen Teleport aus der Bastion, wohin auch immer der gewählte Weg führt. Kein Heer, keine offizielle Gesandtschaft.
+
+Leylas:
+
+> „Und wohin euer Weg auch führt: Ihr müsst nicht wochenlang reisen. Die Bastion hat einen Kreis. Sagt mir das Ziel, und ich finde jemanden, der euch dorthin bringt.“
+
+*Regie:* Wer teleportiert und wohin genau, ist Prep-Grenze; geplant wird es in der nächsten Session.
 
 - [ ] **Kontakte ins Empire** (vor dem Ende der Audienz)
 
@@ -321,6 +327,12 @@ Leylas:
 > „Dann sucht nach einem Wrack oder nach Überlebenden. Die Delegation steht auf einer Liste in meinem Archiv. Taz’na kann sie euch heraussuchen lassen, bevor sie aufbricht.“
 
 *Regie:* [Nym](../12-SC-Nym-Lueltar.md) steht auf der Liste; das kam in der Audienz zur Sprache. Unter welchem Namen, ist Prep-Grenze.
+
+**Wenn die Gruppe nach Nicodranas will (nach Szene 4)**
+
+> „Nicodranas. Eine Stadt des Concord, in der das Empire Diplomaten sitzen hat und seine Wachen patrouillieren lässt. Mein Siegel nützt euch dort nichts. Es schadet euch. Geht als das, was ihr vor Rosohna wart.“
+
+> „Der Kreis bringt euch hin. Den Rest müsst ihr selbst tun.“
 
 **Wenn die Gruppe nach dem Preis fragt**
 
@@ -673,7 +685,7 @@ Taz’na, zur Gruppe:
 
 - [ ] **Ende der Session**
 
-*Regie:* Die Gruppe hat sich entschieden oder entscheidet sich jetzt, Leylas Bescheid zu geben. Wenn sie den Namen Ostriani hat, ist Nicodranas das naheliegende Ziel.
+*Regie:* Die Gruppe hat sich entschieden oder entscheidet sich jetzt, Leylas Bescheid zu geben. Wenn sie den Namen Ostriani hat, ist Nicodranas das naheliegende Ziel; der Teleport aus der Bastion folgt zu Beginn der nächsten Session.
 
 ### NPC – Taz’na Bel’Vereth
 
