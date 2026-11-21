@@ -21,6 +21,8 @@ In der Audienz (17. Fessuran 835 PD) log er auf die Frage, ob er Ryxxar per Send
 
 Essek war ein zentraler Ermöglicher von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) Phase III unter [Rosohna](../orte/Rosohna.md). Er lieferte Zugang, Wissen, Orte und Zeitfenster, ohne [Lighttrappers](../19-Folker-Lighttrapper-Backstory.md) vollständiges Endziel zu kennen.
 
+Mit „ich hole zurück, was Euch genommen wurde“ meint er einen [Luxon Beacon](../artefakte/Luxon-Beacons.md) (DM, 21.11.2026). Schon vor der Audienz wusste er über Kontakte aus Phase III, dass die [Assembly](../fraktionen/Cerberus-Assembly.md) an einen Beacon gekommen war, aber nicht, woher und wo er lag. Als die Beacons der Dynasty verstummten, verband er beides und erkannte seine Mitschuld; Brief und Koffer bereitete er vor, um den Beacon allein zu suchen, bevor seine Rolle auffliegt. In der Audienz erfuhr er erst, dass dieser Beacon in Zadash im Resonator steckte. Den Kontakt aus Phase III kennt er noch (DM, 21.11.2026).
+
 ## Motivation
 
 Hybris, wissenschaftliche Neugier und der Wunsch, Luxon-Resonanz zu verstehen bzw. zu entmythologisieren; nicht Loyalität zu [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md).

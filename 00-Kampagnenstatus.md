@@ -97,6 +97,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 
 - Ryxxar war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt. Die Anlage besteht aus umgebauten Bauteilen von Phase III.
 - Die Gruppe besiegte das Konstrukt. Das Feld brach danach aus, die Anlage und der größte Teil der Tunnel stürzten ein. Ryxxar ist gerettet, aber noch bewusstlos.
+- Ryxxars Notizbuch und Probengefäße verbrannten im Kampf größtenteils (Teclis’ Fireball). Sein Wissen hat er selbst noch.
 - Die Gruppe barg einen kleinen, noch schwach leuchtenden Kristall aus dem Konstrukt und einen mit Mending wiederhergestellten Zettel Ryxxars (Messreihe zu Phase III, „Mit T. abgleichen“, Verdacht, dass vor ihm Spuren beseitigt wurden).
 
 ---

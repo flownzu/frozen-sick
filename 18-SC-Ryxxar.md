@@ -58,7 +58,7 @@ Bei der Rückkehr der Gruppe nach [Rosohna](orte/Rosohna.md) erklärte [Taz’na
 
 Ryxxar verschwand vor ein bis zwei Wochen in den Tunnelanlagen. Seitdem wurden mehrere Versuche unternommen, ihn aufzuspüren; sie blieben erfolglos.
 
-Am 17. Fessuran 835 PD holte die Gruppe ihn heraus. Er war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt; Essek hatte ihn dort festgesetzt. Nach dem Sieg über das Konstrukt brach das Feld aus und schleuderte Ryxxar gegen die Wand. Er ist seitdem bewusstlos, hat noch nicht erfahren, dass rund zwei Wochen vergangen sind, und noch nicht ausgesagt. Von seinem Arbeitsplatz rettete die Gruppe einen Zettel: eine Messreihe zu Phase III, der Vermerk „Mit T. abgleichen, bevor das in den Bericht geht“ und sein Verdacht, dass vor ihm jemand an der Anlage Spuren beseitigt hat.
+Am 17. Fessuran 835 PD holte die Gruppe ihn heraus. Er war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt; Essek hatte ihn dort festgesetzt. Nach dem Sieg über das Konstrukt brach das Feld aus und schleuderte Ryxxar gegen die Wand. Er ist seitdem bewusstlos, hat noch nicht erfahren, dass rund zwei Wochen vergangen sind, und noch nicht ausgesagt. Sein Notizbuch und seine Probengefäße verbrannten im Kampf gegen das Konstrukt größtenteils (Teclis’ Fireball); was er gemessen hat, weiß er selbst noch. Von seinem Arbeitsplatz rettete die Gruppe nur einen Zettel: eine Messreihe zu Phase III, der Vermerk „Mit T. abgleichen, bevor das in den Bericht geht“ und sein Verdacht, dass vor ihm jemand an der Anlage Spuren beseitigt hat.
 
 Ob sein früherer Spieler ihn wieder übernimmt, ist offen. Sein Bogen in Foundry steht auf Stufe 4; die Gruppe ist auf 7.
 
