@@ -1,6 +1,6 @@
 # Graukiel
 
-*Abgelegene Siedlung an der Ostküste Wildemounts, menschenleer.*
+*Abgelegene Siedlung an der Ostküste [Wildemounts](Wildemount.md), menschenleer.*
 
 ## Was die Gruppe erlebt hat
 

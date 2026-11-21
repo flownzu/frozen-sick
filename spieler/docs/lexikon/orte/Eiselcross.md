@@ -1,11 +1,11 @@
 # Eiselcross
 
-*Vereiste Inselgruppe nördlich von Wildemount.*
+*Vereiste Inselgruppe nördlich von [Wildemount](Wildemount.md).*
 
 ## Allgemein bekannt
 
 - Acht vereiste Inseln jenseits der Frigid Depths. Man erreicht sie meist per Schiff über [Palebank Village](Palebank-Village.md).
-- Hier liegen die Ruinen der fliegenden Stadt Aeor, die in der Calamity abstürzte. Seit kurzem graben Außenposten dort nach Relikten.
+- Hier liegen die Ruinen der fliegenden Stadt Aeor, die in der [Calamity](../themen/Goetter.md) abstürzte. Seit kurzem graben Außenposten dort nach Relikten.
 
 ## Salsvault
 

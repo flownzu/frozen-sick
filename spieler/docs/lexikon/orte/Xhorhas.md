@@ -1,6 +1,6 @@
 # Xhorhas
 
-*Ödland im Osten Wildemounts, Kernland der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md).*
+*Ödland im Osten [Wildemounts](Wildemount.md), Kernland der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md).*
 
 ## Allgemein bekannt
 

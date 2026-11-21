@@ -4,9 +4,9 @@
 
 ## Allgemein bekannt
 
-- Gegründet von Drow, die sich von der Spider Queen abwandten und dem [Luxon](../religion/Luxon.md) zuwandten. Die Dynasty hat Goblinoide, Orks, Echsenmenschen, Kobolde, Tieflinge und Riesen in ihr Reich aufgenommen.
+- Gegründet von Drow, die sich von der [Spider Queen](../religion/Spider-Queen.md) abwandten und dem [Luxon](../religion/Luxon.md) zuwandten. Die Dynasty hat Goblinoide, Orks, Echsenmenschen, Kobolde, Tieflinge und Riesen in ihr Reich aufgenommen.
 - Hauptstadt ist [Rosohna](../orte/Rosohna.md), Herrscherin Leylas Kryn, die Bright Queen.
-- Die Macht liegt bei den Dens, den großen Familien. Drei von ihnen herrschen: Den Kryn, Den Mirimm und Den Thelyss.
+- Die Macht liegt bei den Dens, den großen Familien. Drei von ihnen herrschen: [Den Kryn](Den-Kryn.md), [Den Mirimm](Den-Mirimm.md) und [Den Thelyss](Den-Thelyss.md).
 - Die [Luxon Beacons](../themen/Luxon-Beacons.md) sind ihr Heiligtum. Gläubige werden durch die Consecution an sie gebunden und nach dem Tod wiedergeboren. Wer viele Leben durchlaufen hat, gilt als Umavi, als „vollkommene Seele“.
 - Kryn-Magier entdeckten an den Beacons die Dunamantie und hüten sie streng.
 - Über Jahrzehnte herrschte ein kalter Krieg mit dem [Dwendalian Empire](Dwendalian-Empire.md).

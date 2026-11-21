@@ -4,7 +4,7 @@
 
 ## Allgemein bekannt
 
-- Größte Stadt Wildemounts, eine Metropole aus Türmen und Schornsteinen. Politisches Zentrum und Zentrum arkaner Studien mit der Soltryce Academy.
+- Größte Stadt [Wildemounts](Wildemount.md), eine Metropole aus Türmen und Schornsteinen. Politisches Zentrum und Zentrum arkaner Studien mit der Soltryce Academy.
 - Sitz des Königs und der meisten Mitglieder der [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md).
 
 ## Was die Gruppe gehört hat

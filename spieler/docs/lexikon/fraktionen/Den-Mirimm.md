@@ -4,5 +4,5 @@
 
 ## Allgemein bekannt
 
-- Einer der zwölf adligen Dens und einer der drei, die unter der Bright Queen herrschen. Den Mirimm ist für die Strafverfolgung zuständig.
+- Einer der zwölf adligen Dens und einer der drei, die unter der [Bright Queen](../personen/Leylas-Kryn.md) herrschen. Den Mirimm ist für die Strafverfolgung zuständig.
 - Taskhand Durth Mirimm führt die kleine Einheit der [Aurora Watch](Aurora-Watch.md) in [Jigow](../orte/Jigow.md).

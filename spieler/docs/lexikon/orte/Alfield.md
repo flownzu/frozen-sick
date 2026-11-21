@@ -4,7 +4,7 @@
 
 ## Allgemein bekannt
 
-Ländlicher Ort an der Amber Road zwischen Trostenwald und Zadash. Nach Sonnenuntergang ist es dort still.
+Ländlicher Ort an der Amber Road zwischen [Trostenwald](Trostenwald.md) und Zadash. Nach Sonnenuntergang ist es dort still.
 
 ## Was die Gruppe erlebt hat
 

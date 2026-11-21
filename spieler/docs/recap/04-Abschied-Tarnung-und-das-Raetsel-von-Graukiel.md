@@ -11,7 +11,7 @@
 
 - Nora gibt Weißbart ihren Moonstone zurück, was den Abschied besonders emotional macht.
 - Das erbeutete Schiff wird mit einem alten Ersatzsegel getarnt.
-- Die Vorräte werden knapp, weshalb die Gruppe an der Ostküste Wildemounts in Graukiel anlegt.
+- Die Vorräte werden knapp, weshalb die Gruppe an der Ostküste [Wildemounts](../lexikon/orte/Wildemount.md) in Graukiel anlegt.
 - Die Siedlung wirkt nicht zerstört, sondern gezielt entleert; kristalline Rückstände und eine flächige Chronurgy-Aura machen den Ort unheimlich.
 - Ein verbranntes Pergamentfragment aus einem getarnten Beobachtungslager deutet darauf hin, dass Graukiel als geeigneter Ort für eine „Anwendung“ eingestuft wurde; zudem nimmt die Gruppe die graue Katze [Mauzi](../lexikon/personen/Mauzi.md) mit.
 

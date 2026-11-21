@@ -1,12 +1,12 @@
 # Dwendalian Empire
 
-*Das Königreich im Westen Wildemounts. Machtbasis der [Cerberus Assembly](Cerberus-Assembly.md).*
+*Das Königreich im Westen [Wildemounts](../orte/Wildemount.md). Machtbasis der [Cerberus Assembly](Cerberus-Assembly.md).*
 
 ## Allgemein bekannt
 
 - Hauptstadt ist [Rexxentrum](../orte/Rexxentrum.md), weitere große Stadt ist [Zadash](../orte/Zadash.md). Die Städte werden von Starostas verwaltet, die die Krone einsetzt.
 - Religion ist streng geregelt: Nur sechs Gottheiten sind erlaubt, darunter [Ioun](../religion/Knowing-Mentor.md) und die [Matron of Ravens](../religion/Raven-Queen.md). Alle Tempel gehören dem Staat.
-- Das Heer heißt Righteous Brand, die Stadtwache und Geheimpolizei Crownsguard.
+- Das Heer heißt Righteous Brand, die Stadtwache und Geheimpolizei [Crownsguard](Crownsguard.md).
 - Über Jahrzehnte herrschte ein kalter Krieg mit der [Kryn Dynasty](Kryn-Dynasty.md).
 
 ## Was die Gruppe erlebt und gehört hat

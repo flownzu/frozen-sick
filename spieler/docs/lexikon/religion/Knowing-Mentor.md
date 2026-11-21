@@ -4,7 +4,7 @@
 
 ## Allgemein bekannt
 
-- Gegenspielerin des Whispered One, der mit dunklen Geheimnissen handelt.
+- Gegenspielerin des [Whispered One](Whispered-One.md), der mit dunklen Geheimnissen handelt.
 - Die [Cobalt Soul](../fraktionen/Cobalt-Soul.md) ist ihr verbunden.
 - Eine der sechs im [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) erlaubten Gottheiten.
 

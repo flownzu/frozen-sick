@@ -4,7 +4,7 @@
 
 ## Allgemein bekannt
 
-- Erbaut auf den Ruinen von Ghor Dranas, einst die Hauptstadt der Betrayer Gods. Der Name bedeutet in der Sprache der Drow „Wiedergeburt“.
+- Erbaut auf den Ruinen von Ghor Dranas, einst die Hauptstadt der [Betrayer Gods](../themen/Goetter.md). Der Name bedeutet in der Sprache der Drow „Wiedergeburt“.
 - Dunamancer halten die Stadt unter einer geschlossenen Wolkendecke in fast ewiger Nacht. Tausende grüne Laternen beleuchten die Straßen.
 - Die Lucid Bastion ist der Sitz der [Bright Queen](../personen/Leylas-Kryn.md). Die [Aurora Watch](../fraktionen/Aurora-Watch.md) bewacht Tore und öffentliche Gebäude.
 

@@ -4,7 +4,7 @@
 
 ## Allgemein bekannt
 
-- In Wildemount verehren ihn vor allem die Seeleute der [Menagerie Coast](../orte/Menagerie-Coast.md).
+- In [Wildemount](../orte/Wildemount.md) verehren ihn vor allem die Seeleute der [Menagerie Coast](../orte/Menagerie-Coast.md).
 - Im [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) ist sein Glaube verboten.
 
 Mehr zu den Göttern: [Die Götter Exandrias](../themen/Goetter.md).
