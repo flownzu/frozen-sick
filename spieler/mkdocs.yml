@@ -83,6 +83,8 @@ nav:
           - 'Zadash': lexikon/orte/Zadash.md
           - 'Alfield': lexikon/orte/Alfield.md
           - 'Rexxentrum': lexikon/orte/Rexxentrum.md
+          - 'Menagerie Coast': lexikon/orte/Menagerie-Coast.md
+          - 'Nicodranas': lexikon/orte/Nicodranas.md
       - Fraktionen:
           - 'Cerberus Assembly': lexikon/fraktionen/Cerberus-Assembly.md
           - 'Volstrucker': lexikon/fraktionen/Volstrucker.md
@@ -92,6 +94,7 @@ nav:
           - 'Dwendalian Empire': lexikon/fraktionen/Dwendalian-Empire.md
           - 'Cobalt Soul': lexikon/fraktionen/Cobalt-Soul.md
           - 'Arcana Pansophical': lexikon/fraktionen/Arcana-Pansophical.md
+          - 'Clovis Concord': lexikon/fraktionen/Clovis-Concord.md
       - Glaube:
           - 'Der Luxon': lexikon/religion/Luxon.md
           - 'Die Matron of Ravens': lexikon/religion/Raven-Queen.md

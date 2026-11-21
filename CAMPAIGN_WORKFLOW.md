@@ -890,6 +890,6 @@ Der Generator liest nur `spieler/docs/`. Links aus der Chronik zeigen nur auf an
 
 - Neue Inhalte entstehen beim Session-Commit (Abschnitt 9, Schritt 11) oder auf Ansage des DM.
 - Claude schlägt den Text vor, der DM gibt ihn frei. Ohne Freigabe wird nichts veröffentlicht. Weil jeder Push auf `main` mit Änderungen an `spieler/` sofort veröffentlicht, ist der Git-Commit zugleich die Veröffentlichung: Änderungen an `spieler/docs/` werden erst nach der Freigabe committet und gepusht.
-- Ein Lexikon-Eintrag entsteht erst, wenn die Gruppe der Figur, dem Ort oder der Fraktion am Tisch begegnet ist. Er wächst mit dem, was die Gruppe erfährt; Irrtümer der Gruppe dürfen als „Die Gruppe vermutet …“ drinstehen, nicht als Tatsache.
+- Ein Lexikon-Eintrag entsteht, wenn die Gruppe der Figur, dem Ort oder der Fraktion am Tisch begegnet ist. Orte und Fraktionen, die die Charaktere aus Allgemeinwissen kennen würden, dürfen schon vorher einen Eintrag nur mit „Allgemein bekannt“ bekommen, auch wenn das ein absehbares Reiseziel verrät (DM, 21.11.2026). Er wächst mit dem, was die Gruppe erfährt; Irrtümer der Gruppe dürfen als „Die Gruppe vermutet …“ drinstehen, nicht als Tatsache.
 - Vor jeder Veröffentlichung prüft Claude den Text nach dem Maßstab von `/spielerwissen` und durchsucht `spieler/docs/` nach Links in die Wissensbasis, nach epistemischen Typen (`DM TRUTH`, `OPEN QUESTION`, `PROPOSAL`) und nach Meta-Vermerken.
 - Änderungen an `spieler/` werden committet wie jede andere Änderung; der Git-Commit macht sie nicht zu Kanon.

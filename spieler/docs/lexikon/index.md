@@ -13,6 +13,8 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind. Jede
 - [Zadash](orte/Zadash.md)
 - [Alfield](orte/Alfield.md)
 - [Rexxentrum](orte/Rexxentrum.md)
+- [Menagerie Coast](orte/Menagerie-Coast.md)
+- [Nicodranas](orte/Nicodranas.md)
 
 ## Fraktionen
 
@@ -24,6 +26,7 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind. Jede
 - [Dwendalian Empire](fraktionen/Dwendalian-Empire.md)
 - [Cobalt Soul](fraktionen/Cobalt-Soul.md)
 - [Arcana Pansophical](fraktionen/Arcana-Pansophical.md)
+- [Clovis Concord](fraktionen/Clovis-Concord.md)
 
 ## Glaube
 
