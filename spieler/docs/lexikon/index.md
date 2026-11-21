@@ -15,6 +15,12 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind. Jede
 - [Rexxentrum](orte/Rexxentrum.md)
 - [Menagerie Coast](orte/Menagerie-Coast.md)
 - [Nicodranas](orte/Nicodranas.md)
+- [Port Damali](orte/Port-Damali.md)
+- [Bazzoxan](orte/Bazzoxan.md)
+- [Trostenwald](orte/Trostenwald.md)
+- [Blumenthal](orte/Blumenthal.md)
+- [Wildemount](orte/Wildemount.md) – der Kontinent im Überblick
+- [Tal’Dorei](orte/Tal-Dorei.md)
 
 ## Fraktionen
 
@@ -26,13 +32,25 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind. Jede
 - [Dwendalian Empire](fraktionen/Dwendalian-Empire.md)
 - [Cobalt Soul](fraktionen/Cobalt-Soul.md)
 - [Arcana Pansophical](fraktionen/Arcana-Pansophical.md)
+- [Den Kryn](fraktionen/Den-Kryn.md)
+- [Den Mirimm](fraktionen/Den-Mirimm.md)
+- [Den Thelyss](fraktionen/Den-Thelyss.md)
+- [Crownsguard](fraktionen/Crownsguard.md)
 - [Clovis Concord](fraktionen/Clovis-Concord.md)
+- [Zhelezo](fraktionen/Zhelezo.md)
+- [The Revelry](fraktionen/The-Revelry.md)
+- [Myriad](fraktionen/Myriad.md)
 
 ## Glaube
 
+- [Die Götter Exandrias](themen/Goetter.md) – Überblick
 - [Der Luxon](religion/Luxon.md)
-- [Die Matron of Ravens](religion/Raven-Queen.md)
-- [Ioun, der Knowing Mentor](religion/Knowing-Mentor.md)
+
+**Prime Deities:** [Der All-Hammer](religion/All-Hammer.md), [Der Arch Heart](religion/Arch-Heart.md), [Die Changebringer](religion/Changebringer.md), [Der Dawnfather](religion/Dawnfather.md), [Die Everlight](religion/Everlight.md), [Ioun, der Knowing Mentor](religion/Knowing-Mentor.md), [Die Lawbearer](religion/Lawbearer.md), [Die Matron of Ravens](religion/Raven-Queen.md), [Die Moonweaver](religion/Moonweaver.md), [Der Platinum Dragon](religion/Platinum-Dragon.md), [Der Stormlord](religion/Stormlord.md), [Die Wildmother](religion/Wildmother.md)
+
+**Betrayer Gods:** [Der Chained Oblivion](religion/Chained-Oblivion.md), [Der Cloaked Serpent](religion/Cloaked-Serpent.md), [Der Crawling King](religion/Crawling-King.md), [Der Lord of the Hells](religion/Lord-of-the-Hells.md), [Der Ruiner](religion/Ruiner.md), [Die Scaled Tyrant](religion/Scaled-Tyrant.md), [Die Spider Queen](religion/Spider-Queen.md), [Der Strife Emperor](religion/Strife-Emperor.md), [Der Whispered One](religion/Whispered-One.md)
+
+**Andere:** [Uk’otoa](religion/Ukotoa.md)
 
 ## Personen
 
@@ -57,3 +75,4 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind. Jede
 - [Frozen Sick](themen/Frozen-Sick.md)
 - [Projekt VESTRIS](themen/Projekt-VESTRIS.md)
 - [Luxon Beacons](themen/Luxon-Beacons.md)
+- [Die Götter Exandrias](themen/Goetter.md)

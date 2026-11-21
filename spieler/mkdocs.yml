@@ -85,6 +85,12 @@ nav:
           - 'Rexxentrum': lexikon/orte/Rexxentrum.md
           - 'Menagerie Coast': lexikon/orte/Menagerie-Coast.md
           - 'Nicodranas': lexikon/orte/Nicodranas.md
+          - 'Port Damali': lexikon/orte/Port-Damali.md
+          - 'Bazzoxan': lexikon/orte/Bazzoxan.md
+          - 'Trostenwald': lexikon/orte/Trostenwald.md
+          - 'Blumenthal': lexikon/orte/Blumenthal.md
+          - 'Wildemount': lexikon/orte/Wildemount.md
+          - 'Tal’Dorei': lexikon/orte/Tal-Dorei.md
       - Fraktionen:
           - 'Cerberus Assembly': lexikon/fraktionen/Cerberus-Assembly.md
           - 'Volstrucker': lexikon/fraktionen/Volstrucker.md
@@ -94,11 +100,38 @@ nav:
           - 'Dwendalian Empire': lexikon/fraktionen/Dwendalian-Empire.md
           - 'Cobalt Soul': lexikon/fraktionen/Cobalt-Soul.md
           - 'Arcana Pansophical': lexikon/fraktionen/Arcana-Pansophical.md
+          - 'Den Kryn': lexikon/fraktionen/Den-Kryn.md
+          - 'Den Mirimm': lexikon/fraktionen/Den-Mirimm.md
+          - 'Den Thelyss': lexikon/fraktionen/Den-Thelyss.md
+          - 'Crownsguard': lexikon/fraktionen/Crownsguard.md
           - 'Clovis Concord': lexikon/fraktionen/Clovis-Concord.md
+          - 'Zhelezo': lexikon/fraktionen/Zhelezo.md
+          - 'The Revelry': lexikon/fraktionen/The-Revelry.md
+          - 'Myriad': lexikon/fraktionen/Myriad.md
       - Glaube:
           - 'Der Luxon': lexikon/religion/Luxon.md
-          - 'Die Matron of Ravens': lexikon/religion/Raven-Queen.md
+          - 'Der All-Hammer': lexikon/religion/All-Hammer.md
+          - 'Der Arch Heart': lexikon/religion/Arch-Heart.md
+          - 'Die Changebringer': lexikon/religion/Changebringer.md
+          - 'Der Dawnfather': lexikon/religion/Dawnfather.md
+          - 'Die Everlight': lexikon/religion/Everlight.md
           - 'Ioun, der Knowing Mentor': lexikon/religion/Knowing-Mentor.md
+          - 'Die Lawbearer': lexikon/religion/Lawbearer.md
+          - 'Die Matron of Ravens': lexikon/religion/Raven-Queen.md
+          - 'Die Moonweaver': lexikon/religion/Moonweaver.md
+          - 'Der Platinum Dragon': lexikon/religion/Platinum-Dragon.md
+          - 'Der Stormlord': lexikon/religion/Stormlord.md
+          - 'Die Wildmother': lexikon/religion/Wildmother.md
+          - 'Der Chained Oblivion': lexikon/religion/Chained-Oblivion.md
+          - 'Der Cloaked Serpent': lexikon/religion/Cloaked-Serpent.md
+          - 'Der Crawling King': lexikon/religion/Crawling-King.md
+          - 'Der Lord of the Hells': lexikon/religion/Lord-of-the-Hells.md
+          - 'Der Ruiner': lexikon/religion/Ruiner.md
+          - 'Die Scaled Tyrant': lexikon/religion/Scaled-Tyrant.md
+          - 'Die Spider Queen': lexikon/religion/Spider-Queen.md
+          - 'Der Strife Emperor': lexikon/religion/Strife-Emperor.md
+          - 'Der Whispered One': lexikon/religion/Whispered-One.md
+          - 'Uk’otoa': lexikon/religion/Ukotoa.md
       - Personen:
           - 'Taz’na Bel’Vereth': lexikon/personen/Tazna-Bel-Vereth.md
           - 'Leylas Kryn, die Bright Queen': lexikon/personen/Leylas-Kryn.md
@@ -119,6 +152,7 @@ nav:
           - 'Frozen Sick': lexikon/themen/Frozen-Sick.md
           - 'Projekt VESTRIS': lexikon/themen/Projekt-VESTRIS.md
           - 'Luxon Beacons': lexikon/themen/Luxon-Beacons.md
+          - 'Die Götter Exandrias': lexikon/themen/Goetter.md
   - Regeln 2024:
       - regeln/index.md
       - regeln/kampf.md

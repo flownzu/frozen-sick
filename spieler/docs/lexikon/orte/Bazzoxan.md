@@ -1,0 +1,10 @@
+# Bazzoxan
+
+*Ein befestigtes Dorf in [Xhorhas](Xhorhas.md), unter dem Befehl der [Aurora Watch](../fraktionen/Aurora-Watch.md).*
+
+## Allgemein bekannt
+
+- Ein großes Dorf am Fuß der Klippen am Nordende der Penumbra Range.
+- Über ihm steht der schwarze Tempel Betrayers’ Rise. In der Calamity war er ein Sitz der Dämonenfürsten.
+- Seit etwa 795 PD brechen dort immer wieder Dämonen hervor. Die meisten Zivilisten sind fortgezogen, und im Dorf gilt Kriegsrecht.
+- Befehlshaber der Aurora Watch in Bazzoxan ist Taskhand Verin Thelyss aus [Den Thelyss](../fraktionen/Den-Thelyss.md).

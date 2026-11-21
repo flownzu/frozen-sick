@@ -1,0 +1,49 @@
+# Die Götter Exandrias
+
+*Prime Deities, Betrayer Gods und was seit der Calamity zwischen Göttern und Welt steht.*
+
+## Allgemein bekannt
+
+- **Die Prime Deities** erschufen die Welt und ihre Völker. Sie gelten als die guten oder zumindest geordneten Götter.
+- **Die Betrayer Gods** stellten sich gegen sie. Einst verbannt, wurden sie befreit und errichteten in [Xhorhas](../orte/Xhorhas.md) ihre Hauptstadt Ghor Dranas, die „Versammlung der Schatten“. Auf ihren Ruinen steht heute [Rosohna](../orte/Rosohna.md).
+- **Die Calamity** war der Krieg zwischen beiden Seiten, rund zwei Jahrhunderte lang. Nur etwa ein Drittel der Bevölkerung überlebte, fast alle Zivilisationen und ihre Aufzeichnungen gingen unter. Fliegende Städte stürzten ab, die Landbrücke zwischen [Wildemount](../orte/Wildemount.md) und [Tal’Dorei](../orte/Tal-Dorei.md) zerbrach. Die letzten Schlachten tobten um Ghor Dranas und die Festung Betrayers’ Rise, das heutige [Bazzoxan](../orte/Bazzoxan.md).
+- **Die Divergence** beendete den Krieg. Die Prime Deities verbannten die Betrayer Gods und errichteten das Divine Gate, das jedem Gott, auch ihnen selbst, den körperlichen Weg in die Welt versperrt. Mit ihr beginnt die Jahreszählung PD (Post-Divergence).
+- Seitdem wirken die Götter nur noch mittelbar: durch Eingebungen, Versprechen, die göttliche Magie ihrer Gläubigen und Diener, die das Gate passieren können.
+- Die mächtigsten Waffen und Gaben aus dem Krieg der Götter heißen Vestiges of Divergence. Sie sind über die Welt verstreut.
+- Im [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md) sind nur sechs Gottheiten erlaubt, alle Tempel gehören dem Staat. Im [Clovis Concord](../fraktionen/Clovis-Concord.md) darf jeder privat glauben, was er will; nur die öffentliche Verehrung der Betrayer Gods ist verboten. Die [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) folgt dem [Luxon](../religion/Luxon.md).
+
+## Prime Deities
+
+| Titel | Name | Bereiche | Im Empire |
+|---|---|---|---|
+| [All-Hammer](../religion/All-Hammer.md) | Moradin | Handwerk, Schöpfung, Familie | erlaubt |
+| [Arch Heart](../religion/Arch-Heart.md) | Corellon | Kunst, arkane Magie, Fey | nicht erlaubt |
+| [Changebringer](../religion/Changebringer.md) | Avandra | Freiheit, Wandel, Reisen, Glück | nicht erlaubt |
+| [Dawnfather](../religion/Dawnfather.md) | Pelor | Sonne, Ackerbau, Heilung | erlaubt |
+| [Everlight](../religion/Everlight.md) | Sarenrae | Erlösung, Heilung, Mitgefühl | nicht erlaubt |
+| [Knowing Mentor](../religion/Knowing-Mentor.md) | Ioun | Wissen, Lernen, Prophezeiung | erlaubt |
+| [Lawbearer](../religion/Lawbearer.md) | Erathis | Zivilisation, Gesetz, Frieden | erlaubt |
+| [Matron of Ravens](../religion/Raven-Queen.md) | – | Tod, Schicksal, Winter | erlaubt |
+| [Moonweaver](../religion/Moonweaver.md) | Sehanine | Mondlicht, Liebe, Illusion | nicht erlaubt |
+| [Platinum Dragon](../religion/Platinum-Dragon.md) | Bahamut | Ehre, Gerechtigkeit | erlaubt |
+| [Stormlord](../religion/Stormlord.md) | Kord | Kampf, Wettstreit, Stürme | verboten |
+| [Wildmother](../religion/Wildmother.md) | Melora | Wildnis, Meer | nicht erlaubt |
+
+## Betrayer Gods
+
+| Titel | Name | Bereiche |
+|---|---|---|
+| [Chained Oblivion](../religion/Chained-Oblivion.md) | Tharizdun | Finsternis, Zerstörung |
+| [Cloaked Serpent](../religion/Cloaked-Serpent.md) | Zehir | Gift, Assassinen, Schlangen |
+| [Crawling King](../religion/Crawling-King.md) | Torog | Versklavung, Folter |
+| [Lord of the Hells](../religion/Lord-of-the-Hells.md) | Asmodeus | Tyrannei, Herrschaft |
+| [Ruiner](../religion/Ruiner.md) | Gruumsh | Gemetzel, Krieg |
+| [Scaled Tyrant](../religion/Scaled-Tyrant.md) | Tiamat | Gier, Neid, böse Drachen |
+| [Spider Queen](../religion/Spider-Queen.md) | Lolth | Täuschung, Schatten, Spinnen |
+| [Strife Emperor](../religion/Strife-Emperor.md) | Bane | Eroberung, Tyrannei |
+| [Whispered One](../religion/Whispered-One.md) | Vecna | Nekromantie, Geheimnisse |
+
+## Andere Mächte
+
+- [Der Luxon](../religion/Luxon.md), der Glaube der Kryn Dynasty.
+- [Uk’otoa](../religion/Ukotoa.md), ein gefangener Leviathan vor der [Menagerie Coast](../orte/Menagerie-Coast.md).
