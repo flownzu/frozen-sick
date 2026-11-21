@@ -74,64 +74,78 @@ nav:
   - Lexikon:
       - lexikon/index.md
       - Orte:
-          - 'Palebank Village': lexikon/orte/Palebank-Village.md
-          - 'Eiselcross': lexikon/orte/Eiselcross.md
-          - 'Graukiel': lexikon/orte/Graukiel.md
-          - 'Jigow': lexikon/orte/Jigow.md
-          - 'Xhorhas': lexikon/orte/Xhorhas.md
-          - 'Rosohna': lexikon/orte/Rosohna.md
-          - 'Zadash': lexikon/orte/Zadash.md
-          - 'Alfield': lexikon/orte/Alfield.md
-          - 'Rexxentrum': lexikon/orte/Rexxentrum.md
-          - 'Menagerie Coast': lexikon/orte/Menagerie-Coast.md
-          - 'Nicodranas': lexikon/orte/Nicodranas.md
-          - 'Port Damali': lexikon/orte/Port-Damali.md
-          - 'Bazzoxan': lexikon/orte/Bazzoxan.md
-          - 'Trostenwald': lexikon/orte/Trostenwald.md
-          - 'Blumenthal': lexikon/orte/Blumenthal.md
-          - 'Wildemount': lexikon/orte/Wildemount.md
-          - 'Tal’Dorei': lexikon/orte/Tal-Dorei.md
+          - Überblick:
+              - 'Wildemount': lexikon/orte/Wildemount.md
+              - 'Tal’Dorei': lexikon/orte/Tal-Dorei.md
+          - Dwendalian Empire:
+              - 'Rexxentrum': lexikon/orte/Rexxentrum.md
+              - 'Zadash': lexikon/orte/Zadash.md
+              - 'Alfield': lexikon/orte/Alfield.md
+              - 'Trostenwald': lexikon/orte/Trostenwald.md
+              - 'Blumenthal': lexikon/orte/Blumenthal.md
+          - Xhorhas:
+              - 'Xhorhas': lexikon/orte/Xhorhas.md
+              - 'Rosohna': lexikon/orte/Rosohna.md
+              - 'Jigow': lexikon/orte/Jigow.md
+              - 'Bazzoxan': lexikon/orte/Bazzoxan.md
+          - Menagerie Coast:
+              - 'Menagerie Coast': lexikon/orte/Menagerie-Coast.md
+              - 'Nicodranas': lexikon/orte/Nicodranas.md
+              - 'Port Damali': lexikon/orte/Port-Damali.md
+          - Norden und Ostküste:
+              - 'Palebank Village': lexikon/orte/Palebank-Village.md
+              - 'Eiselcross': lexikon/orte/Eiselcross.md
+              - 'Graukiel': lexikon/orte/Graukiel.md
       - Fraktionen:
-          - 'Cerberus Assembly': lexikon/fraktionen/Cerberus-Assembly.md
-          - 'Volstrucker': lexikon/fraktionen/Volstrucker.md
-          - 'Shadow Network': lexikon/fraktionen/Shadow-Network.md
-          - 'Kryn Dynasty': lexikon/fraktionen/Kryn-Dynasty.md
-          - 'Aurora Watch': lexikon/fraktionen/Aurora-Watch.md
-          - 'Dwendalian Empire': lexikon/fraktionen/Dwendalian-Empire.md
-          - 'Cobalt Soul': lexikon/fraktionen/Cobalt-Soul.md
-          - 'Arcana Pansophical': lexikon/fraktionen/Arcana-Pansophical.md
-          - 'Den Kryn': lexikon/fraktionen/Den-Kryn.md
-          - 'Den Mirimm': lexikon/fraktionen/Den-Mirimm.md
-          - 'Den Thelyss': lexikon/fraktionen/Den-Thelyss.md
-          - 'Crownsguard': lexikon/fraktionen/Crownsguard.md
-          - 'Clovis Concord': lexikon/fraktionen/Clovis-Concord.md
-          - 'Zhelezo': lexikon/fraktionen/Zhelezo.md
-          - 'The Revelry': lexikon/fraktionen/The-Revelry.md
-          - 'Myriad': lexikon/fraktionen/Myriad.md
+          - Dwendalian Empire:
+              - 'Dwendalian Empire': lexikon/fraktionen/Dwendalian-Empire.md
+              - 'Crownsguard': lexikon/fraktionen/Crownsguard.md
+              - 'Cerberus Assembly': lexikon/fraktionen/Cerberus-Assembly.md
+              - 'Volstrucker': lexikon/fraktionen/Volstrucker.md
+              - 'Shadow Network': lexikon/fraktionen/Shadow-Network.md
+              - 'Cobalt Soul': lexikon/fraktionen/Cobalt-Soul.md
+          - Kryn Dynasty:
+              - 'Kryn Dynasty': lexikon/fraktionen/Kryn-Dynasty.md
+              - 'Den Kryn': lexikon/fraktionen/Den-Kryn.md
+              - 'Den Mirimm': lexikon/fraktionen/Den-Mirimm.md
+              - 'Den Thelyss': lexikon/fraktionen/Den-Thelyss.md
+              - 'Aurora Watch': lexikon/fraktionen/Aurora-Watch.md
+          - Clovis Concord:
+              - 'Clovis Concord': lexikon/fraktionen/Clovis-Concord.md
+              - 'Zhelezo': lexikon/fraktionen/Zhelezo.md
+          - Unabhängig:
+              - 'Arcana Pansophical': lexikon/fraktionen/Arcana-Pansophical.md
+              - 'The Revelry': lexikon/fraktionen/The-Revelry.md
+              - 'Myriad': lexikon/fraktionen/Myriad.md
       - Glaube:
-          - 'Der Luxon': lexikon/religion/Luxon.md
-          - 'Der All-Hammer': lexikon/religion/All-Hammer.md
-          - 'Der Arch Heart': lexikon/religion/Arch-Heart.md
-          - 'Die Changebringer': lexikon/religion/Changebringer.md
-          - 'Der Dawnfather': lexikon/religion/Dawnfather.md
-          - 'Die Everlight': lexikon/religion/Everlight.md
-          - 'Ioun, der Knowing Mentor': lexikon/religion/Knowing-Mentor.md
-          - 'Die Lawbearer': lexikon/religion/Lawbearer.md
-          - 'Die Matron of Ravens': lexikon/religion/Raven-Queen.md
-          - 'Die Moonweaver': lexikon/religion/Moonweaver.md
-          - 'Der Platinum Dragon': lexikon/religion/Platinum-Dragon.md
-          - 'Der Stormlord': lexikon/religion/Stormlord.md
-          - 'Die Wildmother': lexikon/religion/Wildmother.md
-          - 'Der Chained Oblivion': lexikon/religion/Chained-Oblivion.md
-          - 'Der Cloaked Serpent': lexikon/religion/Cloaked-Serpent.md
-          - 'Der Crawling King': lexikon/religion/Crawling-King.md
-          - 'Der Lord of the Hells': lexikon/religion/Lord-of-the-Hells.md
-          - 'Der Ruiner': lexikon/religion/Ruiner.md
-          - 'Die Scaled Tyrant': lexikon/religion/Scaled-Tyrant.md
-          - 'Die Spider Queen': lexikon/religion/Spider-Queen.md
-          - 'Der Strife Emperor': lexikon/religion/Strife-Emperor.md
-          - 'Der Whispered One': lexikon/religion/Whispered-One.md
-          - 'Uk’otoa': lexikon/religion/Ukotoa.md
+          - Überblick:
+              - 'Die Götter Exandrias': lexikon/themen/Goetter.md
+              - 'Der Luxon': lexikon/religion/Luxon.md
+          - Prime Deities:
+              - 'Der All-Hammer': lexikon/religion/All-Hammer.md
+              - 'Der Arch Heart': lexikon/religion/Arch-Heart.md
+              - 'Die Changebringer': lexikon/religion/Changebringer.md
+              - 'Der Dawnfather': lexikon/religion/Dawnfather.md
+              - 'Die Everlight': lexikon/religion/Everlight.md
+              - 'Ioun, der Knowing Mentor': lexikon/religion/Knowing-Mentor.md
+              - 'Die Lawbearer': lexikon/religion/Lawbearer.md
+              - 'Die Matron of Ravens': lexikon/religion/Raven-Queen.md
+              - 'Die Moonweaver': lexikon/religion/Moonweaver.md
+              - 'Der Platinum Dragon': lexikon/religion/Platinum-Dragon.md
+              - 'Der Stormlord': lexikon/religion/Stormlord.md
+              - 'Die Wildmother': lexikon/religion/Wildmother.md
+          - Betrayer Gods:
+              - 'Der Chained Oblivion': lexikon/religion/Chained-Oblivion.md
+              - 'Der Cloaked Serpent': lexikon/religion/Cloaked-Serpent.md
+              - 'Der Crawling King': lexikon/religion/Crawling-King.md
+              - 'Der Lord of the Hells': lexikon/religion/Lord-of-the-Hells.md
+              - 'Der Ruiner': lexikon/religion/Ruiner.md
+              - 'Die Scaled Tyrant': lexikon/religion/Scaled-Tyrant.md
+              - 'Die Spider Queen': lexikon/religion/Spider-Queen.md
+              - 'Der Strife Emperor': lexikon/religion/Strife-Emperor.md
+              - 'Der Whispered One': lexikon/religion/Whispered-One.md
+          - Andere Mächte:
+              - 'Uk’otoa': lexikon/religion/Ukotoa.md
       - Personen:
           - 'Taz’na Bel’Vereth': lexikon/personen/Tazna-Bel-Vereth.md
           - 'Leylas Kryn, die Bright Queen': lexikon/personen/Leylas-Kryn.md
@@ -152,7 +166,6 @@ nav:
           - 'Frozen Sick': lexikon/themen/Frozen-Sick.md
           - 'Projekt VESTRIS': lexikon/themen/Projekt-VESTRIS.md
           - 'Luxon Beacons': lexikon/themen/Luxon-Beacons.md
-          - 'Die Götter Exandrias': lexikon/themen/Goetter.md
   - Regeln 2024:
       - regeln/index.md
       - regeln/kampf.md
