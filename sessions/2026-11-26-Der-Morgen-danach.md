@@ -13,7 +13,7 @@ Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbe
 **Vor der Session:**
 
 - Christopher übernimmt [Ryxxar](../18-SC-Ryxxar.md) wieder. Bogen auf D&D Beyond von Stufe 4 auf 7 bringen; Briefing siehe Szene 1.
-- Weltzeit in Foundry steht noch auf dem Morgen des 17. Fessuran. Auf den Morgen des 18. Fessuran stellen (lange Rast).
+- Weltzeit in Foundry steht auf 18. Fessuran 835, 08:00 (erledigt).
 - Soziale Session ohne Karten. Keine Foundry-Szenen.
 
 # 1. Spieler-Recap
@@ -320,7 +320,7 @@ Leylas:
 
 > „Dann sucht nach einem Wrack oder nach Überlebenden. Die Delegation steht auf einer Liste in meinem Archiv. Taz’na kann sie euch heraussuchen lassen, bevor sie aufbricht.“
 
-*Regie:* Ob [Nym](../12-SC-Nym-Lueltar.md) auf der Liste steht und unter welchem Namen, ist offen. Wenn die Gruppe die Liste sehen will: Prep-Grenze.
+*Regie:* [Nym](../12-SC-Nym-Lueltar.md) steht auf der Liste; das kam in der Audienz zur Sprache. Unter welchem Namen, ist Prep-Grenze.
 
 **Wenn die Gruppe nach dem Preis fragt**
 
@@ -713,7 +713,7 @@ Taz’na, zur Gruppe:
 # 4. Sessionweite Notizen
 
 - **Malrik:** Hat am 17. Fessuran per Sending Kontakt gesucht. Das zweite Sending kommt laut Planung erst etwa am 24. Fessuran, nicht in dieser Session.
-- **Prep-Grenzen dieser Session:** Wie Essek Ryxxar gefangen hat; ob Den Thelyss Bescheid wusste; wer Ostriani genau ist und wie weit seine Spur reicht; ob Nym auf der Liste der Delegation steht; Leylas’ Haltung zu einem lebenden Dwendal.
+- **Prep-Grenzen dieser Session:** Wie Essek Ryxxar gefangen hat; ob Den Thelyss Bescheid wusste; wer Ostriani genau ist und wie weit seine Spur reicht; unter welchem Namen Nym auf der Liste der Delegation steht; Leylas’ Haltung zu einem lebenden Dwendal.
 - Ungeplante NPCs / Namen:
 - Sessionweite improvisierte Fakten:
 - Übersprungene oder neu entstandene Szenen:

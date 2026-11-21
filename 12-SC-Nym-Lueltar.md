@@ -56,7 +56,7 @@ In [Zadash](orte/Zadash.md) wird die Linie endgültig physisch. Im Resonatorraum
 
 ## Lucid Bastion: die Delegation
 
-In der Audienz am 17. Fessuran 835 PD sprach die [Bright Queen](npcs/Leylas-Kryn.md) über den Zadash-Beacon und eine verschollene Delegation. Dabei hatte Nym einen Flashback und kam danach wieder zu sich. Ob er auf der Liste der Delegation steht, ist offen.
+In der Audienz am 17. Fessuran 835 PD sprach die [Bright Queen](npcs/Leylas-Kryn.md) über den Zadash-Beacon und eine verschollene Delegation. Dabei hatte Nym einen Flashback und kam danach wieder zu sich. Nym steht auf der Liste der Delegation; das kam in der Audienz zur Sprache (DM, 21.11.2026).
 
 ---
 

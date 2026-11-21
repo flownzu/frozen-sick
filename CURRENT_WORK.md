@@ -14,7 +14,7 @@
 
 - Christopher übernimmt [Ryxxar](18-SC-Ryxxar.md) wieder: Bogen auf D&D Beyond von Stufe 4 auf 7.
 - Mit Christopher klären, wie Essek Ryxxar gefangen hat, oder Ryxxars Erinnerung daran fehlen lassen.
-- Foundry-Weltzeit auf den Morgen des 18. Fessuran stellen.
+- Foundry-Weltzeit steht auf 18. Fessuran 835, 08:00 (gestellt 21.11.2026).
 
 ### Vorgemerkt
 
@@ -30,7 +30,7 @@
 
 Offen:
 
-- Steht Nym auf der Liste der Delegation, und unter welchem Namen?
+- Nym steht auf der Liste (in der Audienz zur Sprache gekommen, DM 21.11.2026). Offen: unter welchem Namen, und was Leylas daraus geschlossen hat.
 - Wurde ein Wrack der Expedition gefunden?
 - Welche weiteren Gegenstände außer den Shackles stammen aus der Waffenkammer?
 

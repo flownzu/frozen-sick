@@ -16,7 +16,7 @@ Die Gruppe verbringt die Nacht in der Lucid Bastion in [Rosohna](orte/Rosohna.md
 
 ## Datum
 
-**17. Fessuran 835 PD** (Herbst), Nacht. Der Krieg zwischen [Empire](fraktionen/Dwendalian-Empire.md) und [Dynasty](fraktionen/Kryn-Dynasty.md) brach am 3. Fessuran 835 PD aus, dem kanonischen Datum; seither sind zwei Wochen vergangen (DM, 09.10.2026). Kalender: Exandrian, 11 Monate, Fessuran hat 29 Tage. Die Weltzeit in Foundry steht noch auf dem Morgen des 17. Fessuran.
+**17. Fessuran 835 PD** (Herbst), Nacht. Der Krieg zwischen [Empire](fraktionen/Dwendalian-Empire.md) und [Dynasty](fraktionen/Kryn-Dynasty.md) brach am 3. Fessuran 835 PD aus, dem kanonischen Datum; seither sind zwei Wochen vergangen (DM, 09.10.2026). Kalender: Exandrian, 11 Monate, Fessuran hat 29 Tage. Die Weltzeit in Foundry steht bereits auf dem 18. Fessuran, 08:00 (Start der nächsten Session).
 
 ## Aktueller Akt
 
