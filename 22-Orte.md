@@ -57,7 +57,7 @@ Wildemount ist vollständig aufgenommen, andere Kontinente nur als Überblick (S
 
 # Kampagnenorte ohne Kanonvorlage
 
-- [Graukiel](orte/Graukiel.md) – entleerte Siedlung an der Ostküste
+- [Graukiel](orte/Graukiel.md) – entleerte Siedlung an der Küste von [Xhorhas](orte/Xhorhas.md)
 
 ---
 

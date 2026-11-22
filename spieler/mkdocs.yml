@@ -88,14 +88,14 @@ nav:
               - 'Rosohna': lexikon/orte/Rosohna.md
               - 'Jigow': lexikon/orte/Jigow.md
               - 'Bazzoxan': lexikon/orte/Bazzoxan.md
+              - 'Graukiel': lexikon/orte/Graukiel.md
           - Menagerie Coast:
               - 'Menagerie Coast': lexikon/orte/Menagerie-Coast.md
               - 'Nicodranas': lexikon/orte/Nicodranas.md
               - 'Port Damali': lexikon/orte/Port-Damali.md
-          - Norden und Ostküste:
+          - Der Norden:
               - 'Palebank Village': lexikon/orte/Palebank-Village.md
               - 'Eiselcross': lexikon/orte/Eiselcross.md
-              - 'Graukiel': lexikon/orte/Graukiel.md
       - Fraktionen:
           - Dwendalian Empire:
               - 'Dwendalian Empire': lexikon/fraktionen/Dwendalian-Empire.md
@@ -103,7 +103,6 @@ nav:
               - 'Cerberus Assembly': lexikon/fraktionen/Cerberus-Assembly.md
               - 'Volstrucker': lexikon/fraktionen/Volstrucker.md
               - 'Shadow Network': lexikon/fraktionen/Shadow-Network.md
-              - 'Cobalt Soul': lexikon/fraktionen/Cobalt-Soul.md
           - Kryn Dynasty:
               - 'Kryn Dynasty': lexikon/fraktionen/Kryn-Dynasty.md
               - 'Den Kryn': lexikon/fraktionen/Den-Kryn.md
@@ -114,6 +113,7 @@ nav:
               - 'Clovis Concord': lexikon/fraktionen/Clovis-Concord.md
               - 'Zhelezo': lexikon/fraktionen/Zhelezo.md
           - Unabhängig:
+              - 'Cobalt Soul': lexikon/fraktionen/Cobalt-Soul.md
               - 'Arcana Pansophical': lexikon/fraktionen/Arcana-Pansophical.md
               - 'The Revelry': lexikon/fraktionen/The-Revelry.md
               - 'Myriad': lexikon/fraktionen/Myriad.md
@@ -147,21 +147,26 @@ nav:
           - Andere Mächte:
               - 'Uk’otoa': lexikon/religion/Ukotoa.md
       - Personen:
-          - 'Taz’na Bel’Vereth': lexikon/personen/Tazna-Bel-Vereth.md
-          - 'Leylas Kryn, die Bright Queen': lexikon/personen/Leylas-Kryn.md
-          - 'Essek Thelyss': lexikon/personen/Essek-Thelyss.md
-          - 'Vaeril Quorra': lexikon/personen/Vaeril-Quorra.md
-          - 'Nasim Wisetree': lexikon/personen/Nasim-Wisetree.md
-          - 'Folker Lighttrapper': lexikon/personen/Folker-Lighttrapper.md
-          - 'Malrik Dornell': lexikon/personen/Malrik-Dornell.md
-          - 'Laisa Torven': lexikon/personen/Laisa-Torven.md
-          - 'Pumat Sol': lexikon/personen/Pumat-Sol.md
-          - 'Vurelis Xol’Daeth': lexikon/personen/Vurelis-Xol-Daeth.md
-          - 'The Buyer': lexikon/personen/The-Buyer.md
-          - 'Ferol Sal': lexikon/personen/Ferol-Sal.md
-          - 'König Bertrand Dwendal': lexikon/personen/Bertrand-Dwendal.md
-          - 'Biz’nuk und Tiz’nuk': lexikon/personen/Biznuk-und-Tiznuk.md
-          - 'Mauzi': lexikon/personen/Mauzi.md
+          - Kryn Dynasty:
+              - 'Leylas Kryn, die Bright Queen': lexikon/personen/Leylas-Kryn.md
+              - 'Essek Thelyss': lexikon/personen/Essek-Thelyss.md
+              - 'Taz’na Bel’Vereth': lexikon/personen/Tazna-Bel-Vereth.md
+              - 'Vurelis Xol’Daeth': lexikon/personen/Vurelis-Xol-Daeth.md
+              - 'Biz’nuk und Tiz’nuk': lexikon/personen/Biznuk-und-Tiznuk.md
+          - Empire und Cerberus Assembly:
+              - 'König Bertrand Dwendal': lexikon/personen/Bertrand-Dwendal.md
+              - 'Folker Lighttrapper': lexikon/personen/Folker-Lighttrapper.md
+              - 'Nasim Wisetree': lexikon/personen/Nasim-Wisetree.md
+              - 'Vaeril Quorra': lexikon/personen/Vaeril-Quorra.md
+          - Kontakte und Verbündete:
+              - 'Malrik Dornell': lexikon/personen/Malrik-Dornell.md
+              - 'Laisa Torven': lexikon/personen/Laisa-Torven.md
+              - 'Pumat Sol': lexikon/personen/Pumat-Sol.md
+          - Eiselcross:
+              - 'The Buyer': lexikon/personen/The-Buyer.md
+              - 'Ferol Sal': lexikon/personen/Ferol-Sal.md
+          - Begleiter:
+              - 'Mauzi': lexikon/personen/Mauzi.md
       - Themen:
           - 'Frozen Sick': lexikon/themen/Frozen-Sick.md
           - 'Projekt VESTRIS': lexikon/themen/Projekt-VESTRIS.md

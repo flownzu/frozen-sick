@@ -1,6 +1,6 @@
 # Cobalt Soul
 
-*Orden von Gelehrten und Mönchen im [Empire](Dwendalian-Empire.md), der Göttin [Ioun](../religion/Knowing-Mentor.md) verbunden.*
+*Unabhängiger Orden von Gelehrten und Mönchen, der Göttin [Ioun](../religion/Knowing-Mentor.md) verbunden. Vor allem im [Empire](Dwendalian-Empire.md) tätig, aber älter als dessen Krone.*
 
 ## Allgemein bekannt
 

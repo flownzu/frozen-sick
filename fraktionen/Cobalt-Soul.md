@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Quelle** | Published Exandria canon – campaign modified |
-| **Typ** | Orden im [Dwendalian Empire](Dwendalian-Empire.md), [Ioun](../religion/Knowing-Mentor.md) verbunden |
+| **Typ** | Unabhängiger Orden, [Ioun](../religion/Knowing-Mentor.md) verbunden; vor allem im [Dwendalian Empire](Dwendalian-Empire.md) tätig |
 | **Präsenz in der Kampagne** | [Zadash](../orte/Zadash.md), Umfeld des Valley Archive |
 | **Rolle in der Kampagne** | Verdeckte Verbündete der Gruppe über [Laisa Torven](../npcs/Laisa-Torven.md). |
 | **Wiki** | [Critical Role Wiki](https://criticalrole.fandom.com/wiki/Cobalt_Soul) |

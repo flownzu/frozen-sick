@@ -23,6 +23,7 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 - [Rosohna](orte/Rosohna.md) – Hauptstadt der Dynasty
 - [Jigow](orte/Jigow.md)
 - [Bazzoxan](orte/Bazzoxan.md)
+- [Graukiel](orte/Graukiel.md) – an der Küste
 
 ### Menagerie Coast
 
@@ -30,11 +31,10 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 - [Nicodranas](orte/Nicodranas.md)
 - [Port Damali](orte/Port-Damali.md)
 
-### Norden und Ostküste
+### Der Norden
 
 - [Palebank Village](orte/Palebank-Village.md)
 - [Eiselcross](orte/Eiselcross.md) – mit Salsvault und Syrinlya
-- [Graukiel](orte/Graukiel.md)
 
 ## Fraktionen
 
@@ -45,7 +45,6 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 - [Cerberus Assembly](fraktionen/Cerberus-Assembly.md)
 - [Volstrucker](fraktionen/Volstrucker.md)
 - [Shadow Network](fraktionen/Shadow-Network.md)
-- [Cobalt Soul](fraktionen/Cobalt-Soul.md)
 
 ### Kryn Dynasty
 
@@ -62,6 +61,7 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 
 ### Unabhängig
 
+- [Cobalt Soul](fraktionen/Cobalt-Soul.md) – Orden des Ioun, vor allem im Empire tätig
 - [Arcana Pansophical](fraktionen/Arcana-Pansophical.md)
 - [The Revelry](fraktionen/The-Revelry.md)
 - [Myriad](fraktionen/Myriad.md)
@@ -106,20 +106,34 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 
 ## Personen
 
-- [Taz’na Bel’Vereth](personen/Tazna-Bel-Vereth.md)
+### Kryn Dynasty
+
 - [Leylas Kryn, die Bright Queen](personen/Leylas-Kryn.md)
 - [Essek Thelyss](personen/Essek-Thelyss.md)
-- [Vaeril Quorra](personen/Vaeril-Quorra.md)
-- [Nasim Wisetree](personen/Nasim-Wisetree.md)
-- [Folker Lighttrapper](personen/Folker-Lighttrapper.md)
-- [Malrik Dornell](personen/Malrik-Dornell.md)
-- [Laisa Torven](personen/Laisa-Torven.md)
-- [Pumat Sol](personen/Pumat-Sol.md)
+- [Taz’na Bel’Vereth](personen/Tazna-Bel-Vereth.md)
 - [Vurelis Xol’Daeth](personen/Vurelis-Xol-Daeth.md)
+- [Biz’nuk und Tiz’nuk](personen/Biznuk-und-Tiznuk.md) – Aurora Watch
+
+### Empire und Cerberus Assembly
+
+- [König Bertrand Dwendal](personen/Bertrand-Dwendal.md)
+- [Folker Lighttrapper](personen/Folker-Lighttrapper.md)
+- [Nasim Wisetree](personen/Nasim-Wisetree.md)
+- [Vaeril Quorra](personen/Vaeril-Quorra.md) – ehemals Assembly
+
+### Kontakte und Verbündete
+
+- [Malrik Dornell](personen/Malrik-Dornell.md) – Arcana Pansophical
+- [Laisa Torven](personen/Laisa-Torven.md) – Cobalt Soul
+- [Pumat Sol](personen/Pumat-Sol.md) – Händler in Zadash
+
+### Eiselcross
+
 - [The Buyer](personen/The-Buyer.md)
 - [Ferol Sal](personen/Ferol-Sal.md)
-- [König Bertrand Dwendal](personen/Bertrand-Dwendal.md)
-- [Biz’nuk und Tiz’nuk](personen/Biznuk-und-Tiznuk.md)
+
+### Begleiter
+
 - [Mauzi](personen/Mauzi.md)
 
 ## Themen

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Quelle** | Campaign original |
-| **Lage** | Abgelegene Siedlung an der Ostküste [Wildemounts](Wildemount.md) |
+| **Lage** | Abgelegene Siedlung an der Küste von [Xhorhas](Xhorhas.md), im Osten [Wildemounts](Wildemount.md) (Region Xhorhas: DM, 22.11.2026) |
 | **Rolle in der Kampagne** | Mutmaßlicher Testort der [Assembly](../fraktionen/Cerberus-Assembly.md) (Akt II). |
 | **Zustand** | Verlassen; Bewohner verschwunden. |
 
