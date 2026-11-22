@@ -17,7 +17,7 @@
 - In [Jigow](../orte/Jigow.md) prüfte [Vurelis Xol’Daeth](../personen/Vurelis-Xol-Daeth.md) jedes Gruppenmitglied einzeln. Die Dynasty nimmt die Gruppe ernst, beobachtet sie aber mit Vorsicht.
 - Die [Bright Queen](../personen/Leylas-Kryn.md) gab der Gruppe den Auftrag, [Vaeril Quorra](../personen/Vaeril-Quorra.md) in [Zadash](../orte/Zadash.md) lebend zu fassen. Damit wurde die Gruppe zu einem inoffiziellen Einsatzteam der Dynasty.
 - Bei der Rückkehr hielt die [Aurora Watch](Aurora-Watch.md) die Gruppe am Tor an. [Taz’na](../personen/Tazna-Bel-Vereth.md) übernahm die Verantwortung.
-- [Essek Thelyss](../personen/Essek-Thelyss.md), hochrangiger Dunamancer der Dynasty, leitete die Untersuchung der Tunnel unter [Rosohna](../orte/Rosohna.md). [Ryxxar](../gruppe/Ryxxar.md) arbeitete dort mit ihm und verschwand. Die Gruppe fand ihn in einer Phasenkapsel unter der Stadt; Essek hatte ihn dort festgesetzt und wurde in der Audienz verhaftet.
+- [Essek Thelyss](../personen/Essek-Thelyss.md), hochrangiger Dunamancer der Dynasty, leitete die Untersuchung der Tunnel unter [Rosohna](../orte/Rosohna.md). [Ryxxar](../gruppe/Ryxxar.md) arbeitete dort mit ihm und verschwand. Die Gruppe fand ihn in einer Phasenkapsel unter der Stadt; [Essek](../personen/Essek-Thelyss.md) hatte ihn dort festgesetzt und wurde in der Audienz verhaftet.
 
 ## Was die Gruppe weiß oder vermutet
 
