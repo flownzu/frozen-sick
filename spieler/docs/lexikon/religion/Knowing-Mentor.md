@@ -10,5 +10,5 @@
 
 ## In der Gruppe
 
-- Teclis fühlt sich Ioun und der Cobalt Soul verbunden.
-- Im Resonatorraum von [Zadash](../orte/Zadash.md) ersetzte das Fractured Eye of Ioun eines von Teclis’ Augen. Damit konnte er den kollabierenden Resonator teilweise stabilisieren. Das Auge hat ihn dauerhaft verändert.
+- [Teclis](../gruppe/Teclis-Aenerion.md) fühlt sich Ioun und der [Cobalt Soul](../fraktionen/Cobalt-Soul.md) verbunden.
+- Im Resonatorraum von [Zadash](../orte/Zadash.md) ersetzte das Fractured Eye of Ioun eines von [Teclis’](../gruppe/Teclis-Aenerion.md) Augen. Damit konnte er den kollabierenden Resonator teilweise stabilisieren. Das Auge hat ihn dauerhaft verändert.

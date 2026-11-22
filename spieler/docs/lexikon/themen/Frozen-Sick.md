@@ -1,12 +1,12 @@
 # Frozen Sick
 
-*Die Seuche, mit der alles anfing. In Lioras Akten auch „Frigid Woe“.*
+*Die Seuche, mit der alles anfing. In [Lioras](../gruppe/Liora.md) Akten auch „Frigid Woe“.*
 
 ## Was die Gruppe erlebt hat
 
-- Frozen Sick suchte [Palebank Village](../orte/Palebank-Village.md) heim. Ryxxar steckte sich an.
-- Die Spur führte nach Salsvault in [Eiselcross](../orte/Eiselcross.md), wo die Gruppe ein Heilmittel fand und Ryxxar rettete.
-- Über den [Buyer](../personen/The-Buyer.md) gelangte ein Teil des Heilmittels nach Palebank.
+- Frozen Sick suchte [Palebank Village](../orte/Palebank-Village.md) heim. [Ryxxar](../gruppe/Ryxxar.md) steckte sich an.
+- Die Spur führte nach [Salsvault](../orte/Eiselcross.md) in [Eiselcross](../orte/Eiselcross.md), wo die Gruppe ein Heilmittel fand und [Ryxxar](../gruppe/Ryxxar.md) rettete.
+- Über den [Buyer](../personen/The-Buyer.md) gelangte ein Teil des Heilmittels nach [Palebank](../orte/Palebank-Village.md).
 - Schon früh war klar: Die Seuche ist kein bloß örtlicher Ausbruch, sondern Teil eines größeren Rätsels.
 
 ## Was Lioras Akten zeigen

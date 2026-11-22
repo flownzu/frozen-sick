@@ -4,7 +4,7 @@
 
 ## Allgemein bekannt
 
-- Die Crownsguard ist die wichtigste Strafverfolgung des Empire. In jeder größeren Stadt gibt es bezahlte, ausgebildete Gendarmen. Zugleich arbeitet sie als Geheimpolizei, die Gegner der Krone beobachtet und ausschaltet.
+- Die Crownsguard ist die wichtigste Strafverfolgung des [Empire](Dwendalian-Empire.md). In jeder größeren Stadt gibt es bezahlte, ausgebildete Gendarmen. Zugleich arbeitet sie als Geheimpolizei, die Gegner der Krone beobachtet und ausschaltet.
 - Ihre ständige Aufsicht sorgt im einfachen Volk für Spannungen.
 - Erkennungszeichen: zinnoberrote oder kastanienbraune Roben, Brust- und Armplatten aus Bronzeschuppen, Schild, Helm, Armbrust und Langschwert.
 - Ausgebildet wird sie in Bladegarden.

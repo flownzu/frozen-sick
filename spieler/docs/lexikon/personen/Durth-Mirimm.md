@@ -8,4 +8,4 @@
 
 ## Gerüchte
 
-- In Jigow klagt man, er sei der Dynasty treuer als der Stadt, und seine Urteile sind umstritten.
+- In [Jigow](../orte/Jigow.md) klagt man, er sei der [Dynasty](../fraktionen/Kryn-Dynasty.md) treuer als der Stadt, und seine Urteile sind umstritten.

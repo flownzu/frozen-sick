@@ -11,6 +11,6 @@
 
 ## Was die Gruppe erlebt und gehört hat
 
-- Über [Malrik](../personen/Malrik-Dornell.md) erfuhr Teclis, dass König [Bertrand Dwendal](../personen/Bertrand-Dwendal.md) der Assembly unbequeme Fragen stellte. Kurz darauf wurde ein Attentat auf ihn bekannt; er gilt als tot.
-- Laut Malriks letzter Nachricht mobilisiert die Assembly und verdächtigt die Dynasty. Die Grenzen sind dicht, Reisende werden mit Wahrheitszaubern kontrolliert, und die [Cobalt Soul](Cobalt-Soul.md) wird als Verräter bedrängt.
-- Zadash war bei der Ankunft der Gruppe im Ausnahmezustand: Kontrollen, arkane Sicherheit, Gerüchte über Unruhen, Sabotage und den Tod des Königs.
+- Über [Malrik](../personen/Malrik-Dornell.md) erfuhr [Teclis](../gruppe/Teclis-Aenerion.md), dass König [Bertrand Dwendal](../personen/Bertrand-Dwendal.md) der [Assembly](Cerberus-Assembly.md) unbequeme Fragen stellte. Kurz darauf wurde ein Attentat auf ihn bekannt; er gilt als tot.
+- Laut [Malriks](../personen/Malrik-Dornell.md) letzter Nachricht mobilisiert die [Assembly](Cerberus-Assembly.md) und verdächtigt die [Dynasty](Kryn-Dynasty.md). Die Grenzen sind dicht, Reisende werden mit Wahrheitszaubern kontrolliert, und die [Cobalt Soul](Cobalt-Soul.md) wird als Verräter bedrängt.
+- [Zadash](../orte/Zadash.md) war bei der Ankunft der Gruppe im Ausnahmezustand: Kontrollen, arkane Sicherheit, Gerüchte über Unruhen, Sabotage und den Tod des Königs.

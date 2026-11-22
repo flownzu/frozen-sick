@@ -4,14 +4,14 @@
 
 - [Laisa Torven](../lexikon/personen/Laisa-Torven.md) besucht die Gruppe persönlich und liefert ihnen neue Informationen zu den alten Entwässerungskanälen unter [Zadash](../lexikon/orte/Zadash.md).
 - Einen sicheren Weg hinein kann sie nicht bieten, wohl aber eine glaubwürdige Route hinaus.
-- Liora und Faith untersuchen noch einmal den Hausmeisterraum und den verborgenen Mechanismus im Komplex.
-- Mit Laisas Karte der Kanalisation steht am Ende ein belastbarer Plan für Zugang, Flucht und Orientierung.
+- [Liora](../lexikon/gruppe/Liora.md) und [Faith](../lexikon/gruppe/Faith.md) untersuchen noch einmal den Hausmeisterraum und den verborgenen Mechanismus im Komplex.
+- Mit [Laisas](../lexikon/personen/Laisa-Torven.md) Karte der Kanalisation steht am Ende ein belastbarer Plan für Zugang, Flucht und Orientierung.
 
 ## Wichtige Szenen
 
-- Laisa erklärt die alten Entwässerungskanäle als mögliche Exfiltrationsroute.
-- Liora und Faith prüfen erneut den Hausmeisterraum und den versteckten Zugang in die tieferen Bereiche.
-- Am späten Nachmittag trifft Laisa mit einer Kanalisationskarte in der Buchbinderei ein.
+- [Laisa](../lexikon/personen/Laisa-Torven.md) erklärt die alten Entwässerungskanäle als mögliche Exfiltrationsroute.
+- [Liora](../lexikon/gruppe/Liora.md) und [Faith](../lexikon/gruppe/Faith.md) prüfen erneut den Hausmeisterraum und den versteckten Zugang in die tieferen Bereiche.
+- Am späten Nachmittag trifft [Laisa](../lexikon/personen/Laisa-Torven.md) mit einer Kanalisationskarte in der Buchbinderei ein.
 - Die Gruppe koordiniert auf dieser Grundlage ihren finalen Ablauf für den bevorstehenden Einbruch.
 
 ## Was die Gruppe erfahren hat

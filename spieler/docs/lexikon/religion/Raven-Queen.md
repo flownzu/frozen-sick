@@ -10,4 +10,4 @@
 
 ## In der Gruppe
 
-Faith ist Klerikerin der Matron of Ravens und erhält von ihr ihre göttliche Kraft.
+[Faith](../gruppe/Faith.md) ist Klerikerin der Matron of Ravens und erhält von ihr ihre göttliche Kraft.

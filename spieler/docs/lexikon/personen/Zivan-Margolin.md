@@ -5,4 +5,4 @@
 ## Allgemein bekannt
 
 - Er übernahm das Rektorat vor knapp zwanzig Jahren von seinem Vater.
-- Er gilt als Friedensstifter zwischen den oft zerstrittenen Mitgliedern der Assembly.
+- Er gilt als Friedensstifter zwischen den oft zerstrittenen Mitgliedern der [Assembly](../fraktionen/Cerberus-Assembly.md).

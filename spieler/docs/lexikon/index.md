@@ -29,8 +29,8 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 
 ### Xhorhas
 
-- [Xhorhas](orte/Xhorhas.md) – mit dem Pilgerplatz und den Tiefpfaden
-- [Rosohna](orte/Rosohna.md) – Hauptstadt der Dynasty
+- [Xhorhas](orte/Xhorhas.md) – mit dem Pilgerplatz und den [Tiefpfaden](orte/Xhorhas.md)
+- [Rosohna](orte/Rosohna.md) – Hauptstadt der [Dynasty](fraktionen/Kryn-Dynasty.md)
 - [Jigow](orte/Jigow.md)
 - [Bazzoxan](orte/Bazzoxan.md)
 - [Graukiel](orte/Graukiel.md) – an der Küste
@@ -44,7 +44,7 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 ### Der Norden
 
 - [Palebank Village](orte/Palebank-Village.md)
-- [Eiselcross](orte/Eiselcross.md) – mit Salsvault und Syrinlya
+- [Eiselcross](orte/Eiselcross.md) – mit [Salsvault](orte/Eiselcross.md) und [Syrinlya](orte/Eiselcross.md)
 
 ## Fraktionen
 
@@ -71,7 +71,7 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 
 ### Unabhängig
 
-- [Cobalt Soul](fraktionen/Cobalt-Soul.md) – Orden des Ioun, vor allem im Empire tätig
+- [Cobalt Soul](fraktionen/Cobalt-Soul.md) – Orden des [Ioun](religion/Knowing-Mentor.md), vor allem im [Empire](fraktionen/Dwendalian-Empire.md) tätig
 - [Arcana Pansophical](fraktionen/Arcana-Pansophical.md)
 - [The Revelry](fraktionen/The-Revelry.md)
 - [Myriad](fraktionen/Myriad.md)
@@ -80,8 +80,8 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 
 ### Überblick
 
-- [Die Götter Exandrias](themen/Goetter.md) – Prime Deities, Betrayer Gods, Calamity und Divine Gate
-- [Der Luxon](religion/Luxon.md) – Glaube der Kryn Dynasty
+- [Die Götter Exandrias](themen/Goetter.md) – [Prime Deities](themen/Goetter.md), [Betrayer Gods](themen/Goetter.md), [Calamity](themen/Goetter.md) und [Divine Gate](themen/Goetter.md)
+- [Der Luxon](religion/Luxon.md) – Glaube der [Kryn Dynasty](fraktionen/Kryn-Dynasty.md)
 
 ### Prime Deities
 
@@ -121,19 +121,19 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 - [Leylas Kryn, die Bright Queen](personen/Leylas-Kryn.md)
 - [Quana Kryn](personen/Quana-Kryn.md) – Dusk Captain
 - [Essek Thelyss](personen/Essek-Thelyss.md)
-- [Deirta Thelyss](personen/Deirta-Thelyss.md) – Umavi von Den Thelyss
-- [Verin Thelyss](personen/Verin-Thelyss.md) – Taskhand in Bazzoxan
-- [Durth Mirimm](personen/Durth-Mirimm.md) – Taskhand in Jigow
+- [Deirta Thelyss](personen/Deirta-Thelyss.md) – Umavi von [Den Thelyss](fraktionen/Den-Thelyss.md)
+- [Verin Thelyss](personen/Verin-Thelyss.md) – Taskhand in [Bazzoxan](orte/Bazzoxan.md)
+- [Durth Mirimm](personen/Durth-Mirimm.md) – Taskhand in [Jigow](orte/Jigow.md)
 - [Taz’na Bel’Vereth](personen/Tazna-Bel-Vereth.md)
 - [Vurelis Xol’Daeth](personen/Vurelis-Xol-Daeth.md)
-- [Biz’nuk und Tiz’nuk](personen/Biznuk-und-Tiznuk.md) – Aurora Watch
+- [Biz’nuk und Tiz’nuk](personen/Biznuk-und-Tiznuk.md) – [Aurora Watch](fraktionen/Aurora-Watch.md)
 
 ### Dwendalian Empire
 
 - [König Bertrand Dwendal](personen/Bertrand-Dwendal.md)
 - [Prinz Eidys Dwendal](personen/Prinz-Eidys.md) – Thronfolger
-- [Wyatt Fedar](personen/Wyatt-Fedar.md) – Starosta von Zadash
-- [Pumat Sol](personen/Pumat-Sol.md) – Händler in Zadash
+- [Wyatt Fedar](personen/Wyatt-Fedar.md) – Starosta von [Zadash](orte/Zadash.md)
+- [Pumat Sol](personen/Pumat-Sol.md) – Händler in [Zadash](orte/Zadash.md)
 
 ### Cerberus Assembly
 
@@ -148,7 +148,7 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 
 ### Clovis Concord
 
-- [Zhafe Uludan](personen/Zhafe-Uludan.md) – Marquis von Nicodranas
+- [Zhafe Uludan](personen/Zhafe-Uludan.md) – Marquis von [Nicodranas](orte/Nicodranas.md)
 
 ### Cobalt Soul
 
@@ -163,13 +163,13 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 
 - [Imathan Talviel](personen/Imathan-Talviel.md) – König
 - [Simone Fruunast](personen/Simone-Fruunast.md) – Königin
-- [The Buyer](personen/The-Buyer.md) – Händler in Syrinlya
+- [The Buyer](personen/The-Buyer.md) – Händler in [Syrinlya](orte/Eiselcross.md)
 
 ### Unabhängig
 
-- [Yussa Errenis](personen/Yussa-Errenis.md) – Nicodranas
-- [Allura Vysoren](personen/Allura-Vysoren.md) – Tal’Dorei
-- [Ferol Sal](personen/Ferol-Sal.md) – Salsvault
+- [Yussa Errenis](personen/Yussa-Errenis.md) – [Nicodranas](orte/Nicodranas.md)
+- [Allura Vysoren](personen/Allura-Vysoren.md) – [Tal’Dorei](orte/Tal-Dorei.md)
+- [Ferol Sal](personen/Ferol-Sal.md) – [Salsvault](orte/Eiselcross.md)
 
 ### Begleiter
 

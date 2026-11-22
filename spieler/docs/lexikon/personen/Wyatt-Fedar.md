@@ -4,4 +4,4 @@
 
 ## Allgemein bekannt
 
-- Ein stets sehr gut gekleideter Halbling. Als Starosta verwaltet er Zadash im Namen der Krone.
+- Ein stets sehr gut gekleideter Halbling. Als Starosta verwaltet er [Zadash](../orte/Zadash.md) im Namen der Krone.

@@ -1,6 +1,6 @@
 # Volstrucker
 
-*Auch „Vollstrucker“. Ein Name, der in Nyms Vergangenheit auftaucht.*
+*Auch „Vollstrucker“. Ein Name, der in [Nyms](../gruppe/Nym-Lueltar.md) Vergangenheit auftaucht.*
 
 ## Allgemein bekannt
 
@@ -8,5 +8,5 @@ Im Volksmund des [Empire](Dwendalian-Empire.md) gibt es Geschichten über „Sco
 
 ## Was die Gruppe erlebt hat
 
-- In [Salsvault](../orte/Eiselcross.md) tauchte das Wort „Vollstrucker“ in Nyms Erinnerungsfragmenten auf, zusammen mit einem Dolch mit [Assembly](Cerberus-Assembly.md)-Symbolik.
-- Was genau die Vollstrucker sind, weiß die Gruppe nicht sicher. Alles deutet auf eine Truppe der Cerberus Assembly hin.
+- In [Salsvault](../orte/Eiselcross.md) tauchte das Wort „Vollstrucker“ in [Nyms](../gruppe/Nym-Lueltar.md) Erinnerungsfragmenten auf, zusammen mit einem Dolch mit [Assembly](Cerberus-Assembly.md)-Symbolik.
+- Was genau die Vollstrucker sind, weiß die Gruppe nicht sicher. Alles deutet auf eine Truppe der [Cerberus Assembly](Cerberus-Assembly.md) hin.

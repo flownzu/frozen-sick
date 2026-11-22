@@ -4,4 +4,4 @@
 
 ## Was die Gruppe erlebt hat
 
-Die beiden sind [Taz’na](Tazna-Bel-Vereth.md) treu. Sie begleiteten die Gruppe, Taz’na und [Quorra](Vaeril-Quorra.md) als Leibwache zur Lucid Bastion.
+Die beiden sind [Taz’na](Tazna-Bel-Vereth.md) treu. Sie begleiteten die Gruppe, [Taz’na](Tazna-Bel-Vereth.md) und [Quorra](Vaeril-Quorra.md) als Leibwache zur [Lucid Bastion](../orte/Rosohna.md).

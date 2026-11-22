@@ -6,7 +6,7 @@
 
 - Ein sterblich geborener Erzlich, der Göttlichkeit erlangte.
 - 812 PD stieg er in [Tal’Dorei](../orte/Tal-Dorei.md) auf und wurde dort von einer Gruppe von Helden gebannt.
-- Er wird zu den Betrayer Gods gezählt, gehört aber nicht zu den Göttern, die die Welt erschufen.
+- Er wird zu den [Betrayer Gods](../themen/Goetter.md) gezählt, gehört aber nicht zu den Göttern, die die Welt erschufen.
 - Sein Gegenpart ist [Ioun](Knowing-Mentor.md).
 - Als Betrayer God im [Empire](../fraktionen/Dwendalian-Empire.md) nicht erlaubt; im [Clovis Concord](../fraktionen/Clovis-Concord.md) ist seine öffentliche Verehrung verboten.
 

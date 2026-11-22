@@ -10,6 +10,6 @@
 
 ## Was die Gruppe erlebt hat
 
-- In [Zadash](../orte/Zadash.md) ist [Laisa Torven](../personen/Laisa-Torven.md) offiziell der Assembly verpflichtet, innerlich aber der Cobalt Soul zugewandt. Teclis fand sie im Valley Archive. Sie half mit Hinweisen und der Karte der Kanalisation.
-- Laut [Malriks](../personen/Malrik-Dornell.md) letzter Nachricht ermittelt die Cobalt Soul und wird dafür im Empire als Verräter bedrängt.
-- Teclis fühlt sich der Cobalt Soul und Ioun verbunden.
+- In [Zadash](../orte/Zadash.md) ist [Laisa Torven](../personen/Laisa-Torven.md) offiziell der [Assembly](Cerberus-Assembly.md) verpflichtet, innerlich aber der Cobalt Soul zugewandt. [Teclis](../gruppe/Teclis-Aenerion.md) fand sie im Valley Archive. Sie half mit Hinweisen und der Karte der Kanalisation.
+- Laut [Malriks](../personen/Malrik-Dornell.md) letzter Nachricht ermittelt die Cobalt Soul und wird dafür im [Empire](Dwendalian-Empire.md) als Verräter bedrängt.
+- [Teclis](../gruppe/Teclis-Aenerion.md) fühlt sich der Cobalt Soul und [Ioun](../religion/Knowing-Mentor.md) verbunden.

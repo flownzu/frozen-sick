@@ -9,4 +9,4 @@
 
 ## Was die Gruppe gehört hat
 
-Über [Malrik](../personen/Malrik-Dornell.md) erfuhr Teclis, dass König [Dwendal](../personen/Bertrand-Dwendal.md) der Assembly unbequeme Fragen stellte. Kurz darauf wurde das Attentat auf ihn bekannt.
+Über [Malrik](../personen/Malrik-Dornell.md) erfuhr [Teclis](../gruppe/Teclis-Aenerion.md), dass König [Dwendal](../personen/Bertrand-Dwendal.md) der [Assembly](../fraktionen/Cerberus-Assembly.md) unbequeme Fragen stellte. Kurz darauf wurde das Attentat auf ihn bekannt.

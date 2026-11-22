@@ -10,4 +10,4 @@
 
 ## Gerüchte
 
-- In Häfen der [Menagerie Coast](../orte/Menagerie-Coast.md) und am Rand des Empire hört man, das Myriad sei nie wirklich untergegangen. Es soll nur gelernt haben, unsichtbar zu bleiben.
+- In Häfen der [Menagerie Coast](../orte/Menagerie-Coast.md) und am Rand des [Empire](Dwendalian-Empire.md) hört man, das Myriad sei nie wirklich untergegangen. Es soll nur gelernt haben, unsichtbar zu bleiben.
