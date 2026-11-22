@@ -132,6 +132,7 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 
 - [König Bertrand Dwendal](personen/Bertrand-Dwendal.md)
 - [Prinz Eidys Dwendal](personen/Prinz-Eidys.md) – Thronfolger
+- [Oliver Schreiber](personen/Oliver-Schreiber.md) – Retainer to the Crown
 - [Wyatt Fedar](personen/Wyatt-Fedar.md) – Starosta von [Zadash](orte/Zadash.md)
 - [Pumat Sol](personen/Pumat-Sol.md) – Händler in [Zadash](orte/Zadash.md)
 
@@ -153,11 +154,16 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 ### Cobalt Soul
 
 - [Laisa Torven](personen/Laisa-Torven.md)
+- [Dairon](personen/Dairon.md) – Expositorin in Zadash
 
 ### Arcana Pansophical
 
 - [Yurek Windkeeper](personen/Yurek-Windkeeper.md) – Gründer
 - [Malrik Dornell](personen/Malrik-Dornell.md)
+
+### The Revelry
+
+- [Wyatt Maranoss](personen/Wyatt-Maranoss.md) – Plank King
 
 ### Diarchy of Uthodurn
 
