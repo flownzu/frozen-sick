@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Name / Status** | Kharne · aktiver Spielercharakter |
+| **Name / Status** | Kharne · ehemaliger Spielercharakter (bis 22.11.2026, Stufe 6); Christopher spielt wieder [Ryxxar](18-SC-Ryxxar.md). In der Fiktion noch bei der Gruppe; Abgang noch nicht gespielt. |
 | **Klassenbild** | Tempest Domain Cleric / War Magic Wizard |
 | **Aktuelle Plotrolle** | Verbündeter der Gruppe, Begleiter im Auftrag der [Bright Queen](npcs/Leylas-Kryn.md), operative Brücke zwischen Kryn-Mission und Assembly-Vergangenheit |
 | **Kernkonflikt** | Glaube, Kontrolle und Schuld: Was bleibt von einem Menschen übrig, der einst Teil des Apparats war, den er heute bekämpft? |

@@ -12,7 +12,7 @@
 
 ## Vor der Session
 
-- Christopher übernimmt [Ryxxar](18-SC-Ryxxar.md) wieder: Bogen auf D&D Beyond von Stufe 4 auf 7.
+- Christopher übernimmt [Ryxxar](18-SC-Ryxxar.md) wieder; Bogen auf D&D Beyond steht auf Stufe 7 (erledigt 22.11.2026). DDB-ID für `README.md` fehlt noch.
 - Mit Christopher klären, wie Essek Ryxxar gefangen hat, oder Ryxxars Erinnerung daran fehlen lassen.
 - Foundry-Weltzeit steht auf 18. Fessuran 835, 08:00 (gestellt 21.11.2026).
 

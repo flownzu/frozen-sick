@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| **Status** | Ehemaliger SC / derzeit NPC / vermisst / potenziell rückkehrfähig |
+| **Status** | Aktiver Spielercharakter (Christopher), wieder seit 22.11.2026; Stufe 7. In der Fiktion gerettet, noch bewusstlos. |
 | **Plotrolle** | Alchemische Brücke zwischen Frozen Sick, Heilung, Forschung und den Tunnelanlagen unter [Rosohna](orte/Rosohna.md) |
 | **Primärkonflikt** | Anerkennung und Neugier vs. Verantwortung und die Folgen seiner Experimente |
-| **Aktuelle Funktion** | Vermisst seit ein bis zwei Wochen; zuvor [Essek](npcs/Essek-Thelyss.md) bei den Untersuchungen der Tunnelanlagen unter Rosohna eng zugeteilt. |
+| **Aktuelle Funktion** | Aus der Phasenkapsel unter Rosohna gerettet; zuvor [Essek](npcs/Essek-Thelyss.md) bei den Untersuchungen der Tunnelanlagen eng zugeteilt. |
 | **Operativer Wert** | Analyse, Alchemie, Tüftelei, Mustererkennung, instinktive Problemlösung |
 | **Klasse** | Artificer (Alchemist): braut Tränke, um sie selbst zu trinken oder mit *Catapult* auf Gegner zu schleudern (DM, 31.10.2026) |
-| **DM-Hinweis** | Aktuell vermisst; der weitere Ryxxar-/Essek-Arc wird im Masterplan geführt. |
+| **DM-Hinweis** | Spielwerte auf D&D Beyond (`README.md`); der weitere Ryxxar-/Essek-Arc wird im Masterplan geführt. |
 
 # 1. Kurzprofil
 
@@ -60,7 +60,7 @@ Ryxxar verschwand vor ein bis zwei Wochen in den Tunnelanlagen. Seitdem wurden m
 
 Am 17. Fessuran 835 PD holte die Gruppe ihn heraus. Er war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt; Essek hatte ihn dort festgesetzt. Nach dem Sieg über das Konstrukt brach das Feld aus und schleuderte Ryxxar gegen die Wand. Er ist seitdem bewusstlos, hat noch nicht erfahren, dass rund zwei Wochen vergangen sind, und noch nicht ausgesagt. Sein Notizbuch und seine Probengefäße verbrannten im Kampf gegen das Konstrukt größtenteils (Teclis’ Fireball); was er gemessen hat, weiß er selbst noch. Von seinem Arbeitsplatz rettete die Gruppe nur einen Zettel: eine Messreihe zu Phase III, der Vermerk „Mit T. abgleichen, bevor das in den Bericht geht“ und sein Verdacht, dass vor ihm jemand an der Anlage Spuren beseitigt hat.
 
-Ob sein früherer Spieler ihn wieder übernimmt, ist offen. Sein Bogen in Foundry steht auf Stufe 4; die Gruppe ist auf 7.
+Christopher spielt Ryxxar ab der nächsten Session wieder als SC; Kharne hat er abgegeben. Den Bogen auf D&D Beyond hat er auf Stufe 7 gebracht (22.11.2026).
 
 # 4. Warum Ryxxar für VESTRIS so wertvoll ist
 

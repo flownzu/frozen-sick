@@ -40,7 +40,9 @@ Akt V – Rückkehr nach [Rosohna](orte/Rosohna.md) / Wahrheit unter Druck. Ryxx
 - [Faith](14-SC-Faith.md)
 - [Liora](15-SC-Liora.md)
 - [Teclis Aenerion](16-SC-Teclis-Aenerion.md)
-- [Kharne](17-SC-Kharne.md)
+- [Ryxxar](18-SC-Ryxxar.md) – wieder aktiver SC (Christopher), Bogen auf Stufe 7 (DM, 22.11.2026)
+
+[Kharne](17-SC-Kharne.md) ist seit dem 22.11.2026 kein Spielercharakter mehr; Christopher spielt wieder Ryxxar. In der Fiktion ist Kharne noch in der Lucid Bastion; sein Abgang ist noch nicht gespielt.
 
 ## Spotlight-Verlauf
 
@@ -52,14 +54,15 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 | [Nym](12-SC-Nym-Lueltar.md) | Flashback zur verschollenen Delegation vor [Leylas](npcs/Leylas-Kryn.md) | letzte Session |
 | [Teclis](16-SC-Teclis-Aenerion.md) | Malriks Sending, allein und verschwiegen; Detect Magic auf die Beacons der Bastion | letzte Session |
 | [Liora](15-SC-Liora.md) | Leylas prüft sie, Stone of Luck; Zusage zu Quorras Schicksal (schwach gewichtet) | letzte Session |
-| [Kharne](17-SC-Kharne.md) | Erreichte am Tor, dass die Audienzfrage nach oben ging | Rückkehr nach [Rosohna](orte/Rosohna.md); **bewusst im Hintergrund** (Wunsch des Spielers) – Abstand zählt nicht als Lücke |
+| [Ryxxar](18-SC-Ryxxar.md) | Aus der Phasenkapsel gerettet (noch als NPC, bewusstlos) | Wiedereinstieg als SC steht bevor |
 | [Alia](13-SC-Alia.md) | [Nasim](npcs/Nasim-Wisetree.md) legte ihre Assembly-Vergangenheit offen | [Zadash](orte/Zadash.md) – **jetzt am längsten ohne eigene Szene** |
 
 > „Die Audienz und die Phasenkapsel“: Faith vom DM als besonders treibend benannt. Nym, Teclis und Liora aus den gespielten Szenen abgeleitet.
 
 ## Unmittelbar relevante Figuren
 
-- [Ryxxar](18-SC-Ryxxar.md) – ehemaliger SC, aus der Phasenkapsel gerettet, noch bewusstlos. Ob sein Spieler ihn wieder übernimmt, ist offen.
+- [Ryxxar](18-SC-Ryxxar.md) – aus der Phasenkapsel gerettet, noch bewusstlos. Christopher spielt ihn ab der nächsten Session wieder als SC.
+- [Kharne](17-SC-Kharne.md) – kein SC mehr, in der Fiktion noch bei der Gruppe in der Bastion.
 - [Essek Thelyss](npcs/Essek-Thelyss.md) – in Haft. Leylas’ weitere Anordnungen zu ihm und zum Haus Thelyss stehen aus.
 - [Vaeril Quorra](npcs/Vaeril-Quorra.md) – in der Obhut der Bright Queen; Befragung und Urteil stehen aus.
 - [Leylas Kryn](npcs/Leylas-Kryn.md) – kennt jetzt den vollen Bericht der Gruppe und entscheidet am nächsten Tag.
@@ -206,11 +209,11 @@ Seit dem Resonatorraum weiß die Gruppe, auch [Nym](12-SC-Nym-Lueltar.md), dass 
 
 ## Kharne
 
-[Kharnes](17-SC-Kharne.md) Assembly-/Imperiumsvergangenheit ist als relevanter persönlicher Faden gesetzt, in ihren konkreten Details aber noch nicht vollständig definiert.
+Kein Spielercharakter mehr (22.11.2026). [Kharnes](17-SC-Kharne.md) Assembly-/Imperiumsvergangenheit ist als persönlicher Faden gesetzt, in ihren konkreten Details aber nicht vollständig definiert. Wie er die Gruppe verlässt, ist noch nicht gespielt.
 
 ## Ryxxar
 
-[Ryxxar](18-SC-Ryxxar.md) ist aus der Phasenkapsel gerettet, aber noch bewusstlos. Er hat noch nicht erfahren, dass zwei Wochen vergangen sind, und noch nicht ausgesagt. Ob sein früherer Spieler ihn wieder übernimmt, ist offen.
+[Ryxxar](18-SC-Ryxxar.md) ist aus der Phasenkapsel gerettet, aber noch bewusstlos. Er hat noch nicht erfahren, dass zwei Wochen vergangen sind, und noch nicht ausgesagt. Christopher spielt ihn ab der nächsten Session wieder als SC; der Bogen steht auf Stufe 7 (22.11.2026).
 
 ---
 

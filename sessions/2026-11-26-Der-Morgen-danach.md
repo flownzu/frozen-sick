@@ -12,7 +12,7 @@ Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbe
 
 **Vor der Session:**
 
-- Christopher übernimmt [Ryxxar](../18-SC-Ryxxar.md) wieder. Bogen auf D&D Beyond von Stufe 4 auf 7 bringen; Briefing siehe Szene 1.
+- Christopher übernimmt [Ryxxar](../18-SC-Ryxxar.md) wieder; Bogen auf D&D Beyond steht auf Stufe 7 (erledigt). Briefing siehe Szene 1.
 - Weltzeit in Foundry steht auf 18. Fessuran 835, 08:00 (erledigt).
 - Soziale Session ohne Karten. Keine Foundry-Szenen.
 
