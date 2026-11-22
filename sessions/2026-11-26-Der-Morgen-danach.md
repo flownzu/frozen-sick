@@ -68,7 +68,7 @@ Szene 3 und 4 sind frei wählbar und in beliebiger Reihenfolge spielbar. Szene 5
 - Die Anlage bestand aus umgebauten Phase-III-Bauteilen.
 - Sein Notizbuch und seine Probengefäße sind verbrannt. Seine Messungen hat er im Kopf.
 
-**Prep-Grenze:** Wie genau Essek ihn gefangen hat, ist nicht festgelegt. Vor der Session mit Christopher klären oder Ryxxar sagen lassen, dass seine Erinnerung an den Moment fehlt.
+- Der letzte Moment, an den er sich erinnert: Er kam zum Abgleich zu Essek in die Anlage. Essek sagte „Zeig mir die Zahlen“ und legte ihm die Hand auf die Schulter. Danach nichts mehr, bis zum Erwachen. Ryxxar weiß, dass es Essek war, nicht wie.
 
 - [ ] **Der Morgen in der Bastion**
 
@@ -135,7 +135,7 @@ Taz’na:
 ### Spielerwege & Fail Forward
 
 - Wenn niemand den Kristall untersucht → Ryxxar greift von sich aus danach, sobald er ihn sieht. Oder Leylas fragt in Szene 2 danach.
-- Wenn die Gruppe Ryxxar bedrängt, wie Essek ihn gefangen hat → Prep-Grenze (siehe Briefing).
+- Wenn die Gruppe Ryxxar bedrängt, wie Essek ihn gefangen hat → Ryxxar weiß nur noch „Zeig mir die Zahlen“ und Esseks Hand an der Schulter (siehe Briefing). Welcher Zauber es war, ist Prep-Grenze.
 
 ### SC-Spotlights
 
@@ -641,7 +641,9 @@ Essek:
 
 **Wenn die Gruppe fragt, wie er Ryxxar gefangen hat**
 
-*Regie:* Prep-Grenze, siehe Szene 1. Essek: „Fragt ihn, was er erinnert. Ich sage nichts, was seins ist.“
+> „Fragt ihn, was er erinnert. Ich sage nichts, was seins ist.“
+
+*Regie:* Ryxxar erinnert sich an „Zeig mir die Zahlen“ und Esseks Hand an der Schulter (Szene 1). Welcher Zauber es war, sagt Essek nicht; Prep-Grenze.
 
 ### Secrets & Clues
 
@@ -756,7 +758,7 @@ Taz’na, zur Gruppe:
   > „Wer das Licht trägt, trägt es nicht selbst. Frag den, der die Kisten zählt.“
 
   *Regie:* Zeigt auf Ostriani, bestätigt Lighttrapper nicht. Andere Fragen improvisieren; nichts über die Prep-Grenzen hinaus festlegen.
-- **Prep-Grenzen dieser Session:** Wie Essek Ryxxar gefangen hat; ob Den Thelyss Bescheid wusste; wer Ostriani genau ist und wie weit seine Spur reicht; unter welchem Namen Nym auf der Liste der Delegation steht; Leylas’ Haltung zu einem lebenden Dwendal.
+- **Prep-Grenzen dieser Session:** mit welchem Zauber Essek Ryxxar ausgeschaltet hat; ob Den Thelyss Bescheid wusste; wer Ostriani genau ist und wie weit seine Spur reicht; unter welchem Namen Nym auf der Liste der Delegation steht; Leylas’ Haltung zu einem lebenden Dwendal.
 - Ungeplante NPCs / Namen:
 - Sessionweite improvisierte Fakten:
 - Übersprungene oder neu entstandene Szenen:
