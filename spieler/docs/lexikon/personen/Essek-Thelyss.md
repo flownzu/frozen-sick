@@ -21,5 +21,5 @@
 
 ## Was die Gruppe weiß
 
-- Sein Notizbuch belegt, dass er Phase III von [Projekt VESTRIS](../themen/Projekt-VESTRIS.md) unter [Rosohna](../orte/Rosohna.md) ermöglicht hat. [Lioras](../gruppe/Liora.md) Akten nannten dafür einen ungenannten lokalen Berater der [Assembly](../fraktionen/Cerberus-Assembly.md).
+- Sein Notizbuch belegt, dass er Phase III von [Projekt VESTRIS](../themen/Projekt-VESTRIS.md) unter [Rosohna](../orte/Rosohna.md) ermöglicht hat. Er ist der lokale Berater, den [Lioras](../gruppe/Liora.md) Akten ohne Namen erwähnen.
 - Er wollte fliehen. Was er mit „zurückholen“ meint, weiß die Gruppe nicht.
