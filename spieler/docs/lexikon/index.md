@@ -109,7 +109,11 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 ### Kryn Dynasty
 
 - [Leylas Kryn, die Bright Queen](personen/Leylas-Kryn.md)
+- [Quana Kryn](personen/Quana-Kryn.md) – Dusk Captain
 - [Essek Thelyss](personen/Essek-Thelyss.md)
+- [Deirta Thelyss](personen/Deirta-Thelyss.md) – Umavi von Den Thelyss
+- [Verin Thelyss](personen/Verin-Thelyss.md) – Taskhand in Bazzoxan
+- [Durth Mirimm](personen/Durth-Mirimm.md) – Taskhand in Jigow
 - [Taz’na Bel’Vereth](personen/Tazna-Bel-Vereth.md)
 - [Vurelis Xol’Daeth](personen/Vurelis-Xol-Daeth.md)
 - [Biz’nuk und Tiz’nuk](personen/Biznuk-und-Tiznuk.md) – Aurora Watch
@@ -117,13 +121,24 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 ### Dwendalian Empire
 
 - [König Bertrand Dwendal](personen/Bertrand-Dwendal.md)
+- [Prinz Eidys Dwendal](personen/Prinz-Eidys.md) – Thronfolger
+- [Wyatt Fedar](personen/Wyatt-Fedar.md) – Starosta von Zadash
 - [Pumat Sol](personen/Pumat-Sol.md) – Händler in Zadash
 
 ### Cerberus Assembly
 
+- [Ludinus Da’leth](personen/Ludinus-Daleth.md) – Martinet
+- [Trent Ikithon](personen/Trent-Ikithon.md) – Erster Königlicher Berater
+- [Vess DeRogna](personen/Vess-DeRogna.md)
+- [Zivan Margolin](personen/Zivan-Margolin.md)
+- [Athesias Uludan](personen/Athesias-Uludan.md)
 - [Folker Lighttrapper](personen/Folker-Lighttrapper.md)
 - [Nasim Wisetree](personen/Nasim-Wisetree.md)
 - [Vaeril Quorra](personen/Vaeril-Quorra.md) – ehemals
+
+### Clovis Concord
+
+- [Zhafe Uludan](personen/Zhafe-Uludan.md) – Marquis von Nicodranas
 
 ### Cobalt Soul
 
@@ -131,14 +146,19 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 
 ### Arcana Pansophical
 
+- [Yurek Windkeeper](personen/Yurek-Windkeeper.md) – Gründer
 - [Malrik Dornell](personen/Malrik-Dornell.md)
 
 ### Diarchy of Uthodurn
 
+- [Imathan Talviel](personen/Imathan-Talviel.md) – König
+- [Simone Fruunast](personen/Simone-Fruunast.md) – Königin
 - [The Buyer](personen/The-Buyer.md) – Händler in Syrinlya
 
 ### Unabhängig
 
+- [Yussa Errenis](personen/Yussa-Errenis.md) – Nicodranas
+- [Allura Vysoren](personen/Allura-Vysoren.md) – Tal’Dorei
 - [Ferol Sal](personen/Ferol-Sal.md) – Salsvault
 
 ### Begleiter

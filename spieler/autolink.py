@@ -81,6 +81,23 @@ ALIASES = {
     "lexikon/personen/Bertrand-Dwendal.md": ["Bertrand Dwendal", "Dwendal"],
     "lexikon/personen/Biznuk-und-Tiznuk.md": ["Biz’nuk"],
     "lexikon/personen/Mauzi.md": ["Mauzi"],
+    "lexikon/personen/Prinz-Eidys.md": ["Prinz Eidys", "Eidys"],
+    "lexikon/personen/Trent-Ikithon.md": ["Trent Ikithon", "Trent"],
+    "lexikon/personen/Ludinus-Daleth.md": ["Ludinus Da’leth", "Ludinus"],
+    "lexikon/personen/Vess-DeRogna.md": ["Vess DeRogna"],
+    "lexikon/personen/Zivan-Margolin.md": ["Zivan Margolin"],
+    "lexikon/personen/Athesias-Uludan.md": ["Athesias Uludan", "Athesias"],
+    "lexikon/personen/Wyatt-Fedar.md": ["Wyatt Fedar"],
+    "lexikon/personen/Quana-Kryn.md": ["Quana Kryn", "Quana"],
+    "lexikon/personen/Deirta-Thelyss.md": ["Deirta Thelyss", "Deirta"],
+    "lexikon/personen/Verin-Thelyss.md": ["Verin Thelyss", "Verin"],
+    "lexikon/personen/Durth-Mirimm.md": ["Durth Mirimm"],
+    "lexikon/personen/Zhafe-Uludan.md": ["Zhafe Uludan", "Zhafe"],
+    "lexikon/personen/Yussa-Errenis.md": ["Yussa Errenis", "Yussa"],
+    "lexikon/personen/Yurek-Windkeeper.md": ["Yurek Windkeeper", "Yurek"],
+    "lexikon/personen/Allura-Vysoren.md": ["Allura Vysoren", "Allura"],
+    "lexikon/personen/Imathan-Talviel.md": ["Imathan Talviel", "Imathan"],
+    "lexikon/personen/Simone-Fruunast.md": ["Simone Fruunast"],
 }
 
 LINK = re.compile(r"\[[^\]]*\]\([^)]*\)")

@@ -43,7 +43,7 @@ Die Spielwerte der SC liegen auf D&D Beyond. Die Bögen sind öffentlich und wer
 | Faith | Opuculus | [118695739](https://www.dndbeyond.com/characters/118695739) |
 | Liora | Sarah31435 | [157851571](https://www.dndbeyond.com/characters/157851571) |
 | Teclis Aenerion | Counvirter | [145089950](https://www.dndbeyond.com/characters/145089950) |
-| Ryxxar | Christophulus | *ID fehlt noch* |
+| Ryxxar | Christophulus | [118985531](https://www.dndbeyond.com/characters/118985531) |
 | ~~Kharne~~ (kein SC mehr seit 22.11.2026) | Christophulus | [144978380](https://www.dndbeyond.com/characters/144978380) |
 
 Abruf als JSON ohne Login: `https://character-service.dndbeyond.com/character/v5/character/<ID>`. Werte wie AC, Saves und Zauber stehen dort nicht fertig berechnet, sondern als Basiswerte plus `modifiers`; Endwerte müssen daraus abgeleitet werden.
