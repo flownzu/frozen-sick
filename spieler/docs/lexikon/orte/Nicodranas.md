@@ -6,7 +6,7 @@
 
 - Der östlichste große Hafen der Coast, etwa halb so groß wie [Port Damali](Port-Damali.md). Bunte Dächer und Türme wachsen ohne einheitlichen Plan durcheinander.
 - Nicodranas ist die Stadt des Concord, die dem [Empire](../fraktionen/Dwendalian-Empire.md) am nächsten liegt. Diplomaten beider Seiten treffen sich hier, und eine kleine Abteilung der [Crownsguard](../fraktionen/Crownsguard.md) des Empire darf in der Stadt patrouillieren.
-- **Marquis Zhafe Uludan** regiert die Stadt. Er stammt aus der Familie Uludan, die auch im Empire Einfluss hat, und wurde als Zugeständnis zwischen Concord und Empire eingesetzt. Sein Palast im Viertel Opal Archways ist der Ort der meisten diplomatischen Empfänge.
-- **Der Open Quay**, ein Teil des Hafens, gehört nicht dem Concord, sondern **Yussa Errenis**, einem uralten Magier. Er lebt zurückgezogen im Turm Tidepeak und lässt seine Geschäfte von seinem Assistenten führen.
+- **Marquis [Zhafe Uludan](../personen/Zhafe-Uludan.md)** regiert die Stadt. Er stammt aus der Familie Uludan, die auch im Empire Einfluss hat, und wurde als Zugeständnis zwischen Concord und Empire eingesetzt. Sein Palast im Viertel Opal Archways ist der Ort der meisten diplomatischen Empfänge.
+- **Der Open Quay**, ein Teil des Hafens, gehört nicht dem Concord, sondern **[Yussa Errenis](../personen/Yussa-Errenis.md)**, einem uralten Magier. Er lebt zurückgezogen im Turm Tidepeak und lässt seine Geschäfte von seinem Assistenten führen.
 - Die [Zhelezo](../fraktionen/Zhelezo.md) halten als Stadtwache Ordnung.
 - Wer länger als fünfzehn Tage in der Stadt Geschäfte machen will, braucht eine Genehmigung einer Compass Lodge.

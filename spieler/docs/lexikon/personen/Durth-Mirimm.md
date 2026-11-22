@@ -4,7 +4,7 @@
 
 ## Allgemein bekannt
 
-- Aus [Den Mirimm](../fraktionen/Den-Mirimm.md). Er vermittelt zwischen der Stadt und der Dynasty.
+- Aus [Den Mirimm](../fraktionen/Den-Mirimm.md). Er vermittelt zwischen der Stadt und der [Dynasty](../fraktionen/Kryn-Dynasty.md).
 
 ## Gerüchte
 
