@@ -876,9 +876,9 @@ Die Spieler können unter `https://dnd.flownzu.com/chronik/` nachlesen, was ihre
 - `spieler/docs/index.md` – Startseite mit dem aktuellen Stand in wenigen Sätzen; der Platzhalter `<div id="bookmark"></div>` bleibt stehen
 - `spieler/docs/javascripts/bookmark.js` – merkt sich im Browser des Lesers (localStorage) das zuletzt gelesene Recap-Kapitel samt Leseposition; die Startseite bietet dann „Weiterlesen“ an; Aussehen der Karte in `spieler/docs/stylesheets/bookmark.css`
 - `spieler/docs/recap/` – eine Seite pro Recap-Kapitel aus `02`, nummeriert in Spielreihenfolge
-- `spieler/docs/lexikon/{orte,fraktionen,religion,personen,themen}/` – kurze Einträge „Was wir wissen“, eine Datei pro Eintrag, Dateiname wie das zugehörige Dossier
+- `spieler/docs/lexikon/{gruppe,orte,fraktionen,religion,personen,themen}/` – kurze Einträge „Was wir wissen“, eine Datei pro Eintrag, Dateiname wie das zugehörige Dossier; `gruppe/` enthält die SC, nur mit dem, was am Tisch offen gespielt wurde
 - `spieler/docs/regeln/` – Regeländerungen D&D 2024 für die Spieler, ausführlich nach Themen; `sessions/HANDOUT-Regeln-2024.md` ist die Kurzfassung für den Tisch, beide bei Änderungen gemeinsam anpassen
-- `spieler/autolink.py` – verlinkt die erste Nennung jedes Lexikon-Eintrags pro Seite; neue Einträge dort in `ALIASES` ergänzen und in `mkdocs.yml` unter `nav` eintragen
+- `spieler/autolink.py` – verlinkt jede Nennung eines Lexikon-Eintrags außerhalb von Überschriften (DM, 22.11.2026); neue Einträge dort in `ALIASES` ergänzen und in `mkdocs.yml` unter `nav` eintragen
 - `spieler/build.sh` – Leck-Prüfung, Auto-Verlinkung, Build mit `--strict` nach `site/`
 - `spieler/publish.sh` – baut und lädt die Seite per SSH auf den Pi (`/srv/chronik`); manueller Weg, falls die Action nicht läuft
 - `spieler/requirements.txt` – festgelegte Zensical-Version

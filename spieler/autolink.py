@@ -1,11 +1,18 @@
-# Links the first mention of each glossary (Lexikon) entry per page in docs/.
-# Idempotent: pages that already link to an entry stay unchanged for that entry.
+# Links every mention of each glossary (Lexikon) entry in docs/ (DM, 22.11.2026).
+# Skips headings, existing links and a page's own entry. Idempotent: linked text is not linked again.
 # Add new glossary entries to ALIASES (longest spelling first).
 import os, re, pathlib
 
 DOCS = pathlib.Path(__file__).parent / "docs"
 
 ALIASES = {
+    "lexikon/gruppe/Alia.md": ["Alias", "Alia"],
+    "lexikon/gruppe/Faith.md": ["Faith"],
+    "lexikon/gruppe/Kharne.md": ["Kharne"],
+    "lexikon/gruppe/Liora.md": ["Liora"],
+    "lexikon/gruppe/Nym-Lueltar.md": ["Nym Lueltar", "Nym"],
+    "lexikon/gruppe/Ryxxar.md": ["Ryxxar"],
+    "lexikon/gruppe/Teclis-Aenerion.md": ["Teclis Aenerion", "Teclis"],
     "lexikon/orte/Palebank-Village.md": ["Palebank Village", "Palebank"],
     "lexikon/orte/Eiselcross.md": ["Eiselcross", "Salsvault", "Syrinlya"],
     "lexikon/orte/Graukiel.md": ["Graukiel"],
@@ -108,31 +115,24 @@ PAIRS = sorted(((t, a) for t, al in ALIASES.items() for a in al), key=lambda p: 
 def autolink(page: pathlib.Path) -> bool:
     rel_page = page.relative_to(DOCS).as_posix()
     lines = page.read_text(encoding="utf-8").split("\n")
-    text = "\n".join(lines)
-    done = {t for t in ALIASES if t == rel_page or f"({os.path.relpath(DOCS / t, page.parent).replace(os.sep, '/')})" in text}
     changed = False
     for i, line in enumerate(lines):
         if line.startswith("#"):
             continue
         for target, alias in PAIRS:
-            if target in done:
+            if target == rel_page:
                 continue
             href = os.path.relpath(DOCS / target, page.parent).replace(os.sep, "/")
             pattern = re.compile(r"(?<![\w’])" + re.escape(alias) + r"(s|’)?(?![\w’])")
-            parts, pos, new = [], 0, None
+            out, pos = [], 0
             for m in LINK.finditer(line):
-                parts.append((line[pos:m.start()], True))
-                parts.append((m.group(0), False))
+                out.append(pattern.sub(lambda t: f"[{t.group(0)}]({href})", line[pos:m.start()]))
+                out.append(m.group(0))
                 pos = m.end()
-            parts.append((line[pos:], True))
-            for j, (chunk, free) in enumerate(parts):
-                if free and (t := pattern.search(chunk)):
-                    parts[j] = (chunk[:t.start()] + f"[{t.group(0)}]({href})" + chunk[t.end():], False)
-                    new = "".join(s for s, _ in parts)
-                    break
-            if new:
+            out.append(pattern.sub(lambda t: f"[{t.group(0)}]({href})", line[pos:]))
+            new = "".join(out)
+            if new != line:
                 line = lines[i] = new
-                done.add(target)
                 changed = True
     if changed:
         page.write_text("\n".join(lines), encoding="utf-8")

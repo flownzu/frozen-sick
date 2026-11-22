@@ -1,6 +1,16 @@
 # Lexikon
 
-Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder die sie aus Allgemeinwissen kennen. Jeder Eintrag enthält nur, was die Gruppe weiß oder vermutet. „Allgemein bekannt“ ist, was in Exandria jeder wissen kann.
+Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder die sie aus Allgemeinwissen kennen. Jeder Eintrag enthält nur, was die Gruppe weiß oder vermutet. „Allgemein bekannt“ ist, was in Exandria jeder wissen kann.
+
+## Die Gruppe
+
+- [Alia](gruppe/Alia.md)
+- [Faith](gruppe/Faith.md)
+- [Kharne](gruppe/Kharne.md)
+- [Liora](gruppe/Liora.md)
+- [Nym Lueltar](gruppe/Nym-Lueltar.md)
+- [Ryxxar](gruppe/Ryxxar.md)
+- [Teclis Aenerion](gruppe/Teclis-Aenerion.md)
 
 ## Orte
 

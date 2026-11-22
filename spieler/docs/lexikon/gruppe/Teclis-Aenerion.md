@@ -1,0 +1,12 @@
+# Teclis Aenerion
+
+*Halbelf und Chronurgy Wizard. Mitglied der Gruppe seit der Rückreise von Eiselcross.*
+
+## In der Kampagne
+
+- Er stieß in Syrinlya auf [Eiselcross](../orte/Eiselcross.md) zur Gruppe und brachte eigenes Wissen über die [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) mit.
+- Er orientiert sich an den Grundsätzen der [Arcana Pansophical](../fraktionen/Arcana-Pansophical.md) und fühlt sich [Ioun](../religion/Knowing-Mentor.md) und der [Cobalt Soul](../fraktionen/Cobalt-Soul.md) verbunden.
+- In [Graukiel](../orte/Graukiel.md) erkannte er, dass die Chronurgy über dem Ort gezielt aktiviert worden war, und an einem verbrannten Fragment die Aura des [Shadow Network](../fraktionen/Shadow-Network.md).
+- In [Jigow](../orte/Jigow.md) traf er [Malrik Dornell](../personen/Malrik-Dornell.md). Über Malrik kamen später die Nachrichten über König [Dwendal](../personen/Bertrand-Dwendal.md) und die Lage im Empire.
+- In Zadash fand er im Valley Archive [Laisa Torven](../personen/Laisa-Torven.md).
+- Im Resonatorraum ersetzte das Fractured Eye of Ioun eines seiner Augen. Damit stabilisierte er den kollabierenden Resonator teilweise. Das Auge hat ihn dauerhaft verändert. Danach befreite er [Quorra](../personen/Vaeril-Quorra.md).

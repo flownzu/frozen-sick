@@ -73,6 +73,14 @@ nav:
       - recap/17-Die-Audienz-und-die-Phasenkapsel.md
   - Lexikon:
       - lexikon/index.md
+      - Die Gruppe:
+          - 'Alia': lexikon/gruppe/Alia.md
+          - 'Faith': lexikon/gruppe/Faith.md
+          - 'Kharne': lexikon/gruppe/Kharne.md
+          - 'Liora': lexikon/gruppe/Liora.md
+          - 'Nym Lueltar': lexikon/gruppe/Nym-Lueltar.md
+          - 'Ryxxar': lexikon/gruppe/Ryxxar.md
+          - 'Teclis Aenerion': lexikon/gruppe/Teclis-Aenerion.md
       - Orte:
           - Überblick:
               - 'Wildemount': lexikon/orte/Wildemount.md
