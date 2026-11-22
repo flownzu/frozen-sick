@@ -154,7 +154,7 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 ### Cobalt Soul
 
 - [Laisa Torven](personen/Laisa-Torven.md)
-- [Dairon](personen/Dairon.md) – Expositorin in Zadash
+- [Dairon](personen/Dairon.md) – Expositorin in [Zadash](orte/Zadash.md)
 
 ### Arcana Pansophical
 
@@ -163,7 +163,7 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 
 ### The Revelry
 
-- [Wyatt Maranoss](personen/Wyatt-Maranoss.md) – Plank King
+- [Wyatt Maranoss](personen/Wyatt-Maranoss.md) – [Plank King](personen/Wyatt-Maranoss.md)
 
 ### Diarchy of Uthodurn
 

@@ -4,5 +4,5 @@
 
 ## Allgemein bekannt
 
-- Ein älterer Gnom, der dem Haus Dwendal seit drei Generationen dient.
+- Ein älterer Gnom, der dem Haus [Dwendal](Bertrand-Dwendal.md) seit drei Generationen dient.
 - Er ist schweigsam. Nach Audienzen sieht man ihn dem König etwas zuflüstern.
