@@ -89,6 +89,10 @@ Szene 3 und 4 sind frei wählbar und in beliebiger Reihenfolge spielbar. Szene 5
 - **12–16:** Aeorianische Bauart. Die Signatur ist Esseks. Ryxxar: Die Rückstände in seinen Phase-III-Messungen stammen von Akkus dieser Art.
 - **17+:** Zusätzlich: Der Akku wurde vor wenigen Tagen nachgeladen, von einem einzelnen Dunamanten. Essek hat die Anlage also bis zuletzt selbst betrieben.
 
+*Regie:* Ryxxar hat Tool Expertise; Arcana mit Tinker’s Tools würfelt er mit Advantage.
+
+**Identify auf den Akku** (Teclis oder Ryxxar, als Ritual ohne Slot möglich): sicher alles aus 12–16, dazu der Ladestand: noch etwa ein Viertel. Dass er vor wenigen Tagen nachgeladen wurde, zeigt Identify nicht; das bleibt Arcana 17+.
+
 *Regie:* Damit hat die Gruppe einen technischen Beleg, der nicht nur auf ihrem Wort beruht.
 
 - [ ] **Taz’na holt die Gruppe** → Szene 2
@@ -725,6 +729,11 @@ Taz’na, zur Gruppe:
 # 4. Sessionweite Notizen
 
 - **Malrik:** Hat am 17. Fessuran per Sending Kontakt gesucht. Das zweite Sending kommt laut Planung erst etwa am 24. Fessuran, nicht in dieser Session.
+- **Divination ([Faith](../14-SC-Faith.md)):** Faith kann *Divination* nach der langen Rast vorbereiten. Fragt sie nach dem Beacon, lautet die Antwort:
+
+  > „Wer das Licht trägt, trägt es nicht selbst. Frag den, der die Kisten zählt.“
+
+  *Regie:* Zeigt auf Ostriani, bestätigt Lighttrapper nicht. Andere Fragen improvisieren; nichts über die Prep-Grenzen hinaus festlegen.
 - **Prep-Grenzen dieser Session:** Wie Essek Ryxxar gefangen hat; ob Den Thelyss Bescheid wusste; wer Ostriani genau ist und wie weit seine Spur reicht; unter welchem Namen Nym auf der Liste der Delegation steht; Leylas’ Haltung zu einem lebenden Dwendal.
 - Ungeplante NPCs / Namen:
 - Sessionweite improvisierte Fakten:
