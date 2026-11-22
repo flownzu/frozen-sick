@@ -65,6 +65,7 @@ Vorsorglich angelegt, weil sie eine übernommene Fraktion oder einen Ort anführ
 - [Zeenoth](npcs/Zeenoth.md) – Archivar am Valley Archive, Zadash
 - [Yudala Fon](npcs/Yudala-Fon.md) – High Curator in Rexxentrum, Ko-Leitung der Cobalt Soul
 - [Sia Kresh](npcs/Sia-Kresh.md) – Expositorin in Rexxentrum, heimlich Yudala Fons rechte Hand
+- [Kathedoc](npcs/Kathedoc.md) – Archivar in Rexxentrum, betreut den Teleportationsraum der Cobalt Soul
 
 **Kryn Dynasty**
 

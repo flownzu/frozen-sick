@@ -33,6 +33,7 @@
 - [Loman Turray](../npcs/Loman-Turray.md) – High Curator des Valley Archive in Zadash
 - [Dairon](../npcs/Dairon.md) – Expositorin am Valley Archive
 - [Zeenoth](../npcs/Zeenoth.md) – Archivar am Valley Archive
+- [Kathedoc](../npcs/Kathedoc.md) – Archivar in Rexxentrum; betreut den Teleportationsraum des Archivs
 - Historisch: Crokas, einer der ersten Mönche nach der Divergence; brachte die Orb of Avalir mit großen Teilen des Wissens dieser Stadt in den Orden.
 
 ## Dokumentgrenzen
