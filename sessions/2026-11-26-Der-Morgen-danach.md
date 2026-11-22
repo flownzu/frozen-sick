@@ -605,6 +605,28 @@ Essek:
 
 > „Ich kenne seinen Namen auf Papier. Ich habe ihm nie gegenübergestanden. Er hat nie etwas verlangt, das ich nicht ohnehin wissen wollte. Das war sein Geschick, nicht meines.“
 
+**Wenn die Gruppe fragt, wer Ostriani ist**
+
+> „Ein Kaufmann mit einem Haus am Hafen. Er hat getragen, was ich ihm gab, und mir gegeben, was für mich ankam. Was er sonst ist, habe ich nie gefragt. Das war die Abmachung.“
+
+**Wenn die Gruppe fragt, was über ihn lief**
+
+> „Briefe. Zahlungen. Kisten, deren Inhalt ich kannte, und Kisten, deren Inhalt ich nicht kennen wollte.“
+
+**Wenn die Gruppe fragt, ob Ostriani für die Assembly oder für Lighttrapper arbeitet**
+
+> „Ob er für die Assembly arbeitet oder nur für ihr Gold, weiß ich nicht. Bei Ostriani ist das selten ein Unterschied.“
+
+**Wenn die Gruppe fragt, ob Ostriani ihnen helfen wird**
+
+> „Kommt ihr mit meinem Namen, hört er euch an. Ob mein Name nach dieser Woche noch etwas wert ist, weiß ich nicht. Bietet ihm etwas, das er nicht schon hat.“
+
+**Wenn die Gruppe nachbohrt, was er sonst über Ostriani weiß**
+
+> „Mehr habe ich nicht. Ich habe darauf geachtet, nicht mehr zu haben.“
+
+*Regie:* Insight: Das ist die Wahrheit. Weiter geht Essek zu Ostriani nicht; alles darüber hinaus ist Prep-Grenze (siehe „Der Name“).
+
 **Wenn Liora ihm sagt, dass ihre Eltern in Phase III starben**
 
 > „…“
