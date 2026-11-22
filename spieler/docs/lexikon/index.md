@@ -114,23 +114,32 @@ Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegnet sind oder 
 - [Vurelis Xol’Daeth](personen/Vurelis-Xol-Daeth.md)
 - [Biz’nuk und Tiz’nuk](personen/Biznuk-und-Tiznuk.md) – Aurora Watch
 
-### Empire und Cerberus Assembly
+### Dwendalian Empire
 
 - [König Bertrand Dwendal](personen/Bertrand-Dwendal.md)
-- [Folker Lighttrapper](personen/Folker-Lighttrapper.md)
-- [Nasim Wisetree](personen/Nasim-Wisetree.md)
-- [Vaeril Quorra](personen/Vaeril-Quorra.md) – ehemals Assembly
-
-### Kontakte und Verbündete
-
-- [Malrik Dornell](personen/Malrik-Dornell.md) – Arcana Pansophical
-- [Laisa Torven](personen/Laisa-Torven.md) – Cobalt Soul
 - [Pumat Sol](personen/Pumat-Sol.md) – Händler in Zadash
 
-### Eiselcross
+### Cerberus Assembly
 
-- [The Buyer](personen/The-Buyer.md)
-- [Ferol Sal](personen/Ferol-Sal.md)
+- [Folker Lighttrapper](personen/Folker-Lighttrapper.md)
+- [Nasim Wisetree](personen/Nasim-Wisetree.md)
+- [Vaeril Quorra](personen/Vaeril-Quorra.md) – ehemals
+
+### Cobalt Soul
+
+- [Laisa Torven](personen/Laisa-Torven.md)
+
+### Arcana Pansophical
+
+- [Malrik Dornell](personen/Malrik-Dornell.md)
+
+### Diarchy of Uthodurn
+
+- [The Buyer](personen/The-Buyer.md) – Händler in Syrinlya
+
+### Unabhängig
+
+- [Ferol Sal](personen/Ferol-Sal.md) – Salsvault
 
 ### Begleiter
 
