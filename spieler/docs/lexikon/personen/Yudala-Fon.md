@@ -4,4 +4,4 @@
 
 ## Allgemein bekannt
 
-- Sie leitet das Archiv in Rexxentrum und führt den Orden gemeinsam mit dem Curator der Cobalt Vault in Vasselheim.
+- Sie leitet das Archiv in [Rexxentrum](../orte/Rexxentrum.md) und führt den Orden gemeinsam mit dem Curator der Cobalt Vault in Vasselheim.
