@@ -61,6 +61,10 @@ Vorsorglich angelegt, weil sie eine übernommene Fraktion oder einen Ort anführ
 - [Wyatt Fedar](npcs/Wyatt-Fedar.md) – Starosta von Zadash
 - [Diedric Sutan](npcs/Diedric-Sutan.md) – Oberhaupt des Hauses Sutan in Zadash
 - [Dairon](npcs/Dairon.md) – Expositorin der Cobalt Soul, Valley Archive Zadash
+- [Loman Turray](npcs/Loman-Turray.md) – High Curator des Valley Archive, Zadash
+- [Zeenoth](npcs/Zeenoth.md) – Archivar am Valley Archive, Zadash
+- [Yudala Fon](npcs/Yudala-Fon.md) – High Curator in Rexxentrum, Ko-Leitung der Cobalt Soul
+- [Sia Kresh](npcs/Sia-Kresh.md) – Expositorin in Rexxentrum, heimlich Yudala Fons rechte Hand
 
 **Kryn Dynasty**
 

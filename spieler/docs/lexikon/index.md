@@ -154,7 +154,10 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 ### Cobalt Soul
 
 - [Laisa Torven](personen/Laisa-Torven.md)
+- [Yudala Fon](personen/Yudala-Fon.md) – High Curator in Rexxentrum
+- [Loman Turray](personen/Loman-Turray.md) – High Curator in Zadash
 - [Dairon](personen/Dairon.md) – Expositorin in [Zadash](orte/Zadash.md)
+- [Zeenoth](personen/Zeenoth.md) – Archivar in Zadash
 
 ### Arcana Pansophical
 

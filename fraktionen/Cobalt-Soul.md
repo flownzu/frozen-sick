@@ -28,6 +28,12 @@
 ## Mitglieder und Kontakte
 
 - [Laisa Torven](../npcs/Laisa-Torven.md) – Agentin in [Zadash](../orte/Zadash.md)
+- [Yudala Fon](../npcs/Yudala-Fon.md) – High Curator in [Rexxentrum](../orte/Rexxentrum.md); leitet den Orden gemeinsam mit dem Curator der Cobalt Vault in Vasselheim
+- [Sia Kresh](../npcs/Sia-Kresh.md) – Expositorin in Rexxentrum, heimlich Yudala Fons rechte Hand
+- [Loman Turray](../npcs/Loman-Turray.md) – High Curator des Valley Archive in Zadash
+- [Dairon](../npcs/Dairon.md) – Expositorin am Valley Archive
+- [Zeenoth](../npcs/Zeenoth.md) – Archivar am Valley Archive
+- Historisch: Crokas, einer der ersten Mönche nach der Divergence; brachte die Orb of Avalir mit großen Teilen des Wissens dieser Stadt in den Orden.
 
 ## Dokumentgrenzen
 
