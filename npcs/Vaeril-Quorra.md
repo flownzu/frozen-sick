@@ -10,7 +10,7 @@
 | **Fraktion** | ehemals [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) ([VESTRIS](../10-Projekt-VESTRIS-Dossier.md)) |
 | **Rolle** | Ehemaliger leitender Arkanist von VESTRIS Phase IV, de-facto Gefangener der Assembly und nun lebend gesicherter Schlüsselzeuge. |
 | **Wesen** | Gebrochenes Genie, fahrig und paranoid; rationalisiert frühere Grausamkeit als Wissenschaft, trägt jedoch erkennbare Schuld und Angst. |
-| **Status** | Lebend in [Rosohna](../orte/Rosohna.md); seit der Audienz am 17. Fessuran 835 PD in der Obhut der [Bright Queen](Leylas-Kryn.md). Sie will ihn befragen und danach über ihn urteilen; [Liora](../15-SC-Liora.md) hat sie zugesagt, ihr von seinem Schicksal zu berichten. |
+| **Status** | Lebend in [Rosohna](../orte/Rosohna.md); seit der Audienz am 17. Fessuran 835 PD in der Obhut der [Bright Queen](Leylas-Kryn.md). Sie will ihn befragen und danach über ihn urteilen; [Liora](../15-SC-Liora.md) hat sie zugesagt, ihr von seinem Schicksal zu berichten, und ihr am 18. Fessuran angeboten, bei der nächsten Befragung dabei zu sein (nicht eingelöst). |
 
 ## Notizen
 

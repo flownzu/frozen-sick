@@ -2,23 +2,25 @@
 
 > **PLANNING STATE – NOT CANON**
 >
-> **Active Build:** [sessions/2026-11-26-Der-Morgen-danach.md](sessions/2026-11-26-Der-Morgen-danach.md)
+> **Active Build:** keiner
 >
-> **Lifecycle:** PREP (geplant für Do, 26.11.2026)
+> **Lifecycle:** —
 >
-> **Handoff für die nächste Sitzung:** Die konkrete Prep für „Der Morgen danach“ liegt im Session-Dokument und wird nur dort gepflegt. Nach dem Spiel: `/session-commit`.
+> **Nächster Planungsstrang:** Nicodranas-Arc (unten). Die Gruppe steht am 18. Fessuran gegen Mittag auf dem Lagerboden über der Seilerei am Ostende des Hafens; Kharne ist mit Taz’na nach Bazzoxan unterwegs.
 >
-> **Last committed session:** [SESSION – Die Audienz und die Phasenkapsel](sessions/2026-11-08-Die-Audienz-und-die-Phasenkapsel.md) (Recap: „Die Audienz und die Phasenkapsel“, gespielt 08.11. und 19.11.2026)
+> **Last committed session:** [SESSION – Der Morgen danach](sessions/2026-11-26-Der-Morgen-danach.md) (Recap: „Der Morgen danach“, gespielt 26.11.2026)
 
-## Vor der Session
+## Offen aus „Der Morgen danach“
 
-- Christopher übernimmt [Ryxxar](18-SC-Ryxxar.md) wieder; Bogen auf D&D Beyond steht auf Stufe 7 (erledigt 22.11.2026).- Mit Christopher klären, wie Essek Ryxxar gefangen hat, oder Ryxxars Erinnerung daran fehlen lassen.
-- Foundry-Weltzeit steht auf 18. Fessuran 835, 08:00 (gestellt 21.11.2026).
+- **Sprengstoff für Ryxxar:** kleiner brauner Sack mit 15 bis 20 faustgroßen Beuteln Pulver. Spielwerte legt der DM noch fest.
+- **Truhe auf dem Lagerboden** (improvisierte Prep, nicht beschrieben): Zeichen der Krone am Schloss, verrottetes Leinen. Kann in der nächsten Session noch kommen oder entfallen.
+- **Liora und Quorra:** Leylas’ Angebot zur Befragung ist offen; durch die Abreise vorerst nicht einlösbar.
+- **Akt-Struktur:** Ob mit Nicodranas ein neuer Akt beginnt, ist im Masterplan noch nicht festgelegt.
 
 ### Vorgemerkt
 
 - **Malrik:** Teclis hat nicht geantwortet. Laut Prep fragt Malrik in sieben Tagen erneut (etwa 24. Fessuran): „Verstanden. Ich frage in sieben Tagen erneut. Bis dahin: Vertraut nicht jedem am Hof.“ Treffen mit Malrik und Leylas’ Reaktion auf einen lebenden [Dwendal](npcs/Bertrand-Dwendal.md) erst nach Teclis’ tatsächlicher Antwort planen.
-- **Nicodranas / Menagerie Coast (DESIGN / PROPOSAL, DM 21.11.2026):** Wenn die Gruppe Esseks Kontakt (Ignazio Ostriani, Handelshaus in [Nicodranas](orte/Nicodranas.md), nur Prep) verfolgt, führt der Weg an die [Menagerie Coast](orte/Menagerie-Coast.md). Ryxxar trifft dort auf seine Vergangenheit in Nicodranas (Kopfgeld der Familie des verletzten Jungen). Wer Ostriani genau ist und wie weit seine Spur Richtung [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) reicht, ist offen.
+- **Nicodranas / Menagerie Coast (DESIGN / PROPOSAL, DM 21.11.2026):** Die Gruppe verfolgt Esseks Kontakt ([Ignazio Ostriani](npcs/Ignazio-Ostriani.md), Handelshaus in [Nicodranas](orte/Nicodranas.md)) und ist dort angekommen. Ryxxar trifft dort auf seine Vergangenheit in Nicodranas (Kopfgeld der Familie des verletzten Jungen). Wer Ostriani genau ist und wie weit seine Spur Richtung [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) reicht, ist offen.
 - **Izzy in Nicodranas (DESIGN / PROPOSAL, vom DM am 21.11.2026 angenommen, nicht gesetzt):**
   - Izzy ([Faith](14-SC-Faith.md)) kam von Tal’Dorei nach Wildemount, auf der Suche nach einer Heimat, und dabei durch [Graukiel](orte/Graukiel.md). Sie knüpfte dort Kontakte zu den Bewohnern.
   - Jetzt ermittelt sie, wie das Dorf einfach ausgelöscht werden konnte. Bisher nimmt sie niemand ernst.
@@ -30,7 +32,7 @@
 
 ## Vorgemerkt: Nicodranas-Arc (DESIGN / PROPOSAL, 21.11.2026 – nichts davon angenommen, soweit nicht als DM markiert)
 
-Voraussetzung: Die Gruppe hat in „Der Morgen danach“ den Namen Ostriani erhalten und entscheidet sich für Nicodranas (DM erwartet das). Erst nach dem Session-Commit gegen den gespielten Stand prüfen.
+Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostriani erhalten und ist nach Nicodranas teleportiert (ohne Kharne). Gegen den gespielten Stand geprüft am 27.11.2026. Offen: ob Essek beschrieben hat, wie Ostriani Briefe annimmt (sein Zeichen); nicht berichtet.
 
 ### Ausgangslage in Nicodranas (aus Dossiers)
 
@@ -43,11 +45,11 @@ Voraussetzung: Die Gruppe hat in „Der Morgen danach“ den Namen Ostriani erha
 
 ### Skelett (2–3 Sessions, modular)
 
-- **Anreise:** per Teleport (DM). Malriks zweites Sending (etwa 24. Fessuran) fällt damit vermutlich in die Tage in Nicodranas.
+- **Anreise:** gespielt. Ilyrra Vellisar hat die Gruppe auf den Lagerboden über einer Seilerei am Ostende des Hafens gebracht, 18. Fessuran, Mittag. Malriks zweites Sending (etwa 24. Fessuran) fällt damit vermutlich in die Tage in Nicodranas.
 - **Ankunft unter Tarnung:** Nach Trents Propaganda gelten Kryn-Agenten im Umfeld des Empire als Attentäter. Leylas’ Siegel ist in Nicodranas eine Gefahr. Faith und Alia sind beide geflügelt; die Assembly hat ein „Subjekt mit Flügeln“ gemeldet. Crownsguard in der Stadt.
 - **Modul Joyburst:** Joybursts Werkstatt als Unterschlupf; Ryxxars Kopfgeld als Risiko. Wenn er erkannt wird, meldet die Familie es.
 - **Modul Izzy:** Izzy wird bei der Zhelezo oder im Palast des Marquis abgewiesen, oder sie beobachtet Ostrianis Haus, als die Gruppe es ebenfalls tut. Faith erkennt sie. Austausch: Izzy hat Kontakte und den Verdacht, die Gruppe hat die Graukiel-Akten (39 Tote). Faith muss ihr sagen, dass die meisten tot sind.
-- **Modul Handelshaus Ostriani:** Aufklärung, Kontaktaufnahme über Esseks Zeichen oder Einbruch in Kontor und Bücher. Alia (Einbruch) und Liora (Bücher) haben hier natürliche Stärken, nicht erzwingen.
+- **Modul Handelshaus Ostriani:** Aufklärung, Kontaktaufnahme über Esseks Namen oder Zeichen oder Einbruch in Kontor und Bücher. Alia (Einbruch) und Liora (Bücher) haben hier natürliche Stärken, nicht erzwingen.
 - **Modul Hafen / das Schiff:** das Transportschiff der Delegation (DM). Laderaum als Auslöser für Nyms Resonanzszene.
 - **Fraktionsreaktion:** Ostriani steht über den Marquis unter dem Schutz von Athesias. Wer gegen ihn vorgeht, ruft Zhelezo und Crownsguard auf den Plan. Das Myriad kann Ostrianis Beschützer oder sein Konkurrent sein, der ihn verkauft. Yussa als möglicher neutraler Hebel.
 - **Encounter-Kandidaten** (nur wenn sie sich aus den Spuren ergeben): Zhelezo oder Crownsguard nach einem Einbruch; Kopfgeldjäger der Familie; Ostrianis Leute im Hafen.
@@ -63,7 +65,7 @@ Voraussetzung: Die Gruppe hat in „Der Morgen danach“ den Namen Ostriani erha
 
 ### Offene Fragen für den Arc
 
-- **OPEN QUESTION – Teleport:** Wer teleportiert die Gruppe (ein Dunamant der Dynasty, nicht Essek), wohin (in die Stadt oder an den Rand, etwa die Quoraska-Küste), und wie kommt die Gruppe zurück?
+- **OPEN QUESTION – Rückweg:** Wie kommt die Gruppe aus Nicodranas zurück? Ilyrra Vellisar (Arkanistin der Krone) hat sie gebracht.
 - **OPEN QUESTION – Ostriani:** Wer ist er, und welcher Mittelsmann oder welches Lieferziel ist der nächste Schritt?
 - **OPEN QUESTION – Liegt das Schiff im Hafen**, oder ist es gerade auf See (etwa nach Eiselcross)?
 - **OPEN QUESTION – Versteck von Malrik und Dwendal.**
@@ -86,10 +88,12 @@ Offen:
 
 - Wie genau Essek Ryxxar gefangen hat.
 - Wer vor Ryxxar an der Anlage Spuren beseitigt hat (sein Zettel), und ob das Essek war.
-- Ob [Den Thelyss](fraktionen/Den-Thelyss.md) von Esseks Machenschaften wusste. Essek handelte eher für sich selbst (DM, 21.11.2026). Wird über Kharne und Taz’na in [Bazzoxan](orte/Bazzoxan.md) geprüft.
+- Ob [Den Thelyss](fraktionen/Den-Thelyss.md) von Esseks Machenschaften wusste. Essek sagte unter *Zone of Truth*, er habe allein gehandelt (seine ehrliche Überzeugung). Wird über Kharne und Taz’na in [Bazzoxan](orte/Bazzoxan.md) geprüft; was dort passiert, läuft im Hintergrund.
 - Ob und wie Essek später doch entkommt (in der nächsten Session nicht).
 - **IDEA:** [Teclis](16-SC-Teclis-Aenerion.md)’ Fractured Eye of Ioun kann auf Phasenfelder reagieren. Kein „GPS“: Das Auge macht temporale Anomalien wahrnehmbar.
 - **IDEA (DM, 21.11.2026):** Esseks aeorianische Akkus speichern auch einen Rückblick in die Vergangenheit, etwa auf die Arbeit, die sie angetrieben haben. Erschließbar vielleicht über das Fractured Eye, wenn es auf awakened steigt.
-- Folgen der tatsächlichen Entscheidungen bei Leylas entstehen erst im Spiel.
+- Esseks Urteil: Leylas hat eine harte Strafe versprochen, ein Todesurteil ist wegen Den Thelyss politisch schwierig.
 
 Frühere Planungsstände (Rettungsplanung, Designfragen vom 08./09.10.2026, Richtung „Esseks Ende in Rosohna“, Session-Prep „Der Morgen danach“ vom 21.11.2026) stehen in der Git-Historie.
+
+> **Hinweis aus „Der Morgen danach“ (DM):** Leylas hatte in der Prep eine Frage nach Kontakten ins Empire. Unplausibel, weil sie von Teclis’ Kontakt zu Malrik nichts wissen kann. Solche Fragen künftig nur stellen lassen, wenn der NPC einen Anlass hat.

@@ -19,3 +19,4 @@
 ## Kampagnenbezug
 
 - Jüngerer Bruder von [Essek Thelyss](Essek-Thelyss.md).
+- Die [Bright Queen](Leylas-Kryn.md) hat [Taz’na](Tazna-Bel-Vereth.md) und [Kharne](../17-SC-Kharne.md) am 18. Fessuran 835 PD nach [Bazzoxan](../orte/Bazzoxan.md) geschickt, um zu prüfen, ob Verin von Esseks Machenschaften wusste. Er ist nicht vorgewarnt.

@@ -24,16 +24,18 @@ Ein neuer NPC bekommt eine eigene Datei `npcs/<Vorname-Nachname>.md` und einen E
 # 2. Kryn Dynasty & Rosohna
 
 - [Leylas Kryn – die Bright Queen](npcs/Leylas-Kryn.md) – Herrscherin der Dynasty
-- [Essek Thelyss](npcs/Essek-Thelyss.md) – Dunamantie-Experte, leitet die Tunneluntersuchung
+- [Essek Thelyss](npcs/Essek-Thelyss.md) – Shadowhand, Dunamantie-Experte; in Haft
 - [Taz’na Bel’Vereth](npcs/Tazna-Bel-Vereth.md) – Kryn-Verbündete der Gruppe
 - [Biz’nuk und Tiz’nuk](npcs/Biznuk-und-Tiznuk.md) – Wachen der Aurora Watch
 - [Vurelis Xol’Daeth](npcs/Vurelis-Xol-Daeth.md) – Luxon-Ansprechpartner in Jigow
+- [Ilyrra Vellisar](npcs/Ilyrra-Vellisar.md) – Arkanistin der Krone, teleportierte die Gruppe nach Nicodranas
 
 # 3. Verbündete, Kontakte & Informationsnetz
 
 - [Laisa Torven](npcs/Laisa-Torven.md) – Agentin der Cobalt Soul in Zadash
 - [Malrik Dornell](npcs/Malrik-Dornell.md) – Kontakt der Arcana Pansophical
 - [The Buyer](npcs/The-Buyer.md) – Relikthändler in Syrinlya
+- [Ignazio Ostriani](npcs/Ignazio-Ostriani.md) – Handelshaus in Nicodranas, Esseks Mittelsmann zur Assembly
 
 # 4. Gespielte Nebenfiguren & Begleiter
 

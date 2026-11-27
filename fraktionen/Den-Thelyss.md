@@ -18,3 +18,4 @@
 ## Kampagnenbezug
 
 - [Essek Thelyss](../npcs/Essek-Thelyss.md) gehört zu diesem Den. Wie im Kanon trägt er auch in der Kampagne den Titel Shadowhand der [Bright Queen](../npcs/Leylas-Kryn.md). Sein Dossier geht in jedem Fall vor.
+- Seit dem 18. Fessuran 835 PD lässt die [Bright Queen](../npcs/Leylas-Kryn.md) über [Taz’na](../npcs/Tazna-Bel-Vereth.md) und [Kharne](../17-SC-Kharne.md) in [Bazzoxan](../orte/Bazzoxan.md) prüfen, ob [Verin](../npcs/Verin-Thelyss.md) oder der Den von Esseks Machenschaften wussten. Essek sagte unter *Zone of Truth*, er habe allein gehandelt. Der Einfluss des Dens macht ein hartes Urteil gegen Essek politisch schwierig.

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Aktiver Spielercharakter (Christopher), wieder seit 22.11.2026; Stufe 7. In der Fiktion gerettet, noch bewusstlos. |
+| **Status** | Aktiver Spielercharakter (Christopher), wieder seit 22.11.2026; Stufe 7. Seit dem 18. Fessuran 835 PD mit der Gruppe in [Nicodranas](orte/Nicodranas.md). |
 | **Plotrolle** | Alchemische Brücke zwischen Frozen Sick, Heilung, Forschung und den Tunnelanlagen unter [Rosohna](orte/Rosohna.md) |
 | **Primärkonflikt** | Anerkennung und Neugier vs. Verantwortung und die Folgen seiner Experimente |
 | **Aktuelle Funktion** | Aus der Phasenkapsel unter Rosohna gerettet; zuvor [Essek](npcs/Essek-Thelyss.md) bei den Untersuchungen der Tunnelanlagen eng zugeteilt. |
@@ -60,7 +60,9 @@ Ryxxar verschwand vor ein bis zwei Wochen in den Tunnelanlagen. Seitdem wurden m
 
 Am 17. Fessuran 835 PD holte die Gruppe ihn heraus. Er war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt; Essek hatte ihn dort festgesetzt. Nach dem Sieg über das Konstrukt brach das Feld aus und schleuderte Ryxxar gegen die Wand. Er ist seitdem bewusstlos, hat noch nicht erfahren, dass rund zwei Wochen vergangen sind, und noch nicht ausgesagt. Sein Notizbuch und seine Probengefäße verbrannten im Kampf gegen das Konstrukt größtenteils (Teclis’ Fireball); was er gemessen hat, weiß er selbst noch. Von seinem Arbeitsplatz rettete die Gruppe nur einen Zettel: eine Messreihe zu Phase III, der Vermerk „Mit T. abgleichen, bevor das in den Bericht geht“ und sein Verdacht, dass vor ihm jemand an der Anlage Spuren beseitigt hat.
 
-Christopher spielt Ryxxar ab der nächsten Session wieder als SC; Kharne hat er abgegeben. Den Bogen auf D&D Beyond hat er auf Stufe 7 gebracht (22.11.2026).
+Christopher spielt Ryxxar seit „Der Morgen danach“ (26.11.2026) wieder als SC; Kharne hat er abgegeben.
+
+Am Morgen des 18. Fessuran erwachte Ryxxar im Krankenflügel der Lucid Bastion. Für ihn waren es Minuten. Seine letzte Erinnerung: Er kam zum Abgleich seiner Zahlen zu Essek in die Anlage; Essek sagte „Zeig mir die Zahlen“ und legte ihm die Hand auf die Schulter. Welcher Zauber es war, weiß er nicht. Er sagte bei der [Bright Queen](npcs/Leylas-Kryn.md) aus und erhielt von ihr einen kleinen braunen Sack mit 15 bis 20 faustgroßen Beuteln voll Pulver, Sprengstoff für anstehende Missionen (Spielwerte legt der DM noch fest). Im Verhör in Esseks Zelle beleidigte er Essek eine ganze Weile. Danach reiste er mit der Gruppe per Teleport nach Nicodranas, wo die Familie des Jungen aus dem Eichhörnchen-Unfall ein Kopfgeld auf ihn ausgesetzt hat.
 
 # 4. Warum Ryxxar für VESTRIS so wertvoll ist
 

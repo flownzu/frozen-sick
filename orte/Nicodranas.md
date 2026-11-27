@@ -18,3 +18,9 @@
 
 - Marquis ist [Zhafe Uludan](../npcs/Zhafe-Uludan.md) ([Uludan-Familie](../fraktionen/Uludan-Family.md)).
 - [Ryxxar](../18-SC-Ryxxar.md) lernte hier bei Joyburst. Nach dem Unfall mit dem mechanischen Eichhörnchen am Hafen setzte die Familie des verletzten Jungen ein Kopfgeld auf ihn aus.
+- Am Hafen führt [Ignazio Ostriani](../npcs/Ignazio-Ostriani.md) ein Handelshaus. Über ihn lief [Esseks](../npcs/Essek-Thelyss.md) gesamte Kommunikation mit der [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md).
+- Die Gruppe kam am 18. Fessuran 835 PD gegen Mittag per Teleport aus [Rosohna](Rosohna.md) hier an, ohne [Kharne](../17-SC-Kharne.md).
+
+## Schauplätze der Kampagne
+
+- **Lagerboden über einer Seilerei** am Ostende des Hafens: Ankunftsort der Gruppe. Staubig, seit Monaten nicht betreten; unten arbeitet die Seilerei. [Ilyrra Vellisar](../npcs/Ilyrra-Vellisar.md) hat die Gruppe hierher teleportiert. Wem er gehört, ist offen.

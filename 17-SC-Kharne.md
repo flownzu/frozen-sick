@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Name / Status** | Kharne · ehemaliger Spielercharakter (bis 22.11.2026, Stufe 6); Christopher spielt wieder [Ryxxar](18-SC-Ryxxar.md). In der Fiktion noch bei der Gruppe; Abgang noch nicht gespielt. |
+| **Name / Status** | Kharne · ehemaliger Spielercharakter (bis 22.11.2026, Stufe 6); Christopher spielt wieder [Ryxxar](18-SC-Ryxxar.md). Seit dem 18. Fessuran 835 PD als NPC mit [Taz’na](npcs/Tazna-Bel-Vereth.md) auf dem Weg nach [Bazzoxan](orte/Bazzoxan.md). |
 | **Klassenbild** | Tempest Domain Cleric / War Magic Wizard |
 | **Aktuelle Plotrolle** | Verbündeter der Gruppe, Begleiter im Auftrag der [Bright Queen](npcs/Leylas-Kryn.md), operative Brücke zwischen Kryn-Mission und Assembly-Vergangenheit |
 | **Kernkonflikt** | Glaube, Kontrolle und Schuld: Was bleibt von einem Menschen übrig, der einst Teil des Apparats war, den er heute bekämpft? |
@@ -19,6 +19,8 @@ Er tritt im gesicherten Recap-Verlauf erst in [Rosohna](orte/Rosohna.md) offen a
 Sein Eintritt ist narrativ nicht neutral. Der Recap hält ausdrücklich fest, dass mit Kharne nicht nur die Gruppe wächst, sondern auch ihre Nähe zur Vergangenheit der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md). Damit ist sein wichtigster Kampagnenwert bereits benannt: Kharne ist keine bloße Verstärkung für Kämpfe, sondern eine Figur, die Systemnähe, Schuld und Insiderwissen in die Gruppe trägt.
 
 Er zieht mit der Gruppe durch die [Tiefpfade](orte/Xhorhas.md) der Penumbra nach [Zadash](orte/Zadash.md), ist also Teil der eigentlichen Quorra-Mission. Außerdem nimmt er später bei [Pumat Sol](npcs/Pumat-Sol.md) das Empfehlungsschreiben entgegen, das der Gruppe einen formalen Türöffner in Richtung Assembly verschafft.
+
+Am 18. Fessuran 835 PD bat ihn die [Bright Queen](npcs/Leylas-Kryn.md), Taz’na nach Bazzoxan zu begleiten. Sie will wissen, ob [Verin Thelyss](npcs/Verin-Thelyss.md) oder [Den Thelyss](fraktionen/Den-Thelyss.md) von [Esseks](npcs/Essek-Thelyss.md) Machenschaften wussten; Kharne gehört zu keinem Den und kennt die Art, wie die Assembly ihre Leute führt. Er nahm an, verabschiedete sich noch in der Audienz von der Gruppe und brach mit Taz’na auf. Seitdem ist er ein NPC.
 
 # 3. Kharne im Kampagnengefüge
 

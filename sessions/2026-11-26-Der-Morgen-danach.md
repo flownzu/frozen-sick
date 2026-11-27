@@ -2,9 +2,9 @@
 
 > **PREP – NOT CANON**
 >
-> **Lifecycle:** PREP
+> **Lifecycle:** COMMITTED
 >
-> **Canonical outcome:** not yet committed
+> **Canonical outcome:** committed 27.11.2026 (Recap „Der Morgen danach“)
 >
 > **Geplantes Spieldatum:** Do, 26.11.2026 · Ingame: 18. Fessuran 835 PD, Morgen
 
@@ -58,7 +58,7 @@ Szene 3 und 4 sind frei wählbar und in beliebiger Reihenfolge spielbar. Szene 5
 
 ### Ablauf
 
-- [ ] **Briefing für Christopher** (vor der Session oder vor dem Einstieg)
+- [x] **Briefing für Christopher** (vor der Session oder vor dem Einstieg)
 
 *Regie:* Was Ryxxar weiß und Christopher frei ausspielen kann:
 
@@ -70,11 +70,11 @@ Szene 3 und 4 sind frei wählbar und in beliebiger Reihenfolge spielbar. Szene 5
 
 - Der letzte Moment, an den er sich erinnert: Er kam zum Abgleich zu Essek in die Anlage. Essek sagte „Zeig mir die Zahlen“ und legte ihm die Hand auf die Schulter. Danach nichts mehr, bis zum Erwachen. Ryxxar weiß, dass es Essek war, nicht wie.
 
-- [ ] **Der Morgen in der Bastion**
+- [x] **Der Morgen in der Bastion**
 
 > In Rosohna gibt es keinen Sonnenaufgang. Der Himmel über der Stadt bleibt schwarz, und der Morgen kommt als Glockenschlag irgendwo in der Bastion und als Wechsel des Lichts: Die violetten Lampen in den Gängen werden heller, Schritte werden häufiger. Im Krankenflügel riecht es nach Kräutersud und kaltem Stein. Hinter einem Vorhang liegt Ryxxar, die Hände auf der Decke, der Atem gleichmäßig. Auf dem Tisch neben ihm liegen der Zettel, den Teclis mit Mending gerettet hat, und der kleine Kristall aus dem Konstrukt. Er leuchtet noch, schwächer als gestern.
 
-- [ ] **Ryxxar kommt zu sich**
+- [x] **Ryxxar kommt zu sich**
 
 > Ryxxars Finger bewegen sich zuerst, als suchten sie einen Stift. Dann öffnet er die Augen und sieht an die Decke, die er nicht kennt. Er dreht den Kopf und sieht euch an, einen nach dem anderen.
 
@@ -127,7 +127,7 @@ Taz’na:
 
 ### Secrets & Clues
 
-- [ ] Ryxxar lebt und kann aussagen. Für ihn waren es Minuten.
+- [x] Ryxxar lebt und kann aussagen. Für ihn waren es Minuten.
 - [ ] Der Kristall ist ein aeorianischer Akku mit Esseks Ladesignatur.
 - [ ] Akkus dieser Art haben Phase III angetrieben (Arcana 12+ oder Ryxxars Messungen).
 - [ ] Der Akku wurde vor wenigen Tagen nachgeladen (Arcana 17+).
@@ -149,9 +149,11 @@ Taz’na:
 
 ### Live-Notizen
 
-- **Ausgang der Szene:**
+- **Ausgang der Szene:** Gespielt: Briefing, Morgen in der Bastion, Ryxxar erwacht. Ryxxar lebt und kann aussagen. Akku-Untersuchung nicht abgehakt, also wohl nicht gespielt.
 - **Wichtige Zusagen / Entscheidungen:**
 - **Improvisierte Fakten / NPCs / Konsequenzen:**
+- **Protokoll:**
+  - 19:12 – Protokoll gestartet (Spielwelt: 17. Fessuran 835, 08:53)
 
 ---
 
@@ -167,7 +169,7 @@ Taz’na:
 
 ### Ablauf
 
-- [ ] **Das Arbeitszimmer**
+- [x] **Das Arbeitszimmer**
 
 > Kein Thronsaal diesmal. Ein schmaler Raum mit hohen Regalen, auf einem Tisch Karten von Xhorhas und dem Empire, mit Steinen beschwert. In einer Schale an der Wand brennt ein kaltes, violettes Licht. Die Königin steht am Fenster, das auf die schwarze Stadt hinausgeht. Sie trägt keine Krone. Auf dem Tisch liegen Esseks Notizbuch und ein gefaltetes Schreiben mit gebrochenem Siegel. Sie dreht sich um, als ihr eintretet.
 
@@ -212,7 +214,7 @@ Leylas:
 - **12–16:** Die Nachricht trifft sie mehr, als sie zeigt. Der Krieg kostet sie jeden Tag.
 - **17+:** Sie misstraut gerade ihrem eigenen Hof. Dass sie mit der Gruppe in einem kleinen Raum spricht statt im Thronsaal, ist Absicht.
 
-- [ ] **Leylas’ Entscheidungen**
+- [x] **Leylas’ Entscheidungen**
 
 Leylas:
 
@@ -228,7 +230,7 @@ Leylas, zu [Liora](../15-SC-Liora.md):
 
 *Regie:* Angebot für Szene 3.
 
-- [ ] **Kharnes Auftrag**
+- [x] **Kharnes Auftrag**
 
 Leylas, zu [Kharne](../17-SC-Kharne.md):
 
@@ -390,13 +392,13 @@ Leylas:
 
 ### Live-Notizen
 
-- **Ausgang der Szene:**
-- **Wichtige Zusagen / Entscheidungen:**
+- **Ausgang der Szene:** Gespielt: Arbeitszimmer, Leylas’ Entscheidungen (Essek bleibt in Haft, Urteil offen), Kharnes Auftrag. Nicht abgehakt: Ryxxar/Akku, Nachricht aus dem Empire, Optionen, Kontakte ins Empire. Beim Commit mit dem DM klären, was davon doch gespielt wurde.
+- **Wichtige Zusagen / Entscheidungen:** Kharne nimmt den Auftrag nach Bazzoxan an. Kharne und Taz’na brechen schon hier auf, direkt im Anschluss an Szene 2. Kharne war deshalb bei Szene 4 und Szene 6 nicht dabei.
 - **Improvisierte Fakten / NPCs / Konsequenzen:**
 
 ---
 
-## Szene 3 – Quorra
+## Szene 3 – Quorra (NICHT GESPIELT)
 
 ### Auf einen Blick
 
@@ -524,7 +526,7 @@ Quorra:
 
 ### Ablauf
 
-- [ ] **Die Zelle**
+- [x] **Die Zelle**
 
 > Die Wache schließt auf und tritt zur Seite. Essek sitzt auf der Kante des Bettes, aufrecht, die Hände im Schoß, in den Fesseln, die man ihm angelegt hat. Er schwebt nicht. Es ist das erste Mal, dass ihr ihn mit den Füßen auf dem Boden seht. Sein Mantel ist fort, die Ärmel sind zerknittert. Er sieht auf, und für einen Moment sieht er zu Ryxxar und nicht zu euch.
 
@@ -534,7 +536,7 @@ Essek:
 
 *Regie:* Er meint es so. Nicht entschuldigend.
 
-- [ ] **Ryxxar und Essek** (wenn Ryxxar dabei ist)
+- [x] **Ryxxar und Essek** (wenn Ryxxar dabei ist)
 
 *Regie:* Christopher entscheidet, was Ryxxar sagt. Esseks Antworten im NPC-Block.
 
@@ -550,7 +552,7 @@ Essek:
 
 > „Der Brief war ehrlich. Ich wollte ihn holen, bevor jemand fragt, wer ihnen die Tür geöffnet hat. Dann kamt ihr.“
 
-- [ ] **Der Name**
+- [x] **Der Name**
 
 *Regie:* Essek weiß nicht, wo der Beacon jetzt ist. Er kennt den Weg, über den er von ihm erfahren hat: Ignazio Ostriani, Handelshaus Ostriani, [Nicodranas](../orte/Nicodranas.md). Über Ostrianis Haus liefen in Phase III Briefe, Zahlungen und Lieferungen zwischen Essek und der Seite der [Assembly](../fraktionen/Cerberus-Assembly.md). Aus einem dieser Briefe weiß Essek vom Beacon.
 
@@ -647,10 +649,10 @@ Essek:
 
 ### Secrets & Clues
 
-- [ ] Essek wusste vor der Audienz, dass die Assembly einen Beacon hatte, aber nicht wo.
+- [x] Essek wusste vor der Audienz, dass die Assembly einen Beacon hatte, aber nicht wo.
 - [ ] Er wollte den Beacon allein suchen, bevor seine Rolle auffliegt.
-- [ ] Sein Kontakt: Ignazio Ostriani, Handelshaus Ostriani, Hafen von Nicodranas.
-- [ ] Ostriani weiß, wer bezahlt hat; ob er weiß, wo der Beacon ist, weiß Essek nicht.
+- [x] Sein Kontakt: Ignazio Ostriani, Handelshaus Ostriani, Hafen von Nicodranas.
+- [x] Ostriani weiß, wer bezahlt hat; ob er weiß, wo der Beacon ist, weiß Essek nicht.
 
 ### Spielerwege & Fail Forward
 
@@ -673,7 +675,17 @@ Essek:
 
 ### Live-Notizen
 
-- **Ausgang der Szene:**
+- **Ausgang der Szene:** Essek wurde zur Rede gestellt (Zelle, Ryxxar und Essek, Der Name). Die Gruppe hat den Namen: Ignazio Ostriani, Handelshaus Ostriani, Hafen von Nicodranas. Essek wusste vor der Audienz, dass die Assembly einen Beacon hatte; Ostriani weiß, wer bezahlt hat.
+- **Gesprächsverlauf (DM-Notizen):**
+  - Ryxxar beleidigt Essek zuerst eine Weile.
+  - Die Gruppe fragt nach seinen Absichten: Warum hat er die Kryn Dynasty verraten? Bereut er?
+  - Essek bereut, aber vor allem aus Eigennutz (er sitzt in der Zelle). Ein Verrat in diesem Ausmaß war nicht geplant.
+  - Sein Antrieb: Gier nach Wissen über die Luxon. Dazu Arroganz gegenüber der Assembly, weil er glaubte, sie im Zaum halten zu können, obwohl sie einen Beacon besaß. Nach Einordnung des DM sein schwerster Fehler.
+  - **Das ganze Verhör lief unter *Zone of Truth*.** Die Spieler gehen fest davon aus, dass Essek nicht gelogen hat, auch nicht beim Alleinhandeln.
+  - Essek sagt, er habe allein gehandelt.
+  - Essek hat von Ignazio Ostriani erzählt. **Am Tisch gesetzt:** Essek hatte keinen direkten Kontakt zur Assembly, sondern kommunizierte ausschließlich über Ostriani.
+  - **Essek hat den Save gegen *Zone of Truth* nicht geschafft** (DM). Er konnte also nicht wissentlich lügen, nur ausweichen.
+  - *Hinweis für den Commit:* „Allein gehandelt“ ist damit mindestens Esseks ehrliche Überzeugung. Ob Den Thelyss ohne sein Wissen etwas wusste, bleibt offen (Bazzoxan).
 - **Wichtige Zusagen / Entscheidungen:**
 - **Improvisierte Fakten / NPCs / Konsequenzen:**
 
@@ -701,7 +713,7 @@ Taz’na, zu Kharne:
 
 *Regie:* Christopher spielt Kharnes Abschied. Die Gruppe kann sich verabschieden.
 
-- [ ] **Taz’nas Abschied**
+- [x] **Taz’nas Abschied**
 
 Taz’na, zur Gruppe:
 
@@ -744,9 +756,67 @@ Taz’na, zur Gruppe:
 
 ### Live-Notizen
 
-- **Ausgang der Szene:**
+- **Ausgang der Szene:** Wurde vorgezogen und direkt nach Szene 2 gespielt, also nicht am Abend und nicht als Abschluss der Session. Kharne ist mit Taz’na nach Bazzoxan aufgebrochen. Taz’nas Abschied gespielt. Ob das Setting vom Seitentor am Abend so vorkam, beim Commit klären.
 - **Wichtige Zusagen / Entscheidungen:**
 - **Improvisierte Fakten / NPCs / Konsequenzen:**
+
+---
+
+## Szene 6 – Der Kreis (am Tisch ergänzt, live improvisiert)
+
+> Nicht vorbereitet. Am Spielabend auf Wunsch des DM gebaut. Alle Details sind **improvisiert**, bis der DM sie beim Session-Commit bestätigt. Annahme: Das Ziel ist Nicodranas.
+
+### Auf einen Blick
+
+- **Ort:** Ein Kreisraum tief in der Lucid Bastion → Nicodranas.
+- **Start / Trigger:** Die Gruppe nennt Leylas ihr Ziel.
+- **Szene endet, wenn:** Die Gruppe in Nicodranas steht.
+
+### Ablauf
+
+- [ ] **Der Kreisraum**
+
+> Ein runder Raum ohne Fenster, die Decke so niedrig, dass man den Kopf einziehen möchte. In den Boden ist ein Kreis aus Zeichen eingelassen, mit Silber ausgegossen. Die Zeichen sind alt und abgetreten, an einigen Stellen frisch nachgezogen. Es riecht nach Kreide und kaltem Metall. An der Wand lehnt eine Frau in schlichtem Grau, ohne Wappen, ein Buch unter dem Arm. Sie sieht auf eure Rucksäcke, nicht in eure Gesichter.
+
+- [ ] **Die Magierin** (improvisiert: **Ilyrra Vellisar**, aus `namen/Kryn-Drow.md`)
+
+*Regie (improvisiert):* Arkanistin der Krone, keine Dunamantin. Leylas hat sie ausgewählt, weil sie Nicodranas aus eigener Anschauung kennt: Sie hat dort jahrelang für die Krone Handelsberichte geschrieben. Sie stellt keine Fragen zum Auftrag und will keine Antworten hören.
+
+Ilyrra:
+
+> „Nicodranas. Ich bringe euch nicht in einen Kreis dort. Jeder Kreis in der Stadt hat jemanden, der aufschreibt, wer ankommt.“
+
+> „Ich bringe euch an einen Ort, den ich kenne. Ein Lagerboden über einer Seilerei am Ostende des Hafens. Er gehörte uns. Ob er uns noch gehört, weiß ich nicht.“
+
+> „Fasst euch an. Wer loslässt, kommt woanders an.“
+
+*Regie:* Wenn jemand fragt, ob sie mitkommt: „Nein. Ich zeichne den Kreis nach, wenn ihr fort seid. Damit niemand sieht, wohin er zeigte.“
+
+- [ ] **Der Sprung**
+
+*Regel (2024):* *Teleport* (7. Grad), bis zu acht Kreaturen. Ilyrra kennt den Lagerboden „very familiar“. Wurf auf d100:
+- **01–05 Mishap:** Jeder 3d10 Force Damage, dann neuer Wurf.
+- **06–13 Similar Area:** Ein anderer Lagerboden am Hafen. Fremde Ware, vielleicht jemand, der gerade da ist.
+- **14–24 Off Target:** Außerhalb der Stadt an der Küste, ein paar Stunden zu Fuß. *Vorschlag:* nicht wörtlich nach Tabelle (die Strecke ist zu weit), sondern Strand östlich der Stadt.
+- **25–100:** Auf dem Lagerboden.
+
+*Regie:* Der DM kann offen würfeln, wenn er Spannung will, oder einfach ankommen lassen.
+
+- [ ] **Ankunft**
+
+> Ein Ruck hinter dem Brustbein, als würde jemand an einer Schnur ziehen. Dann Licht. Echtes Licht, warm und gelb, das durch die Ritzen zwischen den Dielen fällt und euch in den Augen sticht nach den Wochen unter dem schwarzen Himmel von Rosohna. Es riecht nach Teer, Hanf und Salz. Unter euch knarrt ein Seilrad, jemand flucht auf Marquesisch, Möwen schreien. Durch eine Dachluke seht ihr bunte Dächer, schief übereinander gebaut, und dahinter Masten.
+
+*Regie:* Die Seilerei unten arbeitet. Der Boden ist staubig, seit Monaten hat ihn niemand betreten. Hinten liegt eine Truhe mit verrottetem Leinen; das Schloss trägt ein kleines eingeritztes Zeichen der Krone (improvisiert).
+
+*Regie:* [Ryxxar](../18-SC-Ryxxar.md) ist hier nicht unbekannt: Auf ihn ist in Nicodranas noch das Kopfgeld der Familie des Jungen ausgesetzt (siehe [Nicodranas](../orte/Nicodranas.md)). Nur ins Spiel bringen, wenn es passt.
+
+*Prep-Grenze:* Ostriani selbst, sein Haus und wie man ihn findet, sind nicht vorbereitet. Hier endet die Session oder die nächste beginnt.
+
+### Live-Notizen
+
+- **Ausgang der Szene:** Gespielt. Die Gruppe ist am Ende der Session nach Nicodranas teleportiert. Ob Ilyrra, der Lagerboden und der d100-Wurf so am Tisch vorkamen, beim Commit mit dem DM klären.
+- **Wichtige Zusagen / Entscheidungen:** Ziel Nicodranas (Spur Ostriani).
+- **Improvisierte Fakten / NPCs / Konsequenzen:** Ilyrra Vellisar (Arkanistin der Krone), Lagerboden über einer Seilerei am Ostende des Hafens, Zeichen der Krone an der Truhe – alles improvisiert, nicht bestätigt.
 
 ---
 
@@ -761,16 +831,16 @@ Taz’na, zur Gruppe:
 - **Prep-Grenzen dieser Session:** mit welchem Zauber Essek Ryxxar ausgeschaltet hat; ob Den Thelyss Bescheid wusste; wer Ostriani genau ist und wie weit seine Spur reicht; unter welchem Namen Nym auf der Liste der Delegation steht; Leylas’ Haltung zu einem lebenden Dwendal.
 - Ungeplante NPCs / Namen:
 - Sessionweite improvisierte Fakten:
-- Übersprungene oder neu entstandene Szenen:
+- Übersprungene oder neu entstandene Szenen: Szene 3 (Quorra) nicht gespielt. Szene 6 (Der Kreis, Teleport nach Nicodranas) am Tisch neu, improvisiert.
 
 # 5. Post-Session – tatsächlich passiert
 
 Nach dem Spiel den Lifecycle auf PLAYED setzen und diesen Abschnitt als Rohmaterial für „Committe die Session“ verwenden. Nach erfolgreichem Merge in Recap/HEAD/Dossiers den Lifecycle auf COMMITTED setzen; das Session-Dokument bleibt historische Prep und wird nicht selbst zur Source of Truth.
 
-- **Tatsächliche Ereignisse:**
-- **Neue Spielerinformationen:**
-- **Neue oder veränderte DM-Wahrheiten:**
-- **NPC-/SC-Veränderungen:**
-- **Clocks / Fronten:**
-- **Offene Fäden:**
-- **Was aus der Prep NICHT passiert ist:**
+- **Tatsächliche Ereignisse:** Ryxxar erwacht. Bei Leylas: Ryxxars Aussage, Sprengstoff für Ryxxar, Empire-Propaganda, Esseks geheime Haft, Auftrag Beacon und Attentat, Angebot des Kreises, Angebot an Liora zur Quorra-Befragung, Kharnes Auftrag. Kharne und Taz’na verabschieden sich noch in der Audienz und brechen nach Bazzoxan auf. Verhör Esseks unter *Zone of Truth* (Save misslungen); Name Ostriani. Esseks Aussagen und Ostriani gehen an Leylas, die eine harte Strafe verspricht. Ilyrra Vellisar teleportiert die Gruppe (d100: 27) auf den Lagerboden über der Seilerei in Nicodranas, 18. Fessuran gegen 12:00.
+- **Neue Spielerinformationen:** siehe `02-Recap.md`, Abschnitt „Der Morgen danach“.
+- **Neue oder veränderte DM-Wahrheiten:** Esseks Kommunikation mit der Assembly lief ausschließlich über Ostriani (am Tisch gesetzt). „Allein gehandelt“ ist Esseks ehrliche Überzeugung.
+- **NPC-/SC-Veränderungen:** Ryxxar wieder aktiver SC. Kharne NPC, unterwegs nach Bazzoxan. Neue Dossiers: Ignazio Ostriani, Ilyrra Vellisar.
+- **Clocks / Fronten:** Kryn Dynasty, Essek, Informationskrieg, VESTRIS in `00` fortgeschrieben.
+- **Offene Fäden:** Ostriani; Bazzoxan (Verin, Den Thelyss); Esseks Urteil; Quorra-Befragung mit Liora; der Akku; Spielwerte des Sprengstoffs; Malriks zweites Sending.
+- **Was aus der Prep NICHT passiert ist:** Untersuchung des Akkus; Option Eiselcross; Leylas’ Frage nach Kontakten ins Empire (DM: unplausibel, Leylas kann von Teclis’ Kontakt nicht wissen – Prep-Fehler); Szene 3 Quorra; Esseks Erklärung zu Brief und Beacon im Wortlaut; Liora und Essek; Abschied am Seitentor am Abend; die Truhe auf dem Lagerboden wurde nicht beschrieben.

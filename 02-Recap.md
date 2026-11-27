@@ -540,3 +540,42 @@ Gespielt am 08.11.2026 (bis in den Kampf am Anker) und am 19.11.2026 (Fortsetzun
 - Teclis hat Malrik nicht geantwortet und der Gruppe nichts davon erzählt.
 - Die Gruppe verbringt die Nacht in der Lucid Bastion und ist auf Stufe 7.
 - Aus der Prep nicht gespielt: Esseks Flucht und sein versiegelter Brief (Essek ist in Haft), Esseks Sperre und der Untersuchungsposten, das ruhige Öffnen des Feldes über Takt oder Ring, Ryxxars Erwachen und Taz’na am Ausgang.
+
+---
+
+# Der Morgen danach
+
+## Kurzfassung
+
+Am Morgen des 18. Fessuran erwachte [Ryxxar](18-SC-Ryxxar.md) im Krankenflügel der [Lucid Bastion](orte/Rosohna.md). In ihrem Arbeitszimmer verkündete die [Bright Queen](npcs/Leylas-Kryn.md) ihre Entscheidungen. Sie schickte [Kharne](17-SC-Kharne.md) mit [Taz’na](npcs/Tazna-Bel-Vereth.md) nach [Bazzoxan](orte/Bazzoxan.md) und beauftragte die Gruppe, den Beacon sicherzustellen und herauszufinden, wer das Attentat auf König [Dwendal](npcs/Bertrand-Dwendal.md) verübt hat. Unter *Zone of Truth* verhörte die Gruppe [Essek](npcs/Essek-Thelyss.md) in seiner Zelle und erfuhr den Namen seines Mittelsmanns: Ignazio [Ostriani](npcs/Ignazio-Ostriani.md) in [Nicodranas](orte/Nicodranas.md). Mittags brachte eine Arkanistin der Krone die Gruppe per Teleport dorthin.
+
+Gespielt am 26.11.2026.
+
+## Wichtige Szenen
+
+- **Ryxxar erwacht:** Ryxxar kam im Krankenflügel zu sich. Für ihn waren es Minuten, nicht zwei Wochen. Seine letzte Erinnerung: Er kam zum Abgleich seiner Zahlen zu Essek in die Anlage, Essek sagte „Zeig mir die Zahlen“ und legte ihm die Hand auf die Schulter.
+- **Bei der Königin:** In einem kleinen Arbeitszimmer statt im Thronsaal empfing Leylas die Gruppe. Ryxxar erzählte ihr, was Essek mit ihm getan hatte. Sie gab ihm einen kleinen braunen Sack mit 15 bis 20 faustgroßen Beuteln voll Pulver, Sprengstoff für anstehende Missionen.
+- **Die Nachricht aus dem Empire:** Leylas berichtete von Ausrufern in [Rexxentrum](orte/Rexxentrum.md) und [Zadash](orte/Zadash.md). Das Empire erklärt den Angriff auf die Halls of Erudition zu einem Anschlag von Kryn-Agenten, und [Trent Ikithon](npcs/Trent-Ikithon.md) nennt ihn den zweiten Beweis nach dem Mord an ihrem König.
+- **Leylas’ Entscheidungen:** Essek bleibt in Haft in der Bastion; für den Hof ist ihr Shadowhand in Klausur. Ihr Urteil steht aus. [Liora](15-SC-Liora.md) bot sie an, bei der nächsten Befragung [Quorras](npcs/Vaeril-Quorra.md) dabei zu sein.
+- **Kharnes Auftrag und Abschied:** Leylas will wissen, ob Esseks Bruder [Verin](npcs/Verin-Thelyss.md), Befehlshaber der [Aurora Watch](fraktionen/Aurora-Watch.md) in Bazzoxan, oder [Den Thelyss](fraktionen/Den-Thelyss.md) von alldem wussten. Sie schickt Taz’na dorthin und bat Kharne, mitzugehen. Kharne nahm an. Noch in der Audienz verabschiedeten sich Kharne und Taz’na von der Gruppe und brachen auf.
+- **Der Auftrag:** Leylas befiehlt der Gruppe nichts, legt ihr aber zwei Aufgaben vor: den Beacon aus Zadash sicherzustellen und herauszufinden, wer das Attentat verübt hat. Wo man anfangen soll, weiß sie nicht genau. Sie bot den Teleportationskreis der Bastion an.
+- **Essek in Haft:** Die Gruppe verhörte Essek unter *Zone of Truth*; er scheiterte am Rettungswurf. Ryxxar beleidigte ihn zunächst eine ganze Weile. Dann fragte die Gruppe, warum er die Dynasty verraten habe und ob er es bereue. Essek bereut, vor allem, weil er jetzt in der Zelle sitzt. Einen Verrat dieses Ausmaßes habe er nicht geplant. Er wollte mehr über den [Luxon](religion/Luxon.md) erfahren und glaubte, die [Assembly](fraktionen/Cerberus-Assembly.md) im Zaum halten zu können, obwohl sie einen Beacon besaß. Er sagt, er habe allein gehandelt.
+- **Der Name:** Essek wusste schon vor der Audienz, dass die Assembly einen Beacon hatte, aber nicht wo. Direkten Kontakt zur Assembly hatte er nie; er kommunizierte ausschließlich über Ignazio Ostriani, der ein Handelshaus am Hafen von Nicodranas führt. Ostriani weiß, wer bezahlt hat; ob er weiß, wo der Beacon jetzt ist, weiß Essek nicht.
+- **Zurück bei Leylas:** Die Gruppe überbrachte Leylas Esseks Aussagen und den Namen Ostriani. Leylas versprach eine harte Strafe für Essek, muss aber den Einfluss von Den Thelyss berücksichtigen; ihn etwa wegen Hochverrats zum Tod zu verurteilen, ist politisch schwierig.
+- **Der Kreis:** [Ilyrra Vellisar](npcs/Ilyrra-Vellisar.md), eine Arkanistin der Krone, teleportierte die Gruppe aus dem Kreis der Bastion. Sie kam auf einem staubigen Lagerboden über einer Seilerei am Ostende des Hafens an, am 18. Fessuran gegen Mittag.
+
+## Neue Erkenntnisse
+
+- Essek hat Ryxxar in die Phasenkapsel gesperrt; Ryxxar erinnert sich an Esseks Hand auf seiner Schulter, nicht an den Zauber.
+- Essek handelte nach eigener Aussage unter *Zone of Truth* allein. Antrieb waren Wissensgier über den Luxon und Überheblichkeit gegenüber der Assembly.
+- Essek kannte keinen Ansprechpartner in der Assembly. Alles lief über Ignazio Ostriani in Nicodranas.
+- Das Empire stellt den Angriff auf die Halls of Erudition als Kryn-Anschlag dar; was die Gruppe aus Zadash mitgebracht hat, gilt dort als Beute.
+
+## Folgen zu diesem Zeitpunkt
+
+- Die Gruppe ist ohne Kharne in Nicodranas, auf einem Lagerboden über einer Seilerei am Hafen.
+- Kharne und Taz’na sind auf dem Weg nach Bazzoxan, um Verin zu prüfen.
+- Essek bleibt in Haft, Leylas’ Urteil steht aus. Leylas kennt Ostriani als Mittelsmann.
+- Quorra ist weiter bei Leylas; Lioras Angebot, bei der Befragung dabei zu sein, ist nicht eingelöst.
+- Den Kristall aus dem Konstrukt hat die Gruppe noch; untersucht hat ihn niemand.
+- Aus der Prep nicht gespielt: die Untersuchung des Kristalls, die Option Eiselcross, Leylas’ Frage nach Kontakten ins Empire, die Befragung Quorras (Szene 3), Esseks Erklärung zu Brief und Beacon im Wortlaut, Lioras Gespräch mit Essek, der Abschied am Seitentor am Abend.
