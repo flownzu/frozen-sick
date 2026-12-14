@@ -68,6 +68,41 @@ Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostr
 - **OPEN QUESTION – Versteck von Malrik und Dwendal.**
 - **OPEN QUESTION – Myriad:** Rolle im Arc, wenn überhaupt. Vorerst nicht wichtig. Grenze: Die Assembly weiß nichts von Faiths Kult; keine Verbindung über Folkers Pakt (Faith-Dossier).
 
+## Akt VI – Rahmen (Planung 14.12.2026)
+
+Vom DM so gewollt (Planung, nicht gesetzt):
+
+- **Kette der Ausnutzung:** Ostriani zieht Fäden, wird aber selbst benutzt. Jedes Glied kennt nur das nächste; am Ende der Kette steht [Folker](19-Folker-Lighttrapper-Backstory.md). Ostriani wird kein neuer Hauptgegner und lenkt nicht von Folker ab.
+- **Beacon:** Der DM bevorzugt: Folker lässt den Beacon nicht mehr aus den Augen, verwahrt ihn in einem Gebäude der [Assembly](fraktionen/Cerberus-Assembly.md) in [Rexxentrum](orte/Rexxentrum.md) und forscht persönlich daran. Damit ist [Eiselcross](orte/Eiselcross.md) nicht der Ort des Beacons.
+- **Kein festgelegter Weg:** Länge des Akts offen. Wohin die Charaktere gehen wollen, gilt; der Akt ist über sein Ziel definiert, nicht über eine Route.
+- **Ostrianis Motiv (DM, 14.12.2026, aus zwei Vorschlägen kombiniert):**
+  - *Der Friedensstifter:* Ostriani glaubt, einen geheimen Gesprächskanal zwischen Dynasty und Empire zu betreiben (Athesias' Büro ist die Diplomatic Union; die Briefe liefen zwischen einer Kryn-Schattenhand und Magistern). Er hält sich für den Mann, der still einen Krieg verhindert. Der Kriegsausbruch hat ihn nicht abgeschreckt, sondern fester an den Kanal gebunden: für ihn die letzte Hoffnung auf Frieden. Die acht Überlebenden aus Graukiel wurden ihm als begnadigte Sträflinge verkauft, die in Balenpost Arbeit bekommen.
+  - *Die goldene Geisel:* Seine Tochter studiert mit einem Stipendium an der Soltryce Academy in Rexxentrum, vermittelt von Athesias, der dort früher lehrte. Ostriani hält das für die größte Ehre seines Hauses und sieht nicht, dass sie ein Druckmittel ist.
+  - Folge: zwei Hebel. Die Wahrheit (Graukiel, der Beacon als Waffe, sein Kanal als Teil der Kriegsvorbereitung) trifft sein Gewissen; die Tochter in Sicherheit zu bringen, gewinnt ihn ganz, und ihretwegen kann er die Gruppe auch verraten. Beides führt ohne Schieben nach Rexxentrum.
+  - **Olivia Ostriani (DM, 14.12.2026):** Anfang 20, Illusionsmagierin in Ausbildung und darin schon geübt. Auffallend anmutige Erscheinung; in Nicodranas munkelt man, ihre Illusionsmagie sei die Quelle ihrer Schönheit. Weiß nichts vom Komplott. Jugendlich naiv und behütet, weil ihr Vater immer die Hand über sie hielt; das Studium in Rexxentrum ist ihr erster Ausbruch von zu Hause und für sie ein unfassbares Glück. Sie merkt nichts von ihrer Geiselhaft und findet ihre Stellung großartig: Eine „Rettung“ durch die Gruppe ginge gegen ihren Willen.
+  - **Olivias Brief (DM, 14.12.2026):** Im Kontor liegt ein überschwänglicher Brief Olivias an ihren Vater aus Rexxentrum, in dem sie von ihrem Gönner Lord Athesias schwärmt. Über ihn kommt die Gruppe auch ohne Ostriani auf Athesias' Namen.
+- **Nicodranas: Anonymität und Clock „Lose Enden“ (DM, 14.12.2026):**
+  - Die Gruppe muss in Nicodranas anonym bleiben. Zeigt sie sich öffentlicher, startet eine Clock: Die Gegenseite verknotet lose Enden, an ihrem Ende steht ein Attentat auf Ostriani, damit er nichts mehr sagen kann.
+  - Gelingt das Attentat, wird im Kontor alles vernichtet. Einziger Fund, der übrig bleibt: Olivias Brief.
+  - Erreicht die Gruppe Ostriani unauffällig, legt er alle Karten auf den Tisch (begrenzt auf das, was er weiß: siehe Kette oben, Folkers Namen kennt er nicht).
+  - **Ostriani im Gespräch (DM angenommen, 14.12.2026):** Er verhört zuerst (wer schickt euch, Essek, die Königin?), weil er glaubt, auch die Kryn stünden hinter dem Kanal. Mit Esseks Verrat als Beleg gibt er den harmlosen Teil preis: Briefe befördert, Gold aus Rexxentrum, Glaube an den Frieden. Alles sagt er erst, wenn die Gruppe seinen Glauben bricht, indem sie Graukiel belegt (Akten, 39 Tote, keine „begnadigten Sträflinge“): dann Lieferziel in Rexxentrum, der Agent des Hauses Uludan, Athesias' Büro, und die Frage nach seiner Tochter.
+  - **Clock „Lose Enden“, 4 Segmente (DM angenommen, 14.12.2026).** Je ein Segment für: offenes Auftreten unter eigenem Namen oder als Gruppe aus Rosohna; Fragen nach Ostriani bei Zhelezo, Palast oder Hafen; einen auffälligen Einbruch oder Kampf; unvorsichtige Zusammenarbeit mit Izzy (sie macht selbst Lärm und wird beobachtet). Bei 3 wird Ostriani nervös und verlegt Treffen; bei 4 folgt das Attentat in der Nacht darauf.
+  - **Wer zuschlägt (DM angenommen, 14.12.2026):** der Agent des Hauses Uludan, das Glied über Ostriani. Befehl aus Athesias' Büro, ursprünglich von Folker, was keiner von beiden weiß. Der Agent bleibt auch nach einem Attentat das nächste Glied der Spur.
+  - Folge bei Ostrianis Tod: Olivia wird Waise, ohne es zu wissen; die Gruppe trägt ihren Brief und müsste ihr die Nachricht überbringen.
+- **Uthodurn (DM, 14.12.2026):** Der Diarchie ist die Assembly ein Dorn im Auge; ihre Aktivität auf Eiselcross untergräbt Uthodurns Souveränität. Damit ist Uthodurn ein weiterer Gegenspieler der Assembly und möglicher Verbündeter der Gruppe, aber **nicht proaktiv**: nur wenn die Gruppe in diese Richtung geht oder Gerüchte über den Unmut aufschnappt.
+- **Endgame-Richtung** in der Richtung angenommen: Akt VII Phase V und Folker; Asmodeus' „Tür“ als möglicher Akt VIII, abhängig davon, wie weit Folker kommt. Offen: wie ein Erfolg der Gruppe nicht als „Strafe“ (kein weiterer Akt) wirkt.
+
+DESIGN / PROPOSAL (Claude, 14.12.2026, nicht angenommen):
+
+- **Die Kette konkret** (vom DM am 14.12.2026 in dieser Länge angenommen, nicht mehr Glieder): Ostriani ← Haus Uludan in Nicodranas ([Zhafe](npcs/Zhafe-Uludan.md) als Marionette) ← [Athesias Uludan](npcs/Athesias-Uludan.md), Archmage der Diplomatic Union in Rexxentrum ← Folker, der jedem Magister einen eigenen Grund zur Mitarbeit gibt. Ostriani ist auf Handelslizenzen und den Schutz des Marquis angewiesen und glaubt, für Athesias' Büro zu fahren. Den Namen Folker hat er nie gehört. Zhafe tut aus Angst vor der Assembly, was Athesias' Büro verlangt, ohne die Fracht zu kennen. **Athesias** (vom DM angenommen, 14.12.2026): Folker benutzt ihn, gerade weil die Assembly ihm keine Geheimnisse anvertraut. Athesias stellt sein diplomatisches Netz und die Lieferwege über den Concord und hält das für Gefälligkeiten unter Magistern. Was der Beacon ist, weiß er nicht; wohin die Lieferungen in Rexxentrum gingen, weiß er. Eitel genug, um zu reagieren, wenn er erfährt, dass man ihn benutzt hat.
+- **Weiterkommen von Ostriani:** Seine Bücher oder er selbst führen auf das nächste Glied, einen Agenten des Hauses Uludan in Nicodranas, über den Aufträge, Siegel und Zahlungen laufen. Von dort zeigt die Kette nach Rexxentrum.
+- **Rexxentrum als Ziel:** Hauptstadt des Gegners im Krieg; die Gruppe gilt dort als Kryn-Agenten. Zugang über die Dwendal-Linie ([Malrik](npcs/Malrik-Dornell.md), [Dwendal](npcs/Bertrand-Dwendal.md)), die die Beweise der Gruppe braucht. Hängt an Teclis' Antwort auf Malrik.
+- **Eiselcross als eigener, freiwilliger Strang:** die acht Überlebenden aus [Graukiel](orte/Graukiel.md) (Izzy, Faith), [Uthodurn](fraktionen/Diarchy-of-Uthodurn.md), dem die Assembly Syrinlya genommen hat (Kontakt: [The Buyer](npcs/The-Buyer.md), dem Alia das Heilmittel übergab), Aeor und Nyms Dolch (#6). Diplomatische Beschwerden Uthodurns liefen über Athesias' Diplomatic Union ins Leere, ein möglicher Gerüchte-Anker (z. B. in Nicodranas, wo Uthodurns Gesandte beim Marquis vorsprechen).
+
+Offene Fragen:
+
+- OPEN QUESTION: Wie die Kampagne endet. Richtung des DM (14.12.2026, noch unentschieden): ein Epilog, der die positiven Folgen des Handelns der Gruppe zeigt, damit ein früher Sieg über Folker nicht als „Strafe“ wirkt.
+
 ## Sessionübergreifend – Expedition nach Eiselcross (vom DM am 21.10.2026 angenommen, nicht gesetzt)
 
 - **Kein Bericht vom Fund:** [Nasim](npcs/Nasim-Wisetree.md) hielt als Maulwurf die Verbindung der Delegation nach [Rosohna](orte/Rosohna.md) in der Hand. Die [Assembly](fraktionen/Cerberus-Assembly.md) griff unmittelbar nach dem Fund zu; eine Meldung ging nie hinaus.
