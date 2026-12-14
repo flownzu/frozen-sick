@@ -86,6 +86,19 @@
     });
   }
 
+  // "Stadt · 12.090 Einwohner" and "Region · Herrschaft" for a settlement.
+  function eckdaten(name, art) {
+    var i = D.STADT_INFO[name];
+    if (!i) return art ? '<p class="karte-art">' + esc(art) + "</p>" : "";
+    var her = i[2];
+    var herHtml = her && D.HERRSCHAFT_LEXIKON[her]
+      ? '<a href="' + lexikonUrl(D.HERRSCHAFT_LEXIKON[her]) + '">' + esc(her) + "</a>"
+      : esc(her);
+    var zeile1 = [art, i[0] ? i[0] + " Einwohner" : ""].filter(Boolean).map(esc).join(" · ");
+    var zeile2 = [esc(i[1]), herHtml].filter(Boolean).join(" · ");
+    return '<p class="karte-art">' + zeile1 + "</p>" + (zeile2 ? '<p class="karte-lage">' + zeile2 + "</p>" : "");
+  }
+
   function kapitelListe(nums) {
     return '<ul class="karte-kapitel">' + nums.map(function (n) {
       return '<li><a href="' + recapUrl(n) + '"><span class="karte-nr">' + n + "</span> " +
@@ -144,15 +157,21 @@
     var name = s[0];
     if (orteMitSchauplatz[name]) return; // drawn as a place of play
     var lex = D.LEXIKON_ORTE[name];
-    var kopf = "<h3>" + esc(name) + '</h3><p class="karte-art">' + esc(s[3]) + "</p>";
-    var m = L.circleMarker(ll(s[1], s[2]), {
-      radius: 4, weight: 1.5, color: "#3b2f22", fillColor: "#f4ead2", fillOpacity: 1,
-      className: lex ? "karte-stadt karte-stadt-lexikon" : "karte-stadt"
-    }).bindTooltip(esc(name), {
-      permanent: true, direction: "right", offset: [6, 0], className: "karte-stadt-label"
+    var info = D.STADT_INFO[name];
+    var kopf = "<h3>" + esc(name) + "</h3>" + eckdaten(name, s[3]);
+    var m = L.marker(ll(s[1], s[2]), {
+      icon: L.divIcon({
+        className: "karte-stadt",
+        html: '<span class="karte-stadt-punkt"></span><span class="karte-stadt-name">' + esc(name) + "</span>",
+        iconSize: [14, 14],
+        iconAnchor: [7, 7]
+      }),
+      title: name,
+      riseOnHover: true
     });
     if (lex) infoPopup(m, lex, null, kopf, "");
-    else m.bindPopup(kopf);
+    else m.bindPopup(kopf + (info && info[3] ? '<p class="karte-tagline">' + esc(info[3]) + "</p>" : ""),
+      { minWidth: 240, maxWidth: 340, autoPanPadding: [20, 20] });
     m.addTo(staedte);
     staedteMarker[slug(name)] = m;
   });
@@ -176,8 +195,10 @@
   // --- Places of play ------------------------------------------------------------
   var schauplaetze = L.layerGroup();
   var orte = D.SCHAUPLAETZE.map(function (o) {
+    var stadt = D.STAEDTE.filter(function (s) { return s[0] === o.name; })[0];
     var kopf = "<h3>" + esc(o.name) + "</h3>" +
       (o.zusatz ? '<p class="karte-art">' + esc(o.zusatz) + "</p>" : "") +
+      (stadt ? eckdaten(o.name, stadt[3]) : "") +
       '<p class="karte-hier">Hier gespielt:</p>' + kapitelListe(o.schauplatz);
     var marker;
     if (o.bereich) {
@@ -216,6 +237,31 @@
     "Reiseweg": route,
     "Schauplätze": schauplaetze
   }, { position: "topright", collapsed: true }).addTo(map);
+
+  // --- Route on/off --------------------------------------------------------
+  var Routenschalter = L.Control.extend({
+    options: { position: "topright" },
+    onAdd: function () {
+      var b = L.DomUtil.create("button", "karte-schalter");
+      b.type = "button";
+      function zeigen() {
+        var an = map.hasLayer(route);
+        b.classList.toggle("aus", !an);
+        b.innerHTML = '<span class="karte-schalter-linie"></span>Reiseweg ' + (an ? "ausblenden" : "einblenden");
+        b.setAttribute("aria-pressed", an ? "true" : "false");
+      }
+      L.DomEvent.on(b, "click", function (e) {
+        L.DomEvent.stop(e);
+        if (map.hasLayer(route)) map.removeLayer(route); else map.addLayer(route);
+      });
+      // Stays in step with the layer menu.
+      map.on("layeradd layerremove", function (e) { if (e.layer === route) zeigen(); });
+      zeigen();
+      L.DomEvent.disableClickPropagation(b);
+      return b;
+    }
+  });
+  new Routenschalter().addTo(map);
 
   // --- Chapter list ---------------------------------------------------------
   var aktiv = null;

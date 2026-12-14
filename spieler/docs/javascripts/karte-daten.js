@@ -123,6 +123,72 @@ window.KARTE = {
     ["Zadash", 1028, 835, "Stadt"]
   ],
 
+  // General knowledge about each settlement: [inhabitants, region, rule, short text].
+  // From the published canon (Explorer’s Guide, Kurzprofil of the dossiers in orte/);
+  // only what anyone in Exandria knows. Settlements with a glossary entry show that instead of the text.
+  STADT_INFO: {
+    "Alfield": ["3.410", "Marrow Valley", "Dwendalian Empire", ""],
+    "Allowak’s Sanctuary": ["532", "Eiselcross", "", "Abgelegene Siedlung im Inneren von Eiselcross."],
+    "Asarius": ["48.025", "Xhorhas", "Kryn Dynasty", "Die „Stadt der Bestien“, militärisches und kulturelles Zentrum der Wastefolk im Nordwesten von Xhorhas. Eine Palisade aus angespitztem Holz umgibt die Stadt; hier werden Moorbounder als Reittiere gezüchtet."],
+    "Ashguard Garrison": ["5.270", "Marrow Valley", "Dwendalian Empire", "Festung auf einem steilen Pass südlich der Brokenveil Bluffs, Gegenstück zur Rockguard Garrison weiter nördlich."],
+    "Balenpost": ["205", "Eiselcross", "", "Kleiner Außenposten auf Eiselcross, von dem aus Expeditionen ins Innere der Insel aufbrechen."],
+    "Bazzoxan": ["2.610", "Xhorhas", "Kryn Dynasty", ""],
+    "Berleben": ["3.230", "Marrow Valley", "Dwendalian Empire", "Halb im Sumpf versunkene Stadt im Labenda Swamp am Ounterloch, nordöstlich von Zadash. Ganze Viertel stehen auf Stelzen und Plattformen, verbunden durch Brücken."],
+    "Bladegarden": ["9.910", "Marrow Valley", "Dwendalian Empire", "Wichtigste Festung im Osten des Empire. Hier wird der Großteil der Righteous Brand ausgebildet, ebenso die Crownsguard des Marrow Valley; eine nüchterne Garnisonsstadt mit wenig Luxus."],
+    "Blumenthal": ["3.850", "Zemni Fields", "Dwendalian Empire", ""],
+    "Boroftkrah": ["3.060", "Greying Wildlands", "unabhängig", "Bewegliche Zeltstadt am Südrand der Rime Plains, überwiegend von Orks und Halborks bewohnt. Sie verehren den Stormlord; jeder Wehrfähige ist kampfausgebildet."],
+    "Brokenbank": ["1.520", "Menagerie Coast", "Clovis Concord", "Hafen auf einer Insel der Swavain Islands, erste große Zoll- und Versorgungsstation für Handelsschiffe zur Menagerie Coast. Vom Concord nicht als offizielle Stadt anerkannt."],
+    "Bysaes Tyl": ["19.090", "Zemni Fields", "Dwendalian Empire", "Einzige elfische Stadt im Empire, am Nordrand der Pearlbow Wilderness. Neben einem Starosta der Krone regiert ein Rat aus Ältesten; die Stadt teilt sich in den Waldboden und die Baumkronen."],
+    "Charis": ["950", "Xhorhas", "", "Kleines Dorf von Halblingen und Drachenblütigen im Süden von Xhorhas, in dem Besitz geteilt wird."],
+    "Darktow": ["1.306", "Menagerie Coast", "The Revelry", "Hafen auf Darktow Isle, Heimat der Piratenunion The Revelry. Einlaufende Schiffe melden ihre Beute und zahlen Tribut."],
+    "Deastok": ["10.090", "Marrow Valley", "Dwendalian Empire", "Wohlhabende, ummauerte Stadt im Truscan Vale am Rand des Cyrengreen Forest, Schwesterstadt von Kamordah."],
+    "Druvenlode": ["12.110", "Zemni Fields", "Dwendalian Empire", "Große Bergbaustadt südlich von Rexxentrum an der Amber Road, wichtigste Quelle für Edelmetalle im Empire, vor allem für Silber."],
+    "Felderwin": ["8.180", "Marrow Valley", "Dwendalian Empire", "Ackerbaustadt südöstlich von Zadash und Zentrum der Halblinge im Empire. Liefert einen großen Teil der Nahrung des Empire."],
+    "Feolinn": ["12.700", "Menagerie Coast", "Clovis Concord", "Küstenstadt nördlich von Port Zoon mit vielen Grünflächen, die „Gartenstadt“. Bekannt für Weine aus den Plumgroves und für Willowshade-Öl, das Versteinerung heilt."],
+    "Grimgolir": ["19.090", "Marrow Valley", "Dwendalian Empire", "Zwergische Bergfestung in den Dunrock Mountains am Ostrand des Marrow Valley. Ihre Soldaten und Minen sind so begehrt, dass Grimgolir im Empire besondere Autonomie genießt."],
+    "Gwardan": ["18.900", "Menagerie Coast", "Clovis Concord", "Nördlichster Stadtstaat der Menagerie Coast, überwiegend elfisch. Berühmt für Schmiede und Metallurgen, die die reichen Minen der Umgebung nutzen."],
+    "Hupperdook": ["12.090", "Marrow Valley", "Dwendalian Empire", "Industriestadt der Gnome, in einen Berg am Ostende der Silberquel Ridge gebaut. Hier entsteht der Großteil der Kriegsmaschinen des Empire."],
+    "Icehaven": ["5.090", "Zemni Fields", "Dwendalian Empire", "Einziger Hafen des Empire, an den Frigid Depths. Hier liegen die rund zwölf Schiffe, die das Eis befahren können; Reisende nach Eiselcross kommen hier durch."],
+    "Igrathad": ["6.750", "Xhorhas", "unabhängig", "Die Many Hosts of Igrathad: sieben verstreute Dörfer von Goblins, Orks und Riesen im Süden von Xhorhas, einst ein umkämpftes Schlachtfeld."],
+    "Jigow": ["13.210", "Xhorhas", "Kryn Dynasty", ""],
+    "Kamordah": ["7.440", "Marrow Valley", "Dwendalian Empire", "Weinbaustadt in den Bromkiln Hills im nördlichen Truscan Vale, gebaut aus hellem Fels und versteinertem Holz."],
+    "New Haxon": ["1.250", "Blightshore", "Dwendalian Empire", "Einziger Außenposten des Empire auf Blightshore, betrieben von der Cerberus Assembly mit Söldnern. Ausgangspunkt imperialer Expeditionen; die neuen Bauten stehen zwischen den Ruinen von Old Haxon."],
+    "Nicodranas": ["31.900", "Menagerie Coast", "Clovis Concord", ""],
+    "Nogvurot": ["15.270", "Zemni Fields", "Dwendalian Empire", "Stadt östlich von Rexxentrum an der Glory Run Road, gegründet zur Bewachung der Quannah Breach. Fast die Hälfte der Bevölkerung gehört zur Reserve der Righteous Brand."],
+    "Odessloe": ["6.970", "Zemni Fields", "Dwendalian Empire", "Fischer- und Holzfällerstadt am Erdeloch, die Rexxentrum und die Umgebung mit Fisch und Holz versorgt."],
+    "Othe": ["8.320", "Menagerie Coast", "Clovis Concord", "Kleinster Stadtstaat des Clovis Concord, aus einer schamanischen Stätte der Ki’Nau gewachsen. Von Mooren umgeben und spirituelles Zentrum der Coast."],
+    "Palebank Village": ["690", "Greying Wildlands", "Diarchy of Uthodurn", ""],
+    "Palma Flora": ["1.780", "Menagerie Coast", "Clovis Concord", "Kleiner Urlaubsort an der Südspitze der Vezdali-Halbinsel, beliebt bei Händlern aus Port Damali. Bekannt für ein jährliches Haifangturnier."],
+    "Port Damali": ["82.110", "Menagerie Coast", "Clovis Concord", ""],
+    "Port Zoon": ["19.120", "Menagerie Coast", "Clovis Concord", "Industrie- und Wissenschaftsstadt des Clovis Concord nordwestlich von Nicodranas. Gildenschulen machen sie zum guten Ort, ein Handwerk zu lernen; ein gewaltiger Tempel des All-Hammer überragt die Stadt."],
+    "Pride’s Call": ["16.090", "Zemni Fields", "Dwendalian Empire", "Stadt der Hügelzwerge am Fuß der Cyrios Mountains im Westen des Empire, bekannt für ihre Pride-Seide."],
+    "Rexxentrum": ["205.200", "Zemni Fields", "Dwendalian Empire", ""],
+    "Rockguard Garrison": ["6.800", "Marrow Valley", "Dwendalian Empire", "Grenzfestung zu Xhorhas, gemeinsam von der Krone und Grimgolir errichtet. Sie wurde seit Generationen nicht eingenommen."],
+    "Rosohna": ["113.190", "Xhorhas", "Kryn Dynasty", ""],
+    "Rotthold": ["8.800", "Blightshore", "keine", "Hafenstadt im äußersten Süden von Blightshore und größte Siedlung der Region, Umschlagplatz vor allem für illegalen Handel. Leuchtend rotes Moos überzieht die Häuser; eine Miliz verteidigt die Stadt."],
+    "Shadycreek Run": ["14.770", "Greying Wildlands", "unabhängig", "Unabhängige Stadt nördlich der Quannah Breach, außerhalb der Gesetze des Empire. Gilt als Zuflucht für Kriminelle; mächtige Familien ringen um Einfluss."],
+    "Syrinlya": ["182", "Eiselcross", "", ""],
+    "Talonstadt": ["1.810", "Marrow Valley", "Dwendalian Empire", "Zeltstadt von Flüchtlingen südlich von Bladegarden, vor allem Ravenites, die nach dem Fall Draconias kamen. Das Empire beschränkt sie auf das zugewiesene Land."],
+    "Tomb of the Worm": ["345", "Eiselcross", "", "Siedlung von Wildfolk in einer Eishöhle auf Eiselcross."],
+    "Trostenwald": ["8.900", "Marrow Valley", "Dwendalian Empire", ""],
+    "Tussoa": ["15.110", "Menagerie Coast", "Clovis Concord", "Grenzstadt am Tyodan River, aus einem Ki’Nau-Fischerdorf gewachsen. Wenig politisch und stolz auf ein einfaches Leben."],
+    "Urzin": ["5.930", "Xhorhas", "Kryn Dynasty", "Wandernde Stadt auf den Panzern von rund vierzig Horizonback-Schildkröten, die langsam durch den Brokenveil Marsh zieht."],
+    "Uthodurn": ["26.240", "Greying Wildlands", "Diarchy of Uthodurn", "Stadt in den Flotket Alps nördlich des Ivory Lake, Zuflucht von Zwergen und Elfen und Zentrum höchster Schmiedekunst. Regiert wird sie von einer Doppelmonarchie."],
+    "Vol’antim": ["3.890", "Cyrios Mountains", "", "Abgeschiedene Felsensiedlung der Aarakocra im Herzen der Cyrios Mountains."],
+    "Vurmas": ["193", "Eiselcross", "", "Schwimmender Außenposten aus drei miteinander vertäuten Schiffen vor Eiselcross."],
+    "Xarzith Kitril": ["9.110", "Xhorhas", "Scars of Scale and Tooth", "Neue Stadt der Ravenites am Südende der Dreemoth Ravine, nach dem Fall Draconias gebaut. Häuser an beiden Schluchtwänden, Minen und Schmieden; die Stadt wächst ständig."],
+    "Yrrosa": ["3.220", "Zemni Fields", "Dwendalian Empire", "Große, heruntergekommene Ortschaft in verschneiten Feldern, mit vielen Gasthäusern ein Rastplatz für Reisende."],
+    "Zadash": ["89.210", "Marrow Valley", "Dwendalian Empire", ""]
+  },
+
+  // Rulers with a glossary entry.
+  HERRSCHAFT_LEXIKON: {
+    "Dwendalian Empire": "fraktionen/Dwendalian-Empire",
+    "Kryn Dynasty": "fraktionen/Kryn-Dynasty",
+    "Clovis Concord": "fraktionen/Clovis-Concord",
+    "The Revelry": "fraktionen/The-Revelry"
+  },
+
   // Settlements with their own glossary entry (otherwise name only).
   LEXIKON_ORTE: {
     "Alfield": "orte/Alfield",

@@ -24,6 +24,7 @@ body:has(#karte) .md-grid { max-width: 96rem; }
 #karte .karte-art { opacity: 0.7; font-style: italic; }
 #karte .karte-hier { font-weight: 700; margin-top: 0.6em; }
 #karte .karte-tagline { margin-top: 0.4em; }
+#karte .karte-lage { margin-top: -0.2em; font-size: 0.92em; opacity: 0.85; }
 #karte .karte-abschnitt {
   margin: 0.7em 0 0.1em;
   font-size: 0.85em;
@@ -48,22 +49,33 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   text-align: center;
 }
 
-/* Settlements: dots always, names only when zoomed in */
-.karte-stadt-label {
-  background: none;
-  border: none;
-  box-shadow: none;
-  padding: 0;
+/* Settlements: dots always, names only when zoomed in; dot and name are clickable */
+.karte-stadt { overflow: visible; }
+.karte-stadt-punkt {
+  position: absolute;
+  inset: 2px;
+  border-radius: 50%;
+  background: #f4ead2;
+  border: 1.5px solid #3b2f22;
+  box-sizing: border-box;
+}
+.karte-stadt-name {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  padding: 0.1em 0.2em;
   color: #2b2116;
   font-size: 11px;
   font-weight: 600;
   text-shadow: 0 0 3px #f4ead2, 0 0 3px #f4ead2, 0 0 2px #f4ead2;
   display: none;
 }
-.karte-stadt-label::before { display: none; }
-#karte.karte-nah .karte-stadt-label { display: block; }
-#karte.karte-auswahl .karte-stadt,
-#karte.karte-auswahl .karte-stadt-label { opacity: 0.35; }
+#karte.karte-nah .karte-stadt-name { display: block; }
+.karte-stadt:hover .karte-stadt-name { text-decoration: underline; }
+.karte-stadt:hover .karte-stadt-punkt { background: #fff; }
+#karte.karte-auswahl .karte-stadt { opacity: 0.35; }
 
 /* Places of play */
 .karte-ort { overflow: visible; }
@@ -197,3 +209,27 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   background: #c8102e;
   box-shadow: 0 0 0 1px #5a0a14;
 }
+
+/* Route on/off */
+.karte-schalter {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.45em 0.8em;
+  border: none;
+  border-radius: 0.4em;
+  background: var(--md-default-bg-color);
+  color: var(--md-typeset-color);
+  box-shadow: 0 0.2em 0.8em rgba(0, 0, 0, 0.3);
+  font: inherit;
+  font-size: 0.65rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.karte-schalter:hover { color: var(--md-accent-fg-color); }
+.karte-schalter-linie {
+  display: inline-block;
+  width: 1.8em;
+  border-top: 3px dashed #1f5f8b;
+}
+.karte-schalter.aus .karte-schalter-linie { opacity: 0.3; }
