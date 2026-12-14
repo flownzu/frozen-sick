@@ -1,6 +1,6 @@
 # SESSION – Der Morgen danach
 
-> **PREP – NOT CANON**
+> **COMMITTED – HISTORISCHE PREP**
 >
 > **Lifecycle:** COMMITTED
 >

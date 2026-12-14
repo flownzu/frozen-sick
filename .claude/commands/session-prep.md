@@ -3,36 +3,16 @@ description: Interaktive Session-Planung starten oder fortsetzen (Phase C + D)
 argument-hint: "[optional: Thema oder Schwerpunkt der Session]"
 ---
 
-Plane mit mir die nächste Session nach `CAMPAIGN_WORKFLOW.md` Abschnitt 6, Phase C und D.
+Plane mit mir die nächste Session nach `CAMPAIGN_WORKFLOW.md` Abschnitt 6, Phase C und D, und Abschnitt 5 für `CURRENT_WORK.md`.
 
 Schwerpunkt, falls angegeben: $ARGUMENTS
 
-**Vorbereitung.** Falls der Kontext noch nicht geladen ist, erst Phase A und B nachholen (siehe `/bootstrap`). Lade danach gezielt die thematisch nötigen Fachquellen – Masterplan, betroffene SC-/NPC-Dossiers, Fraktions- und Ortsdossiers, VESTRIS, Lighttrapper, Recap bei Reihenfolgefragen, vorhandene Session-Prep. Nicht das ganze Repository lesen.
+**Vorbereitung.** Falls der Kontext noch nicht geladen ist, erst Phase A und B (`/bootstrap`). Danach gezielt die Fachquellen aus Phase A, die die Session berührt. Nicht das ganze Repository lesen.
 
-**Phase C – Session Skeleton.** Prüfe und schlage vor:
+**Phase C.** Geh die Leitplanken aus Phase C durch und schlag zu jeder etwas vor, wo der Stoff es hergibt. Für die Ideen-Board-Tickets filterst du nach den Labels der Figuren, Orte und Fraktionen der Session (wie `/ideen`); nehme ich eines an, folgst du Abschnitt 16, „Lebenszyklus“. Die Spotlight-Tabelle in `00` ist ein Hinweis, kein Auftrag: Szenen für einen SC nur anbieten, wenn sie aus dem Stoff folgen.
 
-- Cold Open (normalerweise einfach die erste Szene)
-- 2–4 mögliche Szenenmodule
-- veränderbare Front / Clock
-- SC-Spotlight oder persönliches Dilemma
-- greifbarer Informationsgewinn, Hebel oder Konsequenz
-- Reaktion mindestens einer Fraktion
-- Fail Forward
-- möglicher Übergang / Cliffhanger
-- passende offene Tickets vom Ideen-Board: nach den Labels der Figuren, Orte und Fraktionen der Session filtern (wie `/ideen`) und Treffer kurz vorschlagen. Nehme ich eines an, wandert der Inhalt nach `CURRENT_WORK.md` und das Ticket auf `status:in-planung` (Abschnitt 16).
+**Phase D.** Was ich nicht ausdrücklich bestätige, bleibt `DESIGN / PROPOSAL` oder `IDEA` und wird so benannt. Offene Fragen bleiben `OPEN QUESTION`. Konsequenzen aus etablierten Motiven und Fronten, nicht aus dramaturgischem Bedarf. NPCs fragen und wissen nur, wofür sie einen Anlass haben.
 
-Das sind Leitplanken, kein lineares Skript.
+**Synchronisation.** `CURRENT_WORK.md` nach jedem relevanten Planungs-Delta verdichtet aktualisieren (Abschnitt 5). Nicht nach jedem Delta git-committen; ein gemeinsamer Commit, wenn der Strang vorerst abgeschlossen ist oder ich es sage.
 
-**Phase D – Interaktive Planung.** Dabei gilt:
-
-- Ideen nicht vorschnell zu Wahrheit machen. Alles, was ich nicht ausdrücklich bestätige, bleibt `DESIGN / PROPOSAL` oder `IDEA` und wird auch so benannt.
-- Spielerentscheidungen und Alternativwege mitdenken, modulare Szenen bevorzugen.
-- Konsequenzen aus etablierten Motiven und Fronten ableiten, nicht aus dramaturgischem Bedarf.
-- Spielerwissen und DM-Wissen strikt trennen.
-- Offene Fragen als `OPEN QUESTION` stehen lassen, statt sie plausibel zu beantworten.
-
-**Synchronisation.** Aktualisiere `CURRENT_WORK.md` verdichtet nach jedem relevanten Planungs-Delta – also wenn ich einen Vorschlag annehme, verändere, konkretisiere, Varianten reduziere, eine Designgrenze festlege oder eine offene Frage entscheide. Deine eigenen spontanen Vorschläge werden dadurch allein nicht zu festgelegter Planung.
-
-Arbeite im Stil von `CAMPAIGN_MEMORY.md`: funktional, kausal, ohne Meta-Begründungen, warum ein Moment dramaturgisch stark sei.
-
-Wenn die Planung tragfähig ist, weise auf `/session-build` hin, baue aber nicht unaufgefordert.
+Stil nach `CAMPAIGN_MEMORY.md`. Wenn die Planung tragfähig ist, weise auf `/session-build` hin, baue aber nicht unaufgefordert.

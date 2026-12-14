@@ -51,6 +51,18 @@ Die Fronten beschreiben langfristigen Druck. Ihre aktuellen Stände werden nicht
 
 **Clock-Logik:** fragile Hinweise → belastbare und verifizierbare Beweise → politisch wirksame Wahrheit. Die Reihenfolge einzelner Enthüllungen ist nicht festgelegt.
 
+## Essek Thelyss
+
+**Kernspannung:** [Essek](npcs/Essek-Thelyss.md) hat [VESTRIS](10-Projekt-VESTRIS-Dossier.md) Phase III unter [Rosohna](orte/Rosohna.md) ermöglicht und sitzt jetzt geheim in Haft. Ein Urteil gegen ihn trifft [Den Thelyss](fraktionen/Den-Thelyss.md) und damit die innere Stabilität der [Dynasty](fraktionen/Kryn-Dynasty.md).
+
+**Clock-Logik (DESIGN / PROPOSAL, nachgetragen 14.12.2026):** Haft und Verhör → Prüfung, ob Den Thelyss beteiligt war ([Bazzoxan](orte/Bazzoxan.md)) → Urteil oder Entkommen. Ob und wie Essek entkommt, ist offen (`CURRENT_WORK.md`).
+
+## Dwendal-Linie
+
+**Kernspannung:** König [Dwendal](npcs/Bertrand-Dwendal.md) hat das Attentat überlebt; lebt er öffentlich wieder, bricht [Trents](npcs/Trent-Ikithon.md) Kriegsgrund gegen die Kryn zusammen. Rahmen und offene Punkte: Abschnitt „Horizont – Dwendals Comeback“ unten.
+
+**Clock-Logik (DESIGN / PROPOSAL, nachgetragen 14.12.2026):** Kontakt über [Malrik](npcs/Malrik-Dornell.md) und [Teclis](16-SC-Teclis-Aenerion.md) → Treffen und Austausch von Beweisen → öffentliches Comeback. Jeder Schritt hängt an einer Entscheidung der Gruppe.
+
 ## Persönliche Fäden
 
 **Kernspannung:** Die persönlichen Geschichten der SC berühren [VESTRIS](10-Projekt-VESTRIS-Dossier.md), [Assembly](fraktionen/Cerberus-Assembly.md), [Luxon](religion/Luxon.md) und göttliche Bindung auf unterschiedliche Weise.

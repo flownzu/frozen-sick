@@ -1,6 +1,6 @@
 # SESSION – Die Audienz und Ryxxars Spur
 
-> **PREP – NOT CANON**
+> **COMMITTED – HISTORISCHE PREP**
 >
 > **Lifecycle:** COMMITTED
 >

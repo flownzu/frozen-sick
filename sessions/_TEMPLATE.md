@@ -141,7 +141,7 @@ Nur für Dinge, die keiner einzelnen Szene sinnvoll zugeordnet werden können.
 
 # 5. Post-Session – tatsächlich passiert
 
-Nach dem Spiel den Lifecycle auf PLAYED setzen und diesen Abschnitt als Rohmaterial für „Committe die Session“ verwenden. Nach erfolgreichem Merge in Recap/HEAD/Dossiers den Lifecycle auf COMMITTED setzen; das Session-Dokument bleibt historische Prep und wird nicht selbst zur Source of Truth.
+Lifecycle und Statusblock oben nach `CAMPAIGN_WORKFLOW.md` Abschnitt 7 („Lifecycle“) fortschreiben; dieser Abschnitt ist das Rohmaterial für den Session-Commit (Abschnitt 9).
 
 - **Tatsächliche Ereignisse:**
 - **Neue Spielerinformationen:**

@@ -9,6 +9,8 @@
 > **Nächster Planungsstrang:** Nicodranas-Arc (unten). Die Gruppe steht am 18. Fessuran gegen Mittag auf dem Lagerboden über der Seilerei am Ostende des Hafens; Kharne ist mit Taz’na nach Bazzoxan unterwegs.
 >
 > **Last committed session:** [SESSION – Der Morgen danach](sessions/2026-11-26-Der-Morgen-danach.md) (Recap: „Der Morgen danach“, gespielt 26.11.2026)
+>
+> **Chronik offen:** Der Morgen danach (Entwurf liegt lokal in `spieler/`, wartet auf Freigabe des DM)
 
 ## Offen aus „Der Morgen danach“
 

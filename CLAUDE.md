@@ -11,7 +11,7 @@ Es gibt kein Pflichtlesen bei jeder Anfrage. Lade, was die Aufgabe braucht. Die 
 3. [`00-Kampagnenstatus.md`](00-Kampagnenstatus.md) – der aktuelle operative HEAD; sobald der aktuelle Stand eine Rolle spielt
 4. [`CURRENT_WORK.md`](CURRENT_WORK.md) – der aktive Planungsstrang; bei Planung
 
-Den vollen Bootstrap in dieser Reihenfolge gibt es zu Beginn einer Planungssession (`/bootstrap`, `/session-prep`). Fachquellen nur laden, wenn sie gebraucht werden, nicht das ganze Repository.
+Den vollen Bootstrap gibt es zu Beginn einer Planungssession (`/bootstrap`, `/session-prep`); Reihenfolge und Umfang stehen in `CAMPAIGN_WORKFLOW.md` Abschnitt 3 (vom Workflow selbst zunächst nur die Abschnitte 1–6). Fachquellen nur laden, wenn sie gebraucht werden, nicht das ganze Repository.
 
 `CAMPAIGN_WORKFLOW.md` hat Vorrang vor allem, was hier steht. Diese Datei ist nur der Einstieg.
 
@@ -38,7 +38,7 @@ Die wiederkehrenden Rituale des Workflows liegen in `.claude/commands/`:
 | `/idee` | eine lose Idee als Ticket aufs Ideen-Board (GitHub Issues) legen |
 | `/ideen` | Ideen-Board nach Labels filtern |
 
-Die Commands sind Einstiegspunkte, keine eigene Regelquelle. Stößt der DM denselben Ablauf in eigenen Worten an („Committe die Session“), gilt er unverändert.
+Diese Tabelle ist die einzige Liste der Commands. Die Commands sind Einstiegspunkte, keine eigene Regelquelle: Sie verweisen auf ihren Workflow-Abschnitt und wiederholen keine Schrittlisten daraus. Stößt der DM denselben Ablauf in eigenen Worten an („Committe die Session“), gilt er unverändert.
 
 ## Die wichtigsten Regeln in Kurzform
 

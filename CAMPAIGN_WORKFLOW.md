@@ -31,25 +31,7 @@ Ein Git-Commit allein macht eine Information nicht zu Kanon. Die epistemischen T
 
 ### Einstiegspunkte in Claude Code
 
-Die wiederkehrenden Rituale dieses Workflows liegen als Slash-Commands in `.claude/commands/`. Sie sind nur Einstiegspunkte: Die verbindlichen Regeln stehen in diesem Dokument, nicht in den Commands.
-
-| Command | Was es tut | Abschnitt |
-|---|---|---|
-| `/bootstrap` | Kontext laden und Stand zusammenfassen | 6, Phase A + B |
-| `/session-prep` | interaktive Session-Planung | 6, Phase C + D |
-| `/session-build` | spielbares Session-Dokument bauen | 6 Phase E, 7 |
-| `/session-commit` | gespielte Session aus Live-Notizen mergen | 9 |
-| `/nachtragen` | gespielte Session mündlich erzählen und mergen | 9 |
-| `/commit` | eine bestätigte Einzelinformation setzen | 8 |
-| `/spieler-recap` | vorlesbaren Recap für den Tisch erzeugen | – |
-| `/live` | Co-DM während des Spielabends | 14 |
-| `/spielerwissen` | was die Gruppe zu einem Thema weiß, und was nicht | 4 |
-| `/npc` | einen NPC im Rahmen seines Dossiers sprechen lassen | – |
-| `/encounter` | Encounter gegen das XP-Budget bauen | – |
-| `/was-wenn` | Konsequenzen ableiten, ohne etwas festzulegen | 4 |
-| `/widerspruch` | Wissensbasis auf Inkonsistenzen prüfen | 3, 11 |
-| `/idee` | eine lose Idee als Ticket aufs Ideen-Board legen | 16 |
-| `/ideen` | Ideen-Board nach Labels filtern | 16 |
+Die wiederkehrenden Rituale dieses Workflows liegen als Slash-Commands in `.claude/commands/`; die Liste mit Kurzbeschreibung steht in `CLAUDE.md`. Die Commands sind nur Einstiegspunkte: Die verbindlichen Regeln und Schrittfolgen stehen in diesem Dokument. Ein Command verweist auf seinen Abschnitt und ergänzt nur, wie der Ablauf im Gespräch geführt wird (was zuerst gezeigt, wann bestätigt wird). Er wiederholt keine Schrittliste aus diesem Dokument.
 
 Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, wenn der DM ihn in eigenen Worten anstößt – „Committe die Session“ bleibt gleichwertig zu `/session-commit`.
 
@@ -155,12 +137,12 @@ Eine globale „Quellenhierarchie“ gibt es nicht, weil unterschiedliche Dokume
 
 Beim Start einer neuen Planungssession (`/bootstrap`, `/session-prep`) zuerst lesen:
 
-1. `CAMPAIGN_WORKFLOW.md`
+1. `CAMPAIGN_WORKFLOW.md`, Abschnitte 1–6; die übrigen Abschnitte erst, wenn die Aufgabe sie braucht (Tabelle unten)
 2. `CAMPAIGN_MEMORY.md`
 3. `00-Kampagnenstatus.md`
 4. `CURRENT_WORK.md`
 
-Danach nur die für die Aufgabe relevanten Fachquellen laden.
+Danach nur die für die Aufgabe relevanten Fachquellen laden. Diese Liste ist die einzige Fassung der Bootstrap-Reihenfolge; Commands und `CLAUDE.md` verweisen hierher.
 
 ### Kontext nach Aufgabe
 
@@ -173,7 +155,9 @@ Außerhalb einer Planungssession wird nicht bei jeder Anfrage der volle Bootstra
 | Idee ablegen oder suchen (`/idee`, `/ideen`) | Abschnitt 16; zuständige Dossiers nur für Bezüge und Voraussetzungen |
 | Schreiben in eine Datei der Wissensbasis | zuständigen Workflow-Abschnitt (Commit: 8, Session-Commit: 9, Build: 7, `CURRENT_WORK`: 5), Abschnitt 4 und Zielrouting |
 | Planung, Session-Prep | voller Bootstrap wie oben |
+| Session-Build | Abschnitte 7 und 13 |
 | Live am Spieltisch | Abschnitt 14 und was `/live` nennt |
+| Spieler-Chronik | Abschnitt 17 |
 
 Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments. Im Zweifel einen Abschnitt mehr lesen als einen zu wenig, vor allem bevor etwas persistiert wird.
 
@@ -189,7 +173,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Was planen wir gerade konkret? | `CURRENT_WORK.md` bzw. nach Build das aktive Session-Dokument |
 | Welche losen Ideen liegen bereit, welche wurden verworfen? | Ideen-Board, GitHub Issues (Abschnitt 16); nie Kanon |
 | Was ist über VESTRIS fachlich wahr? | `10-Projekt-VESTRIS-Dossier.md` |
-| Was ist über eine Figur fachlich wahr? | jeweiliges SC-Dossier, `19` oder das Dossier unter `npcs/` |
+| Was ist über eine Figur fachlich wahr? | jeweiliges SC-Dossier (auch für ehemalige SC wie Kharne), `19` oder das Dossier unter `npcs/` |
 | Was ist über eine Fraktion oder Institution fachlich wahr (Struktur, Mittel, Mitglieder, Verhältnis zur Gruppe)? | Dossier unter `fraktionen/` |
 | Was ist über einen Ort fachlich wahr (Lage, Schauplätze, was dort geschah)? | Dossier unter `orte/` |
 | Was ist über eine Gottheit und ihre Bindungen in der Kampagne wahr? | Dossier unter `religion/` |
@@ -310,14 +294,7 @@ und gegebenenfalls noch ungelöste oder sessionübergreifende Fragen. Weitere Ä
 
 ### Phase A – Context Load
 
-Zuerst lesen:
-
-1. `CAMPAIGN_WORKFLOW.md`
-2. `CAMPAIGN_MEMORY.md`
-3. `00-Kampagnenstatus.md`
-4. `CURRENT_WORK.md`
-
-Danach nur die thematisch notwendigen Quellen:
+Zuerst die Bootstrap-Reihenfolge aus Abschnitt 3. Danach nur die thematisch notwendigen Quellen:
 
 - Masterplan;
 - relevante SC-/NPC-Dossiers;
@@ -410,7 +387,7 @@ Jedes Session-Dokument besitzt einen expliziten Lifecycle-Status:
 - **PLAYED** – Session wurde gespielt; Rohnotizen enthalten tatsächliches Spielgeschehen, aber der fachliche Merge in die Knowledge Base ist noch nicht abgeschlossen.
 - **COMMITTED** – das tatsächliche Ergebnis wurde in Recap/HEAD/Dossiers gemerged. Das Session-Dokument bleibt historische Prep und wird nicht zur fachlichen Source of Truth.
 
-Nach einer Session wird der Status auf `PLAYED` gesetzt. Nach „Committe die Session“ wird er auf `COMMITTED` gesetzt.
+Nach einer Session wird der Status auf `PLAYED` gesetzt. Nach „Committe die Session“ wird er auf `COMMITTED` gesetzt. Der Statusblock am Dokumentanfang zeigt immer nur den aktuellen Zustand: Die erste Zeile lautet `PREP – NOT CANON`, `PLAYED – NOCH NICHT GEMERGED` oder `COMMITTED – HISTORISCHE PREP` und wird beim Wechsel mit `Lifecycle` zusammen ersetzt.
 
 ### Inhalt
 
@@ -484,7 +461,7 @@ Beim Commit wird nur bestätigte Information persistiert. Ein fachlicher Commit 
 | langfristige Struktur / Fronten / Akte | `01-Kampagnen-Masterplan.md` |
 | tatsächlich gespielte Ereignisse | `02-Recap.md` |
 | VESTRIS-Wahrheit | `10-Projekt-VESTRIS-Dossier.md` |
-| SC-Fakten / Arcs | jeweiliges SC-Dossier |
+| SC-Fakten / Arcs | jeweiliges SC-Dossier; das gilt weiter, wenn ein SC zum NPC wird (Kharne) |
 | Lighttrapper | `19-Folker-Lighttrapper-Backstory.md` |
 | NPC-Fakten | Dossier der Figur unter `npcs/` |
 | Fakten zu Fraktion oder Institution | Dossier unter `fraktionen/` |
@@ -498,7 +475,7 @@ Beim Commit wird nur bestätigte Information persistiert. Ein fachlicher Commit 
 
 Konkrete Zukunftsszenen werden **nicht mehr** zusätzlich in einem globalen „Pläne & Szenarien“-Dokument dupliziert.
 
-Wird ein NPC, eine Fraktion oder ein Ort erstmals dossierwürdig (Abschnitt 12), entsteht eine neue Datei im zuständigen Ordner und ein Eintrag in der passenden Übersicht `20`–`25`. Kleinere Schauplätze bekommen keine eigene Datei, sondern einen Abschnitt im Dossier ihrer Stadt oder Region.
+Wird ein NPC, eine Fraktion oder ein Ort erstmals dossierwürdig (Abschnitt 12), entsteht eine neue Datei im zuständigen Ordner und ein Eintrag in der passenden Übersicht `20`–`25`. Wird ein SC zum NPC, bleibt sein SC-Dossier zuständig; `00` führt ihn nicht mehr in der aktiven Gruppe, und `20-NPCs.md` verweist auf das SC-Dossier. Kleinere Schauplätze bekommen keine eigene Datei, sondern einen Abschnitt im Dossier ihrer Stadt oder Region.
 
 ---
 
@@ -506,19 +483,21 @@ Wird ein NPC, eine Fraktion oder ein Ort erstmals dossierwürdig (Abschnitt 12),
 
 > Commands: `/session-commit` wenn Live-Notizen vorliegen, `/nachtragen` wenn der DM mündlich erzählt.
 
-Wenn der DM sinngemäß sagt **„Committe die Session“**:
+Wenn der DM sinngemäß sagt **„Committe die Session“**, gilt diese Schrittfolge. Sie ist die einzige Fassung; `/session-commit` und `/nachtragen` verweisen hierher.
 
-1. Nur tatsächlich Geschehenes aus Session-Notizen / Gespräch extrahieren.
-2. `02-Recap.md` ergänzen.
-3. `00-Kampagnenstatus.md` auf den neuen HEAD bringen, einschließlich aktueller Front-/Clock-Stände.
-4. Dauerhafte Veränderungen in betroffenen SC-/NPC-/Fraktions-/Orts-/VESTRIS-/Lighttrapper-Dossiers aktualisieren. Am Tisch vergebene Namen aus den Listen unter `namen/` streichen.
-5. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich **Definition, Struktur, Aktlogik oder langfristige Planung** verändert hat; mutable Runtime-Stände gehören nicht dort hinein.
-6. Aktives Session-Dokument auf **COMMITTED** setzen.
-7. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren.
-8. Ungespielte Session-Prep niemals nachträglich als geschehen deklarieren. Ungespielte Szenen erhalten den Zusatz `(NICHT GESPIELT)` (Abschnitt 7, „Teilweise gespielte Builds“).
-9. Offene Tickets des Ideen-Boards mit Bezug zur Session prüfen (Abschnitt 16): verwendete und hinfällige zum Schließen vorschlagen, `Idee fürs Board` aus den Live-Notizen als Ticket anlegen.
-10. Die Änderungen als ein Git-Commit festschreiben, dessen Message die Session benennt.
-11. Spieler-Chronik nachziehen (Abschnitt 17): neuen Recap-Abschnitt und Lexikon-Änderungen in Spielerfassung vorschlagen, nach Freigabe des DM schreiben, committen und veröffentlichen.
+1. **Extrahieren und bestätigen lassen.** Nur tatsächlich Geschehenes aus Live-Notizen bzw. Bericht sammeln, getrennt nach CANON, Spielerwissen, DM TRUTH (`am Tisch gesetzt`), improvisiert und offen, und ausdrücklich festhalten, was aus der Prep **nicht** passiert ist. Die Liste dem DM zeigen; erst nach Bestätigung Dateien ändern. Unklares erfragen, nicht raten.
+2. `02-Recap.md` ergänzen, im Stil der bestehenden Einträge (Kurzfassung, Wichtige Szenen, Neue Erkenntnisse, Folgen zu diesem Zeitpunkt).
+3. `00-Kampagnenstatus.md` auf den neuen HEAD bringen: Position, Datum (mit der Weltzeit in Foundry abgleichen), Front-Stände, Spielerwissen, DM-Wahrheit, persönliche Fäden.
+4. **Spotlight-Verlauf** in `00` fortschreiben: wer eine Szene oder Entscheidung von Gewicht hatte, nicht jede Wortmeldung. Die Tabelle ist ein Hinweis für die Planung, kein Auftrag zum Ausgleich (`CAMPAIGN_MEMORY.md`).
+5. Dauerhafte Veränderungen in betroffenen SC-/NPC-/Fraktions-/Orts-/VESTRIS-/Lighttrapper-Dossiers aktualisieren. Neu relevante NPCs, Orte und Fraktionen bekommen ein Dossier und einen Eintrag in ihrer Übersicht (Abschnitt 8). Neue Erwähnungen verlinken (Abschnitt 13). Am Tisch vergebene Namen aus den Listen unter `namen/` streichen.
+6. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich **Definition, Struktur, Aktlogik oder langfristige Planung** verändert hat; mutable Runtime-Stände gehören nicht dort hinein. Taucht in `00` eine neue Front auf, braucht sie eine Definition in `01`.
+7. Session-Dokument auf **COMMITTED** setzen (Statusblock nach Abschnitt 7), den Post-Session-Abschnitt mit dem bestätigten Verlauf füllen, ungespielte Szenen mit `(NICHT GESPIELT)` kennzeichnen. Ungespielte Prep wird niemals nachträglich als geschehen deklariert.
+8. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren; „Vorgemerkt“-Blöcke gegen den gespielten Stand prüfen.
+9. Ideen-Board (Abschnitt 16): offene Tickets mit Bezug zur Session prüfen, verwendete (*completed*) und hinfällige (*not planned*) zum Schließen vorschlagen, verletzte Voraussetzungen benennen, `Idee fürs Board` aus den Notizen nach Bestätigung als Ticket anlegen.
+10. Ein Git-Commit, dessen Message die Session benennt, z. B. `Session-Commit: <Titel> – Recap + HEAD aktualisiert`. Danach dem DM in wenigen Zeilen: geänderte Dateien, offene Fäden.
+11. **Spieler-Chronik** (Abschnitt 17), im selben Arbeitsgang und nicht vertagt: neues Recap-Kapitel und Lexikon-Änderungen in Spielerfassung vorschlagen, dabei nennen, was gegenüber `02` weggelassen wurde. Nach Freigabe schreiben, prüfen, committen und pushen. Bleibt die Freigabe aus, kommt in `CURRENT_WORK.md` die Zeile `Chronik offen: <Session>`, damit der Rückstand sichtbar bleibt.
+
+Für alle Schritte gilt: Eine Information wird nur dort eingetragen, wo sie nach dem Zielrouting hingehört. Bloß Angedeutetes oder Vermutetes bleibt `OPEN QUESTION`. Widerspricht das Gespielte dem bestehenden HEAD, wird der Widerspruch gezeigt, nicht aufgelöst.
 
 ### Zwei Eingangswege
 
@@ -527,7 +506,7 @@ Der Commit selbst ist identisch; nur die Quelle unterscheidet sich.
 - **Live-Notizen** – Claude war am Tisch dabei, die Szenen tragen ihre Mitschrift. Weg: `/session-commit`.
 - **Mündlicher Bericht** – gespielt ohne Claude. Der DM erzählt, Claude fragt strukturiert ab. Weg: `/nachtragen`.
 
-Beim mündlichen Weg gilt zusätzlich: Was der DM nicht erinnert, wird `OPEN QUESTION` und nicht rekonstruiert. Erzählte Vermutungen werden nicht zu DM TRUTH. Liegen mehrere Sessions zurück, werden sie chronologisch und einzeln nachgetragen, nicht zusammengefasst.
+Beim mündlichen Weg gilt zusätzlich: Was der DM nicht erinnert, wird `OPEN QUESTION` und nicht rekonstruiert. Erzählte Vermutungen werden nicht zu DM TRUTH. Liegen mehrere Sessions zurück, werden sie chronologisch und einzeln nachgetragen, nicht zusammengefasst, mit je einem Git-Commit. Gibt es für eine erzählte Session kein Dokument unter `sessions/`, wird keines nachträglich gebaut; der Recap trägt den Verlauf allein, und die Commit-Message vermerkt, dass ohne Prep gespielt wurde.
 
 ### Clock-Ownership
 
@@ -535,6 +514,8 @@ Beim mündlichen Weg gilt zusätzlich: Was der DM nicht erinnert, wird `OPEN QUE
 - `00-Kampagnenstatus.md` besitzt **den aktuellen Wert / Zustand** dieser Fronten / Clocks.
 
 Damit wird bei einem normalen Clock-Tick nur `00` aktualisiert. `01` wird nur geändert, wenn sich das Modell der Clock selbst ändert.
+
+Fronten werden in `00` als **Status** und **Druck** geführt, nicht als Segment-Uhren. Eine Front bekommt nur dann eine Uhr mit Segmenten, wenn der DM sie festlegt; Definition und Auslöser stehen dann in `01`, der aktuelle Wert in `00`.
 
 ---
 
@@ -560,7 +541,9 @@ Bevor ein neues dauerhaftes Dokument angelegt wird, prüfen:
 
 > Besitzt dieses Dokument eine eigene Source-of-Truth-Verantwortung – oder wäre es nur eine zweite Kopie bestehender Informationen?
 
-Materialisierte Übersichten, alte Planungsstände und erledigte Prep werden nicht dauerhaft als parallele fachliche Quellen gepflegt. Wenn sie historisch wertvoll sind, gehören sie nach `legacy/` oder `sessions/`.
+Materialisierte Übersichten, alte Planungsstände und erledigte Prep werden nicht dauerhaft als parallele fachliche Quellen gepflegt. Erledigte Prep bleibt in `sessions/`; alte Planungsstände werden gelöscht und sind über die Git-Historie erreichbar.
+
+Dasselbe gilt für Regeln: Eine Schrittfolge oder Liste steht genau einmal, in diesem Dokument. `CLAUDE.md`, Commands und Vorlagen verweisen darauf, statt sie zu wiederholen.
 
 ### Google Drive – eingefrorenes Archiv
 
@@ -602,7 +585,7 @@ Soft-Canon-Dossiers fassen den Kanon in eigenen Worten knapp zusammen und verlin
 - **Vor dem Divergenzpunkt** gilt veröffentlichter Exandria- und Critical-Role-Kanon als Soft Canon (Abschnitt 4).
 - **Ab dem Divergenzpunkt** bildet Frozen Sick eine **eigene Continuity**. Der kanonische Kriegsverlauf (Ashguard, Felderwin, Hupperdook, Schlacht um Rexxentrum, Waffenstillstand 836 PD) gilt nicht. In unserer Kampagne brach der Krieg aus, nachdem Trent Ikithon das Attentat auf Dwendal der Dynasty zuschrieb; der Stand steht in `00`.
 - **Die Mighty Nein existieren in dieser Timeline nicht** (DM, 08.10.2026), auch nicht ihre Mitglieder als Einzelpersonen (DM, 09.10.2026). Ereignisse, die im Kanon auf sie zurückgehen, finden nicht statt, auch nicht vor dem Divergenzpunkt. Figuren aus ihrem Umfeld, etwa Astrid, Eadwulf oder Dairon, existieren weiter, nur ohne die Verbindung zu einem Mitglied.
-- Bereits gespielter oder gesetzter Kampagnenkanon, der vom veröffentlichten Stand vor dem Divergenzpunkt abweicht, bleibt gültig. Beispiel: Im Kanon übergab Essek vor dem Krieg zwei Beacons an das Empire. In unserer Kampagne weiß Essek nichts vom Beacon im Besitz der Assembly (DM-Wahrheit in `00`); der kanonische Beacon-Diebstahl gilt deshalb nicht in dieser Form. Herkunft des Zadash-Beacons und Ursache der verstummten Beacons stehen im Dossier [`artefakte/Luxon-Beacons.md`](artefakte/Luxon-Beacons.md).
+- Bereits gespielter oder gesetzter Kampagnenkanon, der vom veröffentlichten Stand vor dem Divergenzpunkt abweicht, bleibt gültig. Beispiel: Im Kanon übergab Essek vor dem Krieg zwei Beacons an das Empire. In unserer Kampagne hat er keinen Beacon übergeben; dass die Assembly einen besaß, erfuhr er erst über seinen Kontakt aus Phase III, ohne zu wissen, woher und wo (Dossier [`npcs/Essek-Thelyss.md`](npcs/Essek-Thelyss.md)). Der kanonische Beacon-Diebstahl gilt deshalb nicht in dieser Form. Herkunft des Zadash-Beacons und Ursache der verstummten Beacons stehen im Dossier [`artefakte/Luxon-Beacons.md`](artefakte/Luxon-Beacons.md).
 
 Spätere Ereignisse aus Critical Role, später veröffentlichten Zeitständen oder Wiki-Artikeln werden **nicht automatisch übernommen**.
 
@@ -691,9 +674,7 @@ Die Wissensbasis ist so verlinkt, dass sie sich in Obsidian und auf GitHub gleic
 
 ### Session-Dokumente
 
-Session-Prep ist stärker auf Spieltisch-Nutzung optimiert als Lore-Dokumente. Die primäre Navigationseinheit ist die **Szene**.
-
-Innerhalb einer Szene stehen NPC-Haltungen, Secrets & Clues, Checks / DCs, Spielerwege, Fail Forward, Spotlights, Fraktionsreaktionen und Übergänge direkt bei der Szene, in der sie relevant werden. Der DM soll während einer laufenden Szene nicht zwischen entfernten Sammelkapiteln springen müssen.
+Inhalt und Szenenaufbau stehen in Abschnitt 7; hier nur das Layout.
 
 NPCs, Orte und Fraktionen einer Szene sind auf ihr Dossier verlinkt. Die Szene enthält trotzdem alles, was am Tisch gebraucht wird; der Link ist Rückgriff auf das Dossier, kein Ersatz für die Quick Reference.
 
@@ -757,21 +738,9 @@ Nach der Session wird der Lifecycle auf `PLAYED` gesetzt. Die Live-Notizen sind 
 
 ## 15. Architektur-Freeze
 
-Nach dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **feature-frozen**. Neue Meta-Dokumente, neue Statusschichten oder zusätzliche parallele Übersichten werden nicht vorsorglich eingeführt.
+Seit dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **feature-frozen**. Neue Meta-Dokumente, neue Statusschichten oder zusätzliche parallele Übersichten werden nicht vorsorglich eingeführt.
 
-Die Migration von Google Drive in dieses Repository am 07.10.2026 war ein reiner Formatwechsel: Dateinamen, Markdown-Struktur und Git-Commits sind neu, die Architektur und die Verantwortlichkeiten der Dokumente sind unverändert.
-
-Am 08.10.2026 hat der DM eine Architekturänderung ausdrücklich beschlossen: Das NPC-Dossier wurde in Einzeldossiers unter `npcs/` aufgeteilt, Fraktions- und Ortsdossiers kamen als eigene Fachquellen hinzu, und die Wissensbasis wurde durchgängig verlinkt. Anlass war die Nutzung als lokaler Obsidian-Vault am Spieltisch, in dem man sich von Szene zu Figur, Fraktion und Ort durchklicken können soll. Die Verantwortungen der übrigen Dokumente sind unverändert.
-
-Am 21.10.2026 hat der DM die Namenslisten unter `namen/` beschlossen: eine Liste pro Kultur für improvisierte NPCs am Tisch, mit Übersicht `26-Namen.md`. Sie sind Werkzeug, keine Fachquelle, und tragen keine Wahrheit über die Welt.
-
-Ebenfalls am 08.10.2026 beschloss der DM, Orte, Fraktionen, Religion, Geschichte und Artefakte Exandrias vorsorglich als Soft Canon zu übernehmen (Abschnitt 4 und 12) und den Divergenzpunkt auf den Kriegsausbruch zu legen.
-
-Am 10.10.2026 legte der DM ein festes Format für Session-Dokumente fest (Abschnitt 13, „Format für das Seitenpanel“). Anlass war das Seitenpanel am Spieltisch, das Szenen, NPC-Blöcke mit Gesprächsschnipseln und Live-Notizen direkt aus dem Session-Dokument liest. Die Verantwortungen der Dokumente sind unverändert.
-
-Am 31.10.2026 beschloss der DM das Ideen-Board in den GitHub Issues (Abschnitt 16). Anlass: Lose Ideen lagen verteilt in `CURRENT_WORK.md` und einzelnen Dossiers und waren beim Planen nicht nach Figur, Ort oder Art auffindbar. Das Board trägt keine Wahrheit; die Verantwortungen der übrigen Dokumente sind unverändert.
-
-Am 08.11.2026 beschloss der DM die Spieler-Chronik unter `spieler/` (Abschnitt 17). Anlass: Nach ausgefallenen Spielabenden fiel es den Spielern schwer, sich an frühere Sessions zu erinnern. Die Chronik ist eine abgeleitete Spieleransicht und trägt keine Wahrheit; die Verantwortungen der übrigen Dokumente sind unverändert.
+Jede bisherige Erweiterung hat der DM ausdrücklich beschlossen, jeweils aus einem konkreten Anlass am Tisch: Einzeldossiers, Soft Canon und durchgängige Verlinkung (08.10.2026), das Session-Format für das Seitenpanel (10.10.2026), die Namenslisten (21.10.2026), das Ideen-Board (31.10.2026), die Spieler-Chronik (08.11.2026). Keine davon hat die Verantwortungen der übrigen Dokumente verändert. Anlass und Wortlaut der Beschlüsse stehen in der Git-Historie dieses Abschnitts.
 
 Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
 

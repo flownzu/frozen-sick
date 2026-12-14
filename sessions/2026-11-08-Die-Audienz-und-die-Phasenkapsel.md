@@ -1,6 +1,6 @@
 # SESSION – Die Audienz und die Phasenkapsel
 
-> **PREP – NOT CANON**
+> **COMMITTED – HISTORISCHE PREP**
 >
 > **Lifecycle:** COMMITTED
 >

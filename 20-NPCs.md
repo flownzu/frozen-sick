@@ -26,6 +26,7 @@ Ein neuer NPC bekommt eine eigene Datei `npcs/<Vorname-Nachname>.md` und einen E
 - [Leylas Kryn – die Bright Queen](npcs/Leylas-Kryn.md) – Herrscherin der Dynasty
 - [Essek Thelyss](npcs/Essek-Thelyss.md) – Shadowhand, Dunamantie-Experte; in Haft
 - [Taz’na Bel’Vereth](npcs/Tazna-Bel-Vereth.md) – Kryn-Verbündete der Gruppe
+- [Kharne](17-SC-Kharne.md) – ehemaliger SC, mit Taz’na unterwegs nach Bazzoxan; Dossier `17`
 - [Biz’nuk und Tiz’nuk](npcs/Biznuk-und-Tiznuk.md) – Wachen der Aurora Watch
 - [Vurelis Xol’Daeth](npcs/Vurelis-Xol-Daeth.md) – Luxon-Ansprechpartner in Jigow
 - [Ilyrra Vellisar](npcs/Ilyrra-Vellisar.md) – Arkanistin der Krone, teleportierte die Gruppe nach Nicodranas
@@ -91,7 +92,7 @@ Vorsorglich angelegt, weil sie eine übernommene Fraktion oder einen Ort anführ
 
 # Dokumentgrenzen
 
-- SCs und ehemalige SCs mit eigenem Dossier (`12`–`18`) werden hier nicht dupliziert; Ryxxar steht in [`18-SC-Ryxxar.md`](18-SC-Ryxxar.md).
+- SCs und ehemalige SCs mit eigenem Dossier (`12`–`18`) werden hier nicht dupliziert. Ein ehemaliger SC, der als NPC in der Welt bleibt, bekommt oben nur eine Verweiszeile auf sein SC-Dossier (Kharne → `17`).
 - Offizielle NPCs ohne konkrete Frozen-Sick-Relevanz werden nicht vorsorglich aufgenommen.
 - Konkrete zukünftige Szenen und offene Entscheidungen gehören in `CURRENT_WORK.md` / `sessions/`.
 - Vollständige Lighttrapper-Charakterwahrheit gehört in [`19-Folker-Lighttrapper-Backstory.md`](19-Folker-Lighttrapper-Backstory.md).
