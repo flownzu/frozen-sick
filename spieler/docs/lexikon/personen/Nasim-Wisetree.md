@@ -11,5 +11,5 @@
 
 - Im Resonatorraum der [Halls of Erudition](../orte/Zadash.md) in [Zadash](../orte/Zadash.md) wartete er bereits auf die Gruppe, zusammen mit Crimson Helmed Horrors. Er erkannte [Nym](../gruppe/Nym-Lueltar.md) sofort.
 - Er legte offen, was er [Alia](../gruppe/Alia.md) aufgetragen hatte, um die Gruppe gegeneinander auszuspielen.
-- Die Gruppe besiegte ihn. Mit seinem Fall setzte ein Notfallmechanismus seiner Ausrüstung den Resonator in kritische Instabilität.
+- Die Gruppe besiegte ihn; er ist tot. Mit seinem Fall setzte ein Notfallmechanismus seiner Ausrüstung den Resonator in kritische Instabilität.
 - Später meldete sich [Folker Lighttrapper](Folker-Lighttrapper.md) über einen Kommunikationsfokus, den Nasim zurückgelassen hatte.
