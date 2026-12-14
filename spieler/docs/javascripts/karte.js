@@ -25,6 +25,67 @@
   function lexikonUrl(path, anker) {
     return ROOT + "lexikon/" + path + "/" + (anker ? "#" + anker : "");
   }
+  // Glossary info in popups: loads the chronicle page of the entry and shows its
+  // tagline and one section (the anchored one, otherwise the first). Kept per page.
+  var seiten = {};
+  function lexikonSeite(path) {
+    var url = lexikonUrl(path);
+    if (!seiten[url]) {
+      seiten[url] = fetch(url, { credentials: "same-origin" })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(function (html) { return new DOMParser().parseFromString(html, "text/html"); });
+    }
+    return seiten[url];
+  }
+  function lexikonAuszug(path, anker) {
+    var url = lexikonUrl(path);
+    return lexikonSeite(path).then(function (doc) {
+      var art = doc.querySelector(".md-content .md-typeset") || doc.body;
+      art.querySelectorAll(".headerlink").forEach(function (a) { a.remove(); });
+      art.querySelectorAll("a[href]").forEach(function (a) {
+        a.setAttribute("href", new URL(a.getAttribute("href"), url).href);
+      });
+      var out = "";
+      var h1 = art.querySelector("h1");
+      var tag = h1 && h1.nextElementSibling;
+      if (tag && tag.tagName === "P") out += '<p class="karte-tagline">' + tag.innerHTML + "</p>";
+      var h2s = Array.prototype.slice.call(art.querySelectorAll("h2"));
+      var h2 = (anker && h2s.filter(function (h) { return h.id === anker; })[0]) || h2s[0];
+      if (h2) {
+        out += '<p class="karte-abschnitt">' + h2.textContent + "</p>";
+        for (var n = h2.nextElementSibling; n && !/^H[12]$/.test(n.tagName); n = n.nextElementSibling) {
+          var c = n.cloneNode(true);
+          if (c.tagName === "UL" || c.tagName === "OL") {
+            var items = c.querySelectorAll(":scope > li");
+            for (var i = 3; i < items.length; i++) items[i].remove();
+            out += c.outerHTML;
+            if (items.length > 3) out += '<p class="karte-art">…</p>';
+            break;
+          }
+          out += c.outerHTML;
+          if (c.tagName === "P") break;
+        }
+      }
+      return out;
+    });
+  }
+  // Popup with glossary info: "kopf" above, "fuss" below the excerpt.
+  function infoPopup(layer, path, anker, kopf, fuss, opts) {
+    var link = '<p class="karte-mehr"><a href="' + lexikonUrl(path, anker) + '">Mehr im Lexikon →</a></p>';
+    var geladen = false;
+    layer.bindPopup(kopf + fuss + '<div class="karte-info karte-art">Lädt …</div>' + link,
+      L.extend({ minWidth: 260, maxWidth: 340, maxHeight: 300, autoPanPadding: [20, 20] }, opts));
+    layer.on("popupopen", function (e) {
+      if (geladen) return;
+      lexikonAuszug(path, anker).then(function (info) {
+        geladen = true;
+        e.popup.setContent(kopf + '<div class="karte-info">' + info + "</div>" + fuss + link);
+      }, function () {
+        e.popup.setContent(kopf + fuss + link);
+      });
+    });
+  }
+
   function kapitelListe(nums) {
     return '<ul class="karte-kapitel">' + nums.map(function (n) {
       return '<li><a href="' + recapUrl(n) + '"><span class="karte-nr">' + n + "</span> " +
@@ -61,31 +122,39 @@
   // --- Regions -------------------------------------------------------------
   var regionen = L.layerGroup();
   D.REGIONEN.forEach(function (r) {
-    var html = r.lexikon
-      ? '<a href="' + lexikonUrl(r.lexikon) + '">' + esc(r.name) + "</a>"
-      : esc(r.name);
-    L.marker(ll(r.x, r.y), {
-      icon: L.divIcon({ className: "karte-region", html: html, iconSize: null }),
+    var m = L.marker(ll(r.x, r.y), {
+      icon: L.divIcon({
+        className: "karte-region" + (r.lexikon ? " karte-region-lexikon" : ""),
+        html: "<span>" + esc(r.name) + "</span>",
+        iconSize: null
+      }),
+      interactive: !!r.lexikon,
       keyboard: false
-    }).addTo(regionen);
+    });
+    if (r.lexikon) infoPopup(m, r.lexikon, null, "<h3>" + esc(r.name) + "</h3>", "");
+    m.addTo(regionen);
   });
 
   // --- Settlements -------------------------------------------------------------
   var orteMitSchauplatz = {};
   D.SCHAUPLAETZE.forEach(function (o) { orteMitSchauplatz[o.name] = true; });
   var staedte = L.layerGroup();
+  var staedteMarker = {};
   D.STAEDTE.forEach(function (s) {
     var name = s[0];
     if (orteMitSchauplatz[name]) return; // drawn as a place of play
     var lex = D.LEXIKON_ORTE[name];
-    var html = "<h3>" + esc(name) + '</h3><p class="karte-art">' + esc(s[3]) + "</p>" +
-      (lex ? '<p><a href="' + lexikonUrl(lex) + '">Im Lexikon →</a></p>' : "");
-    L.circleMarker(ll(s[1], s[2]), {
+    var kopf = "<h3>" + esc(name) + '</h3><p class="karte-art">' + esc(s[3]) + "</p>";
+    var m = L.circleMarker(ll(s[1], s[2]), {
       radius: 4, weight: 1.5, color: "#3b2f22", fillColor: "#f4ead2", fillOpacity: 1,
       className: lex ? "karte-stadt karte-stadt-lexikon" : "karte-stadt"
     }).bindTooltip(esc(name), {
       permanent: true, direction: "right", offset: [6, 0], className: "karte-stadt-label"
-    }).bindPopup(html).addTo(staedte);
+    });
+    if (lex) infoPopup(m, lex, null, kopf, "");
+    else m.bindPopup(kopf);
+    m.addTo(staedte);
+    staedteMarker[slug(name)] = m;
   });
 
   // --- Route ---------------------------------------------------------------
@@ -107,10 +176,9 @@
   // --- Places of play ------------------------------------------------------------
   var schauplaetze = L.layerGroup();
   var orte = D.SCHAUPLAETZE.map(function (o) {
-    var lexLink = '<p><a href="' + lexikonUrl(o.lexikon, o.anker) + '">Im Lexikon →</a></p>';
-    var html = "<h3>" + esc(o.name) + "</h3>" +
+    var kopf = "<h3>" + esc(o.name) + "</h3>" +
       (o.zusatz ? '<p class="karte-art">' + esc(o.zusatz) + "</p>" : "") +
-      '<p class="karte-hier">Hier gespielt:</p>' + kapitelListe(o.schauplatz) + lexLink;
+      '<p class="karte-hier">Hier gespielt:</p>' + kapitelListe(o.schauplatz);
     var marker;
     if (o.bereich) {
       marker = L.marker(ll(o.x, o.y), {
@@ -132,7 +200,8 @@
         riseOnHover: true
       });
     }
-    marker.bindPopup(html, { minWidth: 240, maxHeight: 260, autoPanPadding: [20, 20] }).addTo(schauplaetze);
+    infoPopup(marker, o.lexikon, o.anker, kopf, "");
+    marker.addTo(schauplaetze);
     return { daten: o, layer: marker };
   });
 
@@ -231,7 +300,8 @@
     m = location.hash.match(/^#ort-(.+)$/);
     if (m) {
       var o = orte.filter(function (o) { return slug(o.daten.name) === m[1]; })[0];
-      if (o) { map.setView(o.layer.getLatLng(), 0.5, { animate: false }); o.layer.openPopup(); }
+      var layer = o ? o.layer : staedteMarker[m[1]];
+      if (layer) { map.setView(layer.getLatLng(), 0.5, { animate: false }); layer.openPopup(); }
     }
   }
   zoomKlasse();
