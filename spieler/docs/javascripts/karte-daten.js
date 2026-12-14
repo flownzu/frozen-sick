@@ -31,7 +31,7 @@ window.KARTE = {
   SCHAUPLAETZE: [
     { name: "Palebank Village", x: 1222, y: 308, lexikon: "orte/Palebank-Village", schauplatz: [1] },
     { name: "Eiselcross", x: 850, y: 150, lexikon: "orte/Eiselcross", schauplatz: [2], bereich: true, zusatz: "Salsvault" },
-    { name: "Syrinlya", x: 1024, y: 241, lexikon: "orte/Eiselcross", anker: "syrinlya", schauplatz: [3] },
+    { name: "Syrinlya", x: 1024, y: 241, lexikon: "orte/Eiselcross", anker: "syrinlya", schauplatz: [2, 3] },
     { name: "Graukiel", x: 1588, y: 566, lexikon: "orte/Graukiel", schauplatz: [4] },
     { name: "Jigow", x: 1399, y: 708, lexikon: "orte/Jigow", schauplatz: [5] },
     { name: "Rosohna", x: 1491, y: 879, lexikon: "orte/Rosohna", schauplatz: [6, 7, 8, 14, 15, 16, 17, 18] },
@@ -43,9 +43,9 @@ window.KARTE = {
 
   // Journey in playing order. art: see (ship), land, tief (underground), teleport.
   ROUTE: [
-    { kapitel: [2], art: "see", punkte: [[1222, 308], [1228, 285], [1205, 255], [1175, 208], [1120, 202], [1075, 230], [1035, 280], [980, 302], [930, 308]] },
-    { kapitel: [2], art: "land", punkte: [[930, 308], [885, 245], [850, 150]] },
-    { kapitel: [3], art: "see", punkte: [[930, 308], [985, 302], [1030, 274], [1040, 252], [1024, 241]] },
+    { kapitel: [2], art: "see", punkte: [[1222, 308], [1228, 285], [1205, 255], [1175, 208], [1120, 202], [1065, 222], [1024, 241]] },
+    { kapitel: [2], art: "land", punkte: [[1024, 241], [962, 222], [900, 186], [850, 150]] },
+    { kapitel: [3], art: "land", punkte: [[850, 150], [907, 198], [966, 234], [1024, 241]] },
     { kapitel: [3, 4], art: "see", punkte: [[1024, 241], [1045, 228], [1090, 200], [1160, 188], [1240, 205], [1330, 245], [1515, 285], [1532, 430], [1560, 510], [1588, 540], [1588, 566]] },
     { kapitel: [5], art: "see", punkte: [[1588, 566], [1560, 572], [1530, 600], [1470, 650], [1418, 695], [1399, 708]] },
     { kapitel: [6], art: "land", punkte: [[1399, 708], [1410, 780], [1450, 840], [1491, 879]] },
