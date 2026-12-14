@@ -102,13 +102,21 @@ Die Gruppe wird innerhalb der Kryn-Politik zu einem handelnden Faktor. Die [Brig
 
 Aus Vermutungen wird belastbare Beweislage. Die Gruppe infiltriert die [Halls of Erudition](orte/Zadash.md), besiegt [Nasim](npcs/Nasim-Wisetree.md), entdeckt den gefangenen Beacon, befreit [Quorra](npcs/Vaeril-Quorra.md) und sichert Forschungsdaten.
 
-## Akt V – Rückkehr nach Rosohna / Wahrheit unter Druck
+## Akt V – Rückkehr nach Rosohna / Wahrheit unter Druck – ABGESCHLOSSEN
 
-Funktion dieses Akts: [Quorra](npcs/Vaeril-Quorra.md), die Zadash-Beweise und [Esseks](npcs/Essek-Thelyss.md) Befehl bringen den Konflikt zurück in die [Kryn Dynasty](fraktionen/Kryn-Dynasty.md). Die Gruppe muss nicht nur herausfinden, was wahr ist, sondern verhindern, dass Zeuge und Beweise politisch verschwinden oder von einer einzelnen Partei kontrolliert werden.
+Abgeschlossen mit „Der Morgen danach“ (DM, 14.12.2026): Essek ist entlarvt und in Haft, Ryxxar gerettet, Quorra bei der Bright Queen. Ursprüngliche Funktion: [Quorra](npcs/Vaeril-Quorra.md), die Zadash-Beweise und [Esseks](npcs/Essek-Thelyss.md) Befehl bringen den Konflikt zurück in die [Kryn Dynasty](fraktionen/Kryn-Dynasty.md). Die Gruppe muss nicht nur herausfinden, was wahr ist, sondern verhindern, dass Zeuge und Beweise politisch verschwinden oder von einer einzelnen Partei kontrolliert werden.
 
 Naheliegende Knoten sind Quorra, Essek, die [Bright Queen](npcs/Leylas-Kryn.md), die Beweissicherung sowie [Ryxxars](18-SC-Ryxxar.md) Untersuchungen unter [Rosohna](orte/Rosohna.md). Wie stark diese Linien miteinander kollidieren und welche davon jetzt schon aufgelöst werden, ist offen.
 
 Der Akt soll keine bestimmte Enthüllung oder politische Entscheidung erzwingen. Seine konkrete Entwicklung entsteht aus den Reaktionen der Gruppe und der beteiligten Kryn-Akteure.
+
+## Akt VI – Die Spur des Beacons
+
+Beschlossen vom DM am 14.12.2026; beginnt mit der Ankunft in [Nicodranas](orte/Nicodranas.md) (18. Fessuran 835 PD).
+
+Funktion dieses Akts: Die Gruppe folgt im Auftrag der [Bright Queen](npcs/Leylas-Kryn.md) der Spur des Beacons, den die [Assembly](fraktionen/Cerberus-Assembly.md) besaß, über [Esseks](npcs/Essek-Thelyss.md) Mittelsmann [Ignazio Ostriani](npcs/Ignazio-Ostriani.md) aus der Dynasty hinaus. Die Leitfrage verschiebt sich von „Wer in Rosohna hat [VESTRIS](10-Projekt-VESTRIS-Dossier.md) ermöglicht?“ zu „Wo ist der Beacon, und wer steht hinter Ostriani?“. Der zweite Auftrag der Bright Queen, herauszufinden, wer das Attentat auf [Dwendal](npcs/Bertrand-Dwendal.md) verübt hat, läuft parallel.
+
+Das übergeordnete Ziel bleibt: verhindern, dass die Assembly mit VESTRIS eine einsatzfähige Waffe baut. Wie weit die Spur reicht (Eiselcross, [Lighttrapper](19-Folker-Lighttrapper-Backstory.md)) und in welcher Reihenfolge, ist offen. Konkrete Planung des Nicodranas-Arcs: `CURRENT_WORK.md`.
 
 ## Stufenaufstieg nach Meilensteinen
 
@@ -116,6 +124,7 @@ Die Gruppe steigt nicht über XP auf, sondern wenn ein Akt oder ein großer Arc 
 
 - **Stufe 6:** nach dem Sieg über [Nasim](npcs/Nasim-Wisetree.md) in Akt IV (gespielt).
 - **Stufe 7:** zum Abschluss von Akt V, wenn die Gruppe [Ryxxar](18-SC-Ryxxar.md) gerettet hat; am Ende der Session, nicht mitten im Spieltag (DM, 07.11.2026). Gespielt (19.11.2026).
+- **Stufe 8:** in Akt VI, sobald die Gruppe den Beacon gefunden oder sichergestellt hat (DM, 14.12.2026).
 
 ## Späterer Horizont – Lighttrapper und Phase V
 

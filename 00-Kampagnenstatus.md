@@ -20,7 +20,7 @@ Die Gruppe ist am Mittag des 18. Fessuran per Teleport in [Nicodranas](orte/Nico
 
 ## Aktueller Akt
 
-Akt V – Rückkehr nach [Rosohna](orte/Rosohna.md) / Wahrheit unter Druck. Ryxxar ist zurück, Essek verhört, und die Gruppe folgt in [Nicodranas](orte/Nicodranas.md) Esseks Spur zu Ostriani. Ob damit ein neuer Akt beginnt, ist im Masterplan noch nicht festgelegt.
+Akt VI – Die Spur des Beacons (seit der Ankunft in [Nicodranas](orte/Nicodranas.md), 18. Fessuran). Die Gruppe folgt Esseks Spur zu [Ostriani](npcs/Ignazio-Ostriani.md). Akt V ist abgeschlossen; Definition im Masterplan.
 
 ## Unmittelbar letzter gespielter Stand
 

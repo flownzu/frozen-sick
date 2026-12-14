@@ -14,8 +14,6 @@
 - **Sprengstoff für Ryxxar:** kleiner brauner Sack mit 15 bis 20 faustgroßen Beuteln Pulver. Spielwerte legt der DM noch fest.
 - **Truhe auf dem Lagerboden** (improvisierte Prep, nicht beschrieben): Zeichen der Krone am Schloss, verrottetes Leinen. Kann in der nächsten Session noch kommen oder entfallen.
 - **Liora und Quorra:** Leylas’ Angebot zur Befragung ist offen; durch die Abreise vorerst nicht einlösbar.
-- **Akt-Struktur:** Ob mit Nicodranas ein neuer Akt beginnt, ist im Masterplan noch nicht festgelegt.
-
 ### Vorgemerkt
 
 - **Malrik:** Teclis hat nicht geantwortet. Laut Prep fragt Malrik in sieben Tagen erneut (etwa 24. Fessuran): „Verstanden. Ich frage in sieben Tagen erneut. Bis dahin: Vertraut nicht jedem am Hof.“ Treffen mit Malrik und Leylas’ Reaktion auf einen lebenden [Dwendal](npcs/Bertrand-Dwendal.md) erst nach Teclis’ tatsächlicher Antwort planen.
