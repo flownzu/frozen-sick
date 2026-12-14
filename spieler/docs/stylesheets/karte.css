@@ -1,0 +1,186 @@
+/* Interactive map (karte.md), behaviour in javascripts/karte.js. */
+/* The map page uses more of the screen width. */
+body:has(#karte) .md-grid { max-width: 96rem; }
+#karte {
+  height: calc(100vh - 14rem);
+  min-height: 26rem;
+  margin: 0.6em 0 1em;
+  border-radius: 0.6em;
+  background: #d8d1bf;
+  box-shadow: 0 0.2em 1em rgba(0, 0, 0, 0.18);
+  font-family: var(--md-text-font-family, sans-serif);
+}
+
+/* Popups follow the page colours */
+#karte .leaflet-popup-content-wrapper,
+#karte .leaflet-popup-tip {
+  background: var(--md-default-bg-color);
+  color: var(--md-typeset-color);
+}
+#karte .leaflet-popup-content { margin: 0.9em 1.1em; font-size: 0.72rem; line-height: 1.45; }
+#karte .leaflet-popup-content h3 { margin: 0 0 0.2em; font-size: 0.95rem; font-weight: 700; }
+#karte .leaflet-popup-content p { margin: 0.3em 0; }
+#karte .leaflet-popup-content a { color: var(--md-accent-fg-color); }
+#karte .karte-art { opacity: 0.7; font-style: italic; }
+#karte .karte-hier { font-weight: 700; margin-top: 0.6em; }
+#karte ul.karte-kapitel { list-style: none; margin: 0.2em 0 0.5em; padding: 0; }
+#karte ul.karte-kapitel li { margin: 0.25em 0; }
+.karte-nr {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 0.3em;
+  border-radius: 0.6em;
+  background: var(--md-accent-fg-color--transparent);
+  font-size: 0.85em;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Settlements: dots always, names only when zoomed in */
+.karte-stadt-label {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  color: #2b2116;
+  font-size: 11px;
+  font-weight: 600;
+  text-shadow: 0 0 3px #f4ead2, 0 0 3px #f4ead2, 0 0 2px #f4ead2;
+  display: none;
+}
+.karte-stadt-label::before { display: none; }
+#karte.karte-nah .karte-stadt-label { display: block; }
+#karte.karte-auswahl .karte-stadt,
+#karte.karte-auswahl .karte-stadt-label { opacity: 0.35; }
+
+/* Places of play */
+.karte-ort { overflow: visible; }
+.karte-ort-punkt {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #c8102e;
+  border: 3px solid #fff6dc;
+  box-shadow: 0 0 0 1.5px #5a0a14, 0 2px 6px rgba(0, 0, 0, 0.45);
+  transition: transform 0.15s ease;
+}
+.karte-ort:hover .karte-ort-punkt { transform: scale(1.25); }
+.karte-ort-name,
+.karte-bereich span {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  padding: 0.1em 0.45em;
+  border-radius: 0.35em;
+  background: rgba(255, 246, 220, 0.92);
+  color: #3a0a10;
+  font-size: 12.5px;
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+.karte-bereich { overflow: visible; }
+.karte-bereich span {
+  left: 0;
+  transform: translate(-50%, -50%);
+  font-style: italic;
+  border: 1.5px dashed #8a1626;
+  cursor: pointer;
+}
+.karte-gedimmt { opacity: 0.25; }
+
+/* Regions */
+.karte-region { overflow: visible; }
+.karte-region a,
+.karte-region {
+  white-space: nowrap;
+  color: #234e52 !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  opacity: 0.85;
+  text-transform: uppercase;
+  text-shadow: 0 0 4px #efe6cf, 0 0 4px #efe6cf;
+  text-decoration: none;
+  transform: translate(-50%, -50%);
+}
+.karte-region a:hover { text-decoration: underline; }
+
+/* Chapter list */
+.karte-leiste {
+  width: 15rem;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--md-default-bg-color);
+  color: var(--md-typeset-color);
+  border-radius: 0.5em;
+  box-shadow: 0 0.2em 0.8em rgba(0, 0, 0, 0.3);
+  font-size: 0.62rem;
+  overflow: hidden;
+}
+.karte-leiste button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+.karte-leiste-kopf {
+  padding: 0.6em 0.9em;
+  font-weight: 700 !important;
+  font-size: 0.8rem !important;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest) !important;
+}
+.karte-leiste-kopf span { float: right; transition: transform 0.15s ease; }
+.karte-leiste.zu .karte-leiste-kopf span { transform: rotate(-90deg); }
+.karte-leiste.zu .karte-leiste-liste,
+.karte-leiste.zu .karte-alle { display: none; }
+.karte-leiste-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0.3em 0;
+  overflow-y: auto;
+}
+.karte-leiste-liste li {
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0 0.6em 0 0.4em;
+}
+.karte-leiste-liste li button { flex: 1; padding: 0.25em 0.3em; border-radius: 0.3em; }
+.karte-leiste-liste li button:hover { background: var(--md-default-fg-color--lightest); }
+.karte-leiste-liste li.aktiv button { background: var(--md-accent-fg-color--transparent); font-weight: 700; }
+.karte-lesen { color: var(--md-accent-fg-color) !important; font-size: 0.9em; white-space: nowrap; }
+.karte-alle {
+  padding: 0.55em 0.9em;
+  border-top: 1px solid var(--md-default-fg-color--lightest) !important;
+  color: var(--md-accent-fg-color) !important;
+  font-weight: 700;
+}
+
+/* Legend below the map */
+.karte-legende { display: flex; flex-wrap: wrap; gap: 0.4em 1.4em; font-size: 0.7rem; }
+.karte-legende span::before {
+  content: "";
+  display: inline-block;
+  width: 2.2em;
+  height: 0;
+  margin-right: 0.45em;
+  vertical-align: middle;
+  border-top: 3px solid;
+}
+.karte-legende .see::before { border-color: #1f5f8b; border-top-style: dashed; }
+.karte-legende .land::before { border-color: #8b2e1f; }
+.karte-legende .tief::before { border-color: #5b3a78; border-top-style: dotted; }
+.karte-legende .teleport::before { border-color: #b8860b; border-top-style: dotted; border-top-width: 2px; }
+.karte-legende .ort::before {
+  width: 0.75em;
+  height: 0.75em;
+  border: 2px solid #fff6dc;
+  border-radius: 50%;
+  background: #c8102e;
+  box-shadow: 0 0 0 1px #5a0a14;
+}

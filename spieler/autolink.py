@@ -1,5 +1,5 @@
 # Links every mention of each glossary (Lexikon) entry in docs/ (DM, 22.11.2026).
-# Skips headings, existing links and a page's own entry. Idempotent: linked text is not linked again.
+# Skips headings, raw HTML lines, existing links and a page's own entry. Idempotent: linked text is not linked again.
 # Add new glossary entries to ALIASES (longest spelling first).
 import os, re, pathlib
 
@@ -125,7 +125,7 @@ def autolink(page: pathlib.Path) -> bool:
     lines = page.read_text(encoding="utf-8").split("\n")
     changed = False
     for i, line in enumerate(lines):
-        if line.startswith("#"):
+        if line.startswith("#") or line.lstrip().startswith("<"):  # headings, raw HTML
             continue
         for target, alias in PAIRS:
             if target == rel_page:

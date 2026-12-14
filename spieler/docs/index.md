@@ -13,5 +13,6 @@ Zuletzt: [Der Morgen danach](recap/18-Der-Morgen-danach.md)
 ## Zum Nachlesen
 
 - **[Recap](recap/01-Palebank-Village-und-Frozen-Sick.md)**: alle bisherigen Abende in Reihenfolge, von [Palebank](lexikon/orte/Palebank-Village.md) bis heute
+- **[Karte](karte.md)**: [Wildemount](lexikon/orte/Wildemount.md) mit allen Orten, an denen ihr wart, und eurem Weg; ein Klick auf einen Ort führt zu den Kapiteln, die dort spielen
 - **[Lexikon](lexikon/index.md)**: Orte, Fraktionen, Glaube und Personen, so wie eure Charaktere sie kennen
 - **[Regeln 2024](regeln/index.md)**: was sich mit den Regeln von 2024 am Tisch ändert
