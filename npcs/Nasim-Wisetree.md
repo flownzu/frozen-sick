@@ -10,7 +10,7 @@
 | **Fraktion** | [Volstrucker](../fraktionen/Volstrucker.md) ([Cerberus Assembly](../fraktionen/Cerberus-Assembly.md)) |
 | **Rolle** | Volstrucker und operative Sicherheitsfigur der VESTRIS-Phase IV; direkter persönlicher Gegenspieler [Nyms](../12-SC-Nym-Lueltar.md). |
 | **Wesen** | Heimtückisch, diszipliniert und skrupellos. |
-| **Status** | Im Resonatorraum von der Gruppe besiegt; ein endgültiger Todesstatus ist im gespielten Recap nicht ausdrücklich festgelegt. |
+| **Status** | **Tot** (DM, 14.12.2026). Im Resonatorraum von der Gruppe besiegt. |
 
 ## Notizen
 

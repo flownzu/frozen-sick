@@ -74,7 +74,7 @@ Wer zuletzt eine eigene Szene oder Entscheidung von Gewicht hatte. Bei sechs Spi
 ## Zadash / Halls of Erudition
 
 - Die Gruppe infiltrierte die [Halls of Erudition](orte/Zadash.md).
-- [Nasim Wisetree](npcs/Nasim-Wisetree.md) wurde im Resonatorraum besiegt.
+- [Nasim Wisetree](npcs/Nasim-Wisetree.md) wurde im Resonatorraum besiegt und ist tot.
 - Der Resonator enthielt einen gefangenen [Luxon Beacon](artefakte/Luxon-Beacons.md).
 - [Teclis](16-SC-Teclis-Aenerion.md) wurde durch das Fractured Eye of Ioun dauerhaft verändert.
 - Das Phasenlabor manifestierte sich.
