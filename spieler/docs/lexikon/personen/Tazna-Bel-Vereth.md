@@ -15,3 +15,4 @@
 - Dort erfuhr sie vom [Luxon Beacon](../themen/Luxon-Beacons.md) in [Zadash](../orte/Zadash.md) und erzählte der Gruppe von [Ryxxars](../gruppe/Ryxxar.md) Verschwinden.
 - Sie erwirkte die Audienz bei der [Bright Queen](Leylas-Kryn.md) und führte die Gruppe mit [Quorra](Vaeril-Quorra.md) zur [Lucid Bastion](../orte/Rosohna.md).
 - Von [Ryxxars](../gruppe/Ryxxar.md) Warnung vor [Essek](Essek-Thelyss.md) hat die Gruppe ihr nichts erzählt.
+- Am Morgen nach [Ryxxars](../gruppe/Ryxxar.md) Rettung schickte die [Bright Queen](Leylas-Kryn.md) sie nach [Bazzoxan](../orte/Bazzoxan.md); [Kharne](../gruppe/Kharne.md) begleitet sie.

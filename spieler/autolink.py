@@ -111,6 +111,8 @@ ALIASES = {
     "lexikon/personen/Allura-Vysoren.md": ["Allura Vysoren", "Allura"],
     "lexikon/personen/Imathan-Talviel.md": ["Imathan Talviel", "Imathan"],
     "lexikon/personen/Simone-Fruunast.md": ["Simone Fruunast"],
+    "lexikon/personen/Ignazio-Ostriani.md": ["Ignazio Ostriani", "Ostriani"],
+    "lexikon/personen/Ilyrra-Vellisar.md": ["Ilyrra Vellisar", "Ilyrra"],
 }
 
 LINK = re.compile(r"\[[^\]]*\]\([^)]*\)")

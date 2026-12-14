@@ -6,9 +6,9 @@ Hier steht, was eure Charaktere bisher erlebt und erfahren haben. Nicht mehr und
 
 ## Wo ihr gerade steht
 
-Ihr verbringt die Nacht in der [Lucid Bastion](lexikon/orte/Rosohna.md) in [Rosohna](lexikon/orte/Rosohna.md), der Hauptstadt der [Kryn Dynasty](lexikon/fraktionen/Kryn-Dynasty.md). [Ryxxar](lexikon/gruppe/Ryxxar.md) habt ihr aus der Phasenkapsel unter der Stadt geholt; er ist noch bewusstlos. [Essek Thelyss](lexikon/personen/Essek-Thelyss.md) ist verhaftet, [Vaeril Quorra](lexikon/personen/Vaeril-Quorra.md) in der Obhut der [Bright Queen](lexikon/personen/Leylas-Kryn.md). Morgen will [Leylas](lexikon/personen/Leylas-Kryn.md) entscheiden, wie es weitergeht.
+Ihr seid am Mittag des 18. Fessuran per Teleport in [Nicodranas](lexikon/orte/Nicodranas.md) angekommen, auf einem Lagerboden über einer Seilerei am Hafen. Ihr sucht [Ignazio Ostriani](lexikon/personen/Ignazio-Ostriani.md), über den [Essek](lexikon/personen/Essek-Thelyss.md) mit der [Assembly](lexikon/fraktionen/Cerberus-Assembly.md) verkehrte, und habt von der [Bright Queen](lexikon/personen/Leylas-Kryn.md) zwei Aufgaben: den [Beacon](lexikon/themen/Luxon-Beacons.md) aus [Zadash](lexikon/orte/Zadash.md) sicherzustellen und herauszufinden, wer das Attentat auf König [Dwendal](lexikon/personen/Bertrand-Dwendal.md) verübt hat. [Kharne](lexikon/gruppe/Kharne.md) ist mit [Taz’na](lexikon/personen/Tazna-Bel-Vereth.md) nach [Bazzoxan](lexikon/orte/Bazzoxan.md) unterwegs. [Essek](lexikon/personen/Essek-Thelyss.md) sitzt in [Rosohna](lexikon/orte/Rosohna.md) in Haft.
 
-Zuletzt: [Die Audienz und die Phasenkapsel](recap/17-Die-Audienz-und-die-Phasenkapsel.md)
+Zuletzt: [Der Morgen danach](recap/18-Der-Morgen-danach.md)
 
 ## Zum Nachlesen
 

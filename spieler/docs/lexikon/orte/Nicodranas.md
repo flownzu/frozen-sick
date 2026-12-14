@@ -10,3 +10,8 @@
 - **Der Open Quay**, ein Teil des Hafens, gehört nicht dem [Concord](../fraktionen/Clovis-Concord.md), sondern **[Yussa Errenis](../personen/Yussa-Errenis.md)**, einem uralten Magier. Er lebt zurückgezogen im Turm Tidepeak und lässt seine Geschäfte von seinem Assistenten führen.
 - Die [Zhelezo](../fraktionen/Zhelezo.md) halten als Stadtwache Ordnung.
 - Wer länger als fünfzehn Tage in der Stadt Geschäfte machen will, braucht eine Genehmigung einer Compass Lodge.
+
+## Was die Gruppe hier erlebt hat
+
+- Am 18. Fessuran gegen Mittag brachte [Ilyrra Vellisar](../personen/Ilyrra-Vellisar.md) die Gruppe per Teleport aus [Rosohna](Rosohna.md) hierher, auf einen staubigen Lagerboden über einer Seilerei am Ostende des Hafens.
+- Hier führt [Ignazio Ostriani](../personen/Ignazio-Ostriani.md) sein Handelshaus, [Esseks](../personen/Essek-Thelyss.md) Mittelsmann zur [Assembly](../fraktionen/Cerberus-Assembly.md).

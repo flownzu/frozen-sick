@@ -23,3 +23,7 @@
 
 - Sein Notizbuch belegt, dass er Phase III von [Projekt VESTRIS](../themen/Projekt-VESTRIS.md) unter [Rosohna](../orte/Rosohna.md) ermöglicht hat. Er ist der lokale Berater, den [Lioras](../gruppe/Liora.md) Akten ohne Namen erwähnen.
 - Er wollte fliehen. Was er mit „zurückholen“ meint, weiß die Gruppe nicht.
+- Am Morgen danach blieb er auf Anordnung der [Bright Queen](Leylas-Kryn.md) geheim in Haft in der [Lucid Bastion](../orte/Rosohna.md); für den Hof ist er in Klausur.
+- Unter *Zone of Truth* sagte er: Er bereut, einen Verrat dieses Ausmaßes habe er nicht geplant. Er wollte mehr über den [Luxon](../religion/Luxon.md) erfahren und glaubte, die [Assembly](../fraktionen/Cerberus-Assembly.md) im Zaum halten zu können, obwohl sie einen [Beacon](../themen/Luxon-Beacons.md) besaß. Er habe allein gehandelt.
+- Dass die [Assembly](../fraktionen/Cerberus-Assembly.md) einen [Beacon](../themen/Luxon-Beacons.md) hatte, wusste er schon vor der Audienz, aber nicht wo. Mit der [Assembly](../fraktionen/Cerberus-Assembly.md) sprach er nie direkt; alles lief über [Ignazio Ostriani](Ignazio-Ostriani.md) in [Nicodranas](../orte/Nicodranas.md).
+- Die [Bright Queen](Leylas-Kryn.md) hat eine harte Strafe versprochen. Ihr Urteil steht aus.
