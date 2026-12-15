@@ -108,9 +108,11 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   color: #14110d;
   font-family: "Scaly Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   font-weight: 400;
-  font-size: max(8px, calc(9.5px * var(--karte-skala, 1)));
+  font-size: max(9.5px, calc(10px * var(--karte-skala, 1)));
   line-height: 1;
-  text-shadow: 0 0 2px #f3eddc, 0 0 2px #f3eddc, 0 0 3px #f3eddc, 0 0 4px #f3eddc;
+  /* Slightly thicker strokes and a tight light halo, like the printed names. */
+  -webkit-text-stroke: 0.3px #14110d;
+  text-shadow: 0 0 1px #f3eddc, 0 0 1px #f3eddc, 0 0 2px #f3eddc, 0 0 3px #f3eddc;
 }
 .karte-druck-rechts .karte-druck-name {
   left: max(11px, calc(3px * var(--karte-skala, 1) + 3px));
@@ -122,8 +124,6 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   bottom: max(10px, calc(3px * var(--karte-skala, 1) + 2px));
   transform: translateX(-50%);
 }
-.karte-druck:hover .karte-druck-name,
-.karte-bereich:hover span { text-decoration: underline; }
 .karte-bereich { overflow: visible; }
 .karte-bereich span {
   left: 0;
