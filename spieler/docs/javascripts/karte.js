@@ -190,6 +190,24 @@
     staedteMarker[slug(name)] = m;
   });
 
+  // Further places printed on the poster (ruins, mines, holy sites …).
+  D.ORTE_KARTE.forEach(function (o) {
+    var name = o[0];
+    var m = L.marker(ll(o[1], o[2]), {
+      icon: L.divIcon({ className: "karte-stadt", html: '<span class="karte-stadt-punkt"></span>', iconSize: [14, 14], iconAnchor: [7, 7] }),
+      title: name,
+      riseOnHover: true
+    });
+    m.bindPopup("<h3>" + esc(name) + '</h3><p class="karte-art">' + esc(o[3]) + "</p>" +
+      '<p class="karte-lage">' + esc(o[4]) + '</p><p class="karte-tagline">' + esc(o[5]) + "</p>",
+      { minWidth: 240, maxWidth: 340, autoPanPadding: [20, 20] });
+    m.addTo(staedte);
+    var f = namensfeld(o[6]);
+    anDenPunkt(f, m);
+    f.addTo(staedte);
+    staedteMarker[slug(name)] = m;
+  });
+
   // --- Route ---------------------------------------------------------------
   var ART = {
     see: { text: "Seereise", style: { color: "#1f5f8b", weight: 3, dashArray: "8 6" } },

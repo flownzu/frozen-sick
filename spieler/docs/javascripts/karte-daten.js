@@ -123,6 +123,36 @@ window.KARTE = {
     ["Zadash", 1028, 835, "Stadt"]
   ],
 
+  // Further places with a printed dot (ruins, mines, holy sites …):
+  // [name, x, y, kind, region, short text, name area [x0, y0, x1, y1]].
+  // Only general knowledge; where the knowledge base knows little, only location and kind.
+  ORTE_KARTE: [
+    ["Aeor Crash Site",  887, 176, "Ruine",  "Eiselcross",  "Hier liegen die Ruinen der fliegenden Stadt Aeor, die in der Calamity abstürzte. Seit kurzem graben Außenposten dort nach Relikten.",  [878, 177, 921, 196]],
+    ["Blooming Grove",  1140, 559, "Tempel",  "Greying Wildlands",  "Friedhof und Tempel der Wildmother im Savalirwood.",  [1106, 546, 1176, 556]],
+    ["Cinderrest Sanctum",  1275, 357, "Heiligtum",  "Greying Wildlands",  "Heiligtum in den Flotket Alps, nahe dem Vulkan Kravaraad.",  [1236, 360, 1322, 370]],
+    ["Deepriver Mine",  1450, 860, "Mine",  "Xhorhas",  "Mine am Rand des Vermaloc Wildwood, nordwestlich von Rosohna.",  [1410, 846, 1446, 865]],
+    ["Diver’s Grave",  449, 1127, "Ort",  "Lucidian Ocean",  "Stelle auf offener See südwestlich der Menagerie Coast.",  [419, 1130, 476, 1138]],
+    ["Dumaran",  1438, 949, "Festung",  "Xhorhas",  "Festung der Hobgoblins im Süden von Xhorhas, nicht unter der Kontrolle der Kryn Dynasty.",  [1417, 952, 1462, 962]],
+    ["Everplume",  441, 946, "Ort",  "Lucidian Ocean",  "Ort am Torrid Reef, westlich der Menagerie Coast.",  [415, 934, 463, 943]],
+    ["Fortress of the Dead Jarl",  895, 142, "Festung",  "Eiselcross",  "Verlassene Festung im Norden von Foren, der größten Insel von Eiselcross.",  [890, 128, 934, 156]],
+    ["Ghor Veles",  1574, 798, "Ruine",  "Blightshore",  "Ruinen in Blightshore, in die Flüchtlinge und Gesetzlose aus Xhorhas ziehen.",  [1564, 786, 1612, 795]],
+    ["Herathis Mines",  936, 878, "Minen",  "Marrow Valley",  "Minen am Rand des Cyrengreen Forest im Truscan Vale.",  [922, 880, 988, 890]],
+    ["Incanter’s Rest",  1534, 961, "Ort",  "Blightshore",  "Ort in Blightshore am Ostrand der Penumbra Range.",  [1500, 950, 1564, 959]],
+    ["Kravaraad",  1249, 344, "Vulkan",  "Greying Wildlands",  "Schneefreier Vulkan in den Flotket Alps. Dort soll eine Schmiede der Wildmother liegen.",  [1252, 339, 1301, 349]],
+    ["Mutalos",  844, 134, "Ort",  "Eiselcross",  "Ort im Norden von Foren, der größten Insel von Eiselcross.",  [826, 122, 864, 131]],
+    ["Mythburrow",  1449, 333, "Ort",  "Greying Wildlands",  "Ort im Osten der Flotket Alps.",  [1418, 336, 1474, 346]],
+    ["Olc Skerry",  1560, 658, "Insel",  "Blightshore",  "Kleine Insel vor der Westküste von Far Hharom.",  [1537, 647, 1590, 656]],
+    ["Rastum Den",  994, 570, "Lager",  "Zemni Fields",  "Lager des Empire in den Dunrock Mountains, in dem Kriegsgreifen gezüchtet und ausgebildet werden.",  [968, 558, 1022, 568]],
+    ["Ruins of Draconia",  1248, 1100, "Ruine",  "Xhorhas",  "Trümmer der schwebenden Städte Draconias über der Dreemoth Ravine. Die Chroma Conclave brachte sie 810–811 PD zum Absturz.",  [1226, 1078, 1264, 1098]],
+    ["Ruins of Molaesmyr",  1153, 490, "Ruine",  "Greying Wildlands",  "Ruinen der einstigen Hauptstadt eines mächtigen Elfenreichs im nördlichen Savalirwood. Eine Seuche vernichtete 585 PD Stadt und Wald; Überlebende gründeten Bysaes Tyl oder gingen nach Uthodurn.",  [1102, 482, 1151, 500]],
+    ["Ruins of Sepesca",  502, 788, "Ruine",  "Menagerie Coast",  "Ruinen im Nordwesten der Menagerie Coast, am Lushgut Forest.",  [483, 788, 521, 808]],
+    ["Ruins of Shattengrod",  900, 718, "Ruine",  "Zemni Fields",  "Früherer Steinbruch der Zwerge von Pride’s Call. Beim Abbau kam eine sehr alte Ruine zum Vorschein.",  [871, 696, 923, 714]],
+    ["The Miskath Pit",  1525, 1050, "Grube",  "Blightshore",  "Tiefe Grube im Süden von Blightshore.",  [1497, 1036, 1564, 1046]],
+    ["The Wuyun Gates",  1012, 1046, "Grenzfestung",  "Marrow Valley",  "Befestigter Pass des Empire in der Wuyun Gorge. Er bewacht den Übergang von der Menagerie Coast ins Marrow Valley.",  [999, 1018, 1023, 1041]],
+    ["Uraliss",  1306, 420, "Verlassener Hof",  "Greying Wildlands",  "Aufgegebener Hof Uthodurns am Ivory Lake.",  [1297, 423, 1324, 434]],
+    ["Vergesson Sanatorium",  1054, 551, "Sanatorium",  "Zemni Fields",  "Abgelegenes Sanatorium in den Dunrock Mountains, am Rand der Pearlbow Wilderness.",  [1032, 552, 1080, 571]]
+  ],
+
   // Where the poster prints each settlement name: [x0, y0, x1, y1] in pixels.
   // Found by comparing the labelled with the textless poster; a click there opens the place.
   NAMENSFELDER: {
