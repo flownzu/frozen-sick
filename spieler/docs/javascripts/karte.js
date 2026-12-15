@@ -131,6 +131,11 @@
   }
   map.fitBounds(LAND);
 
+  // Labels drawn in the poster's own style grow with the map like the printed ones.
+  function skala() { el.style.setProperty("--karte-skala", Math.pow(2, map.getZoom())); }
+  map.on("zoom", skala);
+  skala();
+
   // Invisible click area over a name printed on the poster.
   function namensfeld(f) {
     return L.rectangle(L.latLngBounds(ll(f[0] - 2, f[3] + 2), ll(f[2] + 2, f[1] - 2)), {
@@ -223,9 +228,7 @@
       marker = L.marker(ll(o.x, o.y), {
         icon: L.divIcon({
           className: "karte-ort",
-          // Names the poster prints already are not repeated.
-          html: '<span class="karte-ort-punkt"></span>' +
-            (stadt ? "" : '<span class="karte-ort-name">' + esc(o.name) + "</span>"),
+          html: '<span class="karte-ort-punkt"></span>',
           iconSize: [16, 16],
           iconAnchor: [8, 8]
         }),
@@ -235,9 +238,23 @@
     infoPopup(marker, o.lexikon, o.anker, kopf, "");
     marker.addTo(schauplaetze);
     if (stadt) {
+      // The poster prints the name already: click area over it.
       var f = namensfeld(D.NAMENSFELDER[o.name]);
       anDenPunkt(f, marker);
       f.addTo(schauplaetze);
+    } else if (!o.bereich) {
+      // Not on the poster: white dot and name drawn in its style, under the red marker.
+      var druck = L.marker(ll(o.x, o.y), {
+        icon: L.divIcon({
+          className: "karte-druck karte-druck-" + (o.beschriftung || "rechts"),
+          html: '<span class="karte-druck-punkt"></span><span class="karte-druck-name">' + esc(o.name) + "</span>",
+          iconSize: [0, 0]
+        }),
+        zIndexOffset: -1000,
+        keyboard: false
+      });
+      anDenPunkt(druck, marker);
+      druck.addTo(schauplaetze);
     }
     return { daten: o, layer: marker };
   });

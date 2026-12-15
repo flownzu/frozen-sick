@@ -77,27 +77,48 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   transition: transform 0.15s ease;
 }
 .karte-ort:hover .karte-ort-punkt { transform: scale(1.25); }
-.karte-ort-name,
+/* Places the poster does not know, drawn in its style: white dot with a dark rim,
+   black humanist sans with a light halo. Sizes in poster pixels × --karte-skala (2^zoom). */
+.karte-druck { overflow: visible; cursor: pointer; }
+.karte-druck-punkt {
+  position: absolute;
+  width: calc(4px * var(--karte-skala, 1));
+  height: calc(4px * var(--karte-skala, 1));
+  min-width: 5px;
+  min-height: 5px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #fff;
+  border: max(1px, calc(0.4px * var(--karte-skala, 1))) solid #1b1712;
+  box-sizing: border-box;
+}
+.karte-druck-name,
 .karte-bereich span {
   position: absolute;
-  left: 20px;
-  top: 50%;
-  transform: translateY(-50%);
   white-space: nowrap;
-  padding: 0.1em 0.45em;
-  border-radius: 0.35em;
-  background: rgba(255, 246, 220, 0.92);
-  color: #3a0a10;
-  font-size: 12.5px;
-  font-weight: 700;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+  color: #14110d;
+  font-family: "Myriad Pro", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 500;
+  font-size: max(8px, calc(9.5px * var(--karte-skala, 1)));
+  line-height: 1;
+  text-shadow: 0 0 2px #f3eddc, 0 0 2px #f3eddc, 0 0 3px #f3eddc, 0 0 4px #f3eddc;
 }
+.karte-druck-rechts .karte-druck-name {
+  left: max(11px, calc(3px * var(--karte-skala, 1) + 3px));
+  top: 0;
+  transform: translateY(-62%);
+}
+.karte-druck-oben .karte-druck-name {
+  left: 0;
+  bottom: max(10px, calc(3px * var(--karte-skala, 1) + 2px));
+  transform: translateX(-50%);
+}
+.karte-druck:hover .karte-druck-name,
+.karte-bereich:hover span { text-decoration: underline; }
 .karte-bereich { overflow: visible; }
 .karte-bereich span {
   left: 0;
   transform: translate(-50%, -50%);
-  font-style: italic;
-  border: 1.5px dashed #8a1626;
   cursor: pointer;
 }
 .karte-gedimmt { opacity: 0.25; }
@@ -205,6 +226,3 @@ body:has(#karte) .md-grid { max-width: 96rem; }
 }
 .karte-schalter.aus .karte-schalter-linie { opacity: 0.3; }
 
-
-/* No hairline gaps between tiles at fractional zoom levels */
-#karte .leaflet-tile-container img { width: 256.5px !important; height: 256.5px !important; }
