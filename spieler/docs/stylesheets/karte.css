@@ -107,12 +107,14 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   white-space: nowrap;
   color: #14110d;
   font-family: "Scaly Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  font-weight: 400;
+  font-weight: 700;
   font-size: max(9.5px, calc(10px * var(--karte-skala, 1)));
   line-height: 1;
-  /* Slightly thicker strokes and a tight light halo, like the printed names. */
-  -webkit-text-stroke: 0.3px #14110d;
-  text-shadow: 0 0 1px #f3eddc, 0 0 1px #f3eddc, 0 0 2px #f3eddc, 0 0 3px #f3eddc;
+  /* Like the printed names: a solid light outline drawn behind the letters,
+     plus a soft halo around it. */
+  -webkit-text-stroke: max(2.5px, calc(2.5px * var(--karte-skala, 1))) #ece8df;
+  paint-order: stroke fill;
+  text-shadow: 0 0 3px rgba(236, 232, 223, 0.9);
 }
 .karte-druck-rechts .karte-druck-name {
   left: max(11px, calc(3px * var(--karte-skala, 1) + 3px));
