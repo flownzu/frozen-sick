@@ -1,13 +1,13 @@
 /* Free remakes of the D&D fonts by Solbera, CC BY-SA 4.0 (assets/fonts/HERKUNFT.txt).
    Scaly Sans ≈ Scala Sans, the poster's place names; Nodesto ≈ Modesto Condensed. */
 @font-face { font-family: "Scaly Sans"; font-weight: 400; font-display: swap;
-  src: url("../assets/fonts/scaly-sans.woff2") format("woff2"); }
+  src: url("../assets/fonts/scaly-sans.woff") format("woff"); }
 @font-face { font-family: "Scaly Sans"; font-weight: 700; font-display: swap;
-  src: url("../assets/fonts/scaly-sans-bold.woff2") format("woff2"); }
+  src: url("../assets/fonts/scaly-sans-bold.woff") format("woff"); }
 @font-face { font-family: "Nodesto Caps Condensed"; font-weight: 400; font-display: swap;
-  src: url("../assets/fonts/nodesto-caps-condensed.woff2") format("woff2"); }
+  src: url("../assets/fonts/nodesto-caps-condensed.woff") format("woff"); }
 @font-face { font-family: "Nodesto Caps Condensed"; font-weight: 700; font-display: swap;
-  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff2") format("woff2"); }
+  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff") format("woff"); }
 
 /* Interactive map (karte.md), behaviour in javascripts/karte.js. */
 /* The map page uses more of the screen width. */

@@ -1,0 +1,63 @@
+/* Schriften der ganzen Chronik, angelehnt an den Satz der 5e-Bücher (2014).
+   Freie Nachbauten von Solbera, CC BY-SA 4.0, um fehlende Zeichen ergänzt:
+   siehe assets/fonts/HERKUNFT.txt.
+   Nodesto Caps Condensed  – Seitentitel, Kopfzeile, Reiter (wie die Zeitleiste)
+   Mr Eaves Small Caps     – Zwischenüberschriften
+   Bookinsanity            – Fließtext
+   Scaly Sans              – Navigation, Tabellen, Kästen, Bildunterschriften */
+@font-face { font-family: "Nodesto Caps Condensed"; font-weight: 700; font-display: swap;
+  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff") format("woff"); }
+@font-face { font-family: "Mr Eaves Small Caps"; font-weight: 400; font-display: swap;
+  src: url("../assets/fonts/mr-eaves-small-caps.woff") format("woff"); }
+@font-face { font-family: "Bookinsanity"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../assets/fonts/bookinsanity.woff") format("woff"); }
+@font-face { font-family: "Bookinsanity"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("../assets/fonts/bookinsanity-bold.woff") format("woff"); }
+@font-face { font-family: "Bookinsanity"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("../assets/fonts/bookinsanity-italic.woff") format("woff"); }
+@font-face { font-family: "Bookinsanity"; font-weight: 700; font-style: italic; font-display: swap;
+  src: url("../assets/fonts/bookinsanity-bold-italic.woff") format("woff"); }
+@font-face { font-family: "Scaly Sans"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../assets/fonts/scaly-sans.woff") format("woff"); }
+@font-face { font-family: "Scaly Sans"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("../assets/fonts/scaly-sans-bold.woff") format("woff"); }
+@font-face { font-family: "Scaly Sans"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("../assets/fonts/scaly-sans-italic.woff") format("woff"); }
+@font-face { font-family: "Scaly Sans"; font-weight: 700; font-style: italic; font-display: swap;
+  src: url("../assets/fonts/scaly-sans-bold-italic.woff") format("woff"); }
+
+:root {
+  --md-text-font: "Bookinsanity";
+  --fs-ueberschrift: #58180d;          /* das Rotbraun der Bücher */
+}
+[data-md-color-scheme="slate"] { --fs-ueberschrift: #e3a47f; }
+
+/* Fließtext: Bookinsanity ist kleiner im Schriftbild, daher etwas größer und luftiger. */
+.md-typeset { font-size: 0.86rem; line-height: 1.65; }
+
+/* Titel */
+.md-typeset h1, .md-header__topic, .md-tabs__link, .md-nav__title {
+  font-family: "Nodesto Caps Condensed", var(--md-text-font-family), serif;
+  font-weight: 700; letter-spacing: 0.02em;
+}
+.md-typeset h1 { font-size: 2.7em; line-height: 1.1; }
+.md-header__topic { font-size: 1.35em; }
+.md-tabs__link { font-size: 0.95rem; }
+.md-nav__title { font-size: 0.95rem; }
+
+/* Zwischenüberschriften */
+.md-typeset h2, .md-typeset h3, .md-typeset h4 {
+  font-family: "Mr Eaves Small Caps", var(--md-text-font-family), serif;
+  font-weight: 400; letter-spacing: 0.01em; color: var(--fs-ueberschrift);
+}
+.md-typeset h2 { font-size: 1.9em; line-height: 1.2; border-bottom: 2px solid color-mix(in srgb, var(--fs-ueberschrift) 45%, transparent); padding-bottom: 0.1em; }
+.md-typeset h3 { font-size: 1.5em; }
+.md-typeset h4 { font-size: 1.25em; }
+
+/* Bedienelemente, Tabellen, Kästen */
+.md-nav, .md-search, .md-footer, .md-source, .md-header__button,
+.md-typeset table:not([class]), .md-typeset .admonition, .md-typeset details,
+.md-typeset figcaption, .md-typeset .hf-karte figcaption {
+  font-family: "Scaly Sans", -apple-system, "Segoe UI", Arial, sans-serif;
+}
+.md-typeset table:not([class]) { font-size: 0.8rem; }

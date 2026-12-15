@@ -1,6 +1,6 @@
 /* Handouts page (funde.md), behaviour in javascripts/funde.js. */
 @font-face { font-family: "Nodesto Caps Condensed"; font-weight: 700; font-display: swap;
-  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff2") format("woff2"); }
+  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff") format("woff"); }
 
 .hf-galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5em, 1fr)); gap: 1.2em; margin: 1em 0 2em; }
 .md-typeset .hf-karte {

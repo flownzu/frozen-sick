@@ -1,5 +1,16 @@
-Scaly Sans und Nodesto Caps Condensed von Solbera
-(https://github.com/jonathonf/solbera-dnd-fonts), Lizenz CC BY-SA 4.0
-(LIZENZ-CC-BY-SA-4.0.txt). Freie Nachbauten der Schriften des D&D-5e-Satzes
-(Scala Sans, Modesto Condensed). Unverändert, nur von OTF nach WOFF2 umgewandelt.
-Verwendet in stylesheets/karte.css für die Beschriftung der Karte.
+Schriften von Solbera (https://github.com/jonathonf/solbera-dnd-fonts),
+Lizenz CC BY-SA 4.0 (LIZENZ-CC-BY-SA-4.0.txt). Freie Nachbauten der Schriften
+des D&D-5e-Satzes von 2014:
+
+  Nodesto Caps Condensed  (Modesto Condensed)    Seitentitel, Zeitleiste, Karte
+  Mr Eaves Small Caps     (Mrs Eaves Small Caps)  Zwischenüberschriften
+  Bookinsanity            (Bookmania)             Fließtext
+  Scaly Sans              (Scala Sans)            Navigation, Tabellen, Karte
+
+Änderungen: Aus den OTF-Dateien als WOFF umgewandelt und um fehlende Zeichen
+ergänzt, zusammengesetzt aus den vorhandenen Glyphen der jeweiligen Schrift:
+in Nodesto Ä Ö Ü ä ö ü ß – ·, in allen anderen – ·.
+Skript: spieler/handouts-quellen/schriften_ergaenzen.py.
+Die geänderten Schriften stehen ebenfalls unter CC BY-SA 4.0.
+Eingebunden in stylesheets/schrift.css (ganze Chronik), zeitleiste.css,
+funde.css und karte.css.

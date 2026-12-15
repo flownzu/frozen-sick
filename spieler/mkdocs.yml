@@ -10,6 +10,7 @@ site_dir: site
 theme:
   name: material
   language: de
+  font: false   # eigene Schriften, siehe stylesheets/schrift.css
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
@@ -41,6 +42,7 @@ extra_javascript:
 
 extra_css:
   - stylesheets/bookmark.css
+  - stylesheets/schrift.css
 
 markdown_extensions:
   - toc:

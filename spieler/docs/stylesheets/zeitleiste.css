@@ -1,6 +1,6 @@
 /* Timeline page (zeitleiste.md), behaviour in javascripts/zeitleiste.js. */
 @font-face { font-family: "Nodesto Caps Condensed"; font-weight: 700; font-display: swap;
-  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff2") format("woff2"); }
+  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff") format("woff"); }
 
 .zl {
   --zl-dorf: #8c9a72; --zl-see: #3d7b97; --zl-eis: #8fb6cf; --zl-graukiel: #7d8b8d;
