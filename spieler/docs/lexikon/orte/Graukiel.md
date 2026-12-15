@@ -2,6 +2,8 @@
 
 *Abgelegene Siedlung an der Küste von [Xhorhas](Xhorhas.md), menschenleer.*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=graukiel">Auf der Karte zeigen</a></p>
+
 ## Was die Gruppe erlebt hat
 
 - Nach zwei Wochen auf See legte die Gruppe wegen knapper Vorräte hier an.

@@ -2,6 +2,8 @@
 
 *Hafenstadt an der [Menagerie Coast](Menagerie-Coast.md), Mitglied des [Clovis Concord](../fraktionen/Clovis-Concord.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=nicodranas">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Der östlichste große Hafen der Coast, etwa halb so groß wie [Port Damali](Port-Damali.md). Bunte Dächer und Türme wachsen ohne einheitlichen Plan durcheinander.

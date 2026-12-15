@@ -2,6 +2,8 @@
 
 *Fischerstadt an der Nordküste von [Xhorhas](Xhorhas.md), erste Station in der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=jigow">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Aus mehreren Dörfern zusammengewachsen, dort wo der Ifolon River ins Meer mündet. Vor allem Orks und Goblins leben hier.

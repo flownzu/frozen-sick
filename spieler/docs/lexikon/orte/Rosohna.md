@@ -2,6 +2,8 @@
 
 *Hauptstadt der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=rosohna">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Erbaut auf den Ruinen von Ghor Dranas, einst die Hauptstadt der [Betrayer Gods](../themen/Goetter.md). Der Name bedeutet in der Sprache der Drow „Wiedergeburt“.

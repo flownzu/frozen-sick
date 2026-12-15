@@ -2,6 +2,8 @@
 
 *Kleine Stadt im Marrow Valley, im [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=trostenwald">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Liegt zwischen dem Ustaloch und der Amber Road.

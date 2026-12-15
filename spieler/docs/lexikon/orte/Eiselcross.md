@@ -2,6 +2,8 @@
 
 *Vereiste Inselgruppe nördlich von [Wildemount](Wildemount.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=eiselcross">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Acht vereiste Inseln jenseits der Frigid Depths. Man erreicht sie meist per Schiff über [Palebank Village](Palebank-Village.md).

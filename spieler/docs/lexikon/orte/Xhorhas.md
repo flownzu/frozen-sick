@@ -2,6 +2,8 @@
 
 *Ödland im Osten [Wildemounts](Wildemount.md), Kernland der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=xhorhas">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Badlands zwischen den Gebirgen im Westen und der Penumbra Range im Osten. Den Norden beherrscht die [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md).

@@ -2,6 +2,8 @@
 
 *Größte Stadt der [Menagerie Coast](Menagerie-Coast.md) und inoffizielle Hauptstadt des [Clovis Concord](../fraktionen/Clovis-Concord.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=port-damali">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Die Stadt liegt dort, wo der Tyodan River in den Lucidian Ocean mündet.

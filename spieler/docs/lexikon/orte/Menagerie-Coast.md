@@ -2,6 +2,8 @@
 
 *Küstenregion im Südwesten [Wildemounts](Wildemount.md), regiert vom [Clovis Concord](../fraktionen/Clovis-Concord.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=menagerie-coast">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Ein Bund von Stadtstaaten entlang der Küste westlich der Cyrios Mountains, dazu die Swavain Islands vor der Küste. Gemeinsam bilden sie den [Clovis Concord](../fraktionen/Clovis-Concord.md).

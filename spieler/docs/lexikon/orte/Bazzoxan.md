@@ -2,6 +2,8 @@
 
 *Ein befestigtes Dorf in [Xhorhas](Xhorhas.md), unter dem Befehl der [Aurora Watch](../fraktionen/Aurora-Watch.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=bazzoxan">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Ein großes Dorf am Fuß der Klippen am Nordende der Penumbra Range.

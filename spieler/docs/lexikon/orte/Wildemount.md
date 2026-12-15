@@ -2,6 +2,8 @@
 
 *Der Kontinent, auf dem die Kampagne spielt.*
 
+<p class="karte-link">🗺️ <a href="../../karte.md">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Wildemount liegt östlich von [Tal’Dorei](Tal-Dorei.md). Dazwischen liegt der Shearing Channel, eine kaum passierbare Meerenge. Früher verband eine Landbrücke die beiden Kontinente; sie zerbrach in der [Calamity](../themen/Goetter.md).

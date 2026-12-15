@@ -134,6 +134,7 @@
 
   // --- Regions -------------------------------------------------------------
   var regionen = L.layerGroup();
+  var regionMarker = {};
   D.REGIONEN.forEach(function (r) {
     var m = L.marker(ll(r.x, r.y), {
       icon: L.divIcon({
@@ -146,6 +147,7 @@
     });
     if (r.lexikon) infoPopup(m, r.lexikon, null, "<h3>" + esc(r.name) + "</h3>", "");
     m.addTo(regionen);
+    regionMarker[slug(r.name)] = m;
   });
 
   // --- Settlements -------------------------------------------------------------
@@ -343,11 +345,18 @@
   function ausHash() {
     var m = location.hash.match(/^#kapitel-(\d+)$/);
     if (m && D.KAPITEL[m[1]]) { hervorheben(Number(m[1])); return; }
-    m = location.hash.match(/^#ort-(.+)$/);
+    // Lexikon pages link with ?ort=… (the build checks #anchors, not parameters).
+    m = location.hash.match(/^#ort-(.+)$/) || location.search.match(/[?&]ort=([a-z0-9-]+)/);
     if (m) {
       var o = orte.filter(function (o) { return slug(o.daten.name) === m[1]; })[0];
       var layer = o ? o.layer : staedteMarker[m[1]];
+      var region = !layer && regionMarker[m[1]];
       if (layer) { map.setView(layer.getLatLng(), 0.5, { animate: false }); layer.openPopup(); }
+      else if (region) {
+        if (!map.hasLayer(regionen)) map.addLayer(regionen);
+        map.setView(region.getLatLng(), -1, { animate: false });
+        if (region.getPopup()) region.openPopup();
+      }
     }
   }
   zoomKlasse();

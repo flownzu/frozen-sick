@@ -2,6 +2,8 @@
 
 *Fischerdorf im hohen Norden, Ausgangspunkt der Reise.*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=palebank-village">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Kleines Fischerdorf auf einer Klippe an den Frigid Depths, ein Außenposten der Zwergenstadt Uthodurn. Der Hafen fasst etwa ein Dutzend Schiffe.

@@ -2,6 +2,8 @@
 
 *Große Stadt im Herzen des [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=zadash">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Einst Hauptstadt des Julous Dominion, heute die Mitte des [Empire](../fraktionen/Dwendalian-Empire.md), südlich von [Rexxentrum](Rexxentrum.md). Die Stadt ist um drei Türme gebaut, die Tri-Spires.

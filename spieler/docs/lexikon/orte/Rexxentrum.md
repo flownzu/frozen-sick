@@ -2,6 +2,8 @@
 
 *Hauptstadt des [Dwendalian Empire](../fraktionen/Dwendalian-Empire.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=rexxentrum">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 - Größte Stadt [Wildemounts](Wildemount.md), eine Metropole aus Türmen und Schornsteinen. Politisches Zentrum und Zentrum arkaner Studien mit der Soltryce Academy.

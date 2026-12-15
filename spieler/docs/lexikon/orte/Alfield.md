@@ -2,6 +2,8 @@
 
 *Kleine Bauern- und Bergbaustadt im Umland von [Zadash](Zadash.md).*
 
+<p class="karte-link">🗺️ <a href="../../karte.md?ort=alfield">Auf der Karte zeigen</a></p>
+
 ## Allgemein bekannt
 
 Ländlicher Ort an der Amber Road zwischen [Trostenwald](Trostenwald.md) und [Zadash](Zadash.md). Nach Sonnenuntergang ist es dort still.
