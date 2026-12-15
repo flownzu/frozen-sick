@@ -109,14 +109,19 @@
   var map = L.map(el, {
     crs: L.CRS.Simple,
     minZoom: -2,
-    maxZoom: 2,
+    maxZoom: 3,
     zoomSnap: 0.25,
     zoomDelta: 0.5,
     attributionControl: false,
     maxBounds: L.latLngBounds(ll(-200, H + 200), ll(W + 200, -200)),
     maxBoundsViscosity: 0.8
   });
-  L.imageOverlay(ROOT + "assets/karte/wildemount.jpg", L.latLngBounds(ll(0, H), ll(W, 0))).addTo(map);
+  // The labelled poster as tiles: assets/karte/kacheln/{z}/{x}/{y}.webp, zoom -2…2,
+  // in the pixel frame of a 2048 × 1453 image (the poster itself is 9300 × 6600).
+  var BILD = L.latLngBounds(ll(0, H), ll(W, 0));
+  L.tileLayer(ROOT + "assets/karte/kacheln/{z}/{x}/{y}.webp", {
+    bounds: BILD, minZoom: -2, maxZoom: 3, minNativeZoom: -2, maxNativeZoom: 2, tileSize: 256, noWrap: true
+  }).addTo(map);
   var LAND = L.latLngBounds(ll(330, 1330), ll(1780, 60));
   // Keep the overview clear of the chapter list when it is open.
   function rand() {
@@ -126,28 +131,27 @@
   }
   map.fitBounds(LAND);
 
-  // Settlement labels only from a certain zoom on, so the overview stays readable.
-  function zoomKlasse() {
-    el.classList.toggle("karte-nah", map.getZoom() >= -0.25);
+  // Invisible click area over a name printed on the poster.
+  function namensfeld(f) {
+    return L.rectangle(L.latLngBounds(ll(f[0] - 2, f[3] + 2), ll(f[2] + 2, f[1] - 2)), {
+      stroke: false, fill: true, fillColor: "#234e52", fillOpacity: 0, className: "karte-namensfeld"
+    });
   }
-  map.on("zoomend", zoomKlasse);
+  // A click on the printed name opens the popup of the dot.
+  function anDenPunkt(feld, marker) {
+    feld.on("click", function (e) { L.DomEvent.stop(e); marker.openPopup(); });
+  }
 
   // --- Regions -------------------------------------------------------------
   var regionen = L.layerGroup();
   var regionMarker = {};
   D.REGIONEN.forEach(function (r) {
-    var m = L.marker(ll(r.x, r.y), {
-      icon: L.divIcon({
-        className: "karte-region" + (r.lexikon ? " karte-region-lexikon" : ""),
-        html: "<span>" + esc(r.name) + "</span>",
-        iconSize: null
-      }),
-      interactive: !!r.lexikon,
-      keyboard: false
-    });
-    if (r.lexikon) infoPopup(m, r.lexikon, null, "<h3>" + esc(r.name) + "</h3>", "");
-    m.addTo(regionen);
-    regionMarker[slug(r.name)] = m;
+    if (!r.lexikon) return;
+    var f = namensfeld(r.feld);
+    f.options.className += " karte-region-feld";
+    infoPopup(f, r.lexikon, null, "<h3>" + esc(r.name) + "</h3>", "");
+    f.addTo(regionen);
+    regionMarker[slug(r.name)] = f;
   });
 
   // --- Settlements -------------------------------------------------------------
@@ -164,7 +168,7 @@
     var m = L.marker(ll(s[1], s[2]), {
       icon: L.divIcon({
         className: "karte-stadt",
-        html: '<span class="karte-stadt-punkt"></span><span class="karte-stadt-name">' + esc(name) + "</span>",
+        html: '<span class="karte-stadt-punkt"></span>',
         iconSize: [14, 14],
         iconAnchor: [7, 7]
       }),
@@ -175,6 +179,9 @@
     else m.bindPopup(kopf + (info && info[3] ? '<p class="karte-tagline">' + esc(info[3]) + "</p>" : ""),
       { minWidth: 240, maxWidth: 340, autoPanPadding: [20, 20] });
     m.addTo(staedte);
+    var f = namensfeld(D.NAMENSFELDER[name]);
+    anDenPunkt(f, m);
+    f.addTo(staedte);
     staedteMarker[slug(name)] = m;
   });
 
@@ -216,7 +223,9 @@
       marker = L.marker(ll(o.x, o.y), {
         icon: L.divIcon({
           className: "karte-ort",
-          html: '<span class="karte-ort-punkt"></span><span class="karte-ort-name">' + esc(o.name) + "</span>",
+          // Names the poster prints already are not repeated.
+          html: '<span class="karte-ort-punkt"></span>' +
+            (stadt ? "" : '<span class="karte-ort-name">' + esc(o.name) + "</span>"),
           iconSize: [16, 16],
           iconAnchor: [8, 8]
         }),
@@ -225,6 +234,11 @@
     }
     infoPopup(marker, o.lexikon, o.anker, kopf, "");
     marker.addTo(schauplaetze);
+    if (stadt) {
+      var f = namensfeld(D.NAMENSFELDER[o.name]);
+      anDenPunkt(f, marker);
+      f.addTo(schauplaetze);
+    }
     return { daten: o, layer: marker };
   });
 
@@ -234,7 +248,6 @@
   schauplaetze.addTo(map);
 
   L.control.layers(null, {
-    "Regionen": regionen,
     "Siedlungen": staedte,
     "Reiseweg": route,
     "Schauplätze": schauplaetze
@@ -354,12 +367,11 @@
       if (layer) { map.setView(layer.getLatLng(), 0.5, { animate: false }); layer.openPopup(); }
       else if (region) {
         if (!map.hasLayer(regionen)) map.addLayer(regionen);
-        map.setView(region.getLatLng(), -1, { animate: false });
+        map.setView(region.getBounds().getCenter(), -1, { animate: false });
         if (region.getPopup()) region.openPopup();
       }
     }
   }
-  zoomKlasse();
   ausHash();
   window.addEventListener("hashchange", ausHash);
 })();

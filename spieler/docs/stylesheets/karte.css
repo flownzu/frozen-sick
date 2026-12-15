@@ -49,7 +49,7 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   text-align: center;
 }
 
-/* Settlements: dots always, names only when zoomed in; dot and name are clickable */
+/* Settlements: dot clickable, the printed name via .karte-namensfeld */
 .karte-stadt { overflow: visible; }
 .karte-stadt-punkt {
   position: absolute;
@@ -59,22 +59,10 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   border: 1.5px solid #3b2f22;
   box-sizing: border-box;
 }
-.karte-stadt-name {
-  position: absolute;
-  left: 15px;
-  top: 50%;
-  transform: translateY(-50%);
-  white-space: nowrap;
-  padding: 0.1em 0.2em;
-  color: #2b2116;
-  font-size: 11px;
-  font-weight: 600;
-  text-shadow: 0 0 3px #f4ead2, 0 0 3px #f4ead2, 0 0 2px #f4ead2;
-  display: none;
-}
-#karte.karte-nah .karte-stadt-name { display: block; }
-.karte-stadt:hover .karte-stadt-name { text-decoration: underline; }
 .karte-stadt:hover .karte-stadt-punkt { background: #fff; }
+/* Invisible click areas over the names printed on the poster */
+.karte-namensfeld { cursor: pointer; }
+.karte-namensfeld:hover { fill-opacity: 0.16; }
 #karte.karte-auswahl .karte-stadt { opacity: 0.35; }
 
 /* Places of play */
@@ -115,23 +103,6 @@ body:has(#karte) .md-grid { max-width: 96rem; }
 .karte-gedimmt { opacity: 0.25; }
 
 /* Regions */
-.karte-region { overflow: visible; }
-.karte-region span {
-  white-space: nowrap;
-  color: #234e52 !important;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  opacity: 0.85;
-  text-transform: uppercase;
-  text-shadow: 0 0 4px #efe6cf, 0 0 4px #efe6cf;
-  text-decoration: none;
-  position: absolute;
-  transform: translate(-50%, -50%);
-}
-.karte-region-lexikon span { cursor: pointer; }
-.karte-region-lexikon span:hover { text-decoration: underline; }
-
 /* Chapter list */
 .karte-leiste {
   width: 15rem;
@@ -233,3 +204,7 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   border-top: 3px dashed #1f5f8b;
 }
 .karte-schalter.aus .karte-schalter-linie { opacity: 0.3; }
+
+
+/* No hairline gaps between tiles at fractional zoom levels */
+#karte .leaflet-tile-container img { width: 256.5px !important; height: 256.5px !important; }

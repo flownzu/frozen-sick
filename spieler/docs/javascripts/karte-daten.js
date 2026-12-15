@@ -58,13 +58,13 @@ window.KARTE = {
 
   // Regions as labels; lexikon optional.
   REGIONEN: [
-    { name: "Dwendalian Empire", x: 930, y: 700, lexikon: "fraktionen/Dwendalian-Empire" },
-    { name: "Marrow Valley", x: 1140, y: 795 },
-    { name: "Xhorhas", x: 1350, y: 667, lexikon: "orte/Xhorhas" },
-    { name: "Blightshore", x: 1640, y: 940 },
-    { name: "Menagerie Coast", x: 515, y: 900, lexikon: "orte/Menagerie-Coast" },
-    { name: "Greying Wildlands", x: 1300, y: 275 },
-    { name: "Eiselcross", x: 725, y: 300, lexikon: "orte/Eiselcross" }
+    { name: "Dwendalian Empire", feld: [687,  537,  931,  561], lexikon: "fraktionen/Dwendalian-Empire" },
+    { name: "Marrow Valley", feld: [1092,  786,  1189,  803] },
+    { name: "Xhorhas", feld: [1289,  656,  1403,  678], lexikon: "orte/Xhorhas" },
+    { name: "Blightshore", feld: [1573,  873,  1710,  980] },
+    { name: "Menagerie Coast", feld: [443,  855,  566,  931], lexikon: "orte/Menagerie-Coast" },
+    { name: "Greying Wildlands", feld: [1235,  234,  1347,  309] },
+    { name: "Eiselcross", feld: [656,  288,  795,  309], lexikon: "orte/Eiselcross" }
   ],
 
   // Settlements of Wildemount: [name, x, y, kind]. Lexikon links come from LEXIKON_ORTE.
@@ -122,6 +122,63 @@ window.KARTE = {
     ["Yrrosa", 907, 663, "Kleinstadt"],
     ["Zadash", 1028, 835, "Stadt"]
   ],
+
+  // Where the poster prints each settlement name: [x0, y0, x1, y1] in pixels.
+  // Found by comparing the labelled with the textless poster; a click there opens the place.
+  NAMENSFELDER: {
+    "Alfield": [1034,  914,  1065,  924],
+    "Allowak’s Sanctuary": [854,  232,  900,  250],
+    "Asarius": [1301,  852,  1338,  860],
+    "Ashguard Garrison": [1208,  766,  1250,  784],
+    "Balenpost": [898,  281,  944,  292],
+    "Bazzoxan": [1462,  789,  1507,  798],
+    "Berleben": [1010,  753,  1052,  762],
+    "Bladegarden": [1188,  740,  1243,  750],
+    "Blumenthal": [1031,  652,  1084,  661],
+    "Boroftkrah": [1252,  526,  1302,  536],
+    "Brokenbank": [630,  1158,  682,  1166],
+    "Bysaes Tyl": [920,  481,  966,  492],
+    "Charis": [1294,  1069,  1321,  1077],
+    "Darktow": [376,  1296,  414,  1304],
+    "Deastok": [876,  879,  916,  888],
+    "Druvenlode": [986,  674,  1036,  684],
+    "Felderwin": [1122,  842,  1163,  849],
+    "Feolinn": [850,  1060,  886,  1070],
+    "Grimgolir": [1194,  656,  1236,  664],
+    "Gwardan": [601,  810,  644,  820],
+    "Hupperdook": [1130,  700,  1186,  711],
+    "Icehaven": [799,  576,  840,  584],
+    "Igrathad": [1238,  972,  1311,  991],
+    "Jigow": [1384,  696,  1412,  706],
+    "Kamordah": [873,  798,  922,  808],
+    "New Haxon": [1523,  1008,  1573,  1017],
+    "Nicodranas": [952,  1144,  1002,  1154],
+    "Nogvurot": [1085,  626,  1124,  634],
+    "Odessloe": [985,  608,  1028,  617],
+    "Othe": [847,  942,  872,  952],
+    "Palebank Village": [1184,  296,  1226,  315],
+    "Palma Flora": [678,  1058,  731,  1067],
+    "Port Damali": [683,  984,  737,  994],
+    "Port Zoon": [856,  1126,  900,  1135],
+    "Pride’s Call": [808,  738,  858,  747],
+    "Rexxentrum": [984,  625,  1041,  634],
+    "Rockguard Garrison": [1222,  689,  1262,  707],
+    "Rosohna": [1470,  866,  1510,  875],
+    "Rotthold": [1495,  1073,  1542,  1084],
+    "Shadycreek Run": [1094,  576,  1170,  586],
+    "Syrinlya": [986,  236,  1022,  246],
+    "Talonstadt": [1192,  826,  1222,  834],
+    "Tomb of the Worm": [746,  179,  790,  197],
+    "Trostenwald": [985,  948,  1040,  958],
+    "Tussoa": [712,  904,  746,  913],
+    "Urzin": [1312,  721,  1340,  730],
+    "Uthodurn": [1236,  379,  1288,  392],
+    "Vol’antim": [788,  806,  831,  816],
+    "Vurmas": [673,  168,  704,  176],
+    "Xarzith Kitril": [1218,  1142,  1276,  1152],
+    "Yrrosa": [897,  653,  929,  662],
+    "Zadash": [1012,  824,  1046,  833]
+  },
 
   // General knowledge about each settlement: [inhabitants, region, rule, short text].
   // From the published canon (Explorer’s Guide, Kurzprofil of the dossiers in orte/);
