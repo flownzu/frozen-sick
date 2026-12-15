@@ -34,6 +34,7 @@
 - [Dairon](../npcs/Dairon.md) – Expositorin am Valley Archive
 - [Zeenoth](../npcs/Zeenoth.md) – Archivar am Valley Archive
 - [Kathedoc](../npcs/Kathedoc.md) – Archivar in Rexxentrum; betreut den Teleportationsraum des Archivs
+- [Desaund](../npcs/Desaund.md) – Archivar in Rexxentrum; Freund und Kontakt von [Teclis](../16-SC-Teclis-Aenerion.md)
 - Historisch: Crokas, einer der ersten Mönche nach der Divergence; brachte die Orb of Avalir mit großen Teilen des Wissens dieser Stadt in den Orden.
 
 ## Dokumentgrenzen

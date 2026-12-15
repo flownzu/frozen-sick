@@ -32,6 +32,26 @@ Auf der Rückreise von [Eiselcross](orte/Eiselcross.md) stößt Teclis zur Grupp
 - Wichtige Funktion dieser Phase: Vertrauensaufbau unter Zeitdruck. Teclis muss sich nicht über gemeinsame Vergangenheit legitimieren, sondern über Nützlichkeit, Wissen und Haltung.
 - Emotionaler Effekt: Er wird früh als jemand lesbar, der in Krisen nicht einfriert, sondern analysiert.
 
+## Kurzbericht an Desaund
+
+Nach Syrinlya schrieb Teclis einen verschlüsselten Kurzbericht an den Archivar [Desaund](npcs/Desaund.md) von der [Cobalt Soul](fraktionen/Cobalt-Soul.md) in [Rexxentrum](orte/Rexxentrum.md). Vom Spieler verfasst, vom DM am 15.12.2026 übergeben. Wortlaut (Abkürzungen: TSAN = Teclis Aenerion, KD = Kryn Dynastie, CA = Cerberus Assembly):
+
+> Bericht zur Sache – Magische Krankheit in Palebank
+> – Adressat Archivar Desaund – Vorsicht!
+> – Krankheit bestätigt, Expeditionsgruppe Eiselcross abgefangen
+> – Gegenmittel erfolgreich gefunden – 4 Phiolen an Palebank
+> – Präsenz CA verhindert Bestätigung der Heilung
+> – Fahndung CA nach Gruppenmitglied – Rückkehr gefährlich
+> – Asylangebot der KD – Befürchtung CA nutzt Krankheit als Waffe
+> – Unterstützung für Analyse des Heilmittels
+> – KD möglicherweise ähnliche Ziele wie CA, werde wachsam sein
+> – bei Anzeichen zerstöre ich umgehend Probe
+> – Nächster Kontakt sobald ich es einrichten kann
+> Dein Freund, gezeichnet TSAN
+
+- Teclis hält demnach eine Probe des Heilmittels zurück und will sie zerstören, falls die Dynastie sie missbrauchen will.
+- OPEN QUESTION: Wann und wie der Bericht verschickt wurde, ob Desaund antwortete und ob die Gruppe davon weiß. Bis zur Klärung gehört er nicht in die Spieler-Chronik.
+
 ## Graukiel: erste operative Lesbarkeit
 
 In [Graukiel](orte/Graukiel.md) zeigt sich Teclis erstmals als operative Schlüsselfigur. Wo andere vor allem Leere, Unheimlichkeit und Verlust sehen, erkennt er mit Detect Magic eine flächendeckende Aura von Chronurgy-Magie, die nicht stabilisiert, sondern gezielt aktiviert wurde. Damit wird er zum Leser des Unsichtbaren. Er sieht in Graukiel nicht nur ein Mysterium, sondern die Spur eines ausgelösten Prozesses. Auch das ausgebrannte Beobachtungslager und das Pergamentfragment mit Shadow-Network-Aura werden durch seine Perspektive zu verwertbaren Hinweisen.
