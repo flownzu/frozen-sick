@@ -1,3 +1,4 @@
 # Obsidian: lokale Einstellungen, Workspace und Plugins
 .obsidian/
 .trash/
+__pycache__/

@@ -7,6 +7,5 @@ Schriften (schriften/), alle von Google Fonts, SIL Open Font License 1.1 (OFL.tx
 - ArchitectsDaughter.ttf  – Architects Daughter, Copyright Kimberly Geswein. Die Hand des Shadow-Network-Spähers.
 
 Papier (papier/), alle von OpenGameArt.org, Lizenz CC0 (gemeinfrei):
-- zerrissen.png – „Old Parchment Paper“, https://opengameart.org/content/old-parchment-paper (parchment_alpha.png)
 - hell.jpg      – „Parchement Textures“ von VWolfdog, https://opengameart.org/content/parchement-textures (WarmParchment.jpg)
 - braun.jpg     – ebenda (Parchment.jpg)
