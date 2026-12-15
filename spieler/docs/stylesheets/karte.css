@@ -62,7 +62,7 @@ body:has(#karte) .md-grid { max-width: 96rem; }
 
 /* Settlements: printed dot and name are clickable (.karte-stadt, .karte-namensfeld) */
 .karte-stadt { overflow: visible; }
-/* The poster draws the dot; ours is only an invisible click area with a ring on hover. */
+/* The poster draws the dot; ours is only an invisible click area. */
 .karte-stadt-punkt {
   position: absolute;
   inset: 0;
@@ -71,10 +71,8 @@ body:has(#karte) .md-grid { max-width: 96rem; }
   box-sizing: border-box;
   transition: border-color 0.15s ease;
 }
-.karte-stadt:hover .karte-stadt-punkt { border-color: #234e52; }
 /* Invisible click areas over the names printed on the poster */
 .karte-namensfeld { cursor: pointer; }
-.karte-namensfeld:hover { fill-opacity: 0.16; }
 
 /* Places of play */
 .karte-ort { overflow: visible; }
