@@ -1,5 +1,7 @@
 # 🌴 Jigow und die ersten Wahrheiten über VESTRIS
 
+*24.–25. Sydenstar 835 PD*
+
 ## Kurzfassung
 
 - In [Jigow](../lexikon/orte/Jigow.md) findet die Gruppe erstmals festen Boden unter den Füßen und Orientierung innerhalb der [Kryn Dynasty](../lexikon/fraktionen/Kryn-Dynasty.md).

@@ -1,5 +1,7 @@
 # 👑 Rosohna und der Auftrag der Bright Queen
 
+*29.–31. Sydenstar 835 PD*
+
 ## Kurzfassung
 
 - In [Rosohna](../lexikon/orte/Rosohna.md) wird die Gruppe zunächst im Haus der Wiederkehr untergebracht und von Noras Abschiedsspur empfangen.

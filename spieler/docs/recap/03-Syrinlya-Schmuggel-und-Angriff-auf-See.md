@@ -1,5 +1,7 @@
 # 🌊 Syrinlya, Schmuggel und Angriff auf See
 
+*3.–9. Sydenstar 835 PD*
+
 ## Kurzfassung
 
 - Auf der Rückreise stößt [Teclis Aenerion](../lexikon/gruppe/Teclis-Aenerion.md) zur Gruppe und bringt eigenes Wissen über die [Cerberus Assembly](../lexikon/fraktionen/Cerberus-Assembly.md) mit.

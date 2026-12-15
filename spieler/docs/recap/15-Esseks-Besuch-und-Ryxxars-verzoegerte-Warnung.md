@@ -1,5 +1,7 @@
 # 📨 Esseks Besuch und Ryxxars verzögerte Warnung
 
+*16. Fessuran 835 PD*
+
 ## Kurzfassung
 
 [Liora](../lexikon/gruppe/Liora.md) teilte ihre aufbereiteten Forschungsunterlagen mit der Gruppe. Kurz darauf erschien [Essek](../lexikon/personen/Essek-Thelyss.md) im geschützten Haus. Die Charaktere stellten ihn deutlich zur Rede; das Gespräch verlief nicht so, wie er es sich erhofft hatte. Nach seinem Weggang erreichte die Gruppe [Ryxxar](../lexikon/gruppe/Ryxxar.md) per Sending. Seine Antwort kam um eine Minute verzögert an und warnte vor [Essek](../lexikon/personen/Essek-Thelyss.md).

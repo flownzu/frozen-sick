@@ -1,5 +1,7 @@
 # 📡 Die Stimme im Stein
 
+*10. Fessuran 835 PD*
+
 ## Kurzfassung
 
 - Nach der ersten sicheren Rast meldet sich [Folker Lighttrapper](../lexikon/personen/Folker-Lighttrapper.md) über einen von [Nasim](../lexikon/personen/Nasim-Wisetree.md) zurückgebliebenen Kommunikationsfokus bei der Gruppe.

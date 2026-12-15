@@ -1,5 +1,7 @@
 # 🧊 Palebank Village und Frozen Sick
 
+*20.–22. Brussendar 835 PD*
+
 ## Kurzfassung
 
 - Die Gruppe trifft sich erstmals in [Palebank Village](../lexikon/orte/Palebank-Village.md), das von der Krankheit [Frozen Sick](../lexikon/themen/Frozen-Sick.md) heimgesucht wird.

@@ -1,5 +1,7 @@
 # 🗻 Durch die Tiefpfade der Penumbra nach Zadash
 
+*31. Sydenstar – 6. Fessuran 835 PD*
+
 ## Kurzfassung
 
 - Statt offener Straßen wählt die Gruppe die [Tiefpfade](../lexikon/orte/Xhorhas.md) unter der Penumbra-Flanke, um unauffällig ins [Empire](../lexikon/fraktionen/Dwendalian-Empire.md) zu gelangen.

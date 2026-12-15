@@ -1,5 +1,7 @@
 # 🕯️ Schattenkontakte und Heist-Planung in Zadash
 
+*6.–7. Fessuran 835 PD*
+
 ## Kurzfassung
 
 - In [Zadash](../lexikon/orte/Zadash.md) sucht die Gruppe zunächst das Evening Nip auf und beginnt, Kontakte und Machtverhältnisse auszuloten.

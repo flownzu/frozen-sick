@@ -1,5 +1,7 @@
 # 🌌 Durch Xhorhas, Nyms Vision und die Ankunft in Rosohna
 
+*25.–29. Sydenstar 835 PD*
+
 ## Kurzfassung
 
 - Auf dem Weg durch [Xhorhas](../lexikon/orte/Xhorhas.md) trifft die Gruppe auf Pilger, deren Begegnung [Nyms](../lexikon/gruppe/Nym-Lueltar.md) Vergangenheit erneut berührt.

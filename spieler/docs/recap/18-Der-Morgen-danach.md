@@ -1,5 +1,7 @@
 # ⚓ Der Morgen danach
 
+*18. Fessuran 835 PD*
+
 ## Kurzfassung
 
 Am Morgen des 18. Fessuran erwachte [Ryxxar](../lexikon/gruppe/Ryxxar.md) im Krankenflügel der [Lucid Bastion](../lexikon/orte/Rosohna.md). In ihrem Arbeitszimmer verkündete die [Bright Queen](../lexikon/personen/Leylas-Kryn.md) ihre Entscheidungen. Sie schickte [Kharne](../lexikon/gruppe/Kharne.md) mit [Taz’na](../lexikon/personen/Tazna-Bel-Vereth.md) nach [Bazzoxan](../lexikon/orte/Bazzoxan.md) und legte der Gruppe zwei Aufgaben vor: den [Beacon](../lexikon/themen/Luxon-Beacons.md) aus [Zadash](../lexikon/orte/Zadash.md) sicherzustellen und herauszufinden, wer das Attentat auf König [Dwendal](../lexikon/personen/Bertrand-Dwendal.md) verübt hat. Unter *Zone of Truth* verhörte die Gruppe [Essek](../lexikon/personen/Essek-Thelyss.md) in seiner Zelle und erfuhr den Namen seines Mittelsmanns: [Ignazio Ostriani](../lexikon/personen/Ignazio-Ostriani.md) in [Nicodranas](../lexikon/orte/Nicodranas.md). Mittags brachte eine Arkanistin der Krone die Gruppe per Teleport dorthin.

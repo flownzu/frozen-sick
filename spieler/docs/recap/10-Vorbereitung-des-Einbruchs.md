@@ -1,5 +1,7 @@
 # 📚 Vorbereitung des Einbruchs
 
+*8.–9. Fessuran 835 PD*
+
 ## Kurzfassung
 
 - [Laisa Torven](../lexikon/personen/Laisa-Torven.md) besucht die Gruppe persönlich und liefert ihnen neue Informationen zu den alten Entwässerungskanälen unter [Zadash](../lexikon/orte/Zadash.md).

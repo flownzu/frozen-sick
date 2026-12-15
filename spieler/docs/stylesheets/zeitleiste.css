@@ -1,0 +1,147 @@
+/* Timeline page (zeitleiste.md), behaviour in javascripts/zeitleiste.js. */
+@font-face { font-family: "Nodesto Caps Condensed"; font-weight: 700; font-display: swap;
+  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff2") format("woff2"); }
+
+.zl {
+  --zl-dorf: #8c9a72; --zl-see: #3d7b97; --zl-eis: #8fb6cf; --zl-graukiel: #7d8b8d;
+  --zl-xhorhas: #9a6f8c; --zl-rosohna: #5e4d93; --zl-tief: #59504a; --zl-zadash: #b78b33;
+  --zl-nicodranas: #2b8f84; --zl-krieg: #b2342b; --zl-fest: #d39a1d; --zl-gruppe: #3c78c8;
+  --zl-linie: var(--md-default-fg-color--lightest);
+}
+.zl-art-dorf { --zl-c: var(--zl-dorf); } .zl-art-see { --zl-c: var(--zl-see); } .zl-art-eis { --zl-c: var(--zl-eis); }
+.zl-art-graukiel { --zl-c: var(--zl-graukiel); } .zl-art-xhorhas { --zl-c: var(--zl-xhorhas); }
+.zl-art-rosohna { --zl-c: var(--zl-rosohna); } .zl-art-tief { --zl-c: var(--zl-tief); }
+.zl-art-zadash { --zl-c: var(--zl-zadash); } .zl-art-nicodranas { --zl-c: var(--zl-nicodranas); }
+
+body:has(#zl-strahl) .md-typeset h1, body:has(#zl-strahl) .md-typeset h2, .zl-monatsblatt h3, .zl-heute-tag, .zl-liste-monat {
+  font-family: "Nodesto Caps Condensed", var(--md-text-font-family), serif; font-weight: 700; letter-spacing: 0.02em;
+}
+
+/* Today */
+.zl-heute {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 1.2em 2.4em;
+  padding: 1em 1.4em; margin: 0.4em 0 1.4em; border-radius: 0.6em;
+  background: linear-gradient(120deg, var(--md-code-bg-color), transparent);
+  border-left: 0.35em solid var(--zl-nicodranas);
+}
+.zl-heute-datum { display: flex; align-items: center; gap: 0.5em; font-size: 1.05em; line-height: 1.25; }
+.zl-heute-datum small { color: var(--md-default-fg-color--light); }
+.zl-heute-tag { font-size: 3.2em; line-height: 1; color: var(--zl-nicodranas); }
+.zl-heute-zahlen { display: flex; flex-wrap: wrap; gap: 0.6em 2em; margin: 0; }
+.zl-heute-zahlen div { margin: 0; }
+.zl-heute-zahlen dt { font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.08em; color: var(--md-default-fg-color--light); }
+.zl-heute-zahlen dd { margin: 0; font-size: 1.25em; font-weight: 600; }
+
+/* Strip */
+.zl-strahl { overflow-x: auto; padding: 0.4em 0 0.6em; margin-bottom: 0.4em; }
+.zl-strahl-innen { position: relative; padding-top: 0.2em; }
+.zl-zeile { position: relative; }
+.zl-jahreszeit { height: 1.5em; font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.12em; }
+.zl-jahreszeit span { position: absolute; top: 0; bottom: 0.3em; padding-left: 0.6em; display: flex; align-items: center; color: var(--md-default-fg-color--light); }
+.zl-sommer { background: linear-gradient(90deg, rgba(211, 154, 29, 0.18), rgba(211, 154, 29, 0.05)); }
+.zl-herbst { background: rgba(178, 52, 43, 0.12); }
+.zl-orte { height: 2.1em; }
+.zl-ort {
+  position: absolute; top: 0; height: 1.8em; box-sizing: border-box; border-right: 2px solid var(--md-default-bg-color);
+  background: var(--zl-c); color: #fff; font-size: 0.68em; font-weight: 600; line-height: 2.6em;
+  padding: 0 0.5em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+.zl-orte .zl-ort { height: 100%; line-height: 2.1rem; font-size: 0.68rem; }
+.zl-kapitelzeile { margin-top: 0.4em; }
+.zl-kap {
+  position: absolute; height: 22px; box-sizing: border-box; border-radius: 11px;
+  background: var(--md-default-fg-color--lightest); border: 1px solid var(--md-default-fg-color--lighter);
+  display: flex; align-items: center; text-decoration: none; transition: background 0.15s;
+}
+.zl-kap span {
+  min-width: 20px; height: 20px; border-radius: 10px; background: var(--md-default-fg-color--light); color: var(--md-default-bg-color);
+  font-size: 0.62rem; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.md-typeset .zl-kap:hover { background: var(--md-accent-fg-color--transparent); border-color: var(--md-accent-fg-color); }
+.md-typeset .zl-kap:hover span { background: var(--md-accent-fg-color); }
+.zl-ereignisse { margin-top: 0.5em; }
+.zl-ereignis {
+  position: absolute; white-space: nowrap; font-size: 0.66rem; display: flex; align-items: center; gap: 0.35em;
+  cursor: help;
+}
+.zl-ereignis i, .zl-sym { display: inline-block; width: 10px; height: 10px; flex: none; }
+.zl-fest i, i.zl-fest { background: var(--zl-fest); transform: rotate(45deg) scale(0.8); }
+.zl-krieg i, i.zl-krieg { background: var(--zl-krieg); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.zl-gruppe i, i.zl-gruppe { background: var(--zl-gruppe); border-radius: 50%; }
+.zl-krieg { color: var(--zl-krieg); font-weight: 700; }
+.zl-achse { height: 2.6em; border-top: 1px solid var(--zl-linie); margin-top: 0.2em; }
+.zl-tick { position: absolute; top: 0.2em; transform: translateX(-50%); font-size: 0.62rem; color: var(--md-default-fg-color--light); }
+.zl-tick::before { content: ""; position: absolute; left: 50%; top: -0.45em; height: 0.35em; border-left: 1px solid var(--zl-linie); }
+.zl-monat { position: absolute; top: 1.3em; font-size: 0.72rem; font-weight: 700; padding-left: 0.3em; border-left: 2px solid var(--md-default-fg-color--light); }
+.zl-heute-linie, .zl-krieg-linie { position: absolute; top: 0; bottom: 2.6em; pointer-events: none; }
+.zl-heute-linie { border-left: 2px solid var(--zl-nicodranas); }
+.zl-heute-linie span {
+  position: absolute; top: -0.1em; right: 3px; font-size: 0.6rem; font-weight: 700; text-transform: uppercase;
+  color: #fff; background: var(--zl-nicodranas); padding: 0 0.35em; border-radius: 0.3em;
+}
+.zl-krieg-linie { border-left: 2px dashed var(--zl-krieg); opacity: 0.7; }
+
+.zl-legende { display: flex; flex-wrap: wrap; gap: 0.3em 1.1em; font-size: 0.7rem; color: var(--md-default-fg-color--light); margin-bottom: 1.6em; }
+.zl-legende span { display: inline-flex; align-items: center; gap: 0.4em; }
+.zl-legende i[class^="zl-art"] { width: 0.9em; height: 0.9em; border-radius: 0.2em; background: var(--zl-c); }
+
+/* Calendar */
+.zl-kalender { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5em, 1fr)); gap: 1.2em; margin-bottom: 2em; }
+.zl-monatsblatt {
+  padding: 0.8em 0.9em 1em; border-radius: 0.6em; background: var(--md-code-bg-color);
+  box-shadow: inset 0 0 0 1px var(--zl-linie);
+}
+.md-typeset .zl-monatsblatt h3 { margin: 0 0 0.5em; font-size: 1.25em; text-align: center; }
+.zl-monatsblatt h3 small { font-size: 0.6em; color: var(--md-default-fg-color--light); }
+.zl-raster { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
+.zl-wt { font-size: 0.6rem; text-align: center; color: var(--md-default-fg-color--light); text-transform: uppercase; letter-spacing: 0.05em; }
+.zl-tag {
+  position: relative; aspect-ratio: 1; border-radius: 0.3em; font-size: 0.68rem; padding: 0.15em 0.25em;
+  background: var(--zl-c, transparent); color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45); cursor: default;
+  box-sizing: border-box; text-decoration: none;
+}
+.md-typeset a.zl-tag { color: #fff; cursor: pointer; }
+.md-typeset a.zl-tag:hover { outline: 2px solid var(--md-accent-fg-color); outline-offset: 1px; }
+.zl-tag b { font-weight: 600; }
+.zl-tag.zl-aus { background: transparent; color: var(--md-default-fg-color--lighter); text-shadow: none; }
+.zl-kapnr {
+  position: absolute; right: 2px; bottom: 2px; font-size: 0.55rem; font-weight: 700; line-height: 1;
+  background: rgba(0, 0, 0, 0.45); padding: 0.15em 0.3em; border-radius: 0.6em;
+}
+.zl-punkte { position: absolute; left: 3px; bottom: 3px; display: flex; gap: 2px; }
+.zl-punkte .zl-sym { width: 7px; height: 7px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8); }
+.zl-heutetag { box-shadow: 0 0 0 2px var(--md-default-bg-color), 0 0 0 4px var(--zl-nicodranas); }
+
+/* Chapter list */
+.md-typeset ol.zl-liste { list-style: none; margin: 0; padding: 0; position: relative; }
+.md-typeset ol.zl-liste::before { content: ""; position: absolute; left: 8.6em; top: 0; bottom: 0; border-left: 2px solid var(--zl-linie); }
+.md-typeset .zl-liste li { margin: 0; }
+.md-typeset .zl-liste-monat { font-size: 1.1em; padding: 1em 0 0.4em 9.6em; color: var(--md-default-fg-color--light); }
+.md-typeset .zl-eintrag { display: flex; gap: 1.6em; padding: 0.45em 0; position: relative; }
+.zl-eintrag::before {
+  content: ""; position: absolute; left: calc(8.6em - 5px); top: 0.85em; width: 12px; height: 12px; border-radius: 50%;
+  background: var(--zl-c, var(--md-default-fg-color--light)); box-shadow: 0 0 0 3px var(--md-default-bg-color);
+}
+.zl-art-rand-dorf { --zl-c: var(--zl-dorf); } .zl-art-rand-see { --zl-c: var(--zl-see); } .zl-art-rand-eis { --zl-c: var(--zl-eis); }
+.zl-art-rand-graukiel { --zl-c: var(--zl-graukiel); } .zl-art-rand-xhorhas { --zl-c: var(--zl-xhorhas); }
+.zl-art-rand-rosohna { --zl-c: var(--zl-rosohna); } .zl-art-rand-tief { --zl-c: var(--zl-tief); }
+.zl-art-rand-zadash { --zl-c: var(--zl-zadash); } .zl-art-rand-nicodranas { --zl-c: var(--zl-nicodranas); }
+.zl-eintrag-datum { flex: none; width: 7.6em; text-align: right; font-size: 0.8em; font-weight: 600; line-height: 1.3; padding-top: 0.3em; }
+.zl-eintrag-datum small { display: block; font-weight: 400; color: var(--md-default-fg-color--light); }
+.zl-eintrag-text { padding-left: 0.4em; }
+.zl-eintrag-text > a { font-weight: 600; }
+.md-typeset .zl-eintrag-text p { margin: 0.15em 0 0; font-size: 0.78em; color: var(--md-default-fg-color--light); }
+.zl-nr {
+  display: inline-block; min-width: 1.6em; text-align: center; font-size: 0.75em; border-radius: 0.8em; margin-right: 0.2em;
+  background: var(--md-default-fg-color--lightest); color: var(--md-default-fg-color);
+}
+.zl-chip { display: inline-block; padding: 0 0.5em; border-radius: 0.8em; font-size: 0.95em; margin-right: 0.3em; }
+.zl-chip.zl-krieg { background: rgba(178, 52, 43, 0.14); }
+.zl-chip.zl-gruppe { background: rgba(60, 120, 200, 0.14); color: var(--md-default-fg-color); }
+
+@media (max-width: 40em) {
+  .md-typeset ol.zl-liste::before { left: 6.1em; }
+  .zl-eintrag::before { left: calc(6.1em - 5px); }
+  .zl-eintrag-datum { width: 5.4em; font-size: 0.72em; }
+  .md-typeset .zl-liste-monat { padding-left: 7em; }
+}

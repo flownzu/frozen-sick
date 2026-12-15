@@ -1,5 +1,7 @@
 # ⏳ Die Audienz und die Phasenkapsel
 
+*17. Fessuran 835 PD*
+
 ## Kurzfassung
 
 Vor der [Bright Queen](../lexikon/personen/Leylas-Kryn.md) berichtete die Gruppe von [Zadash](../lexikon/orte/Zadash.md), [Graukiel](../lexikon/orte/Graukiel.md), Phase III und [Folker Lighttrapper](../lexikon/personen/Folker-Lighttrapper.md). Als [Leylas](../lexikon/personen/Leylas-Kryn.md) den [Beacon](../lexikon/themen/Luxon-Beacons.md) ansprach, erinnerte sich [Nym](../lexikon/gruppe/Nym-Lueltar.md) an die verschollene Delegation. Mit der Frage, warum er [Ryxxar](../lexikon/gruppe/Ryxxar.md) nie per Sending gerufen hatte, brachte die Gruppe [Essek](../lexikon/personen/Essek-Thelyss.md) zu Fall: Er log, wurde bloßgestellt und verhaftet. In seinen Gemächern fand sie Belege dafür, dass er fliehen wollte und Phase III ermöglicht hat. Danach stieg sie durch [Ryxxars](../lexikon/gruppe/Ryxxar.md) Abzweig in die Tunnel unter [Rosohna](../lexikon/orte/Rosohna.md), besiegte das Konstrukt, das die Phasenkapsel bewachte, und holte [Ryxxar](../lexikon/gruppe/Ryxxar.md) heraus, bewusstlos. Die Anlage stürzte ein, die Gruppe entkam. Nach einem Bericht bei [Leylas](../lexikon/personen/Leylas-Kryn.md) verbringt sie die Nacht in der [Lucid Bastion](../lexikon/orte/Rosohna.md).

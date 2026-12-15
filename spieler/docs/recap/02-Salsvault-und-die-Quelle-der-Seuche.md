@@ -1,5 +1,7 @@
 # 🧭 Salsvault und die Quelle der Seuche
 
+*22. Brussendar – 3. Sydenstar 835 PD*
+
 ## Kurzfassung
 
 - Mit Kapitän Weißbart reist die Gruppe nach [Eiselcross](../lexikon/orte/Eiselcross.md) und dringt in die verlassene Anlage [Salsvault](../lexikon/orte/Eiselcross.md) vor.

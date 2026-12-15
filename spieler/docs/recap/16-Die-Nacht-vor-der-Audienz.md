@@ -1,5 +1,7 @@
 # 🌙 Die Nacht vor der Audienz
 
+*16./17. Fessuran 835 PD*
+
 ## Kurzfassung
 
 [Taz’na](../lexikon/personen/Tazna-Bel-Vereth.md) ging kurz nach [Esseks](../lexikon/personen/Essek-Thelyss.md) Besuch, um die Audienz zu organisieren. Die Gruppe blieb mit [Quorra](../lexikon/personen/Vaeril-Quorra.md) im Haus. In der Nacht kam [Taz’na](../lexikon/personen/Tazna-Bel-Vereth.md) mit der Zusage der [Bright Queen](../lexikon/personen/Leylas-Kryn.md) zurück. [Essek](../lexikon/personen/Essek-Thelyss.md) hatte sich bei [Leylas](../lexikon/personen/Leylas-Kryn.md) selbst als Teilnehmer vorgeschlagen, und sie hatte zugestimmt. Am nächsten Tag beschloss die Gruppe, [Essek](../lexikon/personen/Essek-Thelyss.md) bei der Audienz zu beobachten statt ihn auszuschließen. Begleitet von [Taz’na](../lexikon/personen/Tazna-Bel-Vereth.md), [Quorra](../lexikon/personen/Vaeril-Quorra.md) und zwei Wachen der [Aurora Watch](../lexikon/fraktionen/Aurora-Watch.md) brach sie zur [Lucid Bastion](../lexikon/orte/Rosohna.md) auf und trat ein.

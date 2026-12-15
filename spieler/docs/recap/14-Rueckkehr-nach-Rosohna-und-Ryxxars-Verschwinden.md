@@ -1,5 +1,7 @@
 # 🏙️ Rückkehr nach Rosohna und Ryxxars Verschwinden
 
+*10.–16. Fessuran 835 PD*
+
 ## Kurzfassung
 
 - Die Gruppe erreicht [Rosohna](../lexikon/orte/Rosohna.md) mit [Vaeril Quorra](../lexikon/personen/Vaeril-Quorra.md) und wird am Tor von der [Aurora Watch](../lexikon/fraktionen/Aurora-Watch.md) abgefangen.

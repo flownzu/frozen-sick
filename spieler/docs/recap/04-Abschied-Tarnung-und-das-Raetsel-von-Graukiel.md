@@ -1,5 +1,7 @@
 # 🌫️ Abschied, Tarnung und das Rätsel von Graukiel
 
+*9.–23. Sydenstar 835 PD*
+
 ## Kurzfassung
 
 - Vor der Weiterreise kommt es zum bewegenden Abschied von Kapitän Weißbart und der Silbernen Lady.
