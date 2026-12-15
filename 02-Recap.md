@@ -1,10 +1,14 @@
 # Frozen Sick – Recap
 
 > Gespielte Historie. Enthält ausschließlich tatsächlich am Tisch passierte Ereignisse und ihre Folgen zum jeweiligen Zeitpunkt – niemals ungespielte Planung.
+>
+> Die Spieldaten der Kapitel 1–16 hat der DM am 15.12.2026 nachträglich festgelegt: Reisedauern nach Erinnerung am Tisch, Aufenthalte zum Teil geschätzt. Landwege sind bewusst kurz gehalten (`CAMPAIGN_MEMORY.md`, Reisen).
 
 ---
 
 # 🧊 Palebank Village und Frozen Sick
+
+**Spieldatum:** 20.–22. Brussendar 835 PD
 
 ## Kurzfassung
 
@@ -35,6 +39,8 @@
 ---
 
 # 🧭 Salsvault und die Quelle der Seuche
+
+**Spieldatum:** 22. Brussendar – 3. Sydenstar 835 PD
 
 ## Kurzfassung
 
@@ -67,6 +73,8 @@
 
 # 🌊 Syrinlya, Schmuggel und Angriff auf See
 
+**Spieldatum:** 3.–9. Sydenstar 835 PD
+
 ## Kurzfassung
 
 - Auf der Rückreise stößt [Teclis Aenerion](16-SC-Teclis-Aenerion.md) zur Gruppe und bringt eigenes Wissen über die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) mit.
@@ -97,6 +105,8 @@
 ---
 
 # 🌫️ Abschied, Tarnung und das Rätsel von Graukiel
+
+**Spieldatum:** 9.–23. Sydenstar 835 PD
 
 ## Kurzfassung
 
@@ -129,6 +139,8 @@
 
 # 🌴 Jigow und die ersten Wahrheiten über VESTRIS
 
+**Spieldatum:** 24.–25. Sydenstar 835 PD
+
 ## Kurzfassung
 
 - In [Jigow](orte/Jigow.md) findet die Gruppe erstmals festen Boden unter den Füßen und Orientierung innerhalb der [Kryn Dynasty](fraktionen/Kryn-Dynasty.md).
@@ -160,6 +172,8 @@
 
 # 🌌 Durch Xhorhas, Nyms Vision und die Ankunft in Rosohna
 
+**Spieldatum:** 25.–29. Sydenstar 835 PD
+
 ## Kurzfassung
 
 - Auf dem Weg durch [Xhorhas](orte/Xhorhas.md) trifft die Gruppe auf Pilger, deren Begegnung [Nyms](12-SC-Nym-Lueltar.md) Vergangenheit erneut berührt.
@@ -190,6 +204,8 @@
 ---
 
 # 👑 Rosohna und der Auftrag der Bright Queen
+
+**Spieldatum:** 29.–31. Sydenstar 835 PD
 
 ## Kurzfassung
 
@@ -223,6 +239,8 @@
 
 # 🗻 Durch die Tiefpfade der Penumbra nach Zadash
 
+**Spieldatum:** 31. Sydenstar – 6. Fessuran 835 PD
+
 ## Kurzfassung
 
 - Statt offener Straßen wählt die Gruppe die [Tiefpfade](orte/Xhorhas.md) unter der Penumbra-Flanke, um unauffällig ins [Empire](fraktionen/Dwendalian-Empire.md) zu gelangen.
@@ -255,6 +273,8 @@
 
 # 🕯️ Schattenkontakte und Heist-Planung in Zadash
 
+**Spieldatum:** 6.–7. Fessuran 835 PD
+
 ## Kurzfassung
 
 - In [Zadash](orte/Zadash.md) sucht die Gruppe zunächst das Evening Nip auf und beginnt, Kontakte und Machtverhältnisse auszuloten.
@@ -286,6 +306,8 @@
 
 # 📚 Vorbereitung des Einbruchs
 
+**Spieldatum:** 8.–9. Fessuran 835 PD
+
 ## Kurzfassung
 
 - [Laisa Torven](npcs/Laisa-Torven.md) besucht die Gruppe persönlich und liefert ihnen neue Informationen zu den alten Entwässerungskanälen unter [Zadash](orte/Zadash.md).
@@ -315,6 +337,8 @@
 ---
 
 # 🏛️ Infiltration der Halls of Erudition
+
+**Spieldatum:** 9. Fessuran 835 PD
 
 ## Kurzfassung
 
@@ -350,6 +374,8 @@
 
 # 🧬 Quorra, Beweise und die Flucht aus Zadash
 
+**Spieldatum:** 9. Fessuran 835 PD
+
 ## Kurzfassung
 
 - Mit der Destabilisierung des Resonators bricht [Quorras](npcs/Vaeril-Quorra.md) verborgenes Phasenlabor in die Realität zurück.
@@ -381,6 +407,8 @@
 
 # 📡 Die Stimme im Stein
 
+**Spieldatum:** 10. Fessuran 835 PD
+
 ## Kurzfassung
 
 - Nach der ersten sicheren Rast meldet sich [Folker Lighttrapper](19-Folker-Lighttrapper-Backstory.md) über einen von [Nasim](npcs/Nasim-Wisetree.md) zurückgebliebenen Kommunikationsfokus bei der Gruppe.
@@ -403,6 +431,8 @@
 ---
 
 # 🏙️ Rückkehr nach Rosohna und Ryxxars Verschwinden
+
+**Spieldatum:** 10.–16. Fessuran 835 PD
 
 ## Kurzfassung
 
@@ -442,6 +472,8 @@
 
 # Esseks Besuch und Ryxxars verzögerte Warnung
 
+**Spieldatum:** 16. Fessuran 835 PD
+
 ## Kurzfassung
 
 [Liora](15-SC-Liora.md) teilte ihre aufbereiteten Forschungsunterlagen mit der Gruppe. Kurz darauf erschien [Essek](npcs/Essek-Thelyss.md) im geschützten Haus. Die Charaktere stellten ihn deutlich zur Rede; das Gespräch verlief nicht so, wie er es sich erhofft hatte. Nach seinem Weggang erreichte die Gruppe [Ryxxar](18-SC-Ryxxar.md) per Sending. Seine Antwort kam um eine Minute verzögert an und warnte vor Essek.
@@ -468,6 +500,8 @@
 ---
 
 # Die Nacht vor der Audienz
+
+**Spieldatum:** 16./17. Fessuran 835 PD
 
 ## Kurzfassung
 
@@ -500,6 +534,8 @@
 ---
 
 # Die Audienz und die Phasenkapsel
+
+**Spieldatum:** 17. Fessuran 835 PD
 
 ## Kurzfassung
 
@@ -544,6 +580,8 @@ Gespielt am 08.11.2026 (bis in den Kampf am Anker) und am 19.11.2026 (Fortsetzun
 ---
 
 # Der Morgen danach
+
+**Spieldatum:** 18. Fessuran 835 PD
 
 ## Kurzfassung
 

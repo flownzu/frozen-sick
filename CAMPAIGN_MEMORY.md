@@ -29,6 +29,10 @@ Arbeitsregeln, Beispiele, Lore, Plotpunkte, Figurenfakten und offene Fragen geh�
 
 - **D&D-Begriffe auf Englisch.** Stat Blocks, Regelbegriffe und Spielwerte stehen auf Englisch, wie in Foundry: HP, AC, Save DC, Skills (Stealth, Perception), Conditions, Damage Types, Feature- und Action-Namen. Der übrige Text bleibt Deutsch.
 
+### Reisen
+
+- **Landwege kurz halten.** Der DM ist kein Fan von Reise-Sessions. Entfernungen auf der Wildemount-Karte (Maßstab in Meilen) werden für Wege zu Fuß, mit Wagen, Reittier oder durch Tunnel als Kilometer gelesen und dann durch 4 geteilt; daraus folgt die Reisedauer. Seewege dürfen länger dauern und werden nicht verkürzt. Reisen werden am Tisch knapp abgehandelt, oft am selben Abend (DM, 15.12.2026).
+
 ### Encounter-Design
 
 - **Encounter erzählen etwas.** Jeder Kampf erzählt eine Geschichte oder bringt die Handlung voran, etwa als Folge einer früheren Entscheidung der Gruppe. Kämpfe, die nur zum Rumkloppen da sind, sind unerwünscht.
