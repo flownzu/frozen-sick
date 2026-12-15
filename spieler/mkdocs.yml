@@ -77,6 +77,9 @@ nav:
   - Karte: karte.md
   - Questlog: questlog.md
   - Zeitleiste: zeitleiste.md
+  - Handouts & Funde:
+      - 'Übersicht': funde.md
+      - 'Lioras VESTRIS-Akte': handouts/vestris-akte.md
   - Lexikon:
       - lexikon/index.md
       - Die Gruppe:

@@ -1,0 +1,30 @@
+/* Handouts page (funde.md), behaviour in javascripts/funde.js. */
+@font-face { font-family: "Nodesto Caps Condensed"; font-weight: 700; font-display: swap;
+  src: url("../assets/fonts/nodesto-caps-condensed-bold.woff2") format("woff2"); }
+
+.hf-galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5em, 1fr)); gap: 1.2em; margin: 1em 0 2em; }
+.md-typeset .hf-karte {
+  margin: 0; display: flex; flex-direction: column; border-radius: 0.6em; overflow: hidden;
+  background: var(--md-code-bg-color); box-shadow: 0 0.15em 0.6em rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.md-typeset .hf-karte:hover { transform: translateY(-2px); box-shadow: 0 0.4em 1.2em rgba(0, 0, 0, 0.22); }
+.hf-bild, .hf-textbild { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #d8d1bf; }
+.md-typeset .hf-bild img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; cursor: zoom-in; }
+.md-typeset .hf-textbild {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.3em; text-decoration: none;
+  background: linear-gradient(160deg, #e9e2cf, #cfc4a6); color: #3a2f22; box-shadow: inset 0 0 2.5em rgba(90, 60, 20, 0.35);
+}
+.hf-textbild span { font-family: "Nodesto Caps Condensed", serif; font-weight: 700; font-size: 2.1em; letter-spacing: 0.12em; border-top: 2px solid #8a2b22; border-bottom: 2px solid #8a2b22; padding: 0 0.3em; }
+.hf-textbild small { font-size: 0.72em; letter-spacing: 0.08em; text-transform: uppercase; }
+.md-typeset .hf-karte figcaption { text-align: left; font-size: 0.74rem; line-height: 1.45; padding: 0.7em 0.9em 0.9em; max-width: none; margin: 0; }
+.hf-karte figcaption strong { display: block; font-size: 1.08em; margin-bottom: 0.2em; }
+.hf-kap { float: right; font-size: 0.9em; margin-left: 0.5em; }
+
+.hf-gross { border: none; padding: 0; background: transparent; max-width: 94vw; max-height: 94vh; overflow: visible; }
+.hf-gross::backdrop { background: rgba(10, 8, 6, 0.82); }
+.hf-gross img { display: block; max-width: 94vw; max-height: 90vh; border-radius: 0.4em; box-shadow: 0 0.5em 2em rgba(0, 0, 0, 0.5); cursor: zoom-out; }
+.hf-gross button {
+  position: absolute; top: -0.6em; right: -0.6em; width: 1.8em; height: 1.8em; border-radius: 50%; border: none;
+  background: #fff; color: #222; font-size: 1.1rem; line-height: 1; cursor: pointer; box-shadow: 0 0.2em 0.6em rgba(0, 0, 0, 0.4);
+}
