@@ -23,6 +23,16 @@ body:has(#karte) .md-grid { max-width: 96rem; }
 }
 
 /* Popups follow the page colours */
+/* Tile seams: at zoom levels between the stored ones the browser rounds tile
+   edges apart and the background shows through as thin light lines. Each tile
+   overlaps its neighbour by one pixel; Leaflet's plus-lighter blend has to go,
+   or the overlap itself turns into a bright line. */
+#karte img.leaflet-tile {
+  width: 257px !important;
+  height: 257px !important;
+  mix-blend-mode: normal;
+}
+
 #karte .leaflet-popup-content-wrapper,
 #karte .leaflet-popup-tip {
   background: var(--md-default-bg-color);
