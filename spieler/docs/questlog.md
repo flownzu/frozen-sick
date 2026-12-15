@@ -19,8 +19,7 @@ Was die Gruppe sich vorgenommen hat, was davon geschafft ist und welche Fragen n
 ### Essek und Phase III
 
 - Was will [Essek](lexikon/personen/Essek-Thelyss.md) „zurückholen“? So steht es in seinem unsignierten Briefentwurf an die [Bright Queen](lexikon/personen/Leylas-Kryn.md). ([Kapitel 17](recap/17-Die-Audienz-und-die-Phasenkapsel.md))
-- Nach [Ryxxars](lexikon/gruppe/Ryxxar.md) Zettel hat vor ihm jemand in der Anlage Spuren beseitigt. ([Kapitel 17](recap/17-Die-Audienz-und-die-Phasenkapsel.md))
-- Wussten [Esseks](lexikon/personen/Essek-Thelyss.md) Bruder [Verin](lexikon/personen/Verin-Thelyss.md) oder das Haus Thelyss davon? [Kharne](lexikon/gruppe/Kharne.md) und [Taz’na](lexikon/personen/Tazna-Bel-Vereth.md) sind deshalb nach [Bazzoxan](lexikon/orte/Bazzoxan.md) unterwegs. ([Kapitel 18](recap/18-Der-Morgen-danach.md))
+- Unter *Zone of Truth* sagte [Essek](lexikon/personen/Essek-Thelyss.md), außer ihm sei niemand an Phase III beteiligt gewesen. Die [Bright Queen](lexikon/personen/Leylas-Kryn.md) will trotzdem wissen, ob sein Bruder [Verin](lexikon/personen/Verin-Thelyss.md) oder das Haus Thelyss davon wussten. [Kharne](lexikon/gruppe/Kharne.md) und [Taz’na](lexikon/personen/Tazna-Bel-Vereth.md) sind deshalb nach [Bazzoxan](lexikon/orte/Bazzoxan.md) unterwegs. ([Kapitel 18](recap/18-Der-Morgen-danach.md))
 - Das Urteil der [Bright Queen](lexikon/personen/Leylas-Kryn.md) über [Essek](lexikon/personen/Essek-Thelyss.md) steht aus. ([Kapitel 18](recap/18-Der-Morgen-danach.md))
 - Der kleine, noch schwach leuchtende Kristall aus dem Konstrukt ist bisher nicht untersucht. ([Kapitel 17](recap/17-Die-Audienz-und-die-Phasenkapsel.md))
 
@@ -49,4 +48,4 @@ Was die Gruppe sich vorgenommen hat, was davon geschafft ist und welche Fragen n
 - [x] **[Quorra](lexikon/personen/Vaeril-Quorra.md) der [Bright Queen](lexikon/personen/Leylas-Kryn.md) übergeben.** ([Kapitel 14–17](recap/17-Die-Audienz-und-die-Phasenkapsel.md))
 - [x] **[Ryxxar](lexikon/gruppe/Ryxxar.md) finden.** Aus der Phasenkapsel unter [Rosohna](lexikon/orte/Rosohna.md) geholt. ([Kapitel 14–17](recap/17-Die-Audienz-und-die-Phasenkapsel.md))
 - [x] **[Esseks](lexikon/personen/Essek-Thelyss.md) Rolle aufdecken.** Bei der Audienz der Lüge überführt und verhaftet; sein Notizbuch belegt, dass er Phase III ermöglicht hat. ([Kapitel 15–17](recap/17-Die-Audienz-und-die-Phasenkapsel.md))
-- [x] **[Esseks](lexikon/personen/Essek-Thelyss.md) Mittelsmann herausfinden.** Unter *Zone of Truth* nannte [Essek](lexikon/personen/Essek-Thelyss.md) [Ignazio Ostriani](lexikon/personen/Ignazio-Ostriani.md) in [Nicodranas](lexikon/orte/Nicodranas.md). ([Kapitel 18](recap/18-Der-Morgen-danach.md))
+- [x] **[Esseks](lexikon/personen/Essek-Thelyss.md) Rolle in Phase III klären.** Unter *Zone of Truth* sagte er, er habe allein gehandelt, aus Wissensgier über den [Luxon](lexikon/religion/Luxon.md), und niemand sonst sei beteiligt gewesen. Seinen Mittelsmann nannte er auch: [Ignazio Ostriani](lexikon/personen/Ignazio-Ostriani.md) in [Nicodranas](lexikon/orte/Nicodranas.md). ([Kapitel 18](recap/18-Der-Morgen-danach.md))
