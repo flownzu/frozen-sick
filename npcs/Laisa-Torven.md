@@ -13,4 +13,4 @@
 
 ## Notizen
 
-Besonders enge Vertrauensbeziehung zu [Liora](../15-SC-Liora.md). Lieferte Hinweise zu nächtlichen Aktivitäten, verschlossenen Depots und dunamatischen Dokumenten. Half bei der Heist-Planung gegen die [Halls of Erudition](../orte/Zadash.md) und organisierte mit einer Kanalisationskarte eine belastbare Exfiltrationsroute.
+Besonders enge Vertrauensbeziehung zu [Liora](../15-SC-Liora.md). Lieferte Hinweise zu nächtlichen Aktivitäten, verschlossenen Depots und dunamatischen Dokumenten. Half bei der Heist-Planung gegen die [Halls of Erudition](../orte/Zadash.md) und organisierte mit einer Kanalisationskarte eine belastbare Exfiltrationsroute. Kurz vor dem Einbruch sah die Gruppe sie noch einmal und riet ihr, ebenfalls aus Zadash zu fliehen (DM, 15.12.2026). Wo sie jetzt ist, ist offen.

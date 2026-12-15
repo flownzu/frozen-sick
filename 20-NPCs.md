@@ -41,7 +41,6 @@ Ein neuer NPC bekommt eine eigene Datei `npcs/<Vorname-Nachname>.md` und einen E
 # 4. Gespielte Nebenfiguren & Begleiter
 
 - [Ferol Sal](npcs/Ferol-Sal.md) – untoter Forscher in Salsvault
-- [Mauzi](npcs/Mauzi.md) – Katze, Begleiterin der Gruppe
 - [Pumat Sol](npcs/Pumat-Sol.md) – Händler in Zadash, Empfehlungsschreiben
 
 # 5. Imperiale Figuren mit kampagnenspezifischem Status

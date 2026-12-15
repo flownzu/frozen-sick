@@ -13,7 +13,7 @@
 
 ## Kampagnenkanon
 
-Teleportierte die Gruppe am 18. Fessuran 835 PD im Auftrag der [Bright Queen](Leylas-Kryn.md) aus dem Kreis der Lucid Bastion nach [Nicodranas](../orte/Nicodranas.md), auf einen Lagerboden über einer Seilerei am Ostende des Hafens.
+Teleportierte die Gruppe am 18. Fessuran 835 PD im Auftrag der [Bright Queen](Leylas-Kryn.md) aus dem Kreis der Lucid Bastion nach [Nicodranas](../orte/Nicodranas.md), auf einen Lagerboden über einer Seilerei am Ostende des Hafens. Sie selbst blieb in Rosohna (DM, 15.12.2026).
 
 ## Offen
 

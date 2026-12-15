@@ -121,7 +121,7 @@
 - Das erbeutete Schiff wird mit einem alten Ersatzsegel getarnt.
 - Die Vorräte werden knapp, weshalb die Gruppe an der Ostküste [Wildemounts](orte/Wildemount.md) in [Graukiel](orte/Graukiel.md) anlegt.
 - Die Siedlung wirkt nicht zerstört, sondern gezielt entleert; kristalline Rückstände und eine flächige Chronurgy-Aura machen den Ort unheimlich.
-- Ein verbranntes Pergamentfragment aus einem getarnten Beobachtungslager deutet darauf hin, dass Graukiel als geeigneter Ort für eine „Anwendung“ eingestuft wurde; zudem nimmt die Gruppe die graue Katze [Mauzi](npcs/Mauzi.md) mit.
+- Ein verbranntes Pergamentfragment aus einem getarnten Beobachtungslager deutet darauf hin, dass Graukiel als geeigneter Ort für eine „Anwendung“ eingestuft wurde.
 
 ## Neue Erkenntnisse
 
@@ -133,7 +133,6 @@
 
 - Die Gruppe kann ihre Vorräte auffüllen und die Reise fortsetzen.
 - [Graukiel](orte/Graukiel.md) bleibt als düsterer Hinweis auf das Ausmaß der Experimente im Gedächtnis.
-- [Mauzi](npcs/Mauzi.md) wird Teil der Reisegesellschaft.
 
 ---
 
@@ -320,6 +319,7 @@
 - [Laisa](npcs/Laisa-Torven.md) erklärt die alten Entwässerungskanäle als mögliche Exfiltrationsroute.
 - [Liora](15-SC-Liora.md) und [Faith](14-SC-Faith.md) prüfen erneut den Hausmeisterraum und den versteckten Zugang in die tieferen Bereiche.
 - Am späten Nachmittag trifft Laisa mit einer Kanalisationskarte in der Buchbinderei ein.
+- Kurz vor dem Einbruch sieht die Gruppe Laisa noch einmal und rät ihr, ebenfalls aus Zadash zu fliehen. Wo sie jetzt ist, weiß die Gruppe nicht.
 - Die Gruppe koordiniert auf dieser Grundlage ihren finalen Ablauf für den bevorstehenden Einbruch.
 
 ## Neue Erkenntnisse
