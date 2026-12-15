@@ -801,6 +801,8 @@ Feste Vokabel, damit sich Tags nicht auffächern. Labels entstehen beim ersten G
 
 Ein neues Label außerhalb dieser Präfixe nur auf Ansage des DM; dann wird es hier ergänzt.
 
+Ausnahme `chronik` (DM, 15.12.2026): markiert Issues zu Funktionen der Spieler-Chronik (Abschnitt 17), keine Plot-Ideen. Sie bekommen keine `art:`-, `typ:`- oder `status:`-Labels und gehören nicht aufs Board; landen sie über die Auto-add-Regel dort, nimmt Claude sie wieder herunter (`gh project item-delete`).
+
 ### Epics
 
 Ein Epic bündelt zusammengehörige Tickets als Sub-Issues, z. B. „Vestiges für alle SC“. Es trägt `art:epic` und hält den Rahmen des Ideenstrangs, also vom DM genannte Leitplanken, die noch nicht gesetzt sind, sowie den Überblick über die Sub-Issues. In `CURRENT_WORK.md` steht dazu nichts, solange kein Ticket daraus in Planung ist. Was in einer Fachquelle gesetzt ist, verlinkt das Epic, statt es zu wiederholen. Das Epic wird geschlossen, wenn alle Sub-Issues geschlossen sind oder der Strang aufgegeben wird.
