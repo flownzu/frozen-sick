@@ -63,7 +63,8 @@ hb = bounds(hy)
 baue('endash', 0x2013, gs[hy].width * 1.5, [(hy, (1.6, 0, 0, 1, -hb[0] * 0.6 + upm * 0.01, 0))])
 
 hoehe = bounds(cmap[ord('x')])[3] if ord('x') in cmap else upm * 0.5
-baue('periodcentered', 0xB7, gs[punkt].width, [(punkt, (1, 0, 0, 1, 0, hoehe / 2 - (pb[1] + pb[3]) / 2))])
+# mittig in die Dickte setzen, sonst klebt der Punkt am Wort davor
+baue('periodcentered', 0xB7, gs[punkt].width, [(punkt, (1, 0, 0, 1, gs[punkt].width / 2 - (pb[0] + pb[2]) / 2, hoehe / 2 - (pb[1] + pb[3]) / 2))])
 
 order = f.getGlyphOrder() + list(neu)
 for n, (c, w) in neu.items():

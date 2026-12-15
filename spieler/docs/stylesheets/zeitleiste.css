@@ -30,7 +30,7 @@ body:has(#zl-strahl) .md-typeset h1, body:has(#zl-strahl) .md-typeset h2, .zl-mo
 .zl-heute-zahlen { display: flex; flex-wrap: wrap; gap: 0.6em 2em; margin: 0; }
 .zl-heute-zahlen div { margin: 0; }
 .zl-heute-zahlen dt { font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.08em; color: var(--md-default-fg-color--light); }
-.zl-heute-zahlen dd { margin: 0; font-size: 1.25em; font-weight: 600; }
+[dir] .md-typeset .zl-heute-zahlen dd { margin: 0; font-size: 1.25em; font-weight: 600; }
 
 /* Strip */
 .zl-strahl { overflow-x: auto; padding: 0.4em 0 0.6em; margin-bottom: 0.4em; }
