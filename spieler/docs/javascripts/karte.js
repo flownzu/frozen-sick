@@ -159,6 +159,22 @@
     regionMarker[slug(r.name)] = f;
   });
 
+  // --- Landscape names: forests, mountains, waters, islands, roads -----------
+  var landschaft = L.layerGroup();
+  var landschaftFeld = {};
+  (D.LANDSCHAFT || []).forEach(function (o) {
+    var html = "<h3>" + esc(o[0]) + '</h3><p class="karte-art">' + esc(o[1]) + "</p>" +
+      '<p class="karte-lage">' + esc(o[2]) + '</p><p class="karte-tagline">' + esc(o[3]) + "</p>";
+    o[4].forEach(function (p, i) {
+      var f = L.polygon(p.map(function (q) { return ll(q[0], q[1]); }), {
+        stroke: false, fill: true, fillColor: "#234e52", fillOpacity: 0, className: "karte-namensfeld"
+      });
+      f.bindPopup(html, { minWidth: 240, maxWidth: 340, autoPanPadding: [20, 20] });
+      f.addTo(landschaft);
+      if (!i && !landschaftFeld[slug(o[0])]) landschaftFeld[slug(o[0])] = f;
+    });
+  });
+
   // --- Settlements -------------------------------------------------------------
   var orteMitSchauplatz = {};
   D.SCHAUPLAETZE.forEach(function (o) { orteMitSchauplatz[o.name] = true; });
@@ -278,6 +294,7 @@
   });
 
   regionen.addTo(map);
+  landschaft.addTo(map);
   staedte.addTo(map);
   route.addTo(map);
   schauplaetze.addTo(map);
@@ -398,7 +415,7 @@
     if (m) {
       var o = orte.filter(function (o) { return slug(o.daten.name) === m[1]; })[0];
       var layer = o ? o.layer : staedteMarker[m[1]];
-      var region = !layer && regionMarker[m[1]];
+      var region = !layer && (regionMarker[m[1]] || landschaftFeld[m[1]]);
       if (layer) { map.setView(layer.getLatLng(), 0.5, { animate: false }); layer.openPopup(); }
       else if (region) {
         if (!map.hasLayer(regionen)) map.addLayer(regionen);
