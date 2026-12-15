@@ -2,6 +2,8 @@
 
 *Der Name hinter [Projekt VESTRIS](../themen/Projekt-VESTRIS.md).*
 
+> 👁️  **Zuletzt gehört:** 10. Fessuran, in den [Tiefpfaden](../orte/Xhorhas.md) ([Kapitel 13](../../recap/13-Die-Stimme-im-Stein.md)). Er sprach über einen Kommunikationsfokus, den [Nasim](Nasim-Wisetree.md) zurückgelassen hatte. Gesehen hat ihn die Gruppe nie.
+
 ## Was die Gruppe über ihn weiß
 
 - In [Jigow](../orte/Jigow.md) nannte [Malrik Dornell](Malrik-Dornell.md) den Namen Lighttrapper als zentral für die Bedrohung durch [VESTRIS](../themen/Projekt-VESTRIS.md).

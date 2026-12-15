@@ -180,10 +180,6 @@ Die Gruppe, Orte, Fraktionen, Glaube und Personen, denen eure Charaktere begegne
 - [Allura Vysoren](personen/Allura-Vysoren.md) – [Tal’Dorei](orte/Tal-Dorei.md)
 - [Ferol Sal](personen/Ferol-Sal.md) – [Salsvault](orte/Eiselcross.md)
 
-### Begleiter
-
-- [Mauzi](personen/Mauzi.md)
-
 ## Themen
 
 - [Frozen Sick](themen/Frozen-Sick.md)

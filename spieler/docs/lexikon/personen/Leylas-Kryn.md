@@ -2,6 +2,8 @@
 
 *Herrscherin der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md).*
 
+> 👁️  **Zuletzt gesehen:** 18. Fessuran, ihr Arbeitszimmer in der [Lucid Bastion](../orte/Rosohna.md) ([Kapitel 18](../../recap/18-Der-Morgen-danach.md)). Sie legte der Gruppe zwei Aufgaben vor und ließ sie über den Teleportationskreis der Bastion nach [Nicodranas](../orte/Nicodranas.md) bringen.
+
 ## Allgemein bekannt
 
 - Drow und Umavi, eine „vollkommene Seele“, die viele Leben durchlaufen hat. Sie regiert von der [Lucid Bastion](../orte/Rosohna.md) in [Rosohna](../orte/Rosohna.md) aus.

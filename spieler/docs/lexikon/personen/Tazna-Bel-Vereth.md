@@ -2,6 +2,8 @@
 
 *Drow aus einer angesehenen Familie der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md). Verbündete der Gruppe.*
 
+> 👁️  **Zuletzt gesehen:** 18. Fessuran, [Lucid Bastion](../orte/Rosohna.md) in [Rosohna](../orte/Rosohna.md) ([Kapitel 18](../../recap/18-Der-Morgen-danach.md)). Sie verabschiedete sich noch in der Audienz und brach mit [Kharne](../gruppe/Kharne.md) nach [Bazzoxan](../orte/Bazzoxan.md) auf.
+
 ## Was die Gruppe über sie weiß
 
 - Entschlossen, mutig und tief im Glauben an den [Luxon](../religion/Luxon.md) verwurzelt. Sie dient der [Dynasty](../fraktionen/Kryn-Dynasty.md), ist aber nicht blind für deren Fehler.

@@ -14,6 +14,7 @@
 - [Laisa](../lexikon/personen/Laisa-Torven.md) erklärt die alten Entwässerungskanäle als mögliche Exfiltrationsroute.
 - [Liora](../lexikon/gruppe/Liora.md) und [Faith](../lexikon/gruppe/Faith.md) prüfen erneut den Hausmeisterraum und den versteckten Zugang in die tieferen Bereiche.
 - Am späten Nachmittag trifft [Laisa](../lexikon/personen/Laisa-Torven.md) mit einer Kanalisationskarte in der Buchbinderei ein.
+- Kurz vor dem Einbruch sieht die Gruppe [Laisa](../lexikon/personen/Laisa-Torven.md) noch einmal und rät ihr, ebenfalls aus [Zadash](../lexikon/orte/Zadash.md) zu fliehen.
 - Die Gruppe koordiniert auf dieser Grundlage ihren finalen Ablauf für den bevorstehenden Einbruch.
 
 ## Was die Gruppe erfahren hat

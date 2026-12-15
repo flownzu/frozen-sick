@@ -2,6 +2,8 @@
 
 *Drow-Arkanist, der für die [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) forschte. Lebender Zeuge, in der Obhut der [Bright Queen](Leylas-Kryn.md).*
 
+> 👁️  **Zuletzt gesehen:** 17. Fessuran, [Lucid Bastion](../orte/Rosohna.md) in [Rosohna](../orte/Rosohna.md) ([Kapitel 17](../../recap/17-Die-Audienz-und-die-Phasenkapsel.md)). In der Audienz kam er in die Obhut der [Bright Queen](Leylas-Kryn.md).
+
 ## Was die Gruppe mit ihm erlebt hat
 
 - Die [Bright Queen](Leylas-Kryn.md) gab den Auftrag, ihn lebend zu fassen. Zuletzt war er in [Zadash](../orte/Zadash.md) gesehen worden.

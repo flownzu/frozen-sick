@@ -2,6 +2,8 @@
 
 *Mann der [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md). [Nyms](../gruppe/Nym-Lueltar.md) Mörder.*
 
+> 👁️  **Zuletzt gesehen:** 9. Fessuran, Resonatorraum unter den [Halls of Erudition](../orte/Zadash.md) ([Kapitel 11](../../recap/11-Infiltration-der-Halls-of-Erudition.md)). Die Gruppe besiegte ihn im Kampf.
+
 ## Was die Gruppe über ihn weiß
 
 - In seiner Vision am Resonanzort in [Xhorhas](../orte/Xhorhas.md) erfuhr [Nym](../gruppe/Nym-Lueltar.md) den Namen seines Mörders: Nasim.

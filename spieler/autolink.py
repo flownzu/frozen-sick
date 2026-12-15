@@ -87,7 +87,6 @@ ALIASES = {
     "lexikon/personen/Ferol-Sal.md": ["Ferol Sal"],
     "lexikon/personen/Bertrand-Dwendal.md": ["Bertrand Dwendal", "Dwendal"],
     "lexikon/personen/Biznuk-und-Tiznuk.md": ["Biz’nuk"],
-    "lexikon/personen/Mauzi.md": ["Mauzi"],
     "lexikon/personen/Dairon.md": ["Dairon"],
     "lexikon/personen/Yudala-Fon.md": ["Yudala Fon"],
     "lexikon/personen/Loman-Turray.md": ["Loman Turray"],

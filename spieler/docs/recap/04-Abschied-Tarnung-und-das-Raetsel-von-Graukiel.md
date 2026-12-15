@@ -15,7 +15,7 @@
 - Das erbeutete Schiff wird mit einem alten Ersatzsegel getarnt.
 - Die Vorräte werden knapp, weshalb die Gruppe an der Ostküste [Wildemounts](../lexikon/orte/Wildemount.md) in [Graukiel](../lexikon/orte/Graukiel.md) anlegt.
 - Die Siedlung wirkt nicht zerstört, sondern gezielt entleert; kristalline Rückstände und eine flächige Chronurgy-Aura machen den Ort unheimlich.
-- Ein verbranntes Pergamentfragment aus einem getarnten Beobachtungslager deutet darauf hin, dass [Graukiel](../lexikon/orte/Graukiel.md) als geeigneter Ort für eine „Anwendung“ eingestuft wurde; zudem nimmt die Gruppe die graue Katze [Mauzi](../lexikon/personen/Mauzi.md) mit.
+- Ein verbranntes Pergamentfragment aus einem getarnten Beobachtungslager deutet darauf hin, dass [Graukiel](../lexikon/orte/Graukiel.md) als geeigneter Ort für eine „Anwendung“ eingestuft wurde.
 
 ## Was die Gruppe erfahren hat
 
@@ -27,4 +27,3 @@
 
 - Die Gruppe kann ihre Vorräte auffüllen und die Reise fortsetzen.
 - [Graukiel](../lexikon/orte/Graukiel.md) bleibt als düsterer Hinweis auf das Ausmaß der Experimente im Gedächtnis.
-- [Mauzi](../lexikon/personen/Mauzi.md) wird Teil der Reisegesellschaft.

@@ -2,6 +2,8 @@
 
 *Drow, hochrangiger Dunamancer der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md).*
 
+> 👁️  **Zuletzt gesehen:** 18. Fessuran, seine Zelle in der [Lucid Bastion](../orte/Rosohna.md) ([Kapitel 18](../../recap/18-Der-Morgen-danach.md)). Nach dem Verhör unter *Zone of Truth* blieb er in Haft; das Urteil der [Bright Queen](Leylas-Kryn.md) steht aus.
+
 ## Was die Gruppe über ihn weiß
 
 - Kühl, hochintelligent und verschlossen.
