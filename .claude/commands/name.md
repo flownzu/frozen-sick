@@ -4,16 +4,16 @@ argument-hint: "<Kultur/Volk, Geschlecht, Alter, Beschreibung>"
 model: haiku
 context: fork
 agent: namensgeber
-allowed-tools: Bash(head:*)
+allowed-tools: Bash(grep:*), Read
 ---
 
 Gesucht: ein Name für diesen NPC: $ARGUMENTS
 
-Alle Namenslisten stehen unten, jede mit ihrem Dateinamen.
+Unten steht das Verzeichnis der Namenslisten: Datei und wofür sie gilt.
 
-**Liste wählen.** Nimm die Liste, die zur Beschreibung passt. Passt keine eindeutig, nimm die naheliegendste. Bei gemischter Herkunft (z. B. Halb-Ork im Empire) gelten die Klangregeln beider Listen.
+**Liste wählen und lesen.** Wähle die Datei, die zur Beschreibung passt, und lies sie mit Read (Pfad relativ zum Repo, z. B. `namen/Elfen.md`). Bei gemischter Herkunft (z. B. Halb-Ork im Empire, Halbelf an der Küste) lies beide Listen. Lies keine weiteren Dateien.
 
-**Bauen.** Nimm Namen aus der Liste oder bilde neue nach ihren Klangregeln. Alter, Stand, Beruf und Wesen bestimmen, ob Familienname, Hausname, Titel oder Spitzname dazugehören.
+**Bauen.** Nimm Namen aus der gelesenen Liste. Neue Namen nur, wenn die Liste nichts Passendes hat, dann streng nach ihren Klangregeln. Alter, Stand, Beruf und Wesen bestimmen, ob Familienname, Hausname, Klan, Titel oder Beiname dazugehören.
 
 **Antwort.** Nur das:
 
@@ -21,8 +21,8 @@ Alle Namenslisten stehen unten, jede mit ihrem Dateinamen.
 2. **Name** – …
 3. **Name** – …
 
-Improvisiert – beim Session-Commit aus `<Dateiname wie unten>` streichen.
+Improvisiert – beim Session-Commit aus `<gelesene Datei>` streichen.
 
 ---
 
-!`head -n 200 namen/*.md`
+!`grep -m1 -H "Gilt für" namen/*.md`
