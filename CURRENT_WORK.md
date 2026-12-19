@@ -16,7 +16,17 @@
 - **Liora und Quorra:** Leylas’ Angebot zur Befragung ist offen; durch die Abreise vorerst nicht einlösbar.
 ### Vorgemerkt
 
-- **Malrik:** Teclis hat nicht geantwortet. Laut Prep fragt Malrik in sieben Tagen erneut (etwa 24. Fessuran): „Verstanden. Ich frage in sieben Tagen erneut. Bis dahin: Vertraut nicht jedem am Hof.“ Treffen mit Malrik und Leylas’ Reaktion auf einen lebenden [Dwendal](npcs/Bertrand-Dwendal.md) erst nach Teclis’ tatsächlicher Antwort planen.
+- **Malriks zweites Sending (DESIGN / PROPOSAL, DM 19.12.2026):** Teclis hat auf das erste Sending (17. Fessuran) nicht geantwortet. [Malrik](npcs/Malrik-Dornell.md) hakt früher nach als bisher vorgemerkt (24. Fessuran): noch am 18. Fessuran in [Nicodranas](orte/Nicodranas.md), also in der nächsten Session, und konkreter als beim ersten Mal.
+  - **Inhalt:** [Dwendal](npcs/Bertrand-Dwendal.md) will den Krieg beenden und der [Bright Queen](npcs/Leylas-Kryn.md) ein Friedensangebot machen. Offizielle Wege kann er nicht nutzen: Er ist öffentlich tot, die Grenzen werden mit Wahrheitszaubern kontrolliert, und der Diplomatie traut er nicht. Die Gruppe hat zwei Dinge, die er braucht: direkten Zugang zu Leylas und die Zadash-Beweise. Er bietet sein Wort bzw. sein Auftreten als Lebender, das Trents Kriegsgrund zerstört.
+  - **Drei Fassungen** (je unter 25 Wörtern, Teclis hat eine Antwort mit höchstens 25 Wörtern):
+    - *Vorsichtig, König ungenannt:* „Malrik. Keine Antwort erhalten. Der Tote will den Krieg beenden. Er braucht euren Weg zur Königin. Zadash-Beweise gegen sein Wort. Antwortet.“
+    - *Deutlich:* „Malrik. Der König lebt. Er will Frieden mit der Dynastie, traut aber keinem Boten. Ihr kennt die Königin. Ein Treffen? Antwort genügt.“
+    - *Mit Druck:* „Malrik. Letzter Versuch über diesen Weg. Der Tote bietet der Königin Frieden an. Nur ihr könnt es überbringen. Schweigen heißt Nein.“
+  - **Optionaler Bezug zu Nicodranas:** Erfährt die Gruppe, dass Ostrianis vermeintlicher Friedenskanal bei der Assembly endet (Variante *Der Friedensstifter* unten), erklärt das im Nachhinein, warum Dwendal keinen offiziellen Weg nutzt. Keine Voraussetzung.
+  - **Herkunft:** Idee aus der Vorgängerkampagne (dort sollte Dwendal ein Friedensangebot schicken), an den heutigen Stand angepasst; Malrik statt Essek als Weg (DM, 19.12.2026).
+  - **OPEN QUESTION – Fassung:** welche der drei.
+  - **OPEN QUESTION – Dwendals Ziel:** Das Friedensangebot beantwortet einen Teil der offenen Frage im Dossier. Ob er [VESTRIS](10-Projekt-VESTRIS-Dossier.md) beenden oder selbst nutzen will, bleibt davon getrennt zu entscheiden.
+  - **OPEN QUESTION – Treffen:** Wo Malrik und Dwendal ein Treffen anbieten würden, ist offen (nicht Nicodranas, siehe unten). Treffen und Leylas’ Reaktion auf einen lebenden Dwendal erst nach Teclis’ tatsächlicher Antwort planen.
 - **Nicodranas / Menagerie Coast (DESIGN / PROPOSAL, DM 21.11.2026):** Die Gruppe verfolgt Esseks Kontakt ([Ignazio Ostriani](npcs/Ignazio-Ostriani.md), Handelshaus in [Nicodranas](orte/Nicodranas.md)) und ist dort angekommen. Ryxxar trifft dort auf seine Vergangenheit in Nicodranas (Kopfgeld der Familie des verletzten Jungen). Wer Ostriani genau ist und wie weit seine Spur Richtung [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) reicht, ist offen.
 - **Izzy in Nicodranas (DESIGN / PROPOSAL, vom DM am 21.11.2026 angenommen, nicht gesetzt):**
   - Izzy ([Faith](14-SC-Faith.md)) kam von Tal’Dorei nach Wildemount, auf der Suche nach einer Heimat, und dabei durch [Graukiel](orte/Graukiel.md). Sie knüpfte dort Kontakte zu den Bewohnern.
