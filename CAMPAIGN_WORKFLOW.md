@@ -102,7 +102,7 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
 - Geschichtsdossiers unter [`geschichte/`](geschichte/), eine Datei pro Zeitalter oder Schlüsselthema; Übersicht in [`24-Geschichte.md`](24-Geschichte.md)
 - Artefaktdossiers unter [`artefakte/`](artefakte/); Übersicht in [`25-Artefakte.md`](25-Artefakte.md)
 - Namenslisten für improvisierte NPCs unter [`namen/`](namen/), eine Datei pro Kultur; Übersicht in [`26-Namen.md`](26-Namen.md). Werkzeug, kein Kanon.
-- Encounter-Sammlung [`27-Encounter.md`](27-Encounter.md): Begegnungen ohne festen Termin, nach Region, ohne feste Spielwerte. Alles darin ist `IDEA`; Werkzeug, kein Kanon.
+- Encounter-Sammlung [`27-Encounter.md`](27-Encounter.md): Begegnungen ohne festen Termin, nach Region und Typ (sozial, physisch), ohne feste Spielwerte. Alles darin ist `IDEA`; Werkzeug, kein Kanon.
 
 Die Übersichten `20`–`26` sind reine Navigation. Sie listen die Dateien ihres Ordners und tragen selbst keine fachliche Wahrheit.
 
