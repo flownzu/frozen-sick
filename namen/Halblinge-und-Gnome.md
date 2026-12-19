@@ -15,11 +15,16 @@
 
 ## Halblinge
 
-- **weiblich:** Hannerl, Rosa, Mirli, Betta, Elsie, Trudi, Lotte, Fini
-- **männlich:** Jockel, Bastl, Pippo, Ferdl, Tobbe, Heini, Wastl, Muck
-- **Familiennamen:** Apfelgrund, Krautwiese, Hügelhaus, Milchtopf, Zaunkönig, Rübsam
+- **weiblich:** Hannerl, Rosa, Mirli, Betta, Elsie, Trudi, Lotte, Fini, Gretl, Resi, Vroni, Burgi, Kathl, Leni
+- **männlich:** Jockel, Bastl, Pippo, Ferdl, Tobbe, Heini, Wastl, Muck, Seppl, Hias, Girgl, Loisl, Schorsch, Bartl
+- **Familiennamen:** Apfelgrund, Krautwiese, Hügelhaus, Milchtopf, Zaunkönig, Rübsam, Butterfass, Kleegarten, Honigtopf, Bohnenstiel, Krümelbach
 
 ## Gnome
 
-- **Rufnamen:** Fizzelwick, Tibbanora, Wobbelstein, Quindalee, Nimbelrot, Pockelbert, Ziggabell, Orrimund
-- **Familiennamen:** Funkenspring, Zahnradel, Rußnase, Knallmeister, Kurbelwick, Schmauchbart
+- **Rufnamen:** Fizzelwick, Tibbanora, Wobbelstein, Quindalee, Nimbelrot, Pockelbert, Ziggabell, Orrimund, Quibbelton, Nissabel, Tockelmar, Fennawick, Brinzelda, Zappelnick, Gimbelstrud, Wizzbert, Pimpernella, Rondelbock
+- **Familiennamen:** Funkenspring, Zahnradel, Rußnase, Knallmeister, Kurbelwick, Schmauchbart, Zischkessel, Federstahl, Schraubenwitz, Glimmdocht, Knallfrosch, Wackelzahn, Spiralbart, Hebelrod
+
+## Waldgnome
+
+- **Rufnamen:** Mossi, Thimbeline, Fernlie, Pippanell, Bramwick, Holunda, Eichelbert, Wispel, Distelfine, Kleeborn
+- **Familiennamen:** Moosgrund, Pilzring, Haselhut, Farnwedel, Tauperle, Eichelhäher, Brombeerhecke

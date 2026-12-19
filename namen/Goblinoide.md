@@ -16,17 +16,17 @@
 
 ## Goblins
 
-- **Namen:** Nibz, Skrit, Wezzle, Grib, Tazzik, Fipp, Snarl, Kiz, Rukkit, Zib, Mogsy, Plink, Drizz, Huk, Splee
+- **Namen:** Nibz, Skrit, Wezzle, Grib, Tazzik, Fipp, Snarl, Kiz, Rukkit, Zib, Mogsy, Plink, Drizz, Huk, Splee, Snib, Kretch, Pibble, Dribbo, Zuk, Mirk, Twitch, Gnash, Pockit, Skabb, Liki, Brix, Nubb, Zitt, Krabbel, Fliz
 
 ## Hobgoblins
 
-- **weiblich:** Velka, Ashrak, Dorza, Ketra, Murrhi, Saska, Tharra, Zurga
-- **männlich:** Kardoth, Varrak, Drezhul, Kolm, Taruk, Ghazen, Brask, Voskar
+- **weiblich:** Velka, Ashrak, Dorza, Ketra, Murrhi, Saska, Tharra, Zurga, Kezhra, Mordha, Irska, Valka, Ghora, Druzza, Sevrak, Ulsha
+- **männlich:** Kardoth, Varrak, Drezhul, Kolm, Taruk, Ghazen, Brask, Voskar, Kharzen, Durgoth, Ruthak, Vezzar, Korvash, Zarnok, Gorvath, Hekkar
 
 ## Bugbears
 
-- **Namen:** Grumm, Ulk, Borok, Hruna, Mosk, Durr, Ogga, Thun, Wolm, Krug
+- **Namen:** Grumm, Ulk, Borok, Hruna, Mosk, Durr, Ogga, Thun, Wolm, Krug, Gorrum, Thakk, Muld, Oob, Hurl, Brugg, Dumm, Rokko
 
 ## Beinamen
 
-- **Spitznamen:** Dreifinger, Halbohr, Kesselflicker, der Leise, Schlammzahn, Rattenfänger
+- **Spitznamen:** Dreifinger, Halbohr, Kesselflicker, der Leise, Schlammzahn, Rattenfänger, Knochensammler, Zweizahn, die Flinke, Pilzfresser, Funkenfinger, Ohrabbeißer

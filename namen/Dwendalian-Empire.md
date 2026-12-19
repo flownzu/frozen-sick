@@ -15,10 +15,10 @@
 
 ## Vornamen
 
-- **weiblich:** Ottilie, Liesl, Hedda, Margarethe, Ilse, Wendeline, Agathe, Brunhild, Roswitha, Mathilde, Friedl, Gisela, Adelheid, Klara, Ursel, Henrike
-- **männlich:** Gustav, Wendel, Konrad, Bertold, Anselm, Eckhart, Ludger, Rupert, Hagen, Lothar, Matthis, Volkmar, Dietmar, Gregor, Kaspar, Ewald
+- **weiblich:** Ottilie, Liesl, Hedda, Margarethe, Ilse, Wendeline, Agathe, Brunhild, Roswitha, Mathilde, Friedl, Gisela, Adelheid, Klara, Ursel, Henrike, Theresia, Walburga, Irmgard, Kunigunde, Elsbeth, Hildegard, Afra, Mechthild, Sieglinde, Gertrud, Regula, Barbel
+- **männlich:** Gustav, Wendel, Konrad, Bertold, Anselm, Eckhart, Ludger, Rupert, Hagen, Lothar, Matthis, Volkmar, Dietmar, Gregor, Kaspar, Ewald, Leopold, Siegmund, Ulrich, Hartmut, Reinhold, Benedikt, Arnold, Gottfried, Wolfram, Egon, Ruprecht, Quirin
 
 ## Familiennamen
 
-- **Bürger:** Kessler, Brandauer, Hollweg, Strohmann, Feldner, Gerber, Ackermann, Weidlich, Kuhnert, Rotbach, Lindmayr, Schellhorn, Torbeck, Mahlberg
-- **Adel:** von Aldenmark, von Kaltenloch, von Druvenhain, von Silberquell, von Erdelau
+- **Bürger:** Kessler, Brandauer, Hollweg, Strohmann, Feldner, Gerber, Ackermann, Weidlich, Kuhnert, Rotbach, Lindmayr, Schellhorn, Torbeck, Mahlberg, Kalkbrenner, Wagner, Steinhauer, Fassbinder, Mühlhaus, Seiler, Riedl, Pfannkuch, Bachmeier, Tannhuber, Wollweber, Schimmelpfeng, Rabensteiner, Eichholz, Glaser, Haberl, Kornmesser
+- **Adel:** von Aldenmark, von Kaltenloch, von Druvenhain, von Silberquell, von Erdelau, von Hagenfels, von Rotenstein, von Wyndorf, von Brauneck, von Lichtenau, von Thalheim, von Ostergau, von Weidenbruck

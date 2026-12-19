@@ -15,7 +15,7 @@ Die Listen folgen den Namenskonventionen des veröffentlichten Kanons (Soft Cano
 
 # Xhorhas und Kryn Dynasty
 
-- [Kryn (Drow)](namen/Kryn-Drow.md) – Bürger und Häuser der Dynasty
+- [Kryn (Drow)](namen/Kryn-Drow.md) – Bürger und Häuser der Dynasty, dazu Drow außerhalb der Dynasty
 - [Goblinoide](namen/Goblinoide.md) – Goblins, Hobgoblins, Bugbears
 - [Orks und Halb-Orks](namen/Orks.md) – Clans in Xhorhas und an den Rändern des Empire
 
@@ -23,7 +23,7 @@ Die Listen folgen den Namenskonventionen des veröffentlichten Kanons (Soft Cano
 
 - [Dwendalian Empire](namen/Dwendalian-Empire.md) – Menschen in Zemni Fields und Marrow Valley
 - [Zwerge](namen/Zwerge.md) – Zwerge des Empire und von Uthodurn
-- [Halblinge und Gnome](namen/Halblinge-und-Gnome.md) – Felderwin, Hupperdook, Druvenlode
+- [Halblinge und Gnome](namen/Halblinge-und-Gnome.md) – Felderwin, Hupperdook, Druvenlode, Waldgnome
 
 # Norden
 
@@ -33,3 +33,13 @@ Die Listen folgen den Namenskonventionen des veröffentlichten Kanons (Soft Cano
 
 - [Menagerie Coast](namen/Menagerie-Coast.md) – Clovis Concord, Nicodranas, Port Damali
 - [Marquet](namen/Marquet.md) – Ank'Harel, Händler und Reisende aus Marquet
+
+# Völker überall in Wildemount
+
+- [Elfen und Halbelfen](namen/Elfen.md) – Uthodurn, Nachfahren Molaesmyrs, Syngorn
+- [Drachenblütige](namen/Drachenbluetige.md) – Xhorhas, Nachfahren Draconias, Söldner
+- [Tieflinge](namen/Tieflinge.md) – infernalische Namen und Tugendnamen
+- [Aarakocra und Kenku](namen/Vogelvoelker.md) – Gebirge, Inseln, Hafenviertel
+- [Echsenmenschen, Kobolde und Yuan-ti](namen/Echsenvoelker.md) – Sümpfe, Blightshore, Inseln
+- [Tabaxi](namen/Tabaxi.md) – Marquet, Menagerie Coast, Wanderer
+- [Goliaths, Firbolgs und Riesen](namen/Riesenvoelker.md) – Gebirge, Wälder, The Braan, Dodafir

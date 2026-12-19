@@ -15,9 +15,9 @@
 
 ## Vornamen
 
-- **weiblich:** Hulda, Brigga, Dagny, Thora, Ingrun, Kelda, Mirdis, Svala, Runa, Elvira
-- **männlich:** Bruni, Thorvald, Grimwald, Ottar, Hakon, Durrek, Baldrun, Kolbjorn, Fennik, Torgrim
+- **weiblich:** Hulda, Brigga, Dagny, Thora, Ingrun, Kelda, Mirdis, Svala, Runa, Elvira, Gudrid, Brynja, Hallgerd, Dalla, Ylva, Frida, Ragnhild, Sigga, Torhild, Asta
+- **männlich:** Bruni, Thorvald, Grimwald, Ottar, Hakon, Durrek, Baldrun, Kolbjorn, Fennik, Torgrim, Brokk, Hjalmar, Orrin, Gundar, Vestri, Ketil, Ragnvald, Bodvar, Hallbjorn, Dvalin, Sindri
 
 ## Familiennamen
 
-- **Namen:** Eisenmantel, Schieferhand, Kupferbart, Tiefstollen, Ambossgrund, Glimmerstein, Erzbrecher, Kohlhauer, Silberader, Felsgrund
+- **Namen:** Eisenmantel, Schieferhand, Kupferbart, Tiefstollen, Ambossgrund, Glimmerstein, Erzbrecher, Kohlhauer, Silberader, Felsgrund, Granitfaust, Zinnhammer, Quarzbrunn, Schlackenbart, Bergmantel, Steinbruch, Hammerschlag, Rostgrund, Goldwäscher, Tiefenruf, Basaltkamm, Kesselgrund, Bleiglanz, Eisengrube

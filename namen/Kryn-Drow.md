@@ -21,8 +21,16 @@
 
 ## Häuser
 
-- **Den …:** Ralyth, Ostrak, Vellisar, Qorrin, Myrr, Talvex, Sulith, Ervath, Kessadyr, Nolvane, Ysket, Draemoth
+- **Den …:** Ralyth, Ostrak, Vellisar, Qorrin, Myrr, Talvex, Sulith, Ervath, Kessadyr, Nolvane, Ysket, Draemoth, Vaszith, Orlenne, Thyrax, Ilvessar, Quorvane, Zaelith, Murrath, Esseval
 
 ## Beinamen
 
 - **Anreden:** die Wiedergekehrte / der Wiedergekehrte (nach Consecution), Zweimalgeborene, Stimme des Hauses
+
+## Drow außerhalb der Dynasty
+
+Drow, die noch der Spider Queen folgen (Children of Malice, Unterreich) oder ohne Haus leben. Härter und älter im Klang, Hausnamen mit „Xun“, „Vel“ oder „Zor“, die man in der Dynasty nicht mehr trägt.
+
+- **weiblich:** Ilvrae, Zesstra, Maelvyrr, Shyndra, Sylzra, Xullrae, Chalith, Yasraena
+- **männlich:** Zaknar, Vorlath, Ilphrin, Dhurvek, Nalvyr, Xarvek, Orvil, Rhyzzan
+- **Häuser:** Xun’Valath, Vel’Ssarra, Zor’Mythrae, Druu’Kessen, Tlin’Orvae
