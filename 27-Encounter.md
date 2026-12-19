@@ -6,7 +6,7 @@ Vorrat an Begegnungen ohne festen Termin, nach Region und Typ geordnet. Der DM s
 
 - **Alles hier ist `IDEA`.** Eine Begegnung wird erst Teil der Kampagne, wenn sie gespielt ist; dann gilt sie über `02-Recap.md`, nicht über diese Datei.
 - **Keine festen Spielwerte.** Jede physische Begegnung nennt passende Kreaturentypen und Stellschrauben, aber keine Anzahl und keine CR. Gebaut wird erst beim Einsetzen, mit `/encounter` gegen das aktuelle XP-Budget der Gruppe.
-- **Lösungswege über Zauber und Features** sind Beispiele. Beim Einsetzen gegen die vorbereiteten Zauber der aktiven SC prüfen (`CAMPAIGN_MEMORY.md`, Hürden gegen die Fähigkeiten der Gruppe); was ein SC damit lösen kann, ist ein legitimer Weg.
+- **Lösungswege über Zauber und Features** sind Beispiele. Beim Einsetzen gegen die vorbereiteten Zauber der aktiven SC prüfen (`CAMPAIGN_MEMORY.md`, Hürden gegen die Fähigkeiten der Gruppe); was ein SC damit lösen kann, ist ein legitimer Weg. Wo bereits gegen die Gruppe geprüft wurde, steht das Feld **Gruppe (Stand <Datum>)**; nach Stufenaufstiegen neu prüfen.
 - **Jede Begegnung erzählt etwas** (`CAMPAIGN_MEMORY.md`, Encounter-Design). Das Feld *Anknüpfung* sagt, woran sie hängen kann. Vor dem Einsetzen prüfen, ob eine Spur der Gruppe sie besser begründet.
 - **Clock:** In [Nicodranas](orte/Nicodranas.md) gilt die Clock „Lose Enden“ aus `CURRENT_WORK.md`. Begegnungen, bei denen die Gruppe dort auffallen kann, sind mit *Clock* markiert.
 - **Gespielt:** nicht löschen, sondern mit `Gespielt: <Session>` markieren, damit sie nicht zweimal vorgeschlagen wird.
@@ -28,12 +28,13 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
 #### Das Taschendieb-Kind
 
 - **Bild:** Ein Ruck am Gürtel, dann ein dünner Junge, der zwischen zwei Marktständen verschwinden will. Barfuß, die Ärmel zu lang, eine frische Schramme an der Wange.
-- **Ablauf:** Ein SC bemerkt den Griff (passive Perception gegen Sleight of Hand des Kindes, etwa 13). Das Kind heißt beliebig, ist acht bis zehn und stiehlt für einen Hehler, der eine Handvoll Kinder für sich arbeiten lässt und sie schlägt, wenn sie zu wenig bringen. Lässt die Gruppe es laufen oder gibt ihm etwas, führt es sie auf Nachfrage zum Hehler. Der Hehler kennt die Unterwelt der Stadt und kann Wege, Schlafplätze und Leute vermitteln, die nicht fragen.
+- **Ablauf:** Das Kind sucht sich den unaufmerksamsten SC aus. Ein SC bemerkt den Griff (passive Perception gegen Sleight of Hand des Kindes, etwa 13). Das Kind heißt beliebig, ist acht bis zehn und stiehlt für einen Hehler, der eine Handvoll Kinder für sich arbeiten lässt und sie schlägt, wenn sie zu wenig bringen. Lässt die Gruppe es laufen oder gibt ihm etwas, führt es sie auf Nachfrage zum Hehler. Der Hehler kennt die Unterwelt der Stadt und kann Wege, Schlafplätze und Leute vermitteln, die nicht fragen.
 - **Schnipsel:**
   - Kind, ertappt: „Hab nix! Guck doch, hab nix!“ (hat es doch)
   - Kind, wenn man ihm etwas gibt: „Wenn ich ohne Ware komme, kriegt Mika meine Suppe.“
   - Hehler: „Ihr habt mir mein Kind zurückgebracht. Das ist nett. Was wollt ihr?“
   - Hehler, wenn man ihm droht: „Ich bin nicht der Schlimmste in dieser Gasse. Ich bin nur der, der noch redet.“
+- **Gruppe (Stand 19.12.2026):** Passive Perception 17 bei Alia und Faith, 16 bei Liora; sie bemerken das Kind sicher. Ziel ist deshalb Teclis, Nym oder Ryxxar (10–11).
 - **Anknüpfung:** Zugang zur Unterwelt, ohne offizielle Stellen zu fragen. Nützlich, wenn die Gruppe anonym bleiben muss.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -56,6 +57,7 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
   - Ausrufer: „Fünfzig Gold für einen Hinweis! Fünfzig! Für einen Namen, der zu einem Gesicht passt!“
   - Zuschauerin, zu Faith oder Alia: „Na, das sind aber schöne Federn.“
   - Ausrufer, auf Nachfrage: „Wer mich bezahlt? Jemand, der pünktlich zahlt. Das reicht mir.“
+- **Gruppe (Stand 19.12.2026):** Faith kann ihre Flügel mit dem Hat of Disguise oder *Disguise Self* verbergen, Alia hat dafür nichts Eigenes; ein weiter Umhang oder Deckung durch die anderen muss reichen. Auffällig sind auch [Nym](12-SC-Nym-Lueltar.md) als Drow-Halbelf und [Ryxxar](18-SC-Ryxxar.md) als Goblin: Während eines Kriegs gegen die Kryn passen beide ins Feindbild des Aufrufs. Für die Probe hat Nym Deception +7, Faith nur Charisma −2.
 - **Anknüpfung:** Die Assembly hat ein „Subjekt mit Flügeln“ gemeldet ([Faith](14-SC-Faith.md), [Alia](13-SC-Alia.md)). *Clock* in Nicodranas.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -67,6 +69,7 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
   - „Zwei Gold am Tag, drei für Magier. Und ihr seht aus, als hättet ihr mehr als einen Magier.“
   - „Der Krieg wird kurz. Sagen alle. Deshalb zahlen sie jetzt so gut.“
   - Wenn man nachhakt: „Wohin's geht? Nach Norden. Mehr weiß ich nicht, mehr will ich nicht wissen.“
+- **Gruppe (Stand 19.12.2026):** Faith hat *Zone of Truth*. Wirkt sie den Zauber offen am Werbetisch, ist das eine Szene, über die man redet (*Clock*).
 - **Anknüpfung:** Krieg zwischen [Empire](fraktionen/Dwendalian-Empire.md) und [Dynasty](fraktionen/Kryn-Dynasty.md). *Clock* in Nicodranas, wenn die Gruppe ihn verärgert.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -139,7 +142,7 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
 #### Seuchenangst
 
 - **Bild:** Vor einer Apotheke steht eine Schlange bis auf die Straße. Leute husten demonstrativ in ihre Ärmel. Im Fenster ein frisch gemaltes Schild: „Kein Mittel gegen Kältefieber vorrätig.“
-- **Ablauf:** Das Gerücht geht um, aus dem Norden komme eine Kältekrankheit, „die aus Palebank“. Die meisten haben eine gewöhnliche Erkältung. Der Apotheker ist überfordert und verkauft Kräutertee zu Wucherpreisen, aus Angst, nicht aus Gier. Die Gruppe kennt Frozen Sick und weiß, wie es aussieht (Medicine 12: hier ist es nicht). Sie kann beruhigen oder schweigen. Wer zu viel weiß, fällt auf: Woher kennen Fremde die Seuche so genau?
+- **Ablauf:** Das Gerücht geht um, aus dem Norden komme eine Kältekrankheit, „die aus Palebank“. Die meisten haben eine gewöhnliche Erkältung. Der Apotheker ist überfordert und verkauft Kräutertee zu Wucherpreisen, aus Angst, nicht aus Gier. Die Gruppe kennt Frozen Sick und weiß, wie es aussieht (Medicine 12: hier ist es nicht). Faith kann es mit *Detect Poison and Disease* sicher ausschließen; *Lesser Restoration* (Faith, Ryxxar) heilt einen echten Kranken in der Schlange. Sie kann beruhigen oder schweigen. Wer zu viel weiß, fällt auf: Woher kennen Fremde die Seuche so genau?
 - **Schnipsel:**
   - Apotheker: „Ich hab Tee. Ich hab Salbe. Ich hab keine Ahnung, was ich sonst habe.“
   - Frau in der Schlange: „Meine Schwägerin sagt, in Palebank sind sie erfroren. In ihren eigenen Betten. Bei geschlossenen Fenstern.“
@@ -150,7 +153,7 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
 #### Der Falschspieler
 
 - **Bild:** Ein runder Tisch im Hinterzimmer einer Schenke, Würfel klackern auf Holz. Ein Mann mit hübschem Lächeln gewinnt auffällig oft.
-- **Ablauf:** Er spielt mit gezinkten Würfeln (Perception oder Sleight of Hand 15, um es zu bemerken). Als Pfand setzt er einen Schuldschein mit einem bekannten Namen der Stadt, etwa eines Ratsmitglieds oder eines Kaufmanns. Wer den Schuldschein gewinnt, hat ein Druckmittel gegen diese Person, und ihre Leute wollen ihn zurück.
+- **Ablauf:** Er spielt mit gezinkten Würfeln (Perception oder Sleight of Hand 15, um es zu bemerken; Alia schafft das mit Reliable Talent immer, wenn sie zusieht). Als Pfand setzt er einen Schuldschein mit einem bekannten Namen der Stadt, etwa eines Ratsmitglieds oder eines Kaufmanns. Wer den Schuldschein gewinnt, hat ein Druckmittel gegen diese Person, und ihre Leute wollen ihn zurück.
 - **Schnipsel:**
   - „Glück ist eine Frage der Haltung. Meine Haltung ist hervorragend.“
   - Wenn er verliert: „Nehmt den Schein. Der ist mehr wert als Gold. Nur … sagt nicht, von wem ihr ihn habt.“
@@ -165,14 +168,16 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
 - **Bild:** Ein Schatten mit dem Beutel eines SC springt über eine Regenrinne, Ziegel klappern in die Gasse.
 - **Ablauf:** Skill Challenge statt Kampf: drei Erfolge, bevor drei Fehlschläge passieren. Je Runde ein Hindernis: Sprung über eine Gasse (Athletics 13), morsches Dach (Acrobatics 12), Wäscheleinen (Dexterity Save 12), Abkürzung durch ein Fenster (Perception oder Investigation 14). Wer fliegt, holt den Dieb sofort ein, wird aber von der halben Straße gesehen. Bei Erfolg: Beute zurück, der Dieb ist ein Kurier des Hehlers aus „Das Taschendieb-Kind“ oder arbeitet auf eigene Rechnung.
 - **Skalierung:** Mehr Hindernisse oder höhere DCs; der Dieb kann einen Komplizen mit Netz oder Blendpulver haben.
+- **Gruppe (Stand 19.12.2026):** Als Skill Challenge kaum offen: Alia hat Acrobatics +10 mit Reliable Talent (mindestens 20), Faith und Alia fliegen, Teclis, Liora und Nym haben *Fly*, Ryxxar *Spider Climb* und *Jump*, Teclis und Nym *Misty Step*. Die Spannung liegt deshalb nicht im Einholen, sondern darin, **wie sichtbar** die Gruppe ihn einholt: Fliegen und Zaubern über dem Markt sieht die halbe Stadt. Eine Variante mit Gewicht: Der Dieb flieht in ein Gebäude, wo Flügel nicht helfen.
 - **Anknüpfung:** Flügel sind sichtbar ([Faith](14-SC-Faith.md), [Alia](13-SC-Alia.md)). *Clock* in Nicodranas.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
 #### Brand im Viertel
 
 - **Bild:** Rauch über den Dächern, dann Schreie. Ein dreistöckiges Wohnhaus brennt, Funken springen auf das Nachbarhaus. Im zweiten Stock hämmert jemand gegen einen verklemmten Fensterladen.
-- **Ablauf:** Kein Gegner. Es gibt drei Aufgaben zugleich: Menschen herausholen (je Person eine Probe, Athletics oder Acrobatics 13, bei Fehlschlag 2d6 fire damage), das Übergreifen verhindern (Wasserkette, *Shape Water*, *Create or Destroy Water*, Gust) und eine Panik auf der Straße stoppen (Persuasion oder Intimidation 12). Danach will jeder wissen, wer die Retter sind. Heldentum steht gegen Anonymität.
+- **Ablauf:** Kein Gegner. Es gibt drei Aufgaben zugleich: Menschen herausholen (je Person eine Probe, Athletics oder Acrobatics 13, bei Fehlschlag 2d6 fire damage), das Übergreifen verhindern (Wasserkette, Brunnen, Magie) und eine Panik auf der Straße stoppen (Persuasion oder Intimidation 12). Danach will jeder wissen, wer die Retter sind. Heldentum steht gegen Anonymität.
 - **Skalierung:** Mehr Eingeschlossene, schnellere Ausbreitung (Feuer greift jede Runde auf ein weiteres Gebäude über), einstürzende Treppe.
+- **Gruppe (Stand 19.12.2026):** Gut gerüstet. Fire resistance haben Alia und Faith (Hellish Resistance) und Liora (Elemental Affinity, mit Sorcery Point); *Absorb Elements* haben Teclis und Ryxxar, *Protection from Energy* Faith. Fliegen hilft an den oberen Fenstern, *Feather Fall* (Teclis, Ryxxar) lässt Leute springen. Löschen: Faiths *Control Water* (4. Grad) zieht den Brunnen hoch, *Create or Destroy Water* reicht nur für einen Raum. Wer so viel Magie offen zeigt, ist danach bekannt (*Clock*).
 - **Anknüpfung:** Brandursache nach Wahl: Unfall, Versicherungsbetrug oder ein Haus, das jemand loswerden wollte. *Clock* in Nicodranas, wenn die Gruppe sich feiern lässt.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -181,6 +186,7 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
 - **Bild:** Ein Krug fliegt, trifft den Falschen, und drei Sekunden später fliegt alles.
 - **Ablauf:** Ein Streit am Nebentisch eskaliert und zieht die Gruppe hinein, weil jemand gegen einen SC stolpert oder ihn für den Werfer hält. Non-lethal: Schläge, Stühle, Krüge (improvised weapons). Nach drei bis vier Runden kommt die Wache. Wer bis dahin noch steht oder eine Klinge gezogen hat, wird mitgenommen oder muss sich herausreden (Persuasion oder Deception 14).
 - **Skalierung:** Thugs oder Commoners in größerer Zahl; für eine stärkere Gruppe ein paar Söldner, die sich gelangweilt haben, oder ein Veteran, der den Wirt beschützt.
+- **Gruppe (Stand 19.12.2026):** Ryxxar hat das Feat Tavern Brawler; das ist seine Bühne.
 - **Anknüpfung:** *Clock* in Nicodranas, wenn eine Klinge gezogen wird oder die Wache Namen aufschreibt.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -195,8 +201,9 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
 #### Durchgegangenes Gespann
 
 - **Bild:** Hufschläge, zu schnell für eine Marktstraße. Ein schwer beladenes Fuhrwerk schlingert um die Ecke, der Kutscher hängt halb vom Bock, die Pferde haben Schaum vor dem Maul.
-- **Ablauf:** In der Bahn stehen Passanten, ein Kinderwagen, ein Obststand. Zwei Runden bis zum Aufprall. Wege: Pferde beruhigen (Animal Handling 14), das Gespann von der Seite stoppen (Athletics 16, bei Fehlschlag 2d6 bludgeoning), Leute aus dem Weg holen (je eine Probe), Magie (Command, Hold, Grease vor die Räder). Ursache nach Wahl: ein Bremsseil ist durchgeschnitten.
+- **Ablauf:** In der Bahn stehen Passanten, ein Kinderwagen, ein Obststand. Zwei Runden bis zum Aufprall. Wege: Pferde beruhigen (Animal Handling 14), das Gespann von der Seite stoppen (Athletics 16, bei Fehlschlag 2d6 bludgeoning), Leute aus dem Weg holen (je eine Probe), Magie. Sprachgebundene Zauber wie *Command* wirken auf Pferde nicht; *Hold Person* nur auf Humanoide. Ursache nach Wahl: ein Bremsseil ist durchgeschnitten.
 - **Skalierung:** Zwei Gespanne, engere Straße, mehr Passanten.
+- **Gruppe (Stand 19.12.2026):** *Sleep* (Teclis, Faith) auf die Pferde, *Grease* oder *Web* (Ryxxar) vor die Räder, *Slow* (Faith). Animal Handling ist in der Gruppe schwach (bester Wert Faith +4).
 - **Anknüpfung:** Wenn das Seil durchgeschnitten ist: Wem gehört das Fuhrwerk, und wer wollte ihn treffen?
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -205,6 +212,7 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](namen/).
 - **Bild:** Gewölbe aus nassem Ziegel, knöcheltiefes Wasser, ein Gestank, der in den Augen brennt. Weiter vorn bewegt sich das Wasser, obwohl nichts hineinfließt.
 - **Ablauf:** Eine Verfolgung oder eine Abkürzung führt unter die Stadt. Erst Rattenschwärme, die aus den Nischen quellen, dann ein Otyugh in einer Sammelkammer, die er für seinen Bau hält. Der Otyugh ist telepathisch und lässt mit sich reden, wenn man ihm Futter verspricht; er weiß, wer hier unten Dinge verschwinden lässt.
 - **Skalierung:** Swarms of Rats als Auftakt; der Otyugh als Anker, für eine schwächere Gruppe stattdessen ein Gray Ooze oder Giant Rats. Schwieriges Gelände durch das Wasser.
+- **Gruppe (Stand 19.12.2026):** [Liora](15-SC-Liora.md) hat als Waldgnomin Speak with Small Beasts. Die Ratten können ihr sagen, wo der Otyugh haust, welcher Gang in welchen Keller führt und wer hier unten nachts Säcke ins Wasser wirft.
 - **Anknüpfung:** Fluchtweg oder Zugang zu Kellern, etwa unter einem Kontor.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -224,6 +232,7 @@ Spezifisch für Nicodranas und den Hafen. Die allgemeinen Stadtbegegnungen oben 
   - Schreiber: „Name, Herkunft, Zweck des Aufenthalts. Und bitte die Taschen auf, alle.“
   - Wachmann, bei den Pulverbeuteln: „Was ist das? Riecht wie Schwefel und schlechte Entscheidungen.“
   - Bestechlicher Wachmann, leise: „Für die Kaffeekasse der Wache. Wir trinken viel Kaffee.“
+- **Gruppe (Stand 19.12.2026):** Nym und Ryxxar tragen je einen Bag of Holding. Darin ist das Siegel bei einer flüchtigen Kontrolle sicher; greift eine gründliche Wache hinein oder wirkt jemand *Detect Magic*, fällt der Beutel selbst auf. Sleight of Hand ist schwach (Liora +5, Alia +4 ohne Proficiency). Nym (Drow-Halbelf) und Ryxxar (Goblin) werden genauer angesehen als der Rest. Ryxxar kann seine Pulverbeutel mit *Arcane Lock* in einem Behälter sichern; das hält die Wache auf, macht sie aber neugierig.
 - **Anknüpfung:** *Clock* bei Fund oder Aufsehen.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -279,6 +288,7 @@ Spezifisch für Nicodranas und den Hafen. Die allgemeinen Stadtbegegnungen oben 
   - „Register sind öffentlich. Theoretisch. Praktisch sind sie unter dem Stapel da.“
   - Bei Bestechung: „Ich hab das nicht gesehen. Ich hab euch nicht gesehen. Ich hab heute niemanden gesehen.“
   - Bei Ostriani: „Ostriani? Das … muss ich mit dem Hafenmeister absprechen. Wartet hier.“
+- **Gruppe (Stand 19.12.2026):** Wer die Frage nicht selbst stellen will, kann ihn ablenken und die Register lesen: Investigation +7 bei Teclis, +6 bei Liora. Lioras Hintergrund als Scribe passt in ein Schreibbüro.
 - **Anknüpfung:** OPEN QUESTION „Liegt das Schiff im Hafen?“ (`CURRENT_WORK.md`). *Clock*, wenn nach Ostriani gefragt wird.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -287,8 +297,9 @@ Spezifisch für Nicodranas und den Hafen. Die allgemeinen Stadtbegegnungen oben 
 #### Ein Ladekran reißt
 
 - **Bild:** Ein Kran aus dunklem Holz schwenkt eine Netzladung Fässer über den Kai. Ein Knall wie ein Peitschenschlag, das Seil reißt, und die Last pendelt über einer Gruppe Hafenarbeiter.
-- **Ablauf:** Zwei Runden, bevor die Last fällt. Wege: Seil halten (Athletics 16, mehrere SC können helfen), Leute wegziehen (je eine Probe, Athletics oder Acrobatics 12), Magie (Mage Hand reicht nicht, Telekinesis, Levitate oder Feather Fall auf Menschen). Bei Fehlschlag 3d10 bludgeoning für Getroffene. Danach: Das Seil war angeschnitten.
+- **Ablauf:** Zwei Runden, bevor die Last fällt. Wege: Seil halten (Athletics 16, mehrere SC können helfen), Leute wegziehen (je eine Probe, Athletics oder Acrobatics 12), Magie (*Mage Hand* reicht nicht; *Levitate* hält eine Last bis 500 lb, *Feather Fall* schützt Menschen). Bei Fehlschlag 3d10 bludgeoning für Getroffene. Danach: Das Seil war angeschnitten.
 - **Skalierung:** Mehr Arbeiter darunter, ein Fass mit Lampenöl, das beim Aufprall brennt.
+- **Gruppe (Stand 19.12.2026):** Athletics ist die Schwäche der Gruppe (bester Wert Faith +2). Lösungen kommen eher aus Magie: *Levitate* (Ryxxar), *Feather Fall* (Teclis, Ryxxar), *Enlarge* (Ryxxar) auf den Stärksten, der das Seil hält.
 - **Anknüpfung:** Wem gehört die Ladung, und wer wollte ihr schaden?
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -303,7 +314,7 @@ Spezifisch für Nicodranas und den Hafen. Die allgemeinen Stadtbegegnungen oben 
 #### Shanghaien
 
 - **Bild:** Das Bier schmeckt bitterer als das letzte. Der Raum dreht sich langsam. Dann Dunkelheit, Schaukeln, der Geruch von Teer und Bilgewasser.
-- **Ablauf:** Eine Pressgang heuert für ein auslaufendes Schiff an, auf ihre Art. Ein SC (oder mehrere) trinkt ein betäubtes Getränk (Constitution Save 13, bei Fehlschlag unconscious für eine Stunde) und wacht im Laderaum auf, während das Schiff noch im Hafen liegt oder gerade ablegt. Wege: Ausbruch und Kampf an Deck, Verhandlung mit dem Kapitän, Hilfe der übrigen Gruppe von außen.
+- **Ablauf:** Eine Pressgang heuert für ein auslaufendes Schiff an, auf ihre Art. Ein SC (oder mehrere) trinkt ein betäubtes Getränk (Constitution Save 13, bei Fehlschlag unconscious für eine Stunde; Faith kann es vorher mit *Detect Poison and Disease* oder *Purify Food and Drink* entdecken bzw. entschärfen, falls sie misstrauisch ist) und wacht im Laderaum auf, während das Schiff noch im Hafen liegt oder gerade ablegt. Wege: Ausbruch und Kampf an Deck, Verhandlung mit dem Kapitän, Hilfe der übrigen Gruppe von außen.
 - **Skalierung:** Thugs als Pressgang, Sailors (Bandits) an Bord, der Kapitän als Bandit Captain oder Veteran; für eine stärkere Gruppe ein Bootsmann mit Zaubern.
 - **Anknüpfung:** Kann zu einem Schiff führen, das die Gruppe ohnehin sucht.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
@@ -335,7 +346,7 @@ Küstenstraße, Quoraska Jungle und Wuyun Gorge.
 #### Flüchtlingsstau an den Wuyun Gates
 
 - **Bild:** Vor der Festung in der Schlucht stauen sich Wagen, Karren und Menschen zu Fuß. Auf den Mauern stehen Soldaten des Empire und rühren sich nicht. Ein Priester geht die Schlange ab und spricht einen Zauber über jeden, der nach vorn darf.
-- **Ablauf:** Das Empire lässt kaum jemanden hinaus und noch weniger hinein. Jeder wird unter *Zone of Truth* befragt. Wer hier durchwill, braucht einen anderen Weg. Die Wartenden wissen, welche Schmugglerpfade es gibt und welcher Hauptmann bestechlich ist. Eine Familie bittet die Gruppe, ein Kind mitzunehmen.
+- **Ablauf:** Das Empire lässt kaum jemanden hinaus und noch weniger hinein. Jeder wird unter *Zone of Truth* befragt (Nym hat durch den Mantle of Spell Resistance Advantage auf den Save, Faith einen Dispelling Stone). Wer hier durchwill, braucht einen anderen Weg. Die Wartenden wissen, welche Schmugglerpfade es gibt und welcher Hauptmann bestechlich ist. Eine Familie bittet die Gruppe, ein Kind mitzunehmen.
 - **Schnipsel:**
   - Wartender: „Drei Tage stehen wir schon. Einer ist gestern umgedreht. Hat gesagt, er kommt nie wieder.“
   - Priester des Empire: „Nur die Wahrheit, Bürger. Wer die Wahrheit sagt, hat nichts zu fürchten.“
@@ -426,6 +437,7 @@ Küstenstraße, Quoraska Jungle und Wuyun Gorge.
 - **Bild:** Die Straße führt an einer Steilküste entlang. Aus den Felsen über dem Meer kommt ein Gesang, süß und ein wenig falsch, wie ein Lied, das jemand nur halb gelernt hat.
 - **Ablauf:** Harpyien locken Reisende mit Gesang zur Klippenkante (Luring Song, Wisdom Save). Wer dem Gesang folgt, läuft auf den Abgrund zu. Ohren verstopfen oder einander festhalten hilft. Im Nest liegen Habseligkeiten früherer Opfer, darunter vielleicht etwas Persönliches mit einem Namen.
 - **Skalierung:** Harpies, Anzahl nach Gruppenstärke; für eine stärkere Gruppe zusätzlich Wind (Disadvantage auf Fernkampf) und eine engere Straße.
+- **Gruppe (Stand 19.12.2026):** Teclis, Nym und Ryxxar haben Fey Ancestry (Advantage gegen charmed). Faiths *Calm Emotions* unterdrückt den Charm. Wer fliegen kann, fällt nicht von der Klippe, folgt aber trotzdem dem Gesang.
 - **Anknüpfung:** —
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -471,7 +483,7 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](orte/Eiselcr
 #### Die abergläubische Mannschaft
 
 - **Bild:** Drei Tage Flaute. Die Segel hängen schlaff, die Mannschaft sitzt im Schatten und schaut mit zusammengekniffenen Augen zu den Passagieren.
-- **Ablauf:** Die Seeleute glauben, jemand an Bord bringe Unglück, und Flügel sind für sie ein schlechtes Zeichen. Ein Bootsmann schlägt vor, „dem Meer etwas zu geben“: Erst ein Opfer an [Uk'otoa](religion/Ukotoa.md) über Bord, später, wenn das nicht hilft, eine Person. Wege: den Aberglauben bedienen (Performance oder Religion 13 für ein überzeugendes Ritual), Wind machen (Gust of Wind, Control Weather), den Bootsmann bloßstellen (Insight 14: Er will das Schiff übernehmen).
+- **Ablauf:** Die Seeleute glauben, jemand an Bord bringe Unglück, und Flügel sind für sie ein schlechtes Zeichen. Ein Bootsmann schlägt vor, „dem Meer etwas zu geben“: Erst ein Opfer an [Uk'otoa](religion/Ukotoa.md) über Bord, später, wenn das nicht hilft, eine Person. Wege: den Aberglauben bedienen (Performance oder Religion 13 für ein überzeugendes Ritual), ein „Zeichen“ liefern, den Bootsmann bloßstellen (Insight 14: Er will das Schiff übernehmen). Wind lässt sich mit den Mitteln der Gruppe nicht machen (Stand 19.12.2026), Zeichen aber schon: *Skywrite* und *Pyrotechnics* (Ryxxar), *Minor Illusion* (Teclis, Liora, Nym), *Ceremony* oder *Augury* (Faith) für ein Ritual, das echt aussieht.
 - **Schnipsel:**
   - Bootsmann: „Seit die an Bord sind, steht der Wind. Das sag nicht ich. Das sagt das Meer.“
   - Junger Matrose: „Ich hab nix gegen euch. Aber Flügel auf einem Schiff, das … das bringt nichts Gutes.“
@@ -521,6 +533,7 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](orte/Eiselcr
 - **Bild:** Im Nebel ein Schiff ohne Licht, die Segel in Fetzen. Es treibt quer zur Strömung. An Deck steht niemand, aber die Glocke läutet.
 - **Ablauf:** Ein verlassenes Schiff, das man entern oder meiden kann. An Bord: Spuren eines Kampfes, das Logbuch in der Kajüte, und unten im Laderaum die Mannschaft, die nicht mehr lebt, aber noch da ist. Das Logbuch erzählt, wohin das Schiff unterwegs war und was es geladen hatte; das kann eine Spur sein, die der DM beim Einsetzen festlegt.
 - **Skalierung:** Zombies und Ghouls, für eine stärkere Gruppe ein Wight als Kapitän oder Ghosts; Enge und Dunkelheit im Laderaum.
+- **Gruppe (Stand 19.12.2026):** Faith hat *Speak with Dead* und Destroy Undead. Ein toter Matrose kann erzählen, was das Logbuch auslässt; der Kapitän als Wight weiß mehr, will aber nicht reden.
 - **Anknüpfung:** Logbuch als freier Hinweis, etwa auf Lieferungen nach Eiselcross.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
@@ -542,7 +555,7 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](orte/Eiselcr
 
 - **Bild:** Unter der Schneedecke ist das Eis dunkel, fast schwarz. Bei jedem Schritt knackt es irgendwo, und Wasser drückt sich in die Fußspuren.
 - **Ablauf:** Hindernis, kein Kampf. Schlitten, Wagen oder Reittiere würden einbrechen. Die Gruppe muss einen Umweg finden, die Last verteilen oder das Eis sichern. Lässt sich mit einem anderen Encounter kombinieren, der auf dem Eis beginnt.
-- **Skalierung:** Survival oder Nature, um das Eis zu lesen: bis 11 bricht etwas ein (Ausrüstung, ein Tier oder ein Bein; Athletics zum Herausziehen) / 12–16 die Gruppe erkennt die Gefahr und verliert Zeit mit dem Umweg / 17+ ein sicherer Weg wird gefunden. Zauber wie *Levitate*, *Water Walk* oder *Shape Water* (Wasser gefrieren lassen) lösen das Problem.
+- **Skalierung:** Survival oder Nature, um das Eis zu lesen: bis 11 bricht etwas ein (Ausrüstung, ein Tier oder ein Bein; Athletics zum Herausziehen) / 12–16 die Gruppe erkennt die Gefahr und verliert Zeit mit dem Umweg / 17+ ein sicherer Weg wird gefunden. Zauber wie *Levitate* (Ryxxar), *Water Walk* (Faith) oder *Fly* lösen das Problem.
 - **Anknüpfung:** —
 - **Herkunft:** Vorgängerkampagne, Spielernotizen (DM, 19.12.2026).
 
@@ -601,6 +614,7 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](orte/Eiselcr
 - **Bild:** Staub am Horizont, dann ein Geräusch wie Erde, die sich bewegt. Drow auf gesattelten Würmern brechen aus einer Senke. Keine Wappen, keine Abzeichen, die Rüstungen sind an den Stellen abgekratzt, an denen sonst ein Hauszeichen sitzt.
 - **Ablauf:** Überfall auf dem Weg. Nach dem Kampf stellt sich die Frage, wer sie sind: Deserteure seit Kriegsbeginn, Plünderer oder jemand, der nicht erkannt werden will. Ein Gefangener kann reden.
 - **Skalierung:** Drow-Krieger, die Reitwürmer als eigene Einheiten oder nur als Mobilität. Für eine stärkere Gruppe ein Anführer mit Zaubern oder mehr Reiter.
+- **Gruppe (Stand 19.12.2026):** Ein Gefangener kann unter Faiths *Zone of Truth* befragt werden; Nym als Drow-Halbelf wird von den Reitern vielleicht anders angesprochen als der Rest.
 - **Anknüpfung:** Krieg zwischen [Empire](fraktionen/Dwendalian-Empire.md) und [Dynasty](fraktionen/Kryn-Dynasty.md). Wer sie geschickt hat, legt der DM beim Einsetzen fest.
 - **Herkunft:** Vorgängerkampagne, Spielernotizen (DM, 19.12.2026).
 
