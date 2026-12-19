@@ -16,13 +16,14 @@
 
 ## Infernalische Namen
 
-- **weiblich:** Zhelira, Kasvara, Itharis, Velsha, Rieta, Makvira, Seshra, Lilmora, Dravaya, Annis, Ezhvelle, Orzhia
-- **männlich:** Zeferan, Mordrin, Kalvus, Orrivan, Thessak, Malchior, Ravik, Ezhrel, Damaskar, Iskarion, Belvoth, Azrun
+- **weiblich:** Zhelira, Kasvara, Itharis, Velsha, Rieta, Makvira, Seshra, Lilmora, Dravaya, Annis, Ezhvelle, Orzhia, Belzira, Caesmira, Dezhara, Erivash, Fennaxa, Ghazela, Hessavi, Isvenna, Jezrah, Korvessa, Lazhanna, Nevrasha, Ozmara, Pirzaya, Quilthra, Ruzhine, Sabriveth, Tzavine, Ulmeza, Vashtiri, Xyleth, Yevshka, Zarisette, Azvanne, Bethrisa, Crelisse
+- **männlich:** Zeferan, Mordrin, Kalvus, Orrivan, Thessak, Malchior, Ravik, Ezhrel, Damaskar, Iskarion, Belvoth, Azrun, Abrazhel, Bezrik, Cassivor, Dravenko, Elzaroth, Fenzrak, Ghelvash, Hazrith, Ilvarrus, Jorvesh, Kazmir, Lezhvaar, Nhasko, Osvarre, Pazuel, Quezhar, Rezhavi, Sarvaxis, Tazrimel, Uzhvan, Vespir, Xandrevo, Yzhak, Zolvarr, Andrazh, Corvane
 
 ## Tugendnamen
 
-- **englisch:** Mercy, Patience, Reverie, Solace, Temperance, Valor, Prudence, Remorse, Constance, Chant, Wander, Tally, Sorrow, Vigil, Ardent, Lament
+- **englisch:** Mercy, Patience, Reverie, Solace, Temperance, Valor, Prudence, Remorse, Constance, Chant, Wander, Tally, Sorrow, Vigil, Ardent, Lament, Clemency, Candor, Diligence, Fortitude, Resolve, Requiem, Silence, Vesper, Penance, Errant, Solemn, Venture, Ransom, Riddle, Yearning, Wonder, Kindle, Hush, Verity, Covenant, Mirth, Bliss, Vow, Ember, Grace, Honor, Longing, Tarry
 
 ## Beinamen
 
-- **Anreden:** Hornlos (abgesägte Hörner), Rotschwanz, die mit den Ringen, der Höfliche
+- **Anreden:** Hornlos (abgesägte Hörner), Rotschwanz, die mit den Ringen, der Höfliche, Halbhorn, die Glühäugige, Schwefelzunge, die Bußgängerin, der Lächelnde, Schwanzknoten, die Zahlmeisterin, Grauhaut, der Unbetaufte
+- **Schimpfnamen (Empire):** Höllenkind, Ziegenfuß, Teufelchen, Schwefelbalg, Hornkopf, Pechhaut

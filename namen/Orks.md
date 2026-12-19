@@ -15,9 +15,13 @@
 
 ## Vornamen
 
-- **weiblich:** Ghazra, Urzha, Mokra, Shagga, Vulka, Kharra, Brenna, Ozzra, Yrga, Dushka
-- **männlich:** Grukh, Dorgash, Ulzag, Thrakk, Mazhur, Krosh, Varg, Oggrim, Ruzak, Bolgar
+- **weiblich:** Ghazra, Urzha, Mokra, Shagga, Vulka, Kharra, Brenna, Ozzra, Yrga, Dushka, Agzha, Bhurza, Dhakka, Ergha, Gorza, Hruksha, Ishgra, Jazhka, Kurgha, Lhuzka, Mazgra, Nurzha, Orrha, Rakhza, Shurka, Thazra, Ulgha, Vorzha, Zogra, Ghulma, Bazha, Durgha, Ezka, Hagra, Murzka, Odhra, Tuzgha, Uzkha, Yazzga, Arkha, Bruzha, Drakka, Kezra
+- **männlich:** Grukh, Dorgash, Ulzag, Thrakk, Mazhur, Krosh, Varg, Oggrim, Ruzak, Bolgar, Azgal, Brukhar, Dhurgo, Ghorzak, Haruk, Ighzal, Jugrakh, Khazug, Mozhgur, Narkhul, Ozgar, Prugh, Rhazdak, Shugrath, Tharzug, Uzgor, Vrakhul, Zughar, Ghorm, Bruzgo, Durzag, Gazhun, Hukkar, Korgh, Murzag, Nogh, Rokhzar, Skarg, Throkk, Ukhzar, Yazhgul, Grozz, Dhazur, Akhrul
 
 ## Clans
 
-- **Clannamen:** Aschezahn, Rotgrat, Brückenbrecher, Salzklinge, Narbenfeld, Knochenwacht, Graufurt
+- **Clannamen:** Aschezahn, Rotgrat, Brückenbrecher, Salzklinge, Narbenfeld, Knochenwacht, Graufurt, Eisenhauer, Rabenschlucht, Blutfurt, Splitterschild, Wolfsheuler, Grabenfeuer, Schädelhügel, Zornhorn, Kettenreißer, Dornrücken, Felsfaust, Mondbrand, Sturmkerbe, Hungerwind, Steinbeißer, Speerwald, Rußhand, Schwarzwasser, Torbrecher, Eschenbrand, Krähenfeld, Tiefschlund, Schwurstein, Hornbruch, Hagelklinge, Wargreiter, Funkengrat, Moorfeuer, Ochsentöter, Sturzbach, Weißdorn, Dreisprung, Lanzenbruch, Grimmhöhe, Kesselberg
+
+## Beinamen
+
+- **Beinamen:** Ein-Auge, die Unbeugsame, Schädelspalter, Halbhauer, der Schweigsame, Eisenzahn, Grauhaar, die Rote, Hornbrecher, Feuerläufer, Zweihieb, Lachender Wolf, Narbenkehle, Steinrücken, Krähenruf, Bärenwürger, Flussläufer
