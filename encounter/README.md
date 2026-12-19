@@ -30,4 +30,5 @@ Eine Datei je Region. Die allgemeinen Stadtbegegnungen passen in jede größere 
 | [Auf See](Auf-See.md) | 9 | Sozial, Physisch |
 | [Eiselcross](Eiselcross.md) | 2 | Physisch |
 | [Greying Wildlands](Greying-Wildlands.md) | 1 | Physisch |
+| [Kryn Dynasty](Kryn-Dynasty.md) | 15 | Sozial, Physisch, Vorzeichen |
 | [Xhorhas](Xhorhas.md) | 6 | Sozial, Physisch, Vorzeichen |
