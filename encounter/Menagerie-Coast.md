@@ -2,9 +2,55 @@
 
 > Begegnungen ohne festen Termin. Alles hier ist `IDEA`. Regeln, Felder und Markierungen: [`README.md`](README.md).
 
-Küstenstraße, Quoraska Jungle und Wuyun Gorge.
+Küstenstraße, Quoraska Jungle und Wuyun Gorge, dazu die Städte des [Concord](../fraktionen/Clovis-Concord.md). Die ersten vier sozialen Begegnungen spielen in einer Concord-Stadt, auch in [Nicodranas](Nicodranas.md); für Nicodranas selbst gibt es eine eigene Datei.
 
 ## Sozial
+
+### Kriegsflüchtlinge aus dem Empire
+
+- **Bild:** Ein Karren mit einem lahmen Maultier, darauf ein Leben in Bündeln. Eine Frau zählt Münzen, ein alter Mann starrt ins Leere, zwei Kinder schlafen auf einem Sack Rüben.
+- **Ablauf:** Die Familie kommt aus dem [Marrow Valley](../orte/Marrow-Valley.md). Die [Crownsguard](../fraktionen/Crownsguard.md) hat den Nachbarn abgeholt, weil er „mit Kryn gehandelt“ habe; danach gingen sie. Sie suchen Arbeit oder eine Passage weiter. Sie erzählen frei, was im Empire gerade passiert: Aushänge über Kryn-Attentäter, Wahrheitszauber an den Grenzen, Gerüchte über den toten König. Insight 15: Die Frau hält etwas zurück. Ihr Sohn ist als Soldat eingezogen worden und steht vielleicht an der Front gegen die Dynasty.
+- **Schnipsel:**
+  - Frau: „Sie sagen, die Kryn haben den König umgebracht. Ich weiß nicht, wer wen umgebracht hat. Ich weiß nur, dass sie Wendel geholt haben.“
+  - Alter Mann: „Früher hat man im Marrow Valley über das Wetter geredet. Jetzt redet man leise.“
+  - Frau, wenn die Gruppe hilft: „Wenn ihr je nach Felderwin kommt, fragt nach den Brandauers. Falls es uns dann noch gibt.“
+- **Anknüpfung:** [Empire](../fraktionen/Dwendalian-Empire.md) im Krieg; Trents Propaganda aus erster Hand.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Der Ausrufer
+
+- **Bild:** Auf einer Kiste am Platz steht ein Mann mit heiserer Stimme und einer Papierrolle. Um ihn ein Halbkreis von Leuten, die so tun, als hörten sie nicht zu.
+- **Ablauf:** Er verliest einen Aufruf: Agenten der Kryn hätten den König ermordet und seien „in allen Häfen“ unterwegs. Beschrieben wird unter anderem „eine Person mit Flügeln“. Bezahlt ist er von einem Händler des Empire. Die Leute drehen sich nach geflügelten SC um. Deception oder Performance, um die Lage zu entschärfen: bis 11 jemand ruft nach der Wache / 12–16 Gelächter, die Menge verliert das Interesse / 17+ der Ausrufer wirkt lächerlich und packt ein.
+- **Schnipsel:**
+  - Ausrufer: „Fünfzig Gold für einen Hinweis! Fünfzig! Für einen Namen, der zu einem Gesicht passt!“
+  - Zuschauerin, zu Faith oder Alia: „Na, das sind aber schöne Federn.“
+  - Ausrufer, auf Nachfrage: „Wer mich bezahlt? Jemand, der pünktlich zahlt. Das reicht mir.“
+- **Gruppe (Stand 19.12.2026):** Faith kann ihre Flügel mit dem Hat of Disguise oder *Disguise Self* verbergen, Alia hat dafür nichts Eigenes; ein weiter Umhang oder Deckung durch die anderen muss reichen. Auffällig sind auch [Nym](../12-SC-Nym-Lueltar.md) als Drow-Halbelf und [Ryxxar](../18-SC-Ryxxar.md) als Goblin: Während eines Kriegs gegen die Kryn passen beide ins Feindbild des Aufrufs. Für die Probe hat Nym Deception +7, Faith nur Charisma −2.
+- **Anknüpfung:** Die Assembly hat ein „Subjekt mit Flügeln“ gemeldet ([Faith](../14-SC-Faith.md), [Alia](../13-SC-Alia.md)). *Clock* in Nicodranas.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Der Söldnerwerber
+
+- **Bild:** Ein Tisch vor einer Schenke, darauf ein offenes Kontobuch und ein Beutel, der absichtlich laut klimpert. Dahinter ein Mann mit gepflegtem Bart und einer Narbe, die er gern zeigt.
+- **Ablauf:** Er wirbt für eine Söldnerkompanie, die im Dienst des Empire gegen die Dynasty kämpft. Das Gold ist gut, Fragen gibt es keine. Er mustert Fremde genau, weil er für Hinweise auf „verdächtige Personen“ einen Zusatzlohn bekommt. Insight 14: Er schaut zu lange auf Waffen und Abzeichen. Lässt sich als Informationsquelle über Truppenbewegungen nutzen, wenn man Interesse vorspielt.
+- **Schnipsel:**
+  - „Zwei Gold am Tag, drei für Magier. Und ihr seht aus, als hättet ihr mehr als einen Magier.“
+  - „Der Krieg wird kurz. Sagen alle. Deshalb zahlen sie jetzt so gut.“
+  - Wenn man nachhakt: „Wohin's geht? Nach Norden. Mehr weiß ich nicht, mehr will ich nicht wissen.“
+- **Gruppe (Stand 19.12.2026):** Faith hat *Zone of Truth*. Wirkt sie den Zauber offen am Werbetisch, ist das eine Szene, über die man redet (*Clock*).
+- **Anknüpfung:** Krieg zwischen [Empire](../fraktionen/Dwendalian-Empire.md) und [Dynasty](../fraktionen/Kryn-Dynasty.md). *Clock* in Nicodranas, wenn die Gruppe ihn verärgert.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Falsche Kryn-Relikte
+
+- **Bild:** Auf einem Samttuch liegen Kristallsplitter, die im Halbdunkel bläulich schimmern. Ein Schild: „Echte Luxon-Fragmente aus Rosohna! Segen der Kryn!“
+- **Ablauf:** Fälschungen, Glas mit einem billigen *Light*-Effekt. [Teclis](../16-SC-Teclis-Aenerion.md) (Arcana +10) oder [Ryxxar](../18-SC-Ryxxar.md) (Arcana +6) erkennen das sofort (Arcana 10, oder *Detect Magic*, bei Teclis als Ritual). Interessanter ist der Kunde, der gerade kauft: Ein unauffälliger Mann bezahlt bar und fragt, ob der Händler „mehr davon“ besorgen kann, auch echte. Er kauft für jemanden, der Luxon-Material sammelt. Folgt man ihm, endet die Spur bei einem Mittelsmann, nicht bei der Quelle.
+- **Schnipsel:**
+  - Händler: „Ein Stück Gottheit für zwölf Silber. Woanders zahlt ihr dafür mit eurer Seele.“
+  - Händler, entlarvt: „Echt, falsch … Es leuchtet. Die Leute wollen, dass es leuchtet.“
+  - Kunde: „Wenn Ihr je an echte kommt, ich zahle das Zwanzigfache. Fragt im Blauen Anker nach Herrn Saldanha.“
+- **Anknüpfung:** [Luxon Beacons](../artefakte/Luxon-Beacons.md); Interesse an Luxon-Material außerhalb der Dynasty. Wer Saldanha bezahlt, legt der DM beim Einsetzen fest.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
 
 ### Flüchtlingsstau an den Wuyun Gates
 

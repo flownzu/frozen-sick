@@ -19,14 +19,15 @@ Vorrat an Begegnungen ohne festen Termin, nach Region und Typ geordnet. Der DM s
 
 ## Regionen
 
-Eine Datei je Region. Die allgemeinen Stadtbegegnungen passen in jede größere Stadt, also auch in Nicodranas oder Zadash.
+Eine Datei je Region. Die allgemeinen Stadtbegegnungen passen in jede größere Stadt; wie sie sich nach Machtbereich (Empire, Dynasty, Concord) ändern, steht am Anfang ihrer Datei. Was nur in einem Machtbereich spielt, steht in der Datei der Region.
 
 | Region | Begegnungen | Typen |
 |---|---|---|
-| [Städte (allgemein)](Staedte-allgemein.md) | 18 | Sozial, Physisch |
-| [Nicodranas](Nicodranas.md) | 11 | Sozial, Physisch |
-| [Menagerie Coast](Menagerie-Coast.md) | 11 | Sozial, Physisch |
-| [Auf See](Auf-See.md) | 8 | Sozial, Physisch |
+| [Städte (allgemein)](Staedte-allgemein.md) | 15 | Sozial, Physisch |
+| [Dwendalian Empire](Empire.md) | 15 | Sozial, Physisch, Vorzeichen |
+| [Nicodranas](Nicodranas.md) | 18 | Sozial, Physisch, Vorzeichen |
+| [Menagerie Coast und Concord-Städte](Menagerie-Coast.md) | 15 | Sozial, Physisch |
+| [Auf See](Auf-See.md) | 9 | Sozial, Physisch |
 | [Eiselcross](Eiselcross.md) | 2 | Physisch |
 | [Greying Wildlands](Greying-Wildlands.md) | 1 | Physisch |
 | [Xhorhas](Xhorhas.md) | 6 | Sozial, Physisch, Vorzeichen |

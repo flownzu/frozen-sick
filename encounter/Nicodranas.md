@@ -74,6 +74,40 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Anknüpfung:** OPEN QUESTION „Liegt das Schiff im Hafen?“ (`CURRENT_WORK.md`). *Clock*, wenn nach Ostriani gefragt wird.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
+### Ein Abend im Lavish Chateau
+
+- **Bild:** Ein Saal in Rot und Gold, Kerzen in hohen Leuchtern, der Duft von Orangenblüten und teurem Tabak. Auf der Bühne singt eine Frau in einem Kleid, das bei jeder Bewegung das Licht fängt; das Publikum hört so still zu, dass man das Rascheln der Fächer hört. In den Logen sitzen Leute, die man auf der Straße nie sieht.
+- **Ablauf:** Marion Lavorre, die man den Ruby of the Sea nennt (Soft Canon, ohne Dossier), singt heute Abend. Karten sind ausverkauft; ein Händler vor der Tür verkauft welche zu 15 Gold pro Stück, oder man kommt über einen Kellner hinein (Persuasion 14, 5 Gold). Drinnen treffen sich Diplomaten von [Empire](../fraktionen/Dwendalian-Empire.md) und [Concord](../fraktionen/Clovis-Concord.md), wie überall in Nicodranas, nur entspannter.
+  - In einer Loge sitzt Celestine Delmonte, Sekretärin im Haus des Marquis [Zhafe Uludan](../npcs/Zhafe-Uludan.md). Tagsüber ist sie für niemanden zu sprechen, heute Abend ist sie allein und gelangweilt.
+  - Ins Gespräch kommen: Persuasion oder Deception 14, wer sich als Händler oder Gelehrter ausgibt; History 13 über die Sängerin öffnet die Tür ebenfalls.
+  - Was sie erzählt, wenn man sie nicht drängt: dass der Marquis seit Kriegsbeginn schlecht schläft, dass Briefe aus Rexxentrum mit einem eigenen Boten kommen, und dass „gewisse Handelshäuser“ Lizenzen bekommen, die sie selbst nicht ausstellt. Den Namen Ostriani nennt sie nicht von sich aus.
+  - Insight 15: Sie ist nicht naiv, sie sucht jemanden, dem sie erzählen kann, was ihr Angst macht.
+  - Wer sie zu offen nach Ostriani oder Athesias fragt, ist ihr am nächsten Morgen nicht mehr zu sprechen; dann *Clock*.
+- **Schnipsel:**
+  - Celestine: „Sie singt jeden Abend dieselben Lieder. Und jeden Abend weint jemand. Heute bin es nicht ich, ich habe keine Zeit.“
+  - Celestine, über den Marquis: „Er unterschreibt alles. Ich frage mich manchmal, ob er liest, was er unterschreibt.“
+  - Celestine, wenn man zu direkt wird: „Ihr seid keine Händler. Händler fragen nach Zöllen.“
+  - Kellner, an der Hintertür: „Ich habe euch nie gesehen, und ihr habt nie fünf Gold gehabt.“
+- **Gruppe (Stand 19.12.2026):** Nym (Persuasion und Deception +7) und Liora (Persuasion +6, History +6) sind die richtigen Gesprächspartner. Faith und Alia fallen mit Flügeln in einem Saal voller Diplomaten auf, Faith kann sie mit dem Hat of Disguise verbergen.
+- **Anknüpfung:** Die Kette Ostriani ← Haus Uludan ← [Athesias](../npcs/Athesias-Uludan.md) (`CURRENT_WORK.md`). Celestine ist ein Weg ins Haus Uludan, der nicht über Ostriani läuft; sie ist ein Vorschlag und nicht gesetzt.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Die Auslieferung
+
+- **Bild:** Vor dem Hafengericht drängen sich Leute, Kinder sitzen auf den Schultern ihrer Väter. Auf den Stufen stehen zwei Wachen der [Zhelezo](../fraktionen/Zhelezo.md) neben einem grauhaarigen Drow in Händlerkleidung, die Hände gebunden. Ein Mann im Mantel eines imperialen Gesandten liest von einem Blatt vor, und die Menge pfeift bei jedem zweiten Satz, man weiß nicht, ob für ihn oder gegen den Drow.
+- **Ablauf:** Torvek handelt seit zwanzig Jahren in Nicodranas mit Gewürzen. Das Empire verlangt seine Auslieferung als Spion der Kryn; der Concord ist neutral und muss öffentlich darüber befinden. Die Anhörung findet heute statt, das Urteil morgen.
+  - Die Beweise sind dünn: ein Brief in Undercommon, den Torvek an seine Schwester geschrieben hat, und die Aussage eines Konkurrenten. Investigation 14 an den ausgehängten Akten: Der Konkurrent hat Schulden bei Torvek. Wer Undercommon liest, kann den Brief vor Gericht übersetzen.
+  - Insight 13 am Gesandten: Er will das Urteil nicht wegen Torvek, sondern weil es zeigt, dass der Concord dem Empire gehorcht.
+  - Aussagen vor Gericht sind öffentlich (*Clock*). Torvek bei der Flucht helfen ist ein Weg ohne Publikum, macht ihn aber wirklich zum Flüchtling.
+- **Schnipsel:**
+  - Gesandter: „Die Krone erwartet vom Concord, dass er Freund und Feind unterscheidet.“
+  - Torvek, zu jemandem in der Gruppe, als er Nym sieht: „Geht. Das hier ist nicht euer Tag.“
+  - Konkurrent, zu laut: „Ich habe immer gewusst, dass der nicht sauber ist! Zwanzig Jahre lang!“
+  - Richterin des Concord: „Das Gericht hört jeden, der etwas zur Sache beiträgt. Wer nichts beiträgt, wird hinausbegleitet.“
+- **Gruppe (Stand 19.12.2026):** [Nym](../12-SC-Nym-Lueltar.md) wird in der Menge angesehen, sobald er den Kopf hebt. Faith hat *Zone of Truth* vorbereitet; vor Gericht ist sie ein Geschenk, wenn die Richterin sie zulässt, und eine Bühne für Faith.
+- **Anknüpfung:** Wie weit der Concord dem Empire nachgibt, ist offen. Wer Druck auf das Gericht macht, kann auf Haus Uludan führen ([Zhafe](../npcs/Zhafe-Uludan.md) als Marionette). Torvek kennt Händler, die mit der Dynasty handeln, und kann ein Kontakt sein.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
 ## Physisch
 
 ### Ein Ladekran reißt
@@ -115,4 +149,55 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Ablauf:** Sabotage an einem Schiff, das für das Empire bestimmt ist. Erst Rettung (Leute aus dem Wasser, Feuer eindämmen), dann die Frage, wer es war: Agenten der Dynasty, die Revelry oder jemand, der die Versicherung kassiert. Weil [Ryxxar](../18-SC-Ryxxar.md) Sprengstoff trägt und am Hafen bekannt ist, fällt der Verdacht schnell auf die Gruppe, falls die Zhelezo sie dort sieht.
 - **Skalierung:** Ohne Kampf, oder mit Saboteuren, die sich absetzen wollen (Spies, Scouts) und die man jagen kann.
 - **Anknüpfung:** Ryxxars Pulverbeutel; Kopfgeld in Nicodranas. *Clock*, wenn die Gruppe verdächtigt wird.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Der Steg bei Flut
+
+- **Bild:** Ein Schiff läuft ein, und der halbe Hafen will es sehen. Auf einem alten Holzsteg drängen sich Händler, Träger und Neugierige. Die Flut steht hoch, das Wasser leckt schon an den Planken. Dann ein Knacken, das man über das Rufen hinweg hört, und der Steg sackt an einer Seite ab.
+- **Ablauf:** Der Steg bricht in drei Runden auseinander. Etwa zwanzig Leute sind darauf, ein Teil fällt ins Wasser, ein Teil klammert sich an Pfähle. Drei Runden lang je Runde eine Handlung pro SC.
+  - Leute herausziehen: Athletics 12 aus dem Wasser, Acrobatics 12 über die schwankenden Planken.
+  - Den Steg halten oder eine Brücke schlagen: Seil, Bretter, Magie.
+  - Eine Panik verhindern, die mehr Leute ins Wasser drückt: Persuasion oder Intimidation 13.
+  - Nach der Rettung: Die Pfähle sind nicht morsch, jemand hat sie unter Wasser angesägt. Der Steg gehört einem Händler, der seine Liegeplatzgebühr nicht an die Zhelezo gezahlt hat.
+- **Skalierung:** Ohne Kampf. Für mehr Druck: kaltes Wasser und Strömung (Athletics 14), oder etwas aus „Etwas aus dem Wasser“ ist durch die Unruhe angelockt.
+- **Gruppe (Stand 19.12.2026):** Faith und Alia fliegen, Liora und Nym haben *Fly*, Teclis *Feather Fall*. Athletics ist schwach (bester Wert Faith +2); Alia hat Acrobatics +10. Die Rettung ist für die Gruppe leicht und sehr öffentlich (*Clock*).
+- **Anknüpfung:** Wer den Steg angesägt hat, ist ein Faden zu Schutzgeld im Hafen; der DM kann ihn an die Zhelezo, das Myriad oder an niemanden binden.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Die Hafenregatta
+
+- **Bild:** Ein Dutzend schmaler Segelboote liegt an der Startlinie, jedes mit zwei oder drei Leuten. Am Kai stehen Buchmacher auf Kisten und rufen Quoten. Kapitänin Paloma Sturmlicht lehnt an einem Poller und mustert die Gruppe, als hätte sie auf sie gewartet.
+- **Ablauf:** Einmal im Monat fahren die Hafenleute um die Wette, zur Hafenmündung und zurück. Paloma (siehe „Werber der Revelry“) bietet eine Wette an: Wenn die Gruppe mit einem ihrer Boote gewinnt oder Zweite wird, beantwortet sie eine Frage über die Schiffe, die in den letzten Wochen bei Ostriani angelegt haben. Verliert die Gruppe, schuldet sie ihr einen Gefallen.
+  - Skill Challenge: vier Erfolge vor drei Fehlschlägen. Segel und Ruder (Athletics 13 oder Water Vehicles), Wind lesen (Survival oder Nature 13), ein Konkurrent drängt ab (Acrobatics 12 oder ein guter Spruch, Intimidation 13), die Wende um die Boje (Dexterity 14).
+  - Ein Konkurrent schummelt mit einem Unterwasserseil (Perception 15 erkennt es).
+  - Magie ist erlaubt, solange niemand sie sieht. Wer sichtbar zaubert, wird disqualifiziert, und Paloma lacht.
+- **Skalierung:** Ohne Kampf. Höhere DCs oder ein Unwetter für eine stärkere Gruppe.
+- **Gruppe (Stand 19.12.2026):** Wer fliegt, darf nicht fliegen. Athletics ist schwach; Faiths *Guidance* hilft, Teclis' *Gift of Alacrity* nicht. Unauffällige Zauber: *Minor Illusion*, *Mage Hand* (Teclis).
+- **Anknüpfung:** Ostrianis Schiffe (`CURRENT_WORK.md`). Was Paloma weiß, legt der DM fest. Ein Gefallen bei der [Revelry](../fraktionen/The-Revelry.md) ist ein Faden für später.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+## Vorzeichen
+
+### Reif im Gefieder
+
+- **Bild:** Am Kai liegen drei tote Möwen nebeneinander, als hätte sie jemand hingelegt. Es ist ein warmer Herbstnachmittag. In ihrem Gefieder glitzert Reif, und er schmilzt nicht.
+- **Ablauf:** Ein Fischer hat am Morgen eine Kiste von einem Frachter aus dem Norden geöffnet, um nachzusehen, ob Fisch darin ist; seitdem fällt ihm das Atmen schwer. Medicine 12: keine Kältekrankheit wie in Palebank, aber etwas, das nicht natürlich kalt ist. Arcana 14 an der Kiste: Reste eines Konservierungszaubers, der beim Öffnen zerbrochen ist.
+  - Auflösung nach Wahl des DM: harmlos (ein Händler aus [Icehaven](../orte/Icehaven.md) kühlt seine Ware magisch) oder eine Spur nach Norden, die mit Frozen Sick oder [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) zu tun hat.
+- **Anknüpfung:** Kampagnenbeginn in [Palebank](../orte/Palebank-Village.md). Die Gruppe kennt Frozen Sick und reagiert darauf anders als jeder andere am Kai.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Das alte Kopfgeld
+
+- **Bild:** An der Rückwand einer Hafenkneipe, halb überklebt von neueren Zetteln, ein verblasstes Blatt: die Zeichnung eines Goblins mit Schutzbrille, darunter eine Summe, die jemand mit frischer Tinte erhöht hat.
+- **Ablauf:** Das Kopfgeld der Familie des Jungen aus dem Eichhörnchen-Unfall ([Ryxxar](../18-SC-Ryxxar.md)) hängt noch, und jemand hat es kürzlich erneuert. Wer fragt, erfährt vom Wirt, dass „vor ein paar Tagen“ ein Mann danach gefragt hat, ob der Goblin noch einmal gesehen wurde.
+  - Kein Kampf. Ryxxar kann das Blatt abreißen (dann weiß der Wirt, wer es war) oder hängen lassen.
+- **Anknüpfung:** Ryxxars Kopfgeld in Nicodranas, geplant im Modul Joyburst (`CURRENT_WORK.md`). Diese Begegnung kündigt es nur an und ersetzt die Planung nicht.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Ein Name an der Wand
+
+- **Bild:** An der Mauer eines Lagerhauses am Hafen steht in roter Farbe „OSTRIANI“, mit einem dicken Strich durchgestrichen. Die Farbe ist noch nicht ganz trocken. Zwei Arbeiter schrubben daran und reden leise.
+- **Ablauf:** Jemand anderes hat Ostriani im Visier. Die Arbeiter wissen nur, dass es heute Nacht passiert ist und dass Ostrianis Leute seitdem die Lagerhäuser bewachen. Insight 13: Die Arbeiter haben Angst, nicht vor dem Schmierer, sondern vor Ostriani.
+  - Wer die Farbe untersucht (Investigation 14): Schiffsfarbe, wie sie auf den Werften benutzt wird.
+- **Anknüpfung:** Clock „Lose Enden“ (`CURRENT_WORK.md`): Bei 4 Segmenten folgt ein Angriff auf Ostriani. Diese Begegnung zeigt, dass die Uhr läuft; einsetzen ab 2 Segmenten. Wer die Nachricht geschrieben hat, legt der DM fest.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).

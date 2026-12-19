@@ -85,3 +85,14 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](../orte/Eise
 - **Gruppe (Stand 19.12.2026):** Faith hat Destroy Undead und *Speak with Dead*°. Ein toter Matrose kann erzählen, was das Logbuch auslässt; der Kapitän als Wight weiß mehr, will aber nicht reden.
 - **Anknüpfung:** Logbuch als freier Hinweis, etwa auf Lieferungen nach Eiselcross.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### Das falsche Leuchtfeuer
+
+- **Bild:** Nacht, die Küste als schwarzer Strich. Dort, wo der Leuchtturm stehen müsste, ist es dunkel. Ein Stück weiter südlich brennt ein Licht, gleichmäßig und hell, und der Steuermann dreht schon darauf zu.
+- **Ablauf:** Strandräuber haben den Leuchtturmwärter überwältigt und das Feuer gelöscht. Ihr eigenes Licht steht über einem Riff, auf das sie Schiffe locken, um das Wrack zu plündern. Perception 14 (wer an Deck ist) oder Survival oder Nature 13 (wer die Küste kennt): Das Licht steht zu tief für einen Turm. Wer es nicht merkt, läuft mit dem Schiff auf das Riff (Schaden am Schiff, Leute über Bord, und die Strandräuber kommen mit Booten).
+  - Warnen und wenden: Der Kapitän glaubt einem Passagier nur mit Persuasion 13, oder wenn jemand Beweise bringt (hinfliegen und nachsehen).
+  - An Land: Im Leuchtturm liegt der Wärter gefesselt; die Strandräuber sind ein Dorf, das seit dem Krieg keinen Fisch mehr verkauft, weil die Schiffe des Empire ausbleiben.
+- **Skalierung:** Bandits und ein Bandit Captain, in Booten; für eine stärkere Gruppe ein Druid oder Sea Hag, die das Riff mit Nebel verbirgt. Ohne Warnung: Kampf an Deck eines havarierten Schiffs (schräges Deck, schwieriges Gelände, Wasser steigt).
+- **Gruppe (Stand 19.12.2026):** Faith und Alia fliegen, Liora und Nym haben *Fly*: Nachsehen geht in einer Minute. Alle sechs haben Darkvision und sehen bei Nacht, dass das Licht über Wasser steht.
+- **Anknüpfung:** Folgen des Kriegs für die Küste; die Strandräuber sind Fischer, keine Piraten. Was die Gruppe mit ihnen tut, erzählt das Dorf weiter.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).

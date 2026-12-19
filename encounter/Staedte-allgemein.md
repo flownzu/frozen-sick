@@ -2,7 +2,16 @@
 
 > Begegnungen ohne festen Termin. Alles hier ist `IDEA`. Regeln, Felder und Markierungen: [`README.md`](README.md).
 
-In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](../namen/).
+In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](../namen/). Begegnungen, die vom Machtbereich abhängen, stehen in der Datei der Region: Empire-Städte in [`Empire.md`](Empire.md), Städte des Concord in [`Menagerie-Coast.md`](Menagerie-Coast.md) und [`Nicodranas.md`](Nicodranas.md).
+
+## Abwandlungen nach Machtbereich
+
+Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
+
+- **[Empire](../fraktionen/Dwendalian-Empire.md)** (Zadash, Rexxentrum und andere): Die [Crownsguard](../fraktionen/Crownsguard.md) ist schneller da, fragt nach Herkunft und Papieren und notiert Namen. Offene Magie wird gemeldet, Drow und Goblins werden im Krieg als Feinde angesehen. Wer der Wache hilft, bekommt Dank und eine Akte.
+- **[Kryn Dynasty](../fraktionen/Kryn-Dynasty.md)** (Rosohna und andere): fast ewige Nacht unter grünen Laternen, Darkvision ist die Regel und Licht fällt auf. Die Stadtwache unterscheidet nach Den-Zugehörigkeit; Menschen und Gnome sind die Fremden. Leylas’ Siegel öffnet Türen und macht zugleich sichtbar, dass die Gruppe für die Krone arbeitet.
+- **[Clovis Concord](../fraktionen/Clovis-Concord.md)** (Nicodranas, Port Damali und andere): Die [Zhelezo](../fraktionen/Zhelezo.md) ist bestechlich und an Ruhe interessiert, nicht an Gesinnung. Händlergilden und Marquis haben das letzte Wort. Der Krieg ist fern, aber Diplomaten, Flüchtlinge und Geld beider Seiten sind da. In Nicodranas gilt die *Clock*.
+
 
 ## Sozial
 
@@ -17,41 +26,6 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](../namen/)
   - Hehler, wenn man ihm droht: „Ich bin nicht der Schlimmste in dieser Gasse. Ich bin nur der, der noch redet.“
 - **Gruppe (Stand 19.12.2026):** Passive Perception 17 bei Alia und Faith, 16 bei Liora; sie bemerken das Kind sicher. Ziel ist deshalb Teclis, Nym oder Ryxxar (10–11).
 - **Anknüpfung:** Zugang zur Unterwelt, ohne offizielle Stellen zu fragen. Nützlich, wenn die Gruppe anonym bleiben muss.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
-
-### Kriegsflüchtlinge aus dem Empire
-
-- **Bild:** Ein Karren mit einem lahmen Maultier, darauf ein Leben in Bündeln. Eine Frau zählt Münzen, ein alter Mann starrt ins Leere, zwei Kinder schlafen auf einem Sack Rüben.
-- **Ablauf:** Die Familie kommt aus dem [Marrow Valley](../orte/Marrow-Valley.md). Die [Crownsguard](../fraktionen/Crownsguard.md) hat den Nachbarn abgeholt, weil er „mit Kryn gehandelt“ habe; danach gingen sie. Sie suchen Arbeit oder eine Passage weiter. Sie erzählen frei, was im Empire gerade passiert: Aushänge über Kryn-Attentäter, Wahrheitszauber an den Grenzen, Gerüchte über den toten König. Insight 15: Die Frau hält etwas zurück. Ihr Sohn ist als Soldat eingezogen worden und steht vielleicht an der Front gegen die Dynasty.
-- **Schnipsel:**
-  - Frau: „Sie sagen, die Kryn haben den König umgebracht. Ich weiß nicht, wer wen umgebracht hat. Ich weiß nur, dass sie Wendel geholt haben.“
-  - Alter Mann: „Früher hat man im Marrow Valley über das Wetter geredet. Jetzt redet man leise.“
-  - Frau, wenn die Gruppe hilft: „Wenn ihr je nach Felderwin kommt, fragt nach den Brandauers. Falls es uns dann noch gibt.“
-- **Anknüpfung:** [Empire](../fraktionen/Dwendalian-Empire.md) im Krieg; Trents Propaganda aus erster Hand.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
-
-### Der Ausrufer
-
-- **Bild:** Auf einer Kiste am Platz steht ein Mann mit heiserer Stimme und einer Papierrolle. Um ihn ein Halbkreis von Leuten, die so tun, als hörten sie nicht zu.
-- **Ablauf:** Er verliest einen Aufruf: Agenten der Kryn hätten den König ermordet und seien „in allen Häfen“ unterwegs. Beschrieben wird unter anderem „eine Person mit Flügeln“. In Städten des [Concord](../fraktionen/Clovis-Concord.md) ist er von einem Händler des Empire bezahlt, im Empire von der Krone. Die Leute drehen sich nach geflügelten SC um. Deception oder Performance, um die Lage zu entschärfen: bis 11 jemand ruft nach der Wache / 12–16 Gelächter, die Menge verliert das Interesse / 17+ der Ausrufer wirkt lächerlich und packt ein.
-- **Schnipsel:**
-  - Ausrufer: „Fünfzig Gold für einen Hinweis! Fünfzig! Für einen Namen, der zu einem Gesicht passt!“
-  - Zuschauerin, zu Faith oder Alia: „Na, das sind aber schöne Federn.“
-  - Ausrufer, auf Nachfrage: „Wer mich bezahlt? Jemand, der pünktlich zahlt. Das reicht mir.“
-- **Gruppe (Stand 19.12.2026):** Faith kann ihre Flügel mit dem Hat of Disguise oder *Disguise Self* verbergen, Alia hat dafür nichts Eigenes; ein weiter Umhang oder Deckung durch die anderen muss reichen. Auffällig sind auch [Nym](../12-SC-Nym-Lueltar.md) als Drow-Halbelf und [Ryxxar](../18-SC-Ryxxar.md) als Goblin: Während eines Kriegs gegen die Kryn passen beide ins Feindbild des Aufrufs. Für die Probe hat Nym Deception +7, Faith nur Charisma −2.
-- **Anknüpfung:** Die Assembly hat ein „Subjekt mit Flügeln“ gemeldet ([Faith](../14-SC-Faith.md), [Alia](../13-SC-Alia.md)). *Clock* in Nicodranas.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
-
-### Der Söldnerwerber
-
-- **Bild:** Ein Tisch vor einer Schenke, darauf ein offenes Kontobuch und ein Beutel, der absichtlich laut klimpert. Dahinter ein Mann mit gepflegtem Bart und einer Narbe, die er gern zeigt.
-- **Ablauf:** Er wirbt für eine Söldnerkompanie, die im Dienst des Empire gegen die Dynasty kämpft. Das Gold ist gut, Fragen gibt es keine. Er mustert Fremde genau, weil er für Hinweise auf „verdächtige Personen“ einen Zusatzlohn bekommt. Insight 14: Er schaut zu lange auf Waffen und Abzeichen. Lässt sich als Informationsquelle über Truppenbewegungen nutzen, wenn man Interesse vorspielt.
-- **Schnipsel:**
-  - „Zwei Gold am Tag, drei für Magier. Und ihr seht aus, als hättet ihr mehr als einen Magier.“
-  - „Der Krieg wird kurz. Sagen alle. Deshalb zahlen sie jetzt so gut.“
-  - Wenn man nachhakt: „Wohin's geht? Nach Norden. Mehr weiß ich nicht, mehr will ich nicht wissen.“
-- **Gruppe (Stand 19.12.2026):** Faith hat *Zone of Truth*. Wirkt sie den Zauber offen am Werbetisch, ist das eine Szene, über die man redet (*Clock*).
-- **Anknüpfung:** Krieg zwischen [Empire](../fraktionen/Dwendalian-Empire.md) und [Dynasty](../fraktionen/Kryn-Dynasty.md). *Clock* in Nicodranas, wenn die Gruppe ihn verärgert.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
 ### Der Straßenprediger
@@ -74,17 +48,6 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](../namen/)
   - Gerührt: „Du siehst aus wie dein Vater. Gott, du siehst wirklich aus wie dein Vater.“
   - Wenn der Irrtum auffliegt: „Dann … wo ist er? Wenn du nicht er bist, wo ist er dann?“
 - **Anknüpfung:** —
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
-
-### Falsche Kryn-Relikte
-
-- **Bild:** Auf einem Samttuch liegen Kristallsplitter, die im Halbdunkel bläulich schimmern. Ein Schild: „Echte Luxon-Fragmente aus Rosohna! Segen der Kryn!“
-- **Ablauf:** Fälschungen, Glas mit einem billigen *Light*-Effekt. [Teclis](../16-SC-Teclis-Aenerion.md) (Arcana +10) oder [Ryxxar](../18-SC-Ryxxar.md) (Arcana +6) erkennen das sofort (Arcana 10, oder *Detect Magic*, bei Teclis als Ritual). Interessanter ist der Kunde, der gerade kauft: Ein unauffälliger Mann bezahlt bar und fragt, ob der Händler „mehr davon“ besorgen kann, auch echte. Er kauft für jemanden, der Luxon-Material sammelt. Folgt man ihm, endet die Spur bei einem Mittelsmann, nicht bei der Quelle.
-- **Schnipsel:**
-  - Händler: „Ein Stück Gottheit für zwölf Silber. Woanders zahlt ihr dafür mit eurer Seele.“
-  - Händler, entlarvt: „Echt, falsch … Es leuchtet. Die Leute wollen, dass es leuchtet.“
-  - Kunde: „Wenn Ihr je an echte kommt, ich zahle das Zwanzigfache. Fragt im Blauen Anker nach Herrn Saldanha.“
-- **Anknüpfung:** [Luxon Beacons](../artefakte/Luxon-Beacons.md); Interesse an Luxon-Material außerhalb der Dynasty. Wer Saldanha bezahlt, legt der DM beim Einsetzen fest.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
 ### Marktstreit
@@ -140,6 +103,20 @@ In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](../namen/)
   - Wenn er verliert: „Nehmt den Schein. Der ist mehr wert als Gold. Nur … sagt nicht, von wem ihr ihn habt.“
   - Wenn man ihn erwischt: „Gezinkt? Mein Freund, das Leben ist gezinkt. Ich gleiche nur aus.“
 - **Anknüpfung:** Hebel gegen eine Person der Stadt, die der DM beim Einsetzen wählt.
+- **Herkunft:** Brainstorming (DM, 19.12.2026).
+
+### „Bist du ein Engel?“
+
+- **Bild:** Ein Mädchen von vielleicht sechs Jahren, Holzpferd unter dem Arm, bleibt mitten auf der Straße stehen und starrt hoch. Dann läuft es [Faith](../14-SC-Faith.md) oder [Alia](../13-SC-Alia.md) hinterher, zupft an den Federn und fragt so laut, dass sich die halbe Straße umdreht.
+- **Ablauf:** Keine Gefahr, nur Aufmerksamkeit. Die Mutter kommt angerannt, reißt das Kind weg und spuckt vor dem SC aus; ein alter Mann macht ein Schutzzeichen, eine Händlerin lacht. Nach einer Minute ist es vorbei, aber die Straße erinnert sich.
+  - Wer freundlich zum Kind ist (keine Probe), bekommt von ihm ein Geschenk: einen glatten Stein, ein Band, eine gestohlene Rosine. Das Kind wartet am nächsten Tag an derselben Stelle.
+  - Insight 12 an der Mutter: Sie hat keine Angst vor Flügeln, sondern davor, dass man ihr Kind mit Fremden sieht. In ihrer Straße wurde jemand abgeholt.
+- **Schnipsel:**
+  - Mädchen: „Bist du ein Engel? Kannst du fliegen? Wie hoch? Bis zum Kirchturm?“
+  - Mutter: „Weg da! Weg von ihr! Hast du nicht gehört, was sie über die mit Flügeln sagen?“
+  - Mädchen, am nächsten Tag: „Mama sagt, ich darf nicht mit dir reden. Ich rede ja nicht. Ich steh nur hier.“
+- **Abwandlung:** Im Empire ist das Abholen der Crownsguard der Grund für die Angst der Mutter; in der Dynasty sind Tieflinge kein Anblick, sondern Flügel; in Nicodranas ist es der Ausrufer vom Vortag (*Clock*, wenn die Mutter es weitererzählt).
+- **Anknüpfung:** Die Assembly sucht ein „Subjekt mit Flügeln“ ([Faith](../14-SC-Faith.md)). Die Szene zeigt, wie weit diese Beschreibung schon im Umlauf ist, ohne dass jemand die Gruppe sucht.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
 ## Physisch
