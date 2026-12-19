@@ -32,9 +32,15 @@ Das aktuelle Gruppenlevel gehört als Runtime-Stand nach `00-Kampagnenstatus.md`
 
 Die DCs in der bestehenden Session-Prep sind eine gewachsene Hausbasis. Sie sind nicht am Regelwerk nachgerechnet und dürfen abweichen; maßgeblich ist, was am Tisch funktioniert.
 
-## Charakterbögen (D&D Beyond)
+## Spielwerte der SC (Foundry)
 
-Die Spielwerte der SC liegen auf D&D Beyond. Die Bögen sind öffentlich und werden bei Bedarf live abgerufen, nicht ins Repository kopiert.
+Die Spielwerte der SC (Stats, Klasse, Zauber, Features, Inventar, Ressourcen) werden live aus Foundry abgerufen, über `foundry-mcp`: `list-characters` für die Actors, `get-character` für Werte, Zauber und Gegenstände, `get-character-entity` für Details zu einem einzelnen Zauber, Feature oder Gegenstand. Sie werden nicht ins Repository kopiert. Seit 19.12.2026 ist Foundry dafür die Quelle (DM); D&D Beyond wird nicht mehr gebraucht.
+
+Der Foundry-Actor ist maßgeblich für Spielwerte. Für Herkunft, Plot und Beziehungen bleibt das SC-Dossier maßgeblich. Weicht der Actor vom Dossier ab, wird das gemeldet, nicht stillschweigend angeglichen.
+
+### Rückfall: D&D Beyond
+
+Nur falls Foundry nicht erreichbar ist. Die Bögen sind öffentlich; die Foundry-Actors wurden ursprünglich von dort importiert und können vom Bogen abweichen.
 
 | SC | Spieler (DDB) | Bogen |
 |---|---|---|
@@ -48,17 +54,15 @@ Die Spielwerte der SC liegen auf D&D Beyond. Die Bögen sind öffentlich und wer
 
 Abruf als JSON ohne Login: `https://character-service.dndbeyond.com/character/v5/character/<ID>`. Werte wie AC, Saves und Zauber stehen dort nicht fertig berechnet, sondern als Basiswerte plus `modifiers`; Endwerte müssen daraus abgeleitet werden.
 
-Der Bogen ist maßgeblich für Spielwerte (Stats, Klasse, Zauber, Inventar, Ressourcen). Für Herkunft, Plot und Beziehungen bleibt das SC-Dossier maßgeblich. Weicht der Bogen vom Dossier ab, wird das gemeldet, nicht stillschweigend angeglichen.
-
 ## Foundry VTT
 
 Online wird in Foundry VTT gespielt: Welt `frozen-sick` unter `https://dnd.flownzu.com` (Foundry 14, dnd5e 6). Claude hat über den MCP-Server `foundry-mcp` lesenden und schreibenden Zugriff: Actors, NPCs, Journals, Szenen, Tokens, Kompendien, Playlists und Würfelanfragen.
 
-Der Zugriff besteht nur, solange die Welt läuft und der DM als GM im Browser eingeloggt ist. Er ist in Claude Code nur für dieses Projekt eingerichtet.
+Der Zugriff besteht, solange die Welt läuft. Ein dauerhaft laufender Client auf dem Server, angemeldet mit einem Assistant-GM-Konto, hält die Verbindung; der DM muss dafür nicht eingeloggt sein. Der Zugriff ist in Claude Code nur für dieses Projekt eingerichtet.
 
 Für Aufgaben im Browser (Setup-Seite, Module installieren, als GM einloggen) stehen die Passwörter in den Umgebungsvariablen `FOUNDRY_ADMIN_PASSWORD` und `FOUNDRY_GM_PASSWORD`. Passwörter werden nie im Chat oder im Repo abgelegt.
 
-- Foundry ist ein Spielwerkzeug, keine Quelle. Was in Foundry steht, ist kein Kanon; für Figuren und Plot bleiben die Dossiers maßgeblich, für SC-Spielwerte D&D Beyond.
+- Foundry ist ein Spielwerkzeug, keine Quelle. Was in Foundry steht, ist kein Kanon; für Figuren und Plot bleiben die Dossiers maßgeblich. Ausnahme sind die Spielwerte der SC, für die der Foundry-Actor maßgeblich ist (Abschnitt „Spielwerte der SC“).
 - In Foundry wird nur auf Anweisung des DM geschrieben. Lesen ist jederzeit erlaubt.
 - Werte, die nur für Foundry angelegt werden (z. B. ein Statblock für einen improvisierten NPC), werden in der Foundry-Biografie als Vorschlag gekennzeichnet und nicht ins Dossier übernommen, solange der DM sie nicht festlegt.
 

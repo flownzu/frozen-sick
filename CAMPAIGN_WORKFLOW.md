@@ -182,7 +182,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Was ist über ein bedeutendes Artefakt wahr? | Dossier unter `artefakte/` (SC-eigene Gegenstände: SC-Dossier) |
 | Welche Namen passen für einen improvisierten NPC einer Kultur? | Liste unter `namen/` (Werkzeug, kein Kanon) |
 | Welche Begegnungen ohne Termin passen in eine Region? | `27-Encounter.md` (Werkzeug, kein Kanon) |
-| Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | D&D-Beyond-Bogen, live abgerufen (IDs in `README.md`) |
+| Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | Foundry-Actor, live abgerufen über `foundry-mcp` (`README.md`, „Spielwerte der SC“) |
 | Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |
 | Was dürfen die Spieler online nachlesen? | `spieler/` (Abschnitt 17); abgeleitet aus `02`, `00` und den Dossiers, nie selbst Quelle |
 | Was ist die stabile Kampagnenprämisse? | `README.md` |

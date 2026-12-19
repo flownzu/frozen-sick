@@ -82,7 +82,7 @@ Der entscheidende Wendepunkt seiner bisherigen Kampagnenlinie geschieht im Reson
 
 **DM-Wahrheit (09.10.2026):**
 
-- Das Auge ist im Zustand **dormant**. Spielwerte stehen als Item „The Fractured Eye of Ioun (Dormant)“ auf Teclis’ D&D-Beyond-Bogen (`README.md`).
+- Das Auge ist im Zustand **dormant**. Spielwerte stehen als Item „The Fractured Eye of Ioun (Dormant)“ auf Teclis’ Foundry-Actor (`README.md`).
 - Die [Assembly](fraktionen/Cerberus-Assembly.md) hatte das Auge als Messinstrument in den Resonator eingebaut: Ein Vestige macht göttliche Resonanz sichtbar und diente so dazu, die Wirkung von Divine Echo am [Beacon](artefakte/Luxon-Beacons.md) zu beobachten.
 - Teclis weiß nicht, dass das Auge ein Vestige ist.
 

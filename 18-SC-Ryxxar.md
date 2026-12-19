@@ -8,7 +8,7 @@
 | **Aktuelle Funktion** | Aus der Phasenkapsel unter Rosohna gerettet; zuvor [Essek](npcs/Essek-Thelyss.md) bei den Untersuchungen der Tunnelanlagen eng zugeteilt. |
 | **Operativer Wert** | Analyse, Alchemie, Tüftelei, Mustererkennung, instinktive Problemlösung |
 | **Klasse** | Artificer (Alchemist): braut Tränke, um sie selbst zu trinken oder mit *Catapult* auf Gegner zu schleudern (DM, 31.10.2026) |
-| **DM-Hinweis** | Spielwerte auf D&D Beyond (`README.md`); der weitere Ryxxar-/Essek-Arc wird im Masterplan geführt. |
+| **DM-Hinweis** | Spielwerte live aus Foundry (`README.md`); der weitere Ryxxar-/Essek-Arc wird im Masterplan geführt. |
 
 # 1. Kurzprofil
 

@@ -52,7 +52,7 @@ Diese Tabelle ist die einzige Liste der Commands. Die Commands sind Einstiegspun
 - **Lose Ideen gehören aufs Ideen-Board** (GitHub Issues, `CAMPAIGN_WORKFLOW.md` Abschnitt 16). Ein Ticket ist immer `IDEA` oder `DESIGN / PROPOSAL`, nie Kanon, und kopiert keine Dossier-Fakten.
 - **Zeitstand:** Divergenzpunkt ist der Kriegsausbruch zwischen Empire und Dynasty (kanonisch 3. Fessuran 835 PD). Davor gilt veröffentlichter Kanon als Soft Canon, danach eigene Continuity. Die Mighty Nein existieren nicht, auch nicht ihre Mitglieder einzeln. Details: `CAMPAIGN_WORKFLOW.md` Abschnitt 12.
 - **Sprache:** Die Wissensbasis ist auf Deutsch. Neue Inhalte ebenfalls auf Deutsch schreiben.
-- **Spielwerte der SC** kommen live von D&D Beyond. Bogen-IDs und Abrufweg stehen in `README.md`, Abschnitt „Charakterbögen“.
+- **Spielwerte der SC** (Zauber, Features, Inventar, Stats) kommen live aus Foundry über `foundry-mcp` (`get-character`). Abrufweg und Rückfall auf D&D Beyond stehen in `README.md`, Abschnitt „Spielwerte der SC“.
 - **Während des Spiels wird nichts committet.** Im Live-Modus (Abschnitt 14) gehen Tischnotizen ausschließlich in die Live-Notizen des aktiven Session-Dokuments.
 
 ## Git
