@@ -2,7 +2,7 @@
 
 > Begegnungen ohne festen Termin. Alles hier ist `IDEA`. Regeln, Felder und Markierungen: [`README.md`](README.md).
 
-In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](../namen/). Begegnungen, die vom Machtbereich abhängen, stehen in der Datei der Region: Empire-Städte in [`Empire.md`](Empire.md), Städte der Dynasty in [`Kryn-Dynasty.md`](Kryn-Dynasty.md), Städte des Concord in [`Menagerie-Coast.md`](Menagerie-Coast.md) und [`Nicodranas.md`](Nicodranas.md).
+In jeder größeren Stadt einsetzbar. Namen bei Bedarf aus [`namen/`](../namen/). Begegnungen, die vom Machtbereich abhängen, stehen in der Datei der Region: Empire-Städte in [`Empire.md`](Empire.md) und [`Empire-Provinz.md`](Empire-Provinz.md), Uthodurn in [`Uthodurn.md`](Uthodurn.md), Städte der Dynasty in [`Kryn-Dynasty.md`](Kryn-Dynasty.md), Städte des Concord in [`Menagerie-Coast.md`](Menagerie-Coast.md) und [`Nicodranas.md`](Nicodranas.md).
 
 ## Abwandlungen nach Machtbereich
 
