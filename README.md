@@ -85,6 +85,7 @@ Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon is
 | Weltgeschichte vor dem Divergenzpunkt | [`geschichte/`](geschichte/), Übersicht [`24-Geschichte.md`](24-Geschichte.md) |
 | Artefakte | [`artefakte/`](artefakte/), Übersicht [`25-Artefakte.md`](25-Artefakte.md) |
 | Namenslisten für improvisierte NPCs | [`namen/`](namen/), Übersicht [`26-Namen.md`](26-Namen.md) |
+| Begegnungen ohne Termin, nach Region | [`27-Encounter.md`](27-Encounter.md) |
 | Spielbare Session-Prep | [`sessions/`](sessions/) |
 | Arbeitsregeln | [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) |
 | Dauerhafte kreative DM-Präferenzen | [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) |

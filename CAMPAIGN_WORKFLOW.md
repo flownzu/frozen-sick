@@ -102,6 +102,7 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
 - Geschichtsdossiers unter [`geschichte/`](geschichte/), eine Datei pro Zeitalter oder Schlüsselthema; Übersicht in [`24-Geschichte.md`](24-Geschichte.md)
 - Artefaktdossiers unter [`artefakte/`](artefakte/); Übersicht in [`25-Artefakte.md`](25-Artefakte.md)
 - Namenslisten für improvisierte NPCs unter [`namen/`](namen/), eine Datei pro Kultur; Übersicht in [`26-Namen.md`](26-Namen.md). Werkzeug, kein Kanon.
+- Encounter-Sammlung [`27-Encounter.md`](27-Encounter.md): Begegnungen ohne festen Termin, nach Region, ohne feste Spielwerte. Alles darin ist `IDEA`; Werkzeug, kein Kanon.
 
 Die Übersichten `20`–`26` sind reine Navigation. Sie listen die Dateien ihres Ordners und tragen selbst keine fachliche Wahrheit.
 
@@ -180,6 +181,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Was ist über die Weltgeschichte vor dem Divergenzpunkt wahr? | Dossier unter `geschichte/` (gespielte Ereignisse: `02`) |
 | Was ist über ein bedeutendes Artefakt wahr? | Dossier unter `artefakte/` (SC-eigene Gegenstände: SC-Dossier) |
 | Welche Namen passen für einen improvisierten NPC einer Kultur? | Liste unter `namen/` (Werkzeug, kein Kanon) |
+| Welche Begegnungen ohne Termin passen in eine Region? | `27-Encounter.md` (Werkzeug, kein Kanon) |
 | Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | D&D-Beyond-Bogen, live abgerufen (IDs in `README.md`) |
 | Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |
 | Was dürfen die Spieler online nachlesen? | `spieler/` (Abschnitt 17); abgeleitet aus `02`, `00` und den Dossiers, nie selbst Quelle |
@@ -328,7 +330,8 @@ Für die Session mindestens prüfen:
 - Reaktion mindestens einer Fraktion;
 - Fail Forward;
 - möglicher Übergang / Cliffhanger;
-- passende offene Tickets vom Ideen-Board (Abschnitt 16).
+- passende offene Tickets vom Ideen-Board (Abschnitt 16);
+- bei Reisen oder Aufenthalt in einer Region: passende, ungespielte Begegnungen aus `27-Encounter.md`, gebaut mit `/encounter` gegen das aktuelle Budget.
 
 Das sind Leitplanken, kein lineares Skript.
 
@@ -493,7 +496,7 @@ Wenn der DM sinngemäß sagt **„Committe die Session“**, gilt diese Schrittf
 6. `01-Kampagnen-Masterplan.md` nur ändern, wenn sich **Definition, Struktur, Aktlogik oder langfristige Planung** verändert hat; mutable Runtime-Stände gehören nicht dort hinein. Taucht in `00` eine neue Front auf, braucht sie eine Definition in `01`.
 7. Session-Dokument auf **COMMITTED** setzen (Statusblock nach Abschnitt 7), den Post-Session-Abschnitt mit dem bestätigten Verlauf füllen, ungespielte Szenen mit `(NICHT GESPIELT)` kennzeichnen. Ungespielte Prep wird niemals nachträglich als geschehen deklariert.
 8. `CURRENT_WORK.md` auf den nächsten aktiven Planungsstrang umstellen oder leeren; „Vorgemerkt“-Blöcke gegen den gespielten Stand prüfen.
-9. Ideen-Board (Abschnitt 16): offene Tickets mit Bezug zur Session prüfen, verwendete (*completed*) und hinfällige (*not planned*) zum Schließen vorschlagen, verletzte Voraussetzungen benennen, `Idee fürs Board` aus den Notizen nach Bestätigung als Ticket anlegen.
+9. Ideen-Board (Abschnitt 16): offene Tickets mit Bezug zur Session prüfen, verwendete (*completed*) und hinfällige (*not planned*) zum Schließen vorschlagen, verletzte Voraussetzungen benennen, `Idee fürs Board` aus den Notizen nach Bestätigung als Ticket anlegen. Gespielte Begegnungen aus `27-Encounter.md` dort mit `Gespielt: <Session>` markieren.
 10. Ein Git-Commit, dessen Message die Session benennt, z. B. `Session-Commit: <Titel> – Recap + HEAD aktualisiert`. Danach dem DM in wenigen Zeilen: geänderte Dateien, offene Fäden.
 11. **Spieler-Chronik** (Abschnitt 17), im selben Arbeitsgang und nicht vertagt: neues Recap-Kapitel und Lexikon-Änderungen in Spielerfassung vorschlagen, dabei nennen, was gegenüber `02` weggelassen wurde. Nach Freigabe schreiben, prüfen, committen und pushen. Bleibt die Freigabe aus, kommt in `CURRENT_WORK.md` die Zeile `Chronik offen: <Session>`, damit der Rückstand sichtbar bleibt.
 
@@ -740,7 +743,7 @@ Nach der Session wird der Lifecycle auf `PLAYED` gesetzt. Die Live-Notizen sind 
 
 Seit dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **feature-frozen**. Neue Meta-Dokumente, neue Statusschichten oder zusätzliche parallele Übersichten werden nicht vorsorglich eingeführt.
 
-Jede bisherige Erweiterung hat der DM ausdrücklich beschlossen, jeweils aus einem konkreten Anlass am Tisch: Einzeldossiers, Soft Canon und durchgängige Verlinkung (08.10.2026), das Session-Format für das Seitenpanel (10.10.2026), die Namenslisten (21.10.2026), das Ideen-Board (31.10.2026), die Spieler-Chronik (08.11.2026). Keine davon hat die Verantwortungen der übrigen Dokumente verändert. Anlass und Wortlaut der Beschlüsse stehen in der Git-Historie dieses Abschnitts.
+Jede bisherige Erweiterung hat der DM ausdrücklich beschlossen, jeweils aus einem konkreten Anlass am Tisch: Einzeldossiers, Soft Canon und durchgängige Verlinkung (08.10.2026), das Session-Format für das Seitenpanel (10.10.2026), die Namenslisten (21.10.2026), das Ideen-Board (31.10.2026), die Spieler-Chronik (08.11.2026), die Encounter-Sammlung `27-Encounter.md` (19.12.2026; Anlass: Random Encounters aus den Notizen der Vorgängerkampagne, die nach Ort einsetzbar sein sollen, ohne das Board mit Encounter-Tickets zu füllen). Keine davon hat die Verantwortungen der übrigen Dokumente verändert. Anlass und Wortlaut der Beschlüsse stehen in der Git-Historie dieses Abschnitts.
 
 Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
 
