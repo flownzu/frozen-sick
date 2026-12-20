@@ -858,7 +858,7 @@ Die Spieler können unter `https://dnd.flownzu.com/chronik/` nachlesen, was ihre
 - `spieler/build.sh` – Leck-Prüfung, Auto-Verlinkung, Build mit `--strict` nach `site/`
 - `spieler/publish.sh` – baut und lädt die Seite per SSH auf den Pi (`/srv/chronik`); manueller Weg, falls die Action nicht läuft
 - `spieler/requirements.txt` – festgelegte Zensical-Version
-- `.github/workflows/chronik.yml` – GitHub Action: veröffentlicht bei jedem Push auf `main`, der `spieler/` ändert. Sie baut, tritt über Tailscale als kurzlebiger Knoten (`tag:ci`) dem Tailnet bei und lädt per Tailscale SSH hoch. Braucht die Secrets `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_SECRET` und die Variable `PI_HOST`; fehlen sie, baut sie nur.
+- `.github/workflows/chronik.yml` – GitHub Action: veröffentlicht bei jedem Push auf `main`, der `spieler/` ändert. Sie baut, tritt über Tailscale als kurzlebiger Knoten (`tag:ci`) dem Tailnet bei und lädt per SSH hoch, mit einem eingeschränkten Schlüssel, der auf dem Pi nur `/usr/local/bin/deploy-site` ausführen darf. Braucht die Secrets `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_SECRET`, `PI_DEPLOY_KEY` und die Variablen `PI_HOST`, `PI_HOST_KEY`; fehlen sie, baut sie nur.
 
 Der Generator liest nur `spieler/docs/`. Links aus der Chronik zeigen nur auf andere Chronik-Seiten, nie auf Dateien der Wissensbasis.
 
@@ -880,6 +880,6 @@ Der Generator liest nur `spieler/docs/`. Links aus der Chronik zeigen nur auf an
 Unter `https://dnd.flownzu.com/dm/` liest der DM die ganze Wissensbasis im Browser: Dashboard mit Position, Planung, Sessions, Clocks und Fronten, dazu Encounter, SC-Steckbriefe, Dossiers, Namen und das Ideen-Board. Vom DM am 20.12.2026 beschlossen.
 
 - **Reine Ansicht.** Sie hat keinen eigenen Inhalt. `dm/build.py` kopiert die Markdown-Dateien des Repositorys unverändert (ohne `spieler/` und die `CLAUDE.md`-Dateien) und erzeugt nur Dashboard, Sessionübersicht, Ordnerübersichten und die Seite zum Ideen-Board. Geändert wird immer in den Quellen, nie in der Ansicht.
-- **Nur Heimnetz und Tailnet.** Caddy auf dem Pi liefert `/dm/` nur an private Adressen und das Tailnet aus (`remote_ip private_ranges 100.64.0.0/10`), allen anderen antwortet es mit 403. Sie liegt nie hinter dem Spieler-Passwort der Chronik und wird nie von der GitHub Action veröffentlicht.
-- **Aktualisieren:** `bash dm/publish.sh` baut und lädt per SSH nach `/srv/dm`; aus dem Heimnetz oder dem Tailnet. Lokal ohne Upload: `bash dm/build.sh`, Ergebnis in `dm/site/`. Die Ansicht zeigt den Stand des letzten Laufs; nach einem Session-Commit oder größerer Planung neu veröffentlichen, wenn der DM es möchte.
+- **Nur Heimnetz und Tailnet.** Caddy auf dem Pi liefert `/dm/` nur an private Adressen und das Tailnet aus (`remote_ip private_ranges 100.64.0.0/10`), allen anderen antwortet es mit 403. Sie liegt nie hinter dem Spieler-Passwort der Chronik.
+- **Aktualisieren:** `.github/workflows/dm.yml` veröffentlicht bei jedem Push auf `main`, der etwas außerhalb von `spieler/` ändert, auf demselben Weg wie die Chronik (DM, 20.12.2026). Manuell: `bash dm/publish.sh` baut und lädt per SSH nach `/srv/dm`, aus dem Heimnetz oder dem Tailnet. Lokal ohne Upload: `bash dm/build.sh`, Ergebnis in `dm/site/`. Das Ideen-Board zeigt den Stand des letzten Laufs.
 - **Darstellung:** gleiche Schriften wie die Chronik, aber dunkelroter Kopf mit „DM“-Stempel, damit die beiden Seiten nicht verwechselt werden. `dm/assets/dm.js` hebt epistemische Typen (`DM TRUTH`, `OPEN QUESTION`, `IDEA` …), *Clock*-Markierungen und `Gespielt:` farbig hervor.

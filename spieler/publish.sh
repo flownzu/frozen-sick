@@ -8,14 +8,7 @@ SSH_TARGET="${SSH_TARGET:-root@192.168.178.63}"
 
 [ -n "${SKIP_BUILD:-}" ] || bash build.sh
 
-tar -C site -cf - . | ssh ${SSH_OPTS:-} "$SSH_TARGET" '
-  set -e
-  rm -rf /srv/chronik.new && mkdir -p /srv/chronik.new
-  tar -C /srv/chronik.new -xf -
-  chmod -R u=rwX,go=rX /srv/chronik.new
-  rm -rf /srv/chronik.old
-  if [ -d /srv/chronik ]; then mv /srv/chronik /srv/chronik.old; fi
-  mv /srv/chronik.new /srv/chronik
-'
+# /usr/local/bin/deploy-site on the Pi swaps the upload into /srv/chronik.
+tar -C site -cf - . | ssh ${SSH_OPTS:-} "$SSH_TARGET" deploy-site chronik
 rm -rf site
 echo "Published: https://dnd.flownzu.com/chronik/"

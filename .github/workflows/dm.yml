@@ -1,0 +1,77 @@
+# Publishes the DM view (CAMPAIGN_WORKFLOW.md section 18) on every push to main
+# that touches anything but spieler/. Builds with Zensical, joins the tailnet as an
+# ephemeral node tagged tag:ci. The site is served only to the home network and the
+# tailnet (Caddy remote_ip); it never goes anywhere public.
+#
+# Uploads over the tailnet with a restricted key: on the Pi it may only run
+# /usr/local/bin/deploy-site, which swaps the upload into /srv/<name>.
+# Needs the same secrets and variables as chronik.yml.
+name: DM-Ansicht veröffentlichen
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "spieler/**"
+      - ".github/workflows/chronik.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: dm
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  issues: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HAS_DEPLOY: ${{ secrets.TS_OAUTH_CLIENT_ID != '' && secrets.PI_DEPLOY_KEY != '' && vars.PI_HOST != '' && vars.PI_HOST_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Zensical
+        run: pip install -r spieler/requirements.txt
+
+      - name: Build
+        env:
+          GH_TOKEN: ${{ github.token }}   # idea board (gh issue list)
+        run: bash dm/build.sh
+
+      - name: Skip upload without Tailscale setup
+        if: env.HAS_DEPLOY != 'true'
+        run: echo "::warning::TS_OAUTH_CLIENT_ID / TS_OAUTH_SECRET / PI_DEPLOY_KEY or PI_HOST / PI_HOST_KEY missing – built only, not published."
+
+      - name: Join tailnet
+        if: env.HAS_DEPLOY == 'true'
+        uses: tailscale/github-action@v4
+        with:
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
+          tags: tag:ci
+
+      - name: SSH key
+        if: env.HAS_DEPLOY == 'true'
+        env:
+          KEY: ${{ secrets.PI_DEPLOY_KEY }}
+          HOST: ${{ vars.PI_HOST }}
+          HOST_KEY: ${{ vars.PI_HOST_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          printf '%s %s\n' "$HOST" "$HOST_KEY" > ~/.ssh/known_hosts
+
+      - name: Upload to the Pi
+        if: env.HAS_DEPLOY == 'true'
+        env:
+          SKIP_BUILD: "1"
+          SSH_TARGET: root@${{ vars.PI_HOST }}
+          SSH_OPTS: -o ConnectTimeout=30
+        run: bash dm/publish.sh

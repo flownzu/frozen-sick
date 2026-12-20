@@ -1,10 +1,14 @@
 # Publishes the player chronicle on every push to main that touches spieler/
 # (CAMPAIGN_WORKFLOW.md section 17). Builds with Zensical, joins the tailnet as an
-# ephemeral node tagged tag:ci and uploads via Tailscale SSH to the Pi.
+# ephemeral node tagged tag:ci.
 #
+# Uploads over the tailnet with a restricted key: on the Pi it may only run
+# /usr/local/bin/deploy-site, which swaps the upload into /srv/<name>.
 # Needs (Settings → Secrets and variables → Actions):
-#   secrets   TS_OAUTH_CLIENT_ID, TS_OAUTH_SECRET  – Tailscale OAuth client (scope auth_keys, tag:ci)
-#   variable  PI_HOST                               – Tailscale name of the Pi, e.g. "pi"
+#   secrets    TS_OAUTH_CLIENT_ID, TS_OAUTH_SECRET – Tailscale OAuth client (scope auth_keys, tag:ci)
+#              PI_DEPLOY_KEY                       – private half of the restricted deploy key
+#   variables  PI_HOST                             – Tailscale name of the Pi ("flownzu-pi")
+#              PI_HOST_KEY                         – the Pi's ed25519 host key ("ssh-ed25519 AAAA…")
 # Without them the job only builds and skips the upload.
 name: Chronik veröffentlichen
 
@@ -28,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      HAS_TAILSCALE: ${{ secrets.TS_OAUTH_CLIENT_ID != '' && vars.PI_HOST != '' }}
+      HAS_DEPLOY: ${{ secrets.TS_OAUTH_CLIENT_ID != '' && secrets.PI_DEPLOY_KEY != '' && vars.PI_HOST != '' && vars.PI_HOST_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -43,23 +47,32 @@ jobs:
         run: bash spieler/build.sh
 
       - name: Skip upload without Tailscale setup
-        if: env.HAS_TAILSCALE != 'true'
-        run: echo "::warning::TS_OAUTH_CLIENT_ID / TS_OAUTH_SECRET or PI_HOST missing – built only, not published."
+        if: env.HAS_DEPLOY != 'true'
+        run: echo "::warning::TS_OAUTH_CLIENT_ID / TS_OAUTH_SECRET / PI_DEPLOY_KEY or PI_HOST / PI_HOST_KEY missing – built only, not published."
 
       - name: Join tailnet
-        if: env.HAS_TAILSCALE == 'true'
+        if: env.HAS_DEPLOY == 'true'
         uses: tailscale/github-action@v4
         with:
           oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
           oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
           tags: tag:ci
 
+      - name: SSH key
+        if: env.HAS_DEPLOY == 'true'
+        env:
+          KEY: ${{ secrets.PI_DEPLOY_KEY }}
+          HOST: ${{ vars.PI_HOST }}
+          HOST_KEY: ${{ vars.PI_HOST_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          printf '%s %s\n' "$HOST" "$HOST_KEY" > ~/.ssh/known_hosts
+
       - name: Upload to the Pi
-        if: env.HAS_TAILSCALE == 'true'
+        if: env.HAS_DEPLOY == 'true'
         env:
           SKIP_BUILD: "1"
           SSH_TARGET: root@${{ vars.PI_HOST }}
-          # Fresh runner every time, so there is no known_hosts; the connection runs
-          # inside the tailnet, which already authenticates the Pi.
-          SSH_OPTS: -o StrictHostKeyChecking=accept-new -o ConnectTimeout=30
+          SSH_OPTS: -o ConnectTimeout=30
         run: bash spieler/publish.sh

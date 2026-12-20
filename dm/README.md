@@ -6,6 +6,6 @@ Die ganze Wissensbasis als Website, nur für den DM: <https://dnd.flownzu.com/dm
 - `mkdocs.base.yml` – Zensical-Konfiguration ohne Navigation
 - `assets/` – Aussehen (`dm.css`) und Hervorhebung der epistemischen Typen (`dm.js`); die Schriften kommen beim Build aus `spieler/docs/assets/fonts/`
 - `build.sh` – baut nach `site/`
-- `publish.sh` – baut und lädt per SSH nach `/srv/dm` auf dem Pi
+- `publish.sh` – baut und lädt per SSH nach `/srv/dm` auf dem Pi; normalerweise erledigt das `.github/workflows/dm.yml` bei jedem Push auf `main`
 
 `_build/` und `site/` sind Build-Ergebnisse und nicht im Repository.
