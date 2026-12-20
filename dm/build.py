@@ -13,7 +13,7 @@ BUILD = DM / "_build"
 DOCS = BUILD / "docs"
 
 SKIP_DIRS = {".git", ".github", ".claude", ".obsidian", ".trash", "spieler", "dm", "__pycache__", "node_modules"}
-SKIP_FILES = {"CLAUDE.md"}
+SKIP_FILES = {"CLAUDE.md", "_TEMPLATE.md"}
 ASSET_EXT = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".pdf"}
 
 FOLDER_TITLES = {
@@ -32,9 +32,9 @@ def title_of(text, fallback):
     for line in text.splitlines():
         if line.startswith("# "):
             t = line[2:].strip()
-            t = re.sub(r"^(Frozen Sick|Encounter|Namen)\s+[–-]\s+", "", t)
+            t = re.sub(r"^(Frozen Sick|Encounter|Namen|HANDOUT)\s+[–-]\s+", "", t)
             t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t)  # strip links in titles
-            return t
+            return t.replace("<", "‹").replace(">", "›")  # placeholders like <Titel> are no HTML
     return fallback
 
 
@@ -112,13 +112,19 @@ def copy_sources():
 
 def session_info(rel):
     text = (DOCS / rel).read_text(encoding="utf-8")
-    life = re.search(r"\*\*Lifecycle:\*\*\s*([A-Z ]+)", text)
-    datum = re.search(r"\*\*Geplantes Spieldatum:\*\*\s*([^\n·]+)", text)
+    # both spellings occur: "**Lifecycle:** COMMITTED" and "**Lifecycle: COMMITTED**"
+    life = re.search(r"\*\*Lifecycle:(?:\*\*)?\s*([A-Z]+(?: [A-Z]+)*)", text)
+    datum = re.search(r"Geplantes Spieldatum:(?:\*\*)?\s*([^\n·(]+)", text)
+    if datum:
+        datum = datum.group(1).strip().rstrip(".")
+    else:  # the file name starts with the play date
+        y, m, d = re.match(r"sessions/(\d{4})-(\d\d)-(\d\d)", rel).groups()
+        datum = f"{d}.{m}.{y}"
     return {
         "rel": rel,
         "title": re.sub(r"^SESSION\s*(XX\s*)?[–-]\s*", "", title_of(text, rel)),
-        "life": life.group(1).strip() if life else "—",
-        "datum": datum.group(1).strip() if datum else "",
+        "life": life.group(1).strip() if life else "unbekannt",
+        "datum": datum,
     }
 
 
@@ -297,7 +303,7 @@ def write_dashboard(sess, idea_items):
 
 
 def write_sessions_page(sess):
-    L = ["# Sessions", "", "| Session | Status | Geplant |", "|---|---|---|"]
+    L = ["# Sessions", "", "| Session | Status | Spieldatum |", "|---|---|---|"]
     for s in sess:
         L.append(f'| [{s["title"]}]({s["rel"]}) | {badge(s["life"])} | {s["datum"]} |')
     (DOCS / "sessions-uebersicht.md").write_text("\n".join(L) + "\n", encoding="utf-8")
@@ -331,10 +337,11 @@ def build_nav(sess, used):
     nav = [{"Dashboard": "index.md"}]
     nav.append({"Planung": [x for x in [
         e("CURRENT_WORK.md"), e("01-Kampagnen-Masterplan.md"), {"Ideen-Board": "ideen.md"},
+        # only sessions that are not committed yet carry their status in the menu
         {"Sessions": [{"Übersicht": "sessions-uebersicht.md"}] +
-            [{f'{s["title"]} ({s["life"]})': s["rel"]} for s in sess] +
-            [nav_entry(p.relative_to(DOCS).as_posix()) for p in sorted((DOCS / "sessions").glob("*.md"))
-             if not re.match(r"\d{4}-", p.name) and p.name != "index.md"]},
+            [{s["title"] + ("" if s["life"] == "COMMITTED" else f' · {s["life"]}'): s["rel"]} for s in sess]},
+        {"Handouts": [nav_entry(p.relative_to(DOCS).as_posix())
+                      for p in sorted((DOCS / "sessions").glob("HANDOUT-*.md"))]},
     ] if x]})
     nav.append({"Kampagne": [x for x in [e("00-Kampagnenstatus.md"), e("02-Recap.md"),
                                          e("10-Projekt-VESTRIS-Dossier.md"), e("19-Folker-Lighttrapper-Backstory.md")] if x]})
