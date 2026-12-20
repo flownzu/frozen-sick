@@ -64,7 +64,7 @@ Ryxxar verschwand vor ein bis zwei Wochen in den Tunnelanlagen. Seitdem wurden m
 
 ## Die Phasenkapsel
 
-Am 17. Fessuran 835 PD holte die Gruppe ihn heraus. Er war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt; Essek hatte ihn dort festgesetzt. Nach dem Sieg über das Konstrukt brach das Feld aus und schleuderte Ryxxar gegen die Wand. Er ist seitdem bewusstlos, hat noch nicht erfahren, dass rund zwei Wochen vergangen sind, und noch nicht ausgesagt. Sein Notizbuch und seine Probengefäße verbrannten im Kampf gegen das Konstrukt größtenteils (Teclis’ Fireball); was er gemessen hat, weiß er selbst noch. Von seinem Arbeitsplatz rettete die Gruppe nur einen Zettel: eine Messreihe zu Phase III, der Vermerk „Mit T. abgleichen, bevor das in den Bericht geht“ und sein Verdacht, dass vor ihm jemand an der Anlage Spuren beseitigt hat.
+Am 17. Fessuran 835 PD holte die Gruppe ihn heraus. Er war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt; Essek hatte ihn dort festgesetzt. Nach dem Sieg über das Konstrukt brach das Feld aus und schleuderte Ryxxar gegen die Wand. Er blieb bewusstlos bis zum Morgen des 18. Fessuran (unten). Sein Notizbuch und seine Probengefäße verbrannten im Kampf gegen das Konstrukt größtenteils (Teclis’ Fireball); was er gemessen hat, weiß er selbst noch. Von seinem Arbeitsplatz rettete die Gruppe nur einen Zettel: eine Messreihe zu Phase III, der Vermerk „Mit T. abgleichen, bevor das in den Bericht geht“ und sein Verdacht, dass vor ihm jemand an der Anlage Spuren beseitigt hat.
 
 Christopher spielt Ryxxar seit „Der Morgen danach“ (26.11.2026) wieder als SC; Kharne hat er abgegeben.
 
