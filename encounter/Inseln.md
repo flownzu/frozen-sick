@@ -201,6 +201,19 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
 - **Anknüpfung:** „Der Schwefelgarten“. Wer Tibba rettet, hat eine Lieferantin und eine Freundin; wer sie nicht rettet, verliert beides.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
+### Der versunkene Schrein
+
+- **Bild:** In einer Lagune vor Urukayxl, vierzig Fuß unter klarem Wasser, liegt ein Dach aus Korallen mit einem runden Loch in der Mitte. Darunter steht ein Tempel. Seine Säulen sind mit Seegras und Muscheln bewachsen, Fischschwärme ziehen zwischen ihnen durch. In den Altar sind ein Kranz aus Gras und Korn und ein Hirtenstab gemeißelt, das Zeichen der [Wildmother](../religion/Wildmother.md). Wer durch das Loch hinabtaucht, merkt nach dem ersten Zug, dass er atmen kann.
+- **Ablauf:** Ein Heiligtum der Wildmother, das vor langer Zeit versank und seine Kraft behalten hat. Wer sich innerhalb seiner Mauern aufhält, atmet Wasser und kann nicht ertrinken. Eine kleine Gemeinschaft hält den Schrein: Sabela, eine Priesterin, und zwei Novizen. Sie schlafen im Vorraum, mit Seilen an Ringe gebunden, damit sie im Schlaf nicht hinaustreiben. Der Zugang führt nur durch die Öffnung im Dach.
+  - **Hinab:** Vierzig Fuß tauchen, eine Probe Athletics 10; in mittlerer oder schwerer Rüstung 15. Bis zur Öffnung muss man die Luft anhalten.
+  - **Unter Wasser kämpfen:** Es gelten die Regeln für Underwater Combat. Nahkampfwaffen ohne piercing haben Disadvantage, außer man hat einen Swim Speed. Fernkampf über die normale Reichweite hinaus trifft nicht, innerhalb hat er Disadvantage, außer mit Armbrust, Netz oder Wurfwaffen wie Speer und Dreizack. Alles unter Wasser hat Resistance gegen fire.
+  - **Was den Schrein bedroht (1d6):** 1 ein Schwarm Quipper, der in Panik durch die Öffnung schießt; 2 Sahuagin mit einer Priesterin, die den Altar zerstören wollen; 3 Merrow, die den Schrein umstellen und jeden angreifen, der hinaus will; 4 der Schatten von etwas sehr Großem über der Öffnung, und Angst, die durchs Wasser kriecht; 5 ein Novize, der Wasserelementare beschworen hat und sie nicht mehr loswird; 6 das Heiligtum zerbricht: Ein Splitter des Altarsteins ist herausgeschlagen. Ab sofort gilt die Wasseratmung nicht mehr, und jeder im Schrein muss hinaus, bevor die Luft ausgeht.
+  - **Uk'otoa:** Wer den Schrein angreift und warum, legt der DM fest. Naheliegend ist, dass Anhänger von [Uk'otoa](../religion/Ukotoa.md) ihn zerstören wollen, weil er der Wildmother gehört und mitten in ihrem Wasser liegt. Das ist ein Vorschlag, nicht gesetzt.
+- **Skalierung:** Sahuagin und eine Sahuagin Priestess, für eine stärkere Gruppe ein Sahuagin Baron. Merrow, oder ein Water Elemental. Der Schatten aus Ergebnis 4 ist kein Gegner für die Gruppe und soll es auch nicht sein. Ob es ein Aboleth ist, eine Brut Uk'otoas oder etwas anderes, legt der DM fest.
+- **Gruppe (Stand 20.12.2026):** Im Schrein braucht niemand Zauber zum Atmen; draußen und auf dem Weg hinab schon. *Air Bubble*° (Ryxxar) gibt es nur nach Vorbereitung. Faith taucht in Scale Mail mit der schwereren Probe; Flügel helfen unter Wasser nicht. Faith als Klerikerin der [Matron of Ravens](../religion/Raven-Queen.md) und Teclis (Religion +7) erkennen die Wildmother am Altar. Sabela vertraut Leuten eher, die den Schrein respektieren.
+- **Anknüpfung:** Schließt an „Lichter unter dem Riff“ an und an das, was in Nicodranas über Uk'otoa geflüstert wird („Der Uk'otoa-Flüsterer“ in [`Nicodranas.md`](Nicodranas.md)). Was Uk'otoa tut, bleibt offen. Ein Schrein, in dem man unter Wasser atmet, ist auch ein Versteck oder ein Treffpunkt, an den niemand von oben herankommt.
+- **Herkunft:** nach „Sunken Temple“ (Ashworth, *The Game Master's Book of Random Encounters*, S. 141), adaptiert (DM, 20.12.2026).
+
 ## Vorzeichen
 
 ### Leere Liegeplätze

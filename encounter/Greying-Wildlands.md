@@ -231,6 +231,23 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
 - **Anknüpfung:** Palebank ist der erste Außenposten der [Diarchy](../fraktionen/Diarchy-of-Uthodurn.md) und hängt an Uthodurns Versorgung; die Seuche hat diesen Weg ausgedünnt. Weg nach Palebank oder Uthodurn über Land.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
+### Der kalte Abschied
+
+- **Bild:** Hoch in den Flotket Alps führt ein Pfad, kaum breiter als ein Fuß, an einer Felswand entlang und verschwindet im Berg. Dahinter liegt ein Gang aus blauem Gletschereis, und am Ende steht eine Wand, durch die das Licht wie durch Wasser fällt. Hinter der Wand liegt eine Halle aus Eis, glatt wie Glas. In ihren Wänden stehen Tote, Schulter an Schulter, manche sechs Reihen tief, alle mit dem Gesicht zur Mitte. Sie sehen aus, als schliefen sie.
+- **Ablauf:** Das Eisgrab einer Bergsippe. Wer genau sie ist, ist nicht gesetzt. Vorschlag: der Goliath-Klan Vaalukathi, der in den Alps Herden hält. Die Sippe bringt ihre Toten hierher und stellt sie an die Wand, bis das Eis sie aufnimmt. Die Zeremonie heißt „der kalte Abschied“. Wo das Grab liegt, weiß nur, wer Angehörige darin hat. Den anderen wird es erst gezeigt, wenn sie selbst einen Toten hinauftragen. Unten im Tal erzählt man, dass niemand zurückkommt, der danach sucht. Warum, legt der DM fest: die Sippe, der Berg oder das, was im Grab wohnt.
+  - **Den Weg finden:** Perception 20 vom Tal aus. Oder man folgt jemandem: Die Gruppe trifft Vunna Trug-den-Toten-heim, die ihren Bruder auf einer Trage hinaufzieht und es allein nicht mehr schafft. Hilft die Gruppe, nimmt Vunna sie mit, aber nur bis zur Eiswand, und nur, wenn sie schwören, den Weg zu vergessen.
+  - **Die Eiswand:** eine Illusion, Investigation 10 zeigt es. Dahinter ist der Boden spiegelglatt. Ohne Steigeisen oder Ähnliches ist er difficult terrain.
+  - **Was im Grab wartet (1d6):** 1 Spuren eines jungen Remorhaz, der sich durch die Wand frisst und von den Toten lebt; 2 ein schlafender Yeti in einer Seitenkammer; 3 Ice Mephits, die aus den Wänden steigen; 4 Poltergeists, die durch die Halle wirbeln; 5 ein Wight, der an einem Körper im Eis kratzt und ihn herausholen will; 6 Winter Wolves, die einer Spur gefolgt sind.
+  - **Der Abschied:** Hilft die Gruppe Vunna bis zum Ende, darf sie bei der Zeremonie dabei sein. Vunna stellt ihren Bruder an die Wand, spricht seinen Namen dreimal und dreht sich dann um. Danach soll ihn niemand mehr ansehen.
+- **Schnipsel:**
+  - Vunna: „Er hat sein Leben lang Lasten getragen. Jetzt trage ich ihn. So ist das bei uns.“
+  - Vunna, vor der Eiswand: „Ab hier geht ihr nur, wenn ihr vergesst, wie ihr hergekommen seid.“
+  - Vunna, zu Faith: „Deine Göttin holt die Toten. Hier holt sie keiner. Hier bleiben sie und sehen einander an.“
+- **Skalierung:** nach Ergebnis der Tabelle: ein Young Remorhaz, ein Yeti, Ice Mephits, Poltergeists, ein Wight, Winter Wolves. Für eine stärkere Gruppe zwei Ergebnisse auf einmal: Der Wight hat Tote aus dem Eis geholt und sich mit ihnen Zombies oder Skelette gemacht.
+- **Gruppe (Stand 20.12.2026):** Faith ist Klerikerin der [Matron of Ravens](../religion/Raven-Queen.md), der Göttin des Todes und des Winters, die gegen den Fluch der Untoten steht. Ein Wight in einem Grab ist ihre Sache, und für Vunna ist Faith eine Antwort oder eine Beleidigung. Alia (Perception +7 mit Reliable Talent, also mindestens 17) findet den Weg nicht sicher; Faith hat dieselbe Probe mit +7. Faith und Alia fliegen am Pfad entlang, Teclis hat *Feather Fall* vorbereitet. Investigation für die Eiswand: Teclis +7, Liora +6.
+- **Anknüpfung:** Die Toten von Palebank und Frozen Sick. Ob in den Wänden auch Tote stehen, die an Frozen Sick gestorben sind, und was das bedeutet, legt der DM fest; das betrifft auch „Die Eistoten im Blooming Grove“ und „Offene Gräber auf der Klippe“. Auf dem Weg nach [Eiselcross](../orte/Eiselcross.md) oder [Uthodurn](../orte/Uthodurn.md) über Land.
+- **Herkunft:** nach „The Ice Tomb“ (Ashworth, *The Game Master's Book of Random Encounters*, S. 152), adaptiert (DM, 20.12.2026).
+
 ## Vorzeichen
 
 ### Gestalten im Ivory Lake

@@ -24,14 +24,14 @@ Eine Datei je Region. Die allgemeinen Stadtbegegnungen passen in jede größere 
 | Region | Begegnungen | Typen |
 |---|---|---|
 | [Städte (allgemein)](Staedte-allgemein.md) | 15 | Sozial, Physisch |
-| [Dwendalian Empire](Empire.md) | 15 | Sozial, Physisch, Vorzeichen |
-| [Provinzen des Empire](Empire-Provinz.md) | 14 | Sozial, Physisch, Vorzeichen |
-| [Nicodranas](Nicodranas.md) | 21 | Sozial, Physisch, Vorzeichen |
+| [Dwendalian Empire](Empire.md) | 18 | Sozial, Physisch, Vorzeichen |
+| [Provinzen des Empire](Empire-Provinz.md) | 16 | Sozial, Physisch, Vorzeichen |
+| [Nicodranas](Nicodranas.md) | 22 | Sozial, Physisch, Vorzeichen |
 | [Menagerie Coast und Concord-Städte](Menagerie-Coast.md) | 15 | Sozial, Physisch |
 | [Auf See](Auf-See.md) | 9 | Sozial, Physisch |
-| [Inseln der Menagerie Coast](Inseln.md) | 15 | Sozial, Physisch, Vorzeichen |
+| [Inseln der Menagerie Coast](Inseln.md) | 16 | Sozial, Physisch, Vorzeichen |
 | [Eiselcross](Eiselcross.md) | 15 | Sozial, Physisch, Vorzeichen |
-| [Greying Wildlands](Greying-Wildlands.md) | 17 | Sozial, Physisch, Vorzeichen |
+| [Greying Wildlands](Greying-Wildlands.md) | 18 | Sozial, Physisch, Vorzeichen |
 | [Uthodurn](Uthodurn.md) | 15 | Sozial, Physisch, Vorzeichen |
 | [Kryn Dynasty](Kryn-Dynasty.md) | 15 | Sozial, Physisch, Vorzeichen |
 | [Xhorhas](Xhorhas.md) | 20 | Sozial, Physisch, Vorzeichen |
