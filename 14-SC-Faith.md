@@ -1,5 +1,7 @@
 # Faith
 
+Fokus: infernale Indoktrination, die selbst gewählte Bindung an die [Matron of Ravens](religion/Raven-Queen.md), die Flügel als Merkmal, das die [Assembly](fraktionen/Cerberus-Assembly.md) auf sie aufmerksam gemacht hat, Izzy und die Frage, ob Glaube Befreiung oder nur eine neue Bindung ist.
+
 | | |
 |---|---|
 | **Status** | Aktiver Spielercharakter; göttlich geprägter, hoch emotionaler Druckpunkt innerhalb des VESTRIS-Plots. |
@@ -7,7 +9,7 @@
 | **Kernkonflikt** | Vorgezeichnetes Schicksal und auferlegte Bestimmung versus selbst gewählte Moral, Schutzinstinkt und persönlicher Glaube. |
 | **Latenter Plot-Hebel** | Izzy – die erste Person, die Faiths Weltbild ernsthaft erschüttert hat – kann später als Verbündete, Spiegel, Warnung oder emotionale Sollbruchstelle wiederkehren. |
 
-# Kurzprofil
+# Charakterkern
 
 Faith ist eine geflügelte Tiefling-Cleric, die in einem infernal geprägten Kollektiv aufwuchs. Das Kollektiv verehrte den [Lord of the Hells](religion/Lord-of-the-Hells.md) und behandelte Faith wegen ihrer seltenen Flügel früh als besondere religiöse Figur. Ihr Wert wurde eng an Gehorsam, Funktion und die Erwartungen des Kults gebunden.
 
@@ -26,21 +28,43 @@ Ihre Domäne ist die Blood Domain (laut D&D-Beyond-Bogen).
 - **Bruch mit dem Kollektiv** – Izzy spricht offen aus, dass Faith manipuliert und als Werkzeug benutzt wurde. Faith akzeptiert die bisherige Deutung ihres Lebens nicht länger.
 - **[Matron of Ravens](religion/Raven-Queen.md)** – Nach Izzys Aufbruch wendet Faith sich an die Matron of Ravens und erhält von ihr göttliche Macht.
 
-# Was bisher in der Kampagne geschehen ist
+# Bereits geschehen in der Kampagne
 
-Bereits zu Beginn der Kampagne fiel Faith durch ihre kompromisslose Haltung gegenüber Untoten und ihre raue, fast instinktive Form religiöser Entschlossenheit auf. In [Salsvault](orte/Eiselcross.md) kulminierte das besonders deutlich: Dort tötete sie den untoten Forscher [Ferol Sal](npcs/Ferol-Sal.md), obwohl grundsätzlich noch Raum für Verhandlung bestanden hätte. Diese Szene ist wichtig, weil sie zeigt, wie schnell Faith moralische Klarheit in unmittelbare Handlung übersetzt, wenn sie Blasphemie, Verderbnis oder entwürdigte Existenz vor sich sieht. Die Kampagnenzusammenfassung hält genau diesen Moment als frühen Charaktermarker fest.
+Faith gehört zu den ursprünglichen Spielercharakteren der Frozen-Sick-Gruppe. Seit den ersten Sessions ist sie nicht nur Teil einer verfolgten Gruppe, sondern selbst eine markierte Auffälligkeit in den Augen der [Assembly](fraktionen/Cerberus-Assembly.md).
 
-Unmittelbar danach blieb Faith alleine in Salsvault zurück, um weiter Untote zu vernichten. Genau in dieser Konstellation tauchten zwei Agenten der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) auf. Die Gruppe konnte sie zwar letztlich stellen und töten, doch eine Nachricht wurde noch über das [Shadow Network](fraktionen/Shadow-Network.md) abgesetzt. Darin wurde die Sichtung eines „Subjekts mit Flügeln“ gemeldet. Seit diesem Augenblick ist Faith nicht nur Teil einer verfolgten Gruppe, sondern selbst eine markierte Auffälligkeit in den Augen der Assembly.
+## Palebank: frühe Charaktermomente
 
-Später auf See wird diese Jagd weiter bestätigt: Ein Angriffstrupp der Assembly suchte explizit nach einem Winged Tiefling, den man lebend in seine Gewalt bringen wollte. Damit ist Faith seit den frühen Kampagnenphasen nicht bloß zufällig in den Konflikt geraten, sondern als identifizierbares Ziel im Netz der Assembly erfasst worden. Gleichzeitig macht der Masterplan sie zur idealen Trägerin eines personalisierten Dilemmas: nicht nur Glaube als Kosmetik, sondern Glaube als Kampfplatz zwischen alter Prägung, neuer Bindung und eigener Moral.
+Bereits zu Beginn der Kampagne fiel Faith durch ihre kompromisslose Haltung gegenüber Untoten und ihre raue, fast instinktive Form religiöser Entschlossenheit auf.
 
-**DM-Wahrheit (21.10.2026, gesetzt 31.10.2026):** Die [Assembly](fraktionen/Cerberus-Assembly.md) sucht Faith ausschließlich wegen der Vorfälle in [Salsvault](orte/Eiselcross.md), wo sie Assembly-Agenten getötet hat. Die Agenten hatten vorher die Nachricht mit ihrer Personenbeschreibung abgesetzt („Subjekt mit Flügeln“). Von Faiths Kult, ihrer Rolle als Herald und ihrem Wechsel vom [Lord of the Hells](religion/Lord-of-the-Hells.md) zur [Matron of Ravens](religion/Raven-Queen.md) weiß bei der Assembly niemand. Eine Verbindung über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit Asmodeus besteht nicht.
+## Salsvault: Ferol Sal und das „Subjekt mit Flügeln“
+
+In [Salsvault](orte/Eiselcross.md) kulminierte das besonders deutlich: Dort tötete sie den untoten Forscher [Ferol Sal](npcs/Ferol-Sal.md), obwohl grundsätzlich noch Raum für Verhandlung bestanden hätte. Diese Szene ist wichtig, weil sie zeigt, wie schnell Faith moralische Klarheit in unmittelbare Handlung übersetzt, wenn sie Blasphemie, Verderbnis oder entwürdigte Existenz vor sich sieht. Die Kampagnenzusammenfassung hält genau diesen Moment als frühen Charaktermarker fest.
+
+Unmittelbar danach blieb Faith alleine in Salsvault zurück, um weiter Untote zu vernichten. Genau in dieser Konstellation tauchten zwei Agenten der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) auf. Die Gruppe konnte sie zwar letztlich stellen und töten, doch eine Nachricht wurde noch über das [Shadow Network](fraktionen/Shadow-Network.md) abgesetzt. Darin wurde die Sichtung eines „Subjekts mit Flügeln“ gemeldet.
+
+## Auf See: die Jagd auf den Winged Tiefling
+
+Später auf See wird diese Jagd weiter bestätigt: Ein Angriffstrupp der Assembly suchte explizit nach einem Winged Tiefling, den man lebend in seine Gewalt bringen wollte. Damit ist Faith seit den frühen Kampagnenphasen nicht bloß zufällig in den Konflikt geraten, sondern als identifizierbares Ziel im Netz der Assembly erfasst worden.
+
+## Zadash: Vorbereitung des Einbruchs
+
+Vor dem Einbruch in die Halls of Erudition untersuchte Faith mit [Liora](15-SC-Liora.md) noch einmal den Hausmeisterraum und den verborgenen Zugang in die tieferen Bereiche des Komplexes ([`02-Recap.md`](02-Recap.md), „Vorbereitung des Einbruchs“).
+
+## Die Audienz: Esseks Sturz
 
 In der Audienz vor der [Bright Queen](npcs/Leylas-Kryn.md) am 17. Fessuran 835 PD war Faith die treibende Kraft, als die Gruppe [Essek](npcs/Essek-Thelyss.md) mit der Sending-Frage stellte und bloßstellte. Essek wurde daraufhin verhaftet.
 
 ---
 
-# DESIGN / PROPOSAL – mögliche VESTRIS-Verknüpfung
+# Hinter dem Vorhang
+
+Der Masterplan macht Faith zur idealen Trägerin eines personalisierten Dilemmas: nicht nur Glaube als Kosmetik, sondern Glaube als Kampfplatz zwischen alter Prägung, neuer Bindung und eigener Moral.
+
+## DM TRUTH – Warum die Assembly Faith sucht
+
+**DM-Wahrheit (21.10.2026, gesetzt 31.10.2026):** Die [Assembly](fraktionen/Cerberus-Assembly.md) sucht Faith ausschließlich wegen der Vorfälle in [Salsvault](orte/Eiselcross.md), wo sie Assembly-Agenten getötet hat. Die Agenten hatten vorher die Nachricht mit ihrer Personenbeschreibung abgesetzt („Subjekt mit Flügeln“). Von Faiths Kult, ihrer Rolle als Herald und ihrem Wechsel vom [Lord of the Hells](religion/Lord-of-the-Hells.md) zur [Matron of Ravens](religion/Raven-Queen.md) weiß bei der Assembly niemand. Eine Verbindung über [Folkers](19-Folker-Lighttrapper-Backstory.md) Pakt mit Asmodeus besteht nicht.
+
+## DESIGN / PROPOSAL – mögliche VESTRIS-Verknüpfung
 
 Faith ist für [VESTRIS](10-Projekt-VESTRIS-Dossier.md) nicht deshalb interessant, weil sie einfach „eine Cleric“ ist. Interessant ist sie, weil sich in ihr mehrere Ebenen überlagern, die für das Projekt hoch relevant sind: eine durch Kollektdogma geprägte Vorgeschichte, eine seltene physische Ausprägung in Form ihrer Flügel, eine biografisch gewaltsame Loslösung von infernaler Bestimmung und eine anschließend bewusst eingegangene Bindung an eine andere göttliche Macht.
 
@@ -48,11 +72,13 @@ Gerade die Projektlogik von VESTRIS – vom reaktiven Sporenstoff über Divine E
 
 Für die laufende Kampagne muss das nicht bedeuten, dass an Faith bereits ähnlich direkt experimentiert wurde wie an [Nym](12-SC-Nym-Lueltar.md). Wie die Assembly über Salsvault hinaus auf Faith aufmerksam werden könnte, liegt als Idee auf dem Ideen-Board: [#7](https://github.com/flownzu/frozen-sick/issues/7).
 
-Dramaturgische Designaussage: Sie ist nicht bloß moralisches Gegengewicht oder kämpferische Klerikerin, sondern ein personifizierter Testfall für die Frage, ob Glaube Erlösung, Instrument oder beides zugleich sein kann. Deshalb ist sie im VESTRIS-Plot nicht nur thematisch passend, sondern strukturell wertvoll.
+## DESIGN / INTERPRETATION – Warum Faith für die Kampagne so wichtig ist
 
-# Izzy als latenter Plot-Hebel
+Sie ist nicht bloß moralisches Gegengewicht oder kämpferische Klerikerin, sondern ein personifizierter Testfall für die Frage, ob Glaube Erlösung, Instrument oder beides zugleich sein kann. Deshalb ist sie im VESTRIS-Plot nicht nur thematisch passend, sondern strukturell wertvoll.
 
-Sie ist die erste Person, die Faiths altes Weltbild nicht nur in Frage stellte, sondern ihr eine echte Alternative eröffnete. Dadurch ist sie weit mehr als eine Figur aus der Vorgeschichte: Sie ist Faiths frühester Spiegel für Selbstbestimmung.
+## DESIGN / INTERPRETATION – Izzy als latenter Plot-Hebel
+
+Izzy ist die erste Person, die Faiths altes Weltbild nicht nur in Frage stellte, sondern ihr eine echte Alternative eröffnete. Dadurch ist sie weit mehr als eine Figur aus der Vorgeschichte: Sie ist Faiths frühester Spiegel für Selbstbestimmung.
 
 Für spätere Sessions kann Izzy auf mehrere Arten funktionieren, ohne dass ihre genaue heutige Rolle schon festgelegt sein muss:
 
@@ -63,6 +89,20 @@ Für spätere Sessions kann Izzy auf mehrere Arten funktionieren, ohne dass ihre
 - **Als theologische Versuchung:** Izzy könnte Faiths Bindung zur Matron bestätigen, hinterfragen oder einen dritten Weg aufzeigen, der Faith erneut zwingt, zwischen Macht und Wahrheit zu wählen.
 
 Wichtig ist: Izzy sollte bei einer späteren Einführung nicht bloß „Fanservice aus der Backstory“ sein. Sie funktioniert am besten, wenn ihre Rückkehr Faith in eine reale Entscheidung zwingt – etwa Loyalität gegen Mission, Nähe gegen Misstrauen oder Glauben gegen Selbstbestimmung.
+
+Wie Izzy im Nicodranas-Arc auftauchen kann, ist Planung und steht in [`CURRENT_WORK.md`](CURRENT_WORK.md) („Izzy in Nicodranas“, „Modul Izzy“).
+
+## DESIGN / INTERPRETATION – Innere Gefahr
+
+Faiths größte innere Gefahr ist nicht Zweifel, sondern Härte. Sie hat gelernt, dass Gehorsam sie zum Werkzeug gemacht hat, und antwortet darauf mit eigener, schneller moralischer Klarheit. Das schützt sie vor neuer Vereinnahmung, macht sie aber anfällig dafür, im Namen des Richtigen dieselbe Unbedingtheit zu zeigen, die sie am Kult verachtet. Salsvault ist das erste Beispiel: [Ferol Sal](npcs/Ferol-Sal.md) starb, obwohl noch Raum für Verhandlung war. Wenn eine Szene sie hart treffen soll, dann nicht durch Gegner, die offen böse sind, sondern durch den Moment, in dem sie bemerkt, dass ihr gerechter Zorn jemanden getroffen hat, der es nicht verdient hat.
+
+## OPEN QUESTION – Was absichtlich offen bleiben darf
+
+- Was ist aus dem Kollektiv geworden – und sucht es seine verlorene Herald?
+- Was genau war das „Birthright“, das Faith für das Kollektiv voranbringen sollte?
+- Warum hat die Matron of Ravens Faith geantwortet, und erwartet sie etwas von ihr?
+- Bedeuten Faiths Flügel mehr als eine seltene Ausprägung, oder hat erst der Kult eine Bestimmung in sie hineingelesen?
+- Wo ist Izzy heute, und was weiß sie über Faiths Weg seit ihrer Trennung?
 
 ---
 
@@ -96,16 +136,14 @@ Faiths tiefste Wunde ist die Erfahrung, nie einfach nur als Person betrachtet wo
 - Izzy zu kompromittieren, zu bedrohen oder als Köder zu benutzen.
 - Unschuldige durch ideologische Kälte oder „notwendige“ Grausamkeit zu opfern.
 
-## Was Faith am härtesten trifft
+## Was sie am härtesten trifft
 
 - Die Vorstellung, dass ausgerechnet ihr gewählter Glaube ebenfalls verstummen könnte.
 - Die Möglichkeit, dass sie seit ihrer Kindheit nur von Anspruch zu Anspruch weitergereicht wurde.
 - Menschen, die sie nicht als Person, sondern als Symbol lesen.
 - Die Erkenntnis, dass sie in Momenten gerechter Wut manchmal der Grausamkeit ähnlicher wird, die sie eigentlich verachtet.
 
-# Spotlight-Szenen und Eskalationspunkte
-
-## Sehr gute Spotlight-Szenen
+# Spotlight-Szenen und Dilemmata
 
 - Ein Tempel oder geheiligter Ort, an dem Gebete plötzlich unbeantwortet bleiben.
 - Ein Gespräch mit einer Figur, die ähnlich indoktriniert wurde wie Faith es war.
@@ -113,7 +151,7 @@ Faiths tiefste Wunde ist die Erfahrung, nie einfach nur als Person betrachtet wo
 - Eine Konfrontation mit jemandem, der Faiths Flügel als Zeichen eines Besitzanspruchs oder einer Bestimmung deutet.
 - Ein Fall, in dem Mercy und entschlossene Gewalt gleichermaßen moralische Kosten haben.
 
-## Typische Dilemmata
+## Typische Dilemmata für Faith
 
 - Dogma versus eigenes Gewissen.
 - Rettung Einzelner versus größeres strategisches Ziel.
@@ -121,14 +159,24 @@ Faiths tiefste Wunde ist die Erfahrung, nie einfach nur als Person betrachtet wo
 - Gewählte Bindung versus radikale Selbstbestimmung.
 - Izzy schützen versus den eigentlichen Auftrag priorisieren.
 
-## So eskaliert Faith wahrscheinlich
+## Eskalationsmuster
 
 Faith eskaliert eher geradlinig als hintergründig. Unter Druck wird sie in der Regel nicht kühl-manipulativ, sondern schneidend klar. Wenn ein innerer Grenzwert überschritten ist, entscheidet sie schnell und handelt entschlossen. Das macht sie als SC stark, aber auch gefährlich: In den falschen Momenten kann moralische Klarheit in verhärtete Unnachgiebigkeit kippen.
 
-# OPEN QUESTIONS – Offene Fäden für spätere Sessions
+# OPEN QUESTIONS – Aktuelle offene Fäden
 
 - Taucht Izzy wieder auf – und wenn ja, als was: Verbündete, Warnung, Zielscheibe oder unbequemer Spiegel?
 - Wie reagiert Faith, wenn [Divine Echo](10-Projekt-VESTRIS-Dossier.md) nicht abstrakt erklärt, sondern an ihr selbst spürbar wird – etwa durch Schweigen, Ausbleiben von Magie oder einen verstörend verzerrten Kontakt zur Matron?
-- Erfährt die [Assembly](fraktionen/Cerberus-Assembly.md) von Faiths Bindungswechsel – und wird aus der Jagd wegen Salsvault dann ein tieferes Interesse? (Bisher sucht sie Faith nur wegen Salsvault, siehe DM-Wahrheit oben.)
+- Erfährt die [Assembly](fraktionen/Cerberus-Assembly.md) von Faiths Bindungswechsel – und wird aus der Jagd wegen Salsvault dann ein tieferes Interesse? (Bisher sucht sie Faith nur wegen Salsvault, siehe DM TRUTH oben.)
 - Wird Faith in zukünftigen Akten eher Schutzfigur für andere Aussteiger und Opfer – oder selbst zum Brennpunkt theologischer und metaphysischer Eskalation?
 - Falls Izzy zurückkehrt: Ist sie noch die Person, die Faith einst den Weg aus der Indoktrination gewiesen hat, oder hat auch sie inzwischen einen Preis bezahlt?
+
+# Einsatznotizen für den Tisch
+
+Wenn Faith im Mittelpunkt einer Szene stehen soll, funktionieren drei Dinge besonders gut:
+
+- **Glaube als Handlung, nicht als Gerede** – Riten, Totenwachen, geweihte Orte, entweihte Leichen, ein Gebet, auf das eine Antwort kommt oder ausbleibt.
+- **Die Flügel im Blick der anderen** – Faith fällt auf, wo sie hinkommt. Wer auf ihre Flügel starrt, sie deutet oder sie haben will, berührt sofort ihre Kernwunde.
+- **Klarheit mit Preis** – Faith entscheidet schnell. Gute Szenen geben ihr eine klare Entscheidung und zeigen danach, was sie gekostet hat.
+
+Für Improvisation reicht oft schon die Leitfrage: „Wird Faith hier als Person gesehen – oder als Zeichen, das jemand für sich deuten will?“

@@ -1,5 +1,7 @@
 # Ryxxar
 
+Fokus: Frozen Sick am eigenen Leib, Alchemie und Tüftelei, die Tunnelanlagen unter [Rosohna](orte/Rosohna.md), [Essek](npcs/Essek-Thelyss.md) und die Phasenkapsel, das Kopfgeld in [Nicodranas](orte/Nicodranas.md) und das Muster, dass seine Begabung ihn immer wieder die Zugehörigkeit kostet.
+
 | | |
 |---|---|
 | **Status** | Aktiver Spielercharakter (Christopher), wieder seit 22.11.2026; Stufe 7. Seit dem 18. Fessuran 835 PD mit der Gruppe in [Nicodranas](orte/Nicodranas.md). |
@@ -10,7 +12,7 @@
 | **Klasse** | Artificer (Alchemist): braut Tränke, um sie selbst zu trinken oder mit *Catapult* auf Gegner zu schleudern (DM, 31.10.2026) |
 | **DM-Hinweis** | Spielwerte live aus Foundry (`README.md`); der weitere Ryxxar-/Essek-Arc wird im Masterplan geführt. |
 
-# 1. Kurzprofil
+# Charakterkern
 
 Ryxxar ist ein Goblin-Erfinder aus Broonbobah, einem Dorf der [Many Hosts of Igrathad](fraktionen/Many-Hosts-of-Igrathad.md) in [Xhorhas](orte/Xhorhas.md). Über seine Eltern ist nichts bekannt. Ohne familiären Rückhalt entwickelte er früh eine starke Fixierung auf Alchemie, Arcana, Naturbeobachtung und mechanisches Tüfteln.
 
@@ -18,9 +20,9 @@ Für seine Experimente beschaffte Ryxxar Materialien oft durch Diebstahl. Das ve
 
 Seine Vorgeschichte ist von demselben Muster geprägt: Ryxxar findet über seine Fähigkeiten Anschluss, überschreitet dabei praktische oder soziale Grenzen und muss anschließend mit den Folgen seiner eigenen Experimente umgehen.
 
-# 2. Lebensweg vor Kampagnenbeginn
+# Vorgeschichte vor Kampagnenstart
 
-## 2.1 Broonbobah und die frühe Ausstoßung
+## Broonbobah und die frühe Ausstoßung
 
 Ryxxar wurde in Broonbobah geboren, einem Dorf der [Many Hosts of Igrathad](fraktionen/Many-Hosts-of-Igrathad.md) in [Xhorhas](orte/Xhorhas.md). Über seine Eltern ist nichts bekannt; er kam als Bastard zur Welt und war damit von Anfang an jemand ohne feste Linie, ohne Schutz durch Familie und ohne echtes Ansehen.
 
@@ -28,7 +30,7 @@ Ryxxar beschäftigte sich früh mit alchemischen Prozessen, arkanem Tüfteln und
 
 Mit acht Jahren galt Ryxxar in Broonbobah bereits als unzuverlässiger Außenseiter. Schließlich wurde er aus der Gemeinschaft gedrängt und verließ seine Heimat.
 
-## 2.2 Menagerie Coast, Joyburst und die Erfindungskatastrophe
+## Menagerie Coast, Joyburst und die Erfindungskatastrophe
 
 Seine Wanderung führte ihn über den Gehem Basin bis nach [Trostenwald](orte/Trostenwald.md) und schließlich weiter nach [Nicodranas](orte/Nicodranas.md). Dort traf er auf Joyburst, einen Gnom, der für seine verspielten und exzentrischen Konstruktionen bekannt war. Unter Joybursts Anleitung lernte Ryxxar nicht nur mehr über Tüftelei und Mechanik, sondern auch, wie Erfindung Begeisterung, Persönlichkeit und Marktwert miteinander verbinden kann.
 
@@ -38,7 +40,7 @@ Nach dem Unfall brachte Ryxxar das verletzte Kind zurück, behandelte dessen Sch
 
 Der Unfall zwang Ryxxar zur erneuten Flucht aus Nicodranas.
 
-## 2.3 Rexxentrum, Schwarzpulver und erneute Flucht
+## Rexxentrum, Schwarzpulver und erneute Flucht
 
 Auf der Flucht kehrte Ryxxar über [Trostenwald](orte/Trostenwald.md) Richtung Norden zurück und gelangte schließlich nach [Rexxentrum](orte/Rexxentrum.md). Dort scheiterte er daran, einen stabilen, ehrlichen Platz zu finden. Stattdessen geriet er an eine Gruppe, die im illegalen Schwarzmarkt mit gestohlenem Schwarzpulver handelte und das Material mit minderwertigen Zutaten streckte.
 
@@ -46,31 +48,41 @@ Ryxxar schloss sich in Rexxentrum einer Gruppe an, die mit gestohlenem und gestr
 
 Schließlich landete Ryxxar in [Palebank Village](orte/Palebank-Village.md), wo er hoffte, abseits seiner früheren Probleme weiter mit Alchemie und Erfindungen arbeiten zu können.
 
-# 3. CANON – bisheriger Kampagnenverlauf
+# Bereits geschehen in der Kampagne
+
+## Palebank und Salsvault: Frozen Sick am eigenen Leib
 
 Ryxxar gehört zu den ursprünglichen Spielercharakteren der Frozen-Sick-Gruppe. Noch in [Palebank](orte/Palebank-Village.md) infiziert er sich selbst mit Frozen Sick. Dadurch wird die anfängliche Untersuchung der Gruppe sofort persönlicher: Aus einem allgemeinen Auftrag wird eine akute Rettungsmission.
 
 Die Gruppe reist nach [Eiselcross](orte/Eiselcross.md), dringt in Salsvault ein und findet dort schließlich ein Heilmittel, mit dem Ryxxar gerettet werden kann. Innerhalb des Kampagnenkanons ist Ryxxar damit die erste Figur, an der die Bedrohung nicht bloß theoretisch, sondern körperlich erfahrbar wird. Noch bevor [VESTRIS](10-Projekt-VESTRIS-Dossier.md) als metaphysisches Großprojekt sichtbar wird, trägt Ryxxar die unmittelbare Erfahrung des Stoffs bereits im eigenen Leib.
 
-## 3.1 Aktueller Kampagnenstand
+## Rosohna: Esseks rechte Hand und das Verschwinden
 
 Bei der Rückkehr der Gruppe nach [Rosohna](orte/Rosohna.md) erklärte [Taz’na](npcs/Tazna-Bel-Vereth.md), dass die [Bright Queen](npcs/Leylas-Kryn.md) Ryxxar [Esseks](npcs/Essek-Thelyss.md) Untersuchung der Tunnelanlagen zugeteilt hatte und Ryxxar dort faktisch als dessen rechte Hand arbeitete.
 
 Ryxxar verschwand vor ein bis zwei Wochen in den Tunnelanlagen. Seitdem wurden mehrere Versuche unternommen, ihn aufzuspüren; sie blieben erfolglos.
 
+## Die Phasenkapsel
+
 Am 17. Fessuran 835 PD holte die Gruppe ihn heraus. Er war in einer zeitlichen Phasenkapsel unter Rosohna gefangen, bewacht von einem dunamantischen Konstrukt; Essek hatte ihn dort festgesetzt. Nach dem Sieg über das Konstrukt brach das Feld aus und schleuderte Ryxxar gegen die Wand. Er ist seitdem bewusstlos, hat noch nicht erfahren, dass rund zwei Wochen vergangen sind, und noch nicht ausgesagt. Sein Notizbuch und seine Probengefäße verbrannten im Kampf gegen das Konstrukt größtenteils (Teclis’ Fireball); was er gemessen hat, weiß er selbst noch. Von seinem Arbeitsplatz rettete die Gruppe nur einen Zettel: eine Messreihe zu Phase III, der Vermerk „Mit T. abgleichen, bevor das in den Bericht geht“ und sein Verdacht, dass vor ihm jemand an der Anlage Spuren beseitigt hat.
 
 Christopher spielt Ryxxar seit „Der Morgen danach“ (26.11.2026) wieder als SC; Kharne hat er abgegeben.
 
+## Der Morgen danach: Erwachen, Aussage und Aufbruch
+
 Am Morgen des 18. Fessuran erwachte Ryxxar im Krankenflügel der Lucid Bastion. Für ihn waren es Minuten. Seine letzte Erinnerung: Er kam zum Abgleich seiner Zahlen zu Essek in die Anlage; Essek sagte „Zeig mir die Zahlen“ und legte ihm die Hand auf die Schulter. Welcher Zauber es war, weiß er nicht. Er sagte bei der [Bright Queen](npcs/Leylas-Kryn.md) aus und erhielt von ihr einen kleinen braunen Sack mit 15 bis 20 faustgroßen Beuteln voll Pulver, Sprengstoff für anstehende Missionen (Spielwerte legt der DM noch fest). Im Verhör in Esseks Zelle beleidigte er Essek eine ganze Weile. Danach reiste er mit der Gruppe per Teleport nach Nicodranas, wo die Familie des Jungen aus dem Eichhörnchen-Unfall ein Kopfgeld auf ihn ausgesetzt hat.
 
-# 4. Warum Ryxxar für VESTRIS so wertvoll ist
+---
+
+# Hinter dem Vorhang
+
+## DESIGN / INTERPRETATION – Warum Ryxxar für VESTRIS so wertvoll ist
 
 Ryxxar verbindet mehrere Dinge, die in der Kampagne selten in einer Figur zusammenkommen: Er kennt Krankheit nicht als Theorie, sondern als Überlebenskrise. Er denkt stofflich und praktisch. Er hat keinen Ehrfurchtsabstand vor gefährlichen Prozessen. Und er besitzt genau jene Mischung aus Improvisation, Dreistigkeit und intellektueller Neugier, die dazu führen kann, dass jemand in einer Forschungsruine nicht nur Gefahr sieht, sondern verwertbare Struktur.
 
 Für die [Dynastie](fraktionen/Kryn-Dynasty.md) wäre er nützlich, weil er Restproben, Apparaturen und alchemische Rückstände mit einer Bodenständigkeit liest, die vielen großen Magiern fehlt. Für die [Assembly](fraktionen/Cerberus-Assembly.md) wäre er potentiell verwertbar, weil er mit problematischen Stoffen nicht moralisch innehält, sondern zunächst fragt, wie sie funktionieren. Für dich als DM ist genau das der Hebel: Ryxxar ist kein Gelehrter auf Distanz, sondern ein Mann, der im Zweifelsfall ein verbotenes Röhrchen öffnet, weil er wissen will, was drin ist.
 
-# 5. DESIGN / INTERPRETATION – dramaturgische Funktion
+## DESIGN / INTERPRETATION – dramaturgische Funktion
 
 Ryxxars bisherige Geschichte lässt sich als wiederkehrendes Muster lesen: Seine Begabung bringt ihn immer wieder in die Nähe gefährlicher Systeme, und jedes Mal bezahlt er dafür mit sozialer Sicherheit. In Broonbobah wird er ausgestoßen, in [Nicodranas](orte/Nicodranas.md) wird er gejagt, in [Rexxentrum](orte/Rexxentrum.md) gerät er in Schwarzmarktstrukturen, in [Palebank](orte/Palebank-Village.md) trägt er die Krankheit am eigenen Körper, und unter [Rosohna](orte/Rosohna.md) stößt er erneut auf etwas, das größer ist als er.
 
@@ -80,7 +92,15 @@ Gerade dadurch kommt er in Rosohnas Untergrund der Wahrheit gefährlich nahe. Er
 
 Das macht ihn aber auch gefährlich für Mitwisser. Sein Problem ist nicht, dass er politisch gegen jemanden intrigiert – sondern dass er durch echte Beobachtung auf Dinge stoßen kann, die verborgen bleiben müssen.
 
-# 6. DESIGN / EXECUTION NOTES – Rosohna, Tunnelanlagen und Essek Thelyss
+## DESIGN / INTERPRETATION – Beziehungen und Anker
+
+Joyburst eignet sich hervorragend als Figur aus der Vergangenheit, die Ryxxars schöpferische Seite spiegelt. Die verunglückte Adelsfamilie aus [Nicodranas](orte/Nicodranas.md) kann jederzeit als alter Feind oder peinliches Nachbeben wieder auftauchen. [Palebank](orte/Palebank-Village.md) und Frozen Sick verankern ihn dauerhaft im Ursprung der Kampagne.
+
+Die stärkste aktuelle Achse ist jedoch [Rosohna](orte/Rosohna.md): Dort ist Ryxxar nicht bloß ein Ex-SC, der zufällig irgendwo arbeitet, sondern eine Figur, die aktiv an einer Wahrheit gräbt, die mächtige Personen lieber begraben würden. Wenn du ihn zurückholst, dann idealerweise nicht nur als emotionalen Cameo, sondern als jemanden, der etwas Entscheidendes gesehen, notiert, analysiert oder überlebt hat.
+
+## DESIGN / EXECUTION NOTES – Rosohna, Tunnelanlagen und Essek Thelyss
+
+*Geschrieben vor seiner Rettung am 17. Fessuran; Rettung und Rückkehr sind inzwischen gespielt (oben).*
 
 Der strategische Ryxxar-/Essek-Konsequenz-Beat wird ausschließlich im Kampagnen-Masterplan geführt. Dieses Dossier beschreibt nur, warum Ryxxar aus seiner Figur heraus glaubwürdig in diese Gefahrenzone gerät: Seine Untersuchungen können auf Spuren stoßen, die nur einen hochrangigen Ermöglicher oder Mitwisser erklären können.
 
@@ -92,43 +112,7 @@ Der Reiz dieses Arcs liegt darin, dass [Essek](npcs/Essek-Thelyss.md) nicht Ryxx
 
 Für eine spätere Rückkehr als aktiver SC ist dieser Arc exzellent: Die Gruppe kann Hinweise auf Ryxxars Nachforschungen finden, seine improvisierten Notizen lesen, an halb zerlegte Apparaturen stoßen oder erfahren, dass jemand kurz vor einem Durchbruch verschwand. Eine Rettungs- oder Freilegungsszene könnte ihn dann nicht nur physisch zurückbringen, sondern auch mit einer neuen Klarheit über [VESTRIS](10-Projekt-VESTRIS-Dossier.md), die Tunnel und Esseks Rolle ausstatten.
 
-# 7. Triggerblatt
-
-## 7.1 Kernwunde
-
-Ryxxars tiefste Wunde ist, dass seine Begabung fast nie zu sicherer Zugehörigkeit geführt hat. Immer wenn er etwas wirklich gut konnte, folgten Ablehnung, Schuldzuweisung, Jagd oder Vertreibung.
-
-## 7.2 Womit man ihn ködern kann
-
-Neue Stoffe, alte Apparaturen, halb verstandene Mechanismen, Spuren verbotener Forschung, ungewöhnliche Materialien, alchemische Restprodukte, Improvisationsprobleme, die nach einem genialen Workaround verlangen.
-
-## 7.3 Womit man ihn verletzt
-
-Wenn andere seine Arbeit sofort als Gefahr statt als Können lesen. Wenn man seine besten Absichten auf ihre schlimmsten Folgen reduziert. Wenn man ihn wie ein nützliches Werkzeug behandelt, aber nicht wie jemanden, der dazugehören darf.
-
-## 7.4 Was ihn am härtesten trifft
-
-Die Erkenntnis, dass seine Neugier andere in Gefahr gebracht hat – und dass genau diese Neugier ihn trotzdem nie verlässt. Ebenso hart trifft ihn die Möglichkeit, dass seine Forschungen unter [Rosohna](orte/Rosohna.md) nicht nur mutig, sondern naiv waren und direkt in [Esseks](npcs/Essek-Thelyss.md) Kontrollradius führten.
-
-## 7.5 Gute Spotlight-Szenen
-
-Eine improvisierte Laborumgebung in einer Ruine; ein Rückstand, den nur Ryxxar richtig lesen kann; eine Maschine, die er spontan stabilisiert oder versehentlich reaktiviert; eine Szene, in der ein Heilmittel und ein gefährlicher Fortschritt dieselbe Quelle haben; ein verborgenes Notizbündel, das nur seinem Denkstil folgt.
-
-## 7.6 Typische Dilemmata
-
-- Heilen oder analysieren?
-- Warnen oder weiterforschen?
-- Beweis sichern oder Hypothese testen?
-- Sich zurücknehmen oder gerade jetzt zeigen, dass man recht hatte?
-- Die Gruppe schützen oder die Wahrheit um jeden Preis herausziehen?
-
-# 8. Beziehungen und potenzielle Rückkehranker
-
-Joyburst eignet sich hervorragend als Figur aus der Vergangenheit, die Ryxxars schöpferische Seite spiegelt. Die verunglückte Adelsfamilie aus [Nicodranas](orte/Nicodranas.md) kann jederzeit als alter Feind oder peinliches Nachbeben wieder auftauchen. [Palebank](orte/Palebank-Village.md) und Frozen Sick verankern ihn dauerhaft im Ursprung der Kampagne.
-
-Die stärkste aktuelle Achse ist jedoch [Rosohna](orte/Rosohna.md): Dort ist Ryxxar nicht bloß ein Ex-SC, der zufällig irgendwo arbeitet, sondern eine Figur, die aktiv an einer Wahrheit gräbt, die mächtige Personen lieber begraben würden. Wenn du ihn zurückholst, dann idealerweise nicht nur als emotionalen Cameo, sondern als jemanden, der etwas Entscheidendes gesehen, notiert, analysiert oder überlebt hat.
-
-# 9. Rückkehr als aktiver SC – empfohlene Form
+### Rückkehr als aktiver SC – empfohlene Form
 
 Die sauberste Rückkehrform ist eine zweistufige Enthüllung. Zuerst findet die Gruppe Spuren von Ryxxars Forschung: Markierungen, alchemische Kurznotizen, improvisierte Sicherheitsmechanismen, vielleicht zerlegte Apparaturteile mit typisch ryxxarhafter Zweckentfremdung. Erst danach wird klar, dass er nicht tot oder fort ist, sondern verschleppt oder still beseitigt wurde.
 
@@ -136,10 +120,42 @@ Wenn die Gruppe ihn wiederfindet, sollte Ryxxar nicht einfach auf demselben Stan
 
 Besonders stark wäre eine Rückkehr, bei der Ryxxar der Gruppe nicht nur sagt, was passiert ist, sondern ihnen bereits den nächsten Hebel liefert: einen Ort, eine Formel, eine Schwäche in einer Anlage, eine Erkenntnis über [Esseks](npcs/Essek-Thelyss.md) Mitwisserschaft oder einen Hinweis darauf, wie sich [Divine Echo](10-Projekt-VESTRIS-Dossier.md) materialnah von bloßer Theorie unterscheiden lässt.
 
-# 10. Konkrete DM-Hooks
+### Konkrete DM-Hooks
 
 - Ryxxar hinterlässt in den Tunneln kurze, geniale Notizzettel, die nur fragmentarisch lesbar sind, aber klar machen, dass er auf eine wiederkehrende Materialsignatur gestoßen ist.
 - Eine von ihm gesicherte Probe fehlt – nicht weil sie zerstört wurde, sondern weil jemand sie mit präzisem Wissen entfernt hat.
 - Die Gruppe findet eine improvisierte Werkbank unter [Rosohna](orte/Rosohna.md), auf der Ryxxar aus harmlosen Teilen ein erstaunlich präzises Messinstrument gebaut hat.
 - Ein Gerücht berichtet von einem kleinen Goblin-Forscher, der zu viele Fragen stellte und dann plötzlich „umgesetzt“ wurde.
 - Ein befreiter oder verratener Zwischenkontakt kann bestätigen, dass Ryxxar kurz vor seinem Verschwinden einen Namen oder ein Muster nannte, das direkt zu [Essek](npcs/Essek-Thelyss.md) führt.
+
+---
+
+# Triggerblatt
+
+## Kernwunde
+
+Ryxxars tiefste Wunde ist, dass seine Begabung fast nie zu sicherer Zugehörigkeit geführt hat. Immer wenn er etwas wirklich gut konnte, folgten Ablehnung, Schuldzuweisung, Jagd oder Vertreibung.
+
+## Womit man Ryxxar ködern kann
+
+Neue Stoffe, alte Apparaturen, halb verstandene Mechanismen, Spuren verbotener Forschung, ungewöhnliche Materialien, alchemische Restprodukte, Improvisationsprobleme, die nach einem genialen Workaround verlangen.
+
+## Womit man Ryxxar verletzt
+
+Wenn andere seine Arbeit sofort als Gefahr statt als Können lesen. Wenn man seine besten Absichten auf ihre schlimmsten Folgen reduziert. Wenn man ihn wie ein nützliches Werkzeug behandelt, aber nicht wie jemanden, der dazugehören darf.
+
+## Was ihn am härtesten trifft
+
+Die Erkenntnis, dass seine Neugier andere in Gefahr gebracht hat – und dass genau diese Neugier ihn trotzdem nie verlässt. Ebenso hart trifft ihn die Möglichkeit, dass seine Forschungen unter [Rosohna](orte/Rosohna.md) nicht nur mutig, sondern naiv waren und direkt in [Esseks](npcs/Essek-Thelyss.md) Kontrollradius führten.
+
+# Spotlight-Szenen und Dilemmata
+
+Eine improvisierte Laborumgebung in einer Ruine; ein Rückstand, den nur Ryxxar richtig lesen kann; eine Maschine, die er spontan stabilisiert oder versehentlich reaktiviert; eine Szene, in der ein Heilmittel und ein gefährlicher Fortschritt dieselbe Quelle haben; ein verborgenes Notizbündel, das nur seinem Denkstil folgt.
+
+## Typische Dilemmata für Ryxxar
+
+- Heilen oder analysieren?
+- Warnen oder weiterforschen?
+- Beweis sichern oder Hypothese testen?
+- Sich zurücknehmen oder gerade jetzt zeigen, dass man recht hatte?
+- Die Gruppe schützen oder die Wahrheit um jeden Preis herausziehen?
