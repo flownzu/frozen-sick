@@ -128,6 +128,35 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Anknüpfung:** Die Kette Ostriani ← Haus Uludan ← [Athesias](../npcs/Athesias-Uludan.md) (`CURRENT_WORK.md`) und Celestines Bemerkung über den eigenen Boten aus Rexxentrum. Ein Weg ins Haus Uludan, der nicht über Ostriani führt. Mafalda und Duarte sind Vorschläge und nicht gesetzt.
 - **Herkunft:** nach „The High Docks“ (Ashworth, *The Game Master's Book of Random Encounters*, S. 170), adaptiert (DM, 20.12.2026).
 
+### Die Garküche am Fischmarkt
+
+- **Bild:** Eine Garküche in einer Gasse hinter dem Fischmarkt, so schmal, dass zwei Tische hineinpassen. Die Fenster sind blind vor Fett, die Tür hängt schief, und aus der Küche zieht ein Geruch nach verbrannten Haaren und etwas, das einmal Fisch war. An einem Tisch schlafen zwei Hafenarbeiter über ihren Krügen. Hinter dem Tresen steht eine hagere Frau und sieht jeden Gast an, als zähle sie seine Zähne. Trotzdem gehen hier ständig Leute in Kapuzen ein und aus.
+- **Ablauf:** Oben gibt es Bier, dunkel oder dunkler, und eine Suppe für zwei Kupfer. Unten liegt der Ort, an dem die Unterwelt von Nicodranas Aufträge vergibt. Ob er zum [Myriad](../fraktionen/Myriad.md) gehört oder nur mit seiner Duldung arbeitet, legt der DM fest (die Rolle des Myriad im Arc ist OPEN QUESTION).
+  - **Oben:** Teresina am Tresen sagt nichts, was man nicht fragt. Wer die Suppe isst, schafft einen Constitution Save 10 oder ist eine Stunde poisoned. Hinter dem Tresen hängt ein Zettel: „Sagt dem Koch, wenn euch die Suppe geschmeckt hat!“ Darunter steht in Thieves' Cant, dass es unten Ruhe für Leute gibt, die sie brauchen (Perception 17 bemerkt die Zeichen; lesen kann sie nur, wer Thieves' Cant beherrscht).
+  - **Der Weg hinunter:** Wer in die Küche geht und dem Koch Ghorm, einem schwitzenden Halbork, ein Kompliment für die Suppe macht, dem öffnet er eine Tür hinter einem Regal mit fauligem Gemüse (ohne Kompliment Perception oder Investigation 25). Kommt die Gruppe nicht darauf, bestellt irgendwann eine Gestalt im Mantel die Suppe, wechselt zwei Sätze mit Teresina und verschwindet in der Küche (Perception 18 hört: „Kompliment an den Koch.“ / „Sagt's ihm selbst.“).
+  - **Unten:** eine Lounge mit Ledersesseln, Laternen und einer Harfenistin, die so spielt, dass kein Gespräch weiter trägt als bis zum Nachbartisch (Lauschen: Perception 20 mit Disadvantage). In der Ecke, zwischen Regalen voller Kontraktbücher, sitzt an einem Mahagonitisch die Vermittlerin, eine grauhaarige Tieflingsfrau, die alle nur Verity nennen. Sie schreibt ununterbrochen und schaut dabei niemanden an. Ein schweigsamer Leibwächter steht hinter ihr.
+  - **Kontrakte:** Wer Verity einen Drink spendiert (20 Gold), bekommt Aufträge angeboten. Neue Gesichter bekommen nur kleine; wer einen Kontrakt erledigt hat, sieht die größeren. Die Liste unten ist eine Auswahl.
+  - **Das Hinterzimmer:** Hinter Veritys Tisch liegt ein Raum, der gegen Lauschen und Scrying geschützt ist. Man kann ihn stundenweise mieten (Preis nach DM, etwa 10 Gold die Stunde). Für eine Gruppe, die in Nicodranas nicht auffallen darf, ist das ein Ort, an dem sie jemanden treffen kann, ohne dass es die *Clock* bewegt. Auch Ostriani, wenn er sich darauf einlässt.
+  - Wer hier Gewalt anwendet oder Verity bedroht, ist in der Unterwelt der Stadt erledigt, und der Vorfall spricht sich herum: *Clock*.
+- **Kontrakte (Auswahl):**
+  - Ein Goblin mit Schutzbrille, lebend, für eine Familie aus der Oberstadt. Die Summe wurde vor wenigen Tagen erhöht (siehe „Das alte Kopfgeld“). Verity liest den Eintrag ohne aufzusehen vor, auch wenn [Ryxxar](../18-SC-Ryxxar.md) dabei ist.
+  - Ein Fläschchen in die Wasserfässer eines Frachters schütten, der Proviant für das Empire lädt. Was darin ist, sagt niemand; „keine Spuren“. 250 Gold. Wer zahlt, ist offen: Agenten der Dynasty oder jemand, der es den Kryn anhängen will.
+  - Ein Deserteur der [Righteous Brand](../fraktionen/Righteous-Brand.md), seit Jahren in Nicodranas untergetaucht, will Rache an dem Offizier, der ihn damals als Sündenbock hinhängte. Der Mann ist heute der Gesandte des Empire aus „Die Auslieferung“. Bezahlt wird mit wenig Gold und mit dem, was der Deserteur über Truppen und Versorgungswege des Empire weiß.
+  - Cosimo Saveriano, ein Kaufmann, den die Stadt für seine Kasse für Kriegswaisen liebt, zweigt seit Jahren daraus ab. Der Auftraggeber will Beweise und überlässt die Strafe dem, der sie findet. 240 Gold.
+  - Zwei Brüder des Handelshauses Tordesal haben gegenseitig einen Auftrag aufeinander ausgeschrieben, um das Erbe ihres Vaters allein zu haben. Das Gebot steht bei 85 Gold. Wer beide gegeneinander ausspielt, kommt auf mehr.
+  - Ein Eintrag ohne Betrag, in einer anderen Handschrift: ein Anschlag auf den Palast des Marquis, der wie Magie der Kryn aussehen soll; „doppelt, wenn der Concord daraufhin in den Krieg zieht“. Ob der Kontrakt schon angenommen ist und wer zahlt, legt der DM fest. Das ist ein großer Faden; nur verwenden, wenn der DM einen will.
+  - Erst ab 2 Segmenten der *Clock*: Gesucht wird Auskunft über Fremde, die seit dem 18. Fessuran in der Stadt sind und nach Handelshäusern fragen. 150 Gold. Eingestellt hat ihn ein Mittelsmann des Agenten des Hauses Uludan (`CURRENT_WORK.md`).
+- **Schnipsel:**
+  - Teresina: „Dunkel oder dunkler. Die Suppe empfehle ich nicht. Ich empfehle hier gar nichts.“
+  - Ghorm, bei einem Kompliment, misstrauisch: „Die Suppe? Wirklich? … Dann hinten rein. Kopf einziehen.“
+  - Verity, ohne aufzusehen: „Neue Gesichter bekommen kleine Aufträge. Kleine Aufträge machen aus neuen Gesichtern alte. Setzt euch.“
+  - Verity, beim Lesen: „Zweihundertfünfzig, keine Fragen, keine Spuren. Wer Fragen hat, kann sie dem Fass stellen.“
+  - Verity, wenn jemand ablehnt: „Ich frage nicht, warum ihr hier seid. Aber ich schreibe auf, dass ihr hier wart.“
+  - Verity, wenn jemand nach dem Hinterzimmer fragt: „Dort hört euch niemand. Nicht einmal ich. Das kostet extra.“
+- **Gruppe (Stand 20.12.2026):** Alia beherrscht Thieves' Cant, liest den Zettel und kommt mit Perception +7 und Reliable Talent sicher auf 17. [Ryxxar](../18-SC-Ryxxar.md) hat den Hintergrund Criminal/Spy und kann über einen alten Kontakt in der Stadt von dem Ort wissen. Gerade für ihn ist der Ort aber gefährlich, weil hier sein Kopfgeld im Buch steht. Für Insight bei Verity sind Faith und Alia (je +7) gut, Liora +6. Verhandeln können am besten Nym (Persuasion und Deception +7) und Liora (Persuasion +6).
+- **Anknüpfung:** Zugang zur Unterwelt, ohne offizielle Stellen zu fragen. Das Hinterzimmer ist ein Weg, Ostriani unauffällig zu treffen (Clock „Lose Enden“, `CURRENT_WORK.md`). Der Kontrakt der Clock zeigt der Gruppe, dass die Gegenseite sucht. Ryxxars Kopfgeld (Modul Joyburst). Verity, Teresina, Ghorm und die Auftraggeber sind Vorschläge und nicht gesetzt.
+- **Herkunft:** nach „The Wounded Rogue“ und „Wounded Rogue: Guild Contracts“ (Ashworth, *The Game Master's Book of Random Encounters*, S. 108–110), adaptiert (DM, 20.12.2026).
+
 ## Physisch
 
 ### Ein Ladekran reißt
