@@ -115,7 +115,7 @@ def parse_fields(lines):
 def render_encounter(title, typ, body_lines):
     fields = parse_fields(body_lines)
     text = "\n".join(body_lines)
-    clock = "*Clock*" in text
+    clock = "*Clock*" in text or "**Clock:**" in text
     played = re.search(r"Gespielt:\s*([^\n]*)", text)
     out = [f"### {title} {{ #{slug(title)} }}", ""]
     meta = [f'<span class="enc-chip enc-chip--{typ.lower()}">{typ}</span>']
@@ -152,9 +152,36 @@ def render_encounter(title, typ, body_lines):
     return out, {"title": title, "typ": typ, "clock": clock, "played": bool(played)}
 
 
-def transform_encounter_page(text):
+ENC_TITLES = {}
+
+
+def encounter_titles():
+    """Title of every encounter -> region file name, for jump links between cards."""
+    titles = {}
+    for f in sorted((ROOT / "encounter").glob("*.md")):
+        if f.name == "README.md":
+            continue
+        for l in f.read_text(encoding="utf-8").splitlines():
+            if l.startswith("### "):
+                titles[l[4:].strip()] = f.name
+    return titles
+
+
+def link_titles(line, own_file, titles):
+    """„Titel“ of another encounter becomes a jump link to its card."""
+    def repl(m):
+        t = m.group(1)
+        if t not in titles:
+            return m.group(0)
+        target = "" if titles[t] == own_file else titles[t]
+        return f"„[{t}]({target}#{slug(t)})“"
+    return re.sub(r"„([^„“]+)“", repl, line)
+
+
+def transform_encounter_page(text, own_file="", titles=None):
     """Turns a region file into cards: overview with jump links on top, one card per encounter."""
-    lines = text.splitlines()
+    titles = titles or {}
+    lines = [l if l.startswith("#") else link_titles(l, own_file, titles) for l in text.splitlines()]
     head, rest = [], []
     for i, l in enumerate(lines):
         if l.startswith("## "):
@@ -205,6 +232,8 @@ def copy_sources():
         shutil.rmtree(BUILD)
     DOCS.mkdir(parents=True)
     pages = []
+    global ENC_TITLES
+    ENC_TITLES = encounter_titles()
     for dirpath, dirnames, filenames in os.walk(ROOT):
         dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS and not d.startswith("."))
         rel_dir = pathlib.Path(dirpath).relative_to(ROOT)
@@ -220,7 +249,7 @@ def copy_sources():
                 text = text.replace(f"]({up}README.md", f"]({up}Repo-README.md")
                 target = "Repo-README.md" if str(rel) == "README.md" else str(rel).replace("\\", "/")
                 if target.startswith("encounter/") and fn != "README.md":
-                    text = transform_encounter_page(text)
+                    text = transform_encounter_page(text, fn, ENC_TITLES)
                 (DOCS / target).parent.mkdir(parents=True, exist_ok=True)
                 (DOCS / target).write_text(text, encoding="utf-8")
                 pages.append(target)
