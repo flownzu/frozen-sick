@@ -159,6 +159,7 @@ Außerhalb einer Planungssession wird nicht bei jeder Anfrage der volle Bootstra
 | Session-Build | Abschnitte 7 und 13 |
 | Live am Spieltisch | Abschnitt 14 und was `/live` nennt |
 | Spieler-Chronik | Abschnitt 17 |
+| DM-Ansicht | Abschnitt 18 |
 
 Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments. Im Zweifel einen Abschnitt mehr lesen als einen zu wenig, vor allem bevor etwas persistiert wird.
 
@@ -743,7 +744,7 @@ Nach der Session wird der Lifecycle auf `PLAYED` gesetzt. Die Live-Notizen sind 
 
 Seit dem Hardening-Refactor vom 26.08.2026 gilt die Knowledge-Architektur als **feature-frozen**. Neue Meta-Dokumente, neue Statusschichten oder zusätzliche parallele Übersichten werden nicht vorsorglich eingeführt.
 
-Jede bisherige Erweiterung hat der DM ausdrücklich beschlossen, jeweils aus einem konkreten Anlass am Tisch: Einzeldossiers, Soft Canon und durchgängige Verlinkung (08.10.2026), das Session-Format für das Seitenpanel (10.10.2026), die Namenslisten (21.10.2026), das Ideen-Board (31.10.2026), die Spieler-Chronik (08.11.2026), die Encounter-Sammlung (19.12.2026; Anlass: Random Encounters aus den Notizen der Vorgängerkampagne, die nach Ort einsetzbar sein sollen, ohne das Board mit Encounter-Tickets zu füllen; am selben Tag von `27-Encounter.md` in den Ordner `encounter/` mit einer Datei je Region aufgeteilt). Keine davon hat die Verantwortungen der übrigen Dokumente verändert. Anlass und Wortlaut der Beschlüsse stehen in der Git-Historie dieses Abschnitts.
+Jede bisherige Erweiterung hat der DM ausdrücklich beschlossen, jeweils aus einem konkreten Anlass am Tisch: Einzeldossiers, Soft Canon und durchgängige Verlinkung (08.10.2026), das Session-Format für das Seitenpanel (10.10.2026), die Namenslisten (21.10.2026), das Ideen-Board (31.10.2026), die Spieler-Chronik (08.11.2026), die Encounter-Sammlung (19.12.2026; Anlass: Random Encounters aus den Notizen der Vorgängerkampagne, die nach Ort einsetzbar sein sollen, ohne das Board mit Encounter-Tickets zu füllen; am selben Tag von `27-Encounter.md` in den Ordner `encounter/` mit einer Datei je Region aufgeteilt), die DM-Ansicht (20.12.2026; Anlass: Planung, Encounter und Steckbriefe bequemer im Browser lesen; reine Ansicht ohne eigenen Inhalt, Abschnitt 18). Keine davon hat die Verantwortungen der übrigen Dokumente verändert. Anlass und Wortlaut der Beschlüsse stehen in der Git-Historie dieses Abschnitts.
 
 Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spielen ein konkreter wiederkehrender Failure Mode sichtbar wird.
 
@@ -873,3 +874,12 @@ Der Generator liest nur `spieler/docs/`. Links aus der Chronik zeigen nur auf an
 - Ein Lexikon-Eintrag entsteht, wenn die Gruppe der Figur, dem Ort oder der Fraktion am Tisch begegnet ist. Orte und Fraktionen, die die Charaktere aus Allgemeinwissen kennen würden, dürfen schon vorher einen Eintrag nur mit „Allgemein bekannt“ bekommen, auch wenn das ein absehbares Reiseziel verrät (DM, 21.11.2026). Er wächst mit dem, was die Gruppe erfährt; Irrtümer der Gruppe dürfen als „Die Gruppe vermutet …“ drinstehen, nicht als Tatsache.
 - Vor jeder Veröffentlichung prüft Claude den Text nach dem Maßstab von `/spielerwissen` und durchsucht `spieler/docs/` nach Links in die Wissensbasis, nach epistemischen Typen (`DM TRUTH`, `OPEN QUESTION`, `PROPOSAL`) und nach Meta-Vermerken.
 - Änderungen an `spieler/` werden committet wie jede andere Änderung; der Git-Commit macht sie nicht zu Kanon.
+
+## 18. DM-Ansicht
+
+Unter `https://dnd.flownzu.com/dm/` liest der DM die ganze Wissensbasis im Browser: Dashboard mit Position, Planung, Sessions, Clocks und Fronten, dazu Encounter, SC-Steckbriefe, Dossiers, Namen und das Ideen-Board. Vom DM am 20.12.2026 beschlossen.
+
+- **Reine Ansicht.** Sie hat keinen eigenen Inhalt. `dm/build.py` kopiert die Markdown-Dateien des Repositorys unverändert (ohne `spieler/` und die `CLAUDE.md`-Dateien) und erzeugt nur Dashboard, Sessionübersicht, Ordnerübersichten und die Seite zum Ideen-Board. Geändert wird immer in den Quellen, nie in der Ansicht.
+- **Nur Heimnetz und Tailnet.** Caddy auf dem Pi liefert `/dm/` nur an private Adressen und das Tailnet aus (`remote_ip private_ranges 100.64.0.0/10`), allen anderen antwortet es mit 403. Sie liegt nie hinter dem Spieler-Passwort der Chronik und wird nie von der GitHub Action veröffentlicht.
+- **Aktualisieren:** `bash dm/publish.sh` baut und lädt per SSH nach `/srv/dm`; aus dem Heimnetz oder dem Tailnet. Lokal ohne Upload: `bash dm/build.sh`, Ergebnis in `dm/site/`. Die Ansicht zeigt den Stand des letzten Laufs; nach einem Session-Commit oder größerer Planung neu veröffentlichen, wenn der DM es möchte.
+- **Darstellung:** gleiche Schriften wie die Chronik, aber dunkelroter Kopf mit „DM“-Stempel, damit die beiden Seiten nicht verwechselt werden. `dm/assets/dm.js` hebt epistemische Typen (`DM TRUTH`, `OPEN QUESTION`, `IDEA` …), *Clock*-Markierungen und `Gespielt:` farbig hervor.
