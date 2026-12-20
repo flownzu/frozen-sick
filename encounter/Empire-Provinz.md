@@ -106,7 +106,7 @@ Stand im HEAD: Es ist Herbst und Erntezeit, seit dem 3. Fessuran herrscht Krieg 
 - **Anknüpfung:**
   - **Hängt an:** [Lioras](../15-SC-Liora.md) Vorgeschichte: Margarethe sah in der Nacht, in der die [Volstrucker](../fraktionen/Volstrucker.md) kamen, einen Wagen und Leute in dunklen Mänteln.
   - **Führt zu:** [Blumenthal](../orte/Blumenthal.md) liegt südöstlich von [Rexxentrum](../orte/Rexxentrum.md); führt die Spur dorthin ([`CURRENT_WORK.md`](../CURRENT_WORK.md)), liegt der Ort am Weg.
-  - **Nicht gesetzt:** Margarethe. Nur einsetzen, wenn Lioras Spielerin die Szene will; kein Pflichtstopp.
+  - **Nicht gesetzt:** Margarethe. Nur einsetzen, wenn Lioras Spieler die Szene will; kein Pflichtstopp.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
 
 ### Kapitänin ohne Schiff
