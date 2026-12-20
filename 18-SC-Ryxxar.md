@@ -98,6 +98,18 @@ Joyburst eignet sich hervorragend als Figur aus der Vergangenheit, die Ryxxars s
 
 Die stärkste aktuelle Achse ist jedoch [Rosohna](orte/Rosohna.md): Dort ist Ryxxar nicht bloß ein Ex-SC, der zufällig irgendwo arbeitet, sondern eine Figur, die aktiv an einer Wahrheit gräbt, die mächtige Personen lieber begraben würden. Wenn du ihn zurückholst, dann idealerweise nicht nur als emotionalen Cameo, sondern als jemanden, der etwas Entscheidendes gesehen, notiert, analysiert oder überlebt hat.
 
+## DESIGN / INTERPRETATION – Innere Gefahr
+
+Ryxxars größte innere Gefahr ist nicht Leichtsinn, sondern dass er Fehler mit Arbeit beantwortet. Nach dem Eichhörnchen-Unfall baute er dem Jungen einen Arm, statt zu bleiben und die Schuld auszuhalten; nach jedem Rauswurf suchte er sich die nächste Werkbank. Das macht ihn zäh, aber auch blind dafür, wann ein Problem nicht technisch ist. Die Phasenkapsel hat ihm zwei Wochen genommen, die er nicht erlebt hat, und gezeigt, dass der Mann, für den er gearbeitet hat, ihn beiseiteschaffen ließ. Wenn eine Szene ihn hart treffen soll, dann nicht durch Gefahr, sondern durch etwas, das er nicht reparieren kann.
+
+## OPEN QUESTION – Was absichtlich offen bleiben darf
+
+- Wer seine Eltern waren, und ob in Broonbobah noch jemand an ihn denkt.
+- Was aus Joyburst geworden ist, und wie er heute auf Ryxxar reagiert.
+- Was aus dem Jungen mit dem mechanischen Arm geworden ist.
+- Was Ryxxars Messreihe zu Phase III genau zeigt, und wer „T.“ ist, mit dem er sie abgleichen wollte.
+- Ob die zwei verlorenen Wochen in der Phasenkapsel Spuren an ihm hinterlassen haben, die er noch nicht bemerkt.
+
 ## DESIGN / EXECUTION NOTES – Rosohna, Tunnelanlagen und Essek Thelyss
 
 *Geschrieben vor seiner Rettung am 17. Fessuran; Rettung und Rückkehr sind inzwischen gespielt (oben).*
@@ -136,6 +148,14 @@ Besonders stark wäre eine Rückkehr, bei der Ryxxar der Gruppe nicht nur sagt, 
 
 Ryxxars tiefste Wunde ist, dass seine Begabung fast nie zu sicherer Zugehörigkeit geführt hat. Immer wenn er etwas wirklich gut konnte, folgten Ablehnung, Schuldzuweisung, Jagd oder Vertreibung.
 
+## Primäre Trigger
+
+- **Schuldzuweisung für Folgen** – jemand macht ihn für den Schaden verantwortlich, den eine seiner Erfindungen angerichtet hat, ohne zu sehen, was er danach repariert hat.
+- **Vertreibung** – Ausschluss aus einer Gemeinschaft, ein Kopfgeld, „Hier ist kein Platz für dich“.
+- **Verrat durch die, für die er arbeitet** – jemand, dem er zuarbeitet, benutzt ihn oder schafft ihn beiseite, wie Essek es getan hat.
+- **Verbotenes Wissen hinter verschlossener Tür** – versiegelte Proben, gelöschte Spuren, Messungen, die jemand verschwinden lassen wollte.
+- **Krankheit und Kälte** – alles, was an Frozen Sick erinnert.
+
 ## Womit man Ryxxar ködern kann
 
 Neue Stoffe, alte Apparaturen, halb verstandene Mechanismen, Spuren verbotener Forschung, ungewöhnliche Materialien, alchemische Restprodukte, Improvisationsprobleme, die nach einem genialen Workaround verlangen.
@@ -159,3 +179,25 @@ Eine improvisierte Laborumgebung in einer Ruine; ein Rückstand, den nur Ryxxar 
 - Beweis sichern oder Hypothese testen?
 - Sich zurücknehmen oder gerade jetzt zeigen, dass man recht hatte?
 - Die Gruppe schützen oder die Wahrheit um jeden Preis herausziehen?
+
+## Eskalationsmuster
+
+Ryxxar eskaliert laut und praktisch. Unter Druck wird er nicht still, sondern frech, redet, beleidigt und greift zu dem, was er in der Tasche hat; das Verhör in Esseks Zelle zeigt das. Wenn er sich in die Enge getrieben fühlt, sucht er eher einen improvisierten Ausweg, zur Not mit Pulver, als ein Gespräch. Gefährlich wird es, wenn Neugier und Wut zusammenkommen: Dann testet er etwas, das er besser nur angesehen hätte.
+
+# OPEN QUESTIONS – Aktuelle offene Fäden
+
+- Wie geht Ryxxar mit dem Kopfgeld in [Nicodranas](orte/Nicodranas.md) um, und trifft er Joyburst wieder? (Planung: „Modul Joyburst“ in [`CURRENT_WORK.md`](CURRENT_WORK.md).)
+- Welche Spielwerte hat der Sprengstoff, den Leylas ihm gegeben hat? (DM legt sie noch fest.)
+- Wer hat vor ihm an der Anlage Spuren beseitigt, und war das Essek? (Offen in `CURRENT_WORK.md`.)
+- Wie genau hat Essek ihn gefangen?
+- Was lässt sich aus seinen Messungen zu Phase III und dem Kristall aus dem Konstrukt noch gewinnen, jetzt, wo sein Notizbuch verbrannt ist?
+
+# Einsatznotizen für den Tisch
+
+Wenn Ryxxar im Mittelpunkt einer Szene stehen soll, funktionieren drei Dinge besonders gut:
+
+- **Material statt Theorie** – Rückstände, Gerüche, Temperaturen, zerlegte Geräte, eine Probe in einem Glas. Ryxxar will anfassen, nicht zuhören.
+- **Etwas, das kaputt ist** – eine Maschine, ein Schloss, ein Mensch, dem geholfen werden muss. Ryxxar repariert zuerst und fragt später.
+- **Die Vergangenheit holt ihn ein** – das Kopfgeld, ein Gesicht aus Nicodranas oder Rexxentrum, jemand, der sich an das Eichhörnchen erinnert.
+
+Für Improvisation reicht oft schon die Leitfrage: „Wird Ryxxar hier für das geschätzt, was er kann – oder für das beschuldigt, was dabei kaputtgegangen ist?“
