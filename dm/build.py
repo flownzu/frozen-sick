@@ -163,7 +163,10 @@ def encounter_titles():
             continue
         for l in f.read_text(encoding="utf-8").splitlines():
             if l.startswith("### "):
-                titles[l[4:].strip()] = f.name
+                t = l[4:].strip()
+                titles[t] = f.name
+                # inside „…“ a title's own quotes are written as ‚…‘
+                titles[t.replace("„", "‚").replace("“", "‘")] = f.name
     return titles
 
 
@@ -174,7 +177,8 @@ def link_titles(line, own_file, titles):
         if t not in titles:
             return m.group(0)
         target = "" if titles[t] == own_file else titles[t]
-        return f"„[{t}]({target}#{slug(t)})“"
+        anchor = slug(t.replace("‚", "„").replace("‘", "“"))
+        return f"„[{t}]({target}#{anchor})“"
     return re.sub(r"„([^„“]+)“", repl, line)
 
 
