@@ -16,6 +16,14 @@ SKIP_DIRS = {".git", ".github", ".claude", ".obsidian", ".trash", "spieler", "dm
 SKIP_FILES = {"CLAUDE.md", "_TEMPLATE.md"}
 ASSET_EXT = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".pdf"}
 
+# SC not shown under "Gruppe" and on the dashboard (DM, 20.12.2026); their page is still built for links.
+HIDDEN_SC = {"17-SC-Kharne.md"}
+
+
+def active_sc(base):
+    return [p for p in sorted(base.glob("1[2-8]-SC-*.md")) if p.name not in HIDDEN_SC]
+
+
 FOLDER_TITLES = {
     "npcs": "NPCs", "fraktionen": "Fraktionen", "orte": "Orte", "religion": "Religion",
     "geschichte": "Geschichte", "artefakte": "Artefakte", "namen": "Namen",
@@ -75,6 +83,121 @@ def indent(text, n=4):
     return "\n".join((" " * n + l) if l.strip() else "" for l in text.splitlines())
 
 
+# ---------------------------------------------------------------- encounter pages
+
+def slug(s):
+    s = s.lower()
+    for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
+        s = s.replace(a, b)
+    return "enc-" + re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+FIELD_RE = re.compile(r"^- \*\*([^*]+?):\*\*\s?(.*)$")
+TAB_ORDER = ["Ablauf", "Schnipsel", "Skalierung", "Gruppe", "Anknüpfung"]
+
+
+def parse_fields(lines):
+    """Top-level '- **Feld:** text' bullets with their indented continuation lines."""
+    fields, cur = [], None
+    for l in lines:
+        m = FIELD_RE.match(l)
+        if m:
+            cur = [m.group(1).strip(), [m.group(2)]]
+            fields.append(cur)
+        elif cur is not None:
+            cur[1].append(l[2:] if l.startswith("  ") else l)
+        elif l.strip():
+            fields.append(["", [l]])
+            cur = fields[-1]
+    return fields
+
+
+def render_encounter(title, typ, body_lines):
+    fields = parse_fields(body_lines)
+    text = "\n".join(body_lines)
+    clock = "*Clock*" in text
+    played = re.search(r"Gespielt:\s*([^\n]*)", text)
+    out = [f"### {title} {{ #{slug(title)} }}", ""]
+    meta = [f'<span class="enc-chip enc-chip--{typ.lower()}">{typ}</span>']
+    if clock:
+        meta.append('<span class="enc-chip enc-chip--clock">Clock</span>')
+    if played:
+        meta.append(f'<span class="enc-chip enc-chip--played">Gespielt: {played.group(1).strip()}</span>')
+    out += ['<p class="enc-meta">' + " ".join(meta) + "</p>", ""]
+
+    tabs, herkunft = [], None
+    for name, lines in fields:
+        base = re.sub(r"\s*\(.*\)$", "", name)
+        note = re.search(r"\((.*)\)$", name)
+        # Markdown needs a blank line between the field's first paragraph and its sub-list
+        first, more = lines[0], [l for l in lines[1:]]
+        body = (first + ("\n\n" + "\n".join(more) if any(l.strip() for l in more) else "")).strip()
+        if base == "Bild":
+            out += ['!!! quote "Bild"', "", indent(body), ""]
+        elif base == "Herkunft":
+            herkunft = body
+        elif base == "Gespielt":
+            continue
+        elif not base:
+            out += [body, ""]
+        else:
+            if note:
+                body = f"*{note.group(1)}*\n\n" + body
+            tabs.append((base, body))
+    tabs.sort(key=lambda t: TAB_ORDER.index(t[0]) if t[0] in TAB_ORDER else len(TAB_ORDER))
+    for name, body in tabs:
+        out += [f'=== "{name}"', "", indent(body), ""]
+    if herkunft:
+        out += [f'<p class="enc-herkunft">Herkunft: {herkunft}</p>', ""]
+    return out, {"title": title, "typ": typ, "clock": clock, "played": bool(played)}
+
+
+def transform_encounter_page(text):
+    """Turns a region file into cards: overview with jump links on top, one card per encounter."""
+    lines = text.splitlines()
+    head, rest = [], []
+    for i, l in enumerate(lines):
+        if l.startswith("## "):
+            rest = lines[i:]
+            break
+        head.append(l)
+    else:
+        return text
+
+    body, index, typ, cur = [], [], None, None
+
+    def flush():
+        if cur:
+            rendered, info = render_encounter(cur[0], typ, cur[1])
+            body.extend(rendered)
+            index.append(info)
+
+    for l in rest:
+        if l.startswith("## "):
+            flush(); cur = None
+            typ = l[3:].strip()
+            body += ["", f'## {typ} {{ #typ-{slug(typ)[4:]} }}', ""]
+        elif l.startswith("### "):
+            flush()
+            cur = [l[4:].strip(), []]
+        elif cur is not None:
+            cur[1].append(l)
+        else:
+            body.append(l)
+    flush()
+
+    over = ['<div class="enc-tools"></div>', "", "| Begegnung | Typ | |", "|---|---|---|"]
+    for e in index:
+        flags = []
+        if e["clock"]:
+            flags.append('<span class="enc-chip enc-chip--clock">Clock</span>')
+        if e["played"]:
+            flags.append('<span class="enc-chip enc-chip--played">gespielt</span>')
+        name = f"~~{e['title']}~~" if e["played"] else e["title"]
+        over.append(f"| [{name}](#{slug(e['title'])}) | {e['typ']} | {' '.join(flags)} |")
+    return "\n".join(head + over + [""] + body) + "\n"
+
+
 # ---------------------------------------------------------------- copy
 
 def copy_sources():
@@ -96,6 +219,8 @@ def copy_sources():
                 up = "../" * depth
                 text = text.replace(f"]({up}README.md", f"]({up}Repo-README.md")
                 target = "Repo-README.md" if str(rel) == "README.md" else str(rel).replace("\\", "/")
+                if target.startswith("encounter/") and fn != "README.md":
+                    text = transform_encounter_page(text)
                 (DOCS / target).parent.mkdir(parents=True, exist_ok=True)
                 (DOCS / target).write_text(text, encoding="utf-8")
                 pages.append(target)
@@ -282,12 +407,13 @@ def write_dashboard(sess, idea_items):
             L.append(f"**{typ}**")
             L.append("")
             for t, name, gesp in [e for e in enc if e[0] == typ]:
-                L.append(f"- {'~~' + name + '~~ (gespielt)' if gesp else name}")
+                link = f"[{name}]({rel}#{slug(name)})"
+                L.append(f"- {'~~' + link + '~~ (gespielt)' if gesp else link}")
             L.append("")
         L += ["</div>", ""]
 
     L += ["## Die Gruppe", ""]
-    for p in sorted(ROOT.glob("1[2-8]-SC-*.md")):
+    for p in active_sc(ROOT):
         t = title_of(p.read_text(encoding="utf-8"), p.stem)
         L.append(f"[{t}]({p.name}){{ .md-button }}")
     L.append("")
@@ -345,7 +471,7 @@ def build_nav(sess, used):
     ] if x]})
     nav.append({"Kampagne": [x for x in [e("00-Kampagnenstatus.md"), e("02-Recap.md"),
                                          e("10-Projekt-VESTRIS-Dossier.md"), e("19-Folker-Lighttrapper-Backstory.md")] if x]})
-    nav.append({"Gruppe": [nav_entry(p.name) for p in sorted(DOCS.glob("1[2-8]-SC-*.md"))]})
+    nav.append({"Gruppe": [nav_entry(p.name) for p in active_sc(DOCS)]})
     nav.append({"Encounter": folder_nav("encounter")})
     welt = []
     for folder, overview in [("npcs", "20-NPCs.md"), ("fraktionen", "21-Fraktionen.md"), ("orte", "22-Orte.md"),
@@ -369,7 +495,8 @@ def build_nav(sess, used):
             acc.add(n)
     placed = set()
     collect(nav, placed)
-    rest = sorted(p for p in used if p not in placed)
+    generated_indexes = {f"{f}/index.md" for f in FOLDER_TITLES}
+    rest = sorted(p for p in used if p not in placed and p not in HIDDEN_SC and p not in generated_indexes)
     if rest:
         nav.append({"Weitere": [nav_entry(p) for p in rest]})
     return nav
