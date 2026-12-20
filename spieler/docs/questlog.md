@@ -1,4 +1,4 @@
-# 📜 Questlog1
+# 📜 Questlog
 
 Was die Gruppe sich vorgenommen hat, was davon geschafft ist und welche Fragen noch offen sind. Die Kapitelangaben führen zum Recap.
 
