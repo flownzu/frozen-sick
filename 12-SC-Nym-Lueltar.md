@@ -26,6 +26,7 @@ Nym entwickelte früh eine starke Neugier auf alte Artefakte, geheime Informatio
 - **Suche nach Antworten** – Nym beschäftigt sich aktiv mit alten Artefakten, verborgenen Informationen und Fragen zu seiner eigenen Herkunft.
 - **Eiselcross-Expedition** – Nym wird Teil einer Forschungsdelegation nach [Eiselcross](orte/Eiselcross.md).
 - **Verrat durch [Nasim Wisetree](npcs/Nasim-Wisetree.md)** – Nasim liefert die Mission an die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aus; Nym gerät dadurch in deren Gewalt.
+- **Kein Volstrucker** – Nym war nie [Volstrucker](fraktionen/Volstrucker.md). Seine Verbindung zu ihnen ist Nasim, sein Mörder. Der Hintergrund „Volstrucker Agent“ auf seinem Bogen in Foundry und D&D Beyond ist nur Regelwerk und sagt nichts über seine Vergangenheit (DM, 20.12.2026).
 
 # Bereits geschehen in der Kampagne
 
