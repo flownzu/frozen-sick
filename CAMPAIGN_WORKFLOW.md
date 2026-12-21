@@ -807,6 +807,8 @@ Ein neues Label außerhalb dieser Präfixe nur auf Ansage des DM; dann wird es h
 
 Ausnahme `chronik` (DM, 15.12.2026): markiert Issues zu Funktionen der Spieler-Chronik (Abschnitt 17), keine Plot-Ideen. Sie bekommen keine `art:`-, `typ:`- oder `status:`-Labels und gehören nicht aufs Board; landen sie über die Auto-add-Regel dort, nimmt Claude sie wieder herunter (`gh project item-delete`).
 
+Ausnahme `aufgabe` (DM, 21.12.2026): markiert Aufgaben für den DM, die keine Plot-Ideen sind, z. B. Bilder erstellen. Es gelten dieselben Regeln wie für `chronik`: keine `art:`-, `typ:`- oder `status:`-Labels, nicht aufs Board, bei Auto-add wieder herunternehmen. Abgehakt wird im Ticket, geschlossen wird es, wenn die Aufgabe erledigt ist.
+
 ### Epics
 
 Ein Epic bündelt zusammengehörige Tickets als Sub-Issues, z. B. „Vestiges für alle SC“. Es trägt `art:epic` und hält den Rahmen des Ideenstrangs, also vom DM genannte Leitplanken, die noch nicht gesetzt sind, sowie den Überblick über die Sub-Issues. In `CURRENT_WORK.md` steht dazu nichts, solange kein Ticket daraus in Planung ist. Was in einer Fachquelle gesetzt ist, verlinkt das Epic, statt es zu wiederholen. Das Epic wird geschlossen, wenn alle Sub-Issues geschlossen sind oder der Strang aufgegeben wird.
