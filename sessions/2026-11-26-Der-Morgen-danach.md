@@ -817,6 +817,11 @@ Ilyrra:
 - **Ausgang der Szene:** Gespielt. Die Gruppe ist am Ende der Session nach Nicodranas teleportiert. Ob Ilyrra, der Lagerboden und der d100-Wurf so am Tisch vorkamen, beim Commit mit dem DM klären.
 - **Wichtige Zusagen / Entscheidungen:** Ziel Nicodranas (Spur Ostriani).
 - **Improvisierte Fakten / NPCs / Konsequenzen:** Ilyrra Vellisar (Arkanistin der Krone), Lagerboden über einer Seilerei am Ostende des Hafens, Zeichen der Krone an der Truhe – alles improvisiert, nicht bestätigt.
+- **Protokoll:**
+  - 11:57 – ✓ Ablauf: Der Kreisraum
+  - 11:57 – ✓ Ablauf: Die Magierin (improvisiert: Ilyrra Vellisar, aus namen/Kryn-Drow.md)
+  - 11:57 – ✓ Ablauf: Der Sprung
+  - 11:57 – ✓ Ablauf: Ankunft
 
 ---
 
