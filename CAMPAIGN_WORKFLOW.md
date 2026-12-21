@@ -756,7 +756,7 @@ Weitere Architekturänderungen erfolgen nur, wenn beim echten Planen oder Spiele
 
 > Commands: `/idee` zum Anlegen, `/ideen` zum Filtern
 
-Lose Plot-Ideen ohne aktiven Planungsstrang liegen als Tickets in den GitHub Issues dieses Repositorys (`flownzu/frozen-sick`, privat). Der DM sieht sie als Board im GitHub-Project „Frozen Sick Planung“; neue Issues kommen über die Auto-add-Regel des Projects automatisch dorthin. Vom DM am 31.10.2026 beschlossen.
+Lose Plot-Ideen ohne aktiven Planungsstrang liegen als Tickets in den GitHub Issues dieses Repositorys (`flownzu/frozen-sick`, privat). Der DM sieht sie als Board im GitHub-Project „Frozen Sick Planung“; neue Issues kommen über die Auto-add-Regel des Projects automatisch dorthin, sofern sie beim Anlegen schon `typ:idea` oder `typ:proposal` tragen (Filter `is:issue label:typ:idea,typ:proposal`, DM, 21.12.2026). Vom DM am 31.10.2026 beschlossen.
 
 ### Was das Board ist und was nicht
 
@@ -805,9 +805,9 @@ Feste Vokabel, damit sich Tags nicht auffächern. Labels entstehen beim ersten G
 
 Ein neues Label außerhalb dieser Präfixe nur auf Ansage des DM; dann wird es hier ergänzt.
 
-Ausnahme `chronik` (DM, 15.12.2026): markiert Issues zu Funktionen der Spieler-Chronik (Abschnitt 17), keine Plot-Ideen. Sie bekommen keine `art:`-, `typ:`- oder `status:`-Labels und gehören nicht aufs Board; landen sie über die Auto-add-Regel dort, nimmt Claude sie wieder herunter (`gh project item-delete`).
+Ausnahme `chronik` (DM, 15.12.2026): markiert Issues zu Funktionen der Spieler-Chronik (Abschnitt 17), keine Plot-Ideen. Sie bekommen keine `art:`-, `typ:`- oder `status:`-Labels und gehören nicht aufs Board; der Auto-add-Filter lässt sie draußen, weil sie kein `typ:`-Label tragen. Landet doch eines dort, nimmt Claude es wieder herunter (`gh project item-delete`).
 
-Ausnahme `aufgabe` (DM, 21.12.2026): markiert Aufgaben für den DM, die keine Plot-Ideen sind, z. B. Bilder erstellen. Es gelten dieselben Regeln wie für `chronik`: keine `art:`-, `typ:`- oder `status:`-Labels, nicht aufs Board, bei Auto-add wieder herunternehmen. Abgehakt wird im Ticket, geschlossen wird es, wenn die Aufgabe erledigt ist.
+Ausnahme `aufgabe` (DM, 21.12.2026): markiert Aufgaben für den DM, die keine Plot-Ideen sind, z. B. Bilder erstellen. Es gelten dieselben Regeln wie für `chronik`: keine `art:`-, `typ:`- oder `status:`-Labels, nicht aufs Board. Abgehakt wird im Ticket, geschlossen wird es, wenn die Aufgabe erledigt ist.
 
 ### Epics
 
