@@ -65,6 +65,12 @@ Folkers Verhältnis zu [Asmodeus](religion/Lord-of-the-Hells.md) ist ein kalkuli
 - **Sein Denken braucht Kohärenz; Kontrollverlust und echte Mehrdeutigkeit sind gefährlicher für ihn als rohe Opposition.**
 - **Sein Pakt mit [Asmodeus](religion/Lord-of-the-Hells.md) ist ein Hebel gegen ihn, gerade weil Folker überzeugt ist, ihn sauber begrenzt zu haben.**
 
+## Erscheinung und Zeichen
+
+**DM-Wahrheit (21.12.2026):** Folkers Wappenzeichen ist ein stilisiertes Auge. Er trägt es als Tätowierung auf der Stirn. Es ist dasselbe Augensiegel, das [Liora](15-SC-Liora.md) neben [Quorras](npcs/Vaeril-Quorra.md) Unterschrift auf dem verkohlten Zettel im Kamin ihrer Eltern fand.
+
+Aussehen nach dem Porträt des DM (21.12.2026): kahler Kopf, hageres, blasses Gesicht mit tiefen Falten an Mund und Stirn, violette Augen, spitze Ohren. Er trägt einen schwarzen Mantel mit hohem Stehkragen und breitem Schulterkragen, bestickt mit goldenen und roten Ranken, vorn eine runde Fibel mit rotem Stein, dazu einen breiten Ledergürtel mit Tasche.
+
 ## Auftreten am Tisch
 
 Folker spricht ruhig, präzise und selten emotional. Er droht bevorzugt nicht mit „Ich werde dich vernichten“, sondern erklärt sachlich, welche Konsequenzen bereits aus den Entscheidungen seines Gegenübers folgen. Er stellt Fragen, korrigiert Begriffe und behandelt Konflikte wie Vertrags- oder Systemprobleme. Je gefährlicher die Situation wird, desto kontrollierter sollte er wirken.
