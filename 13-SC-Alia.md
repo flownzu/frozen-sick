@@ -21,13 +21,18 @@ Diese Fähigkeiten machten Alia später für [Nasim Wisetree](npcs/Nasim-Wisetre
 
 # Vorgeschichte vor Kampagnenstart
 
+- **Herkunft** – Geboren im Schatten der Städte, irgendwo zwischen den Grenzlanden des [Dwendalian Empire](fraktionen/Dwendalian-Empire.md) und dem Norden von [Xhorhas](orte/Xhorhas.md).
 - **Außenseitertum** – Alias teuflisches Erbe und besonders ihre Flügel machten sie früh zum Ziel von Misstrauen und Verfolgung.
 - **Straßenleben** – Sie überlebt durch Beweglichkeit, Heimlichkeit, Gewaltkompetenz und Kontakte außerhalb offizieller Strukturen; Thieves’ Cant gehört zu ihrem Alltag.
-- **Operative Fähigkeiten** – Beobachtung, Heimlichkeit und der Umgang mit Waffen machen sie für Auftraggeber interessant, die nicht selbst sichtbar werden wollen.
+- **Operative Fähigkeiten** – Beobachtung, Heimlichkeit und der Umgang mit Dolch und Sichel machen sie für Auftraggeber interessant, die nicht selbst sichtbar werden wollen.
 - **Assembly-Kontakt** – [Nasim Wisetree](npcs/Nasim-Wisetree.md) rekrutiert Alia für einzelne Aufträge; sie wird nicht in die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aufgenommen. Gespielt: Im Resonatorraum in [Zadash](orte/Zadash.md) legte Nasim offen, dass er ihr aufgetragen hatte, Nym zu beobachten und bei Bedarf zu beseitigen. Die Gruppe, auch Nym, weiß das (bestätigt vom DM, 09.10.2026).
 - **Auftrag zu [Nym](12-SC-Nym-Lueltar.md)** – Alia erhält die Beschreibung eines Halb-Drow mit schwarzem Haar und goldenen Augen. Sie soll ihn beobachten und ihn bei Bedarf beseitigen.
-- **Massaker auf See** – Nym gilt nach dem Angriff als tot. Alia sucht trotzdem weiter nach ihm.
+- **Massaker auf See** – In ihrer Backstory kam der Auftrag als verschlüsselte Nachricht mit einem Zeichen der Assembly, ohne Namen und ohne Gesicht. Die Assembly wusste von einem Treffen auf See und rechnete damit, dass Nym dabei fällt. Nym gilt nach dem Angriff als tot, die Assembly vergisst ihn. Alia nicht: „Ein Schatten über dem Wasser“ führt sie an die Küste bei Palebank.
 - **Fund bei [Palebank](orte/Palebank-Village.md)** – Alia findet Nym lebend, orientierungslos und ohne Erinnerungen. Sie bleibt bei ihm, obwohl der ursprüngliche Auftrag damit nicht einfach erledigt ist.
+
+In ihrer eigenen Fassung bleibt Alia an Nyms Seite, nicht aus Vertrauen und nicht aus Mitleid, sondern um zu sehen, ob das, was in ihm war, zurückkehrt: „Wenn es zurückkommt – weiß ich, was zu tun ist.“
+
+Quelle der Ergänzungen: Original-Backstory, dem DM am 21.12.2026 vorgelegt.
 
 Warum Alia bei Nym blieb, ist nicht auf eine einzelne Motivation festgelegt. Pflichtgefühl, Misstrauen, Neugier und echte Bindung können dabei gleichzeitig eine Rolle spielen; die genaue Gewichtung bleibt bewusst offen.
 
@@ -182,6 +187,7 @@ Wenn der Druck steigt, verdichtet sich diese Kontrolle. Sie wird präziser, nich
 - Hat Alia ihre Vergangenheit gegenüber Nym und der ganzen Gruppe bereits in voller Tiefe offengelegt oder steht diese Konfrontation noch aus?
 - Wurde sie nur als Werkzeug gegen Nym benutzt – oder war sie selbst als längerfristig steuerbare Figur vorgesehen?
 - Was passiert, wenn ein alter Kontakt ihr erneut einen Auftrag anbietet, diesmal mit der Gruppe als Einsatz?
+- Was war der „Schatten über dem Wasser“, der Alia nach dem Massaker an die Küste bei Palebank führte?
 
 # Einsatznotizen für den Tisch
 

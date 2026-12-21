@@ -13,13 +13,17 @@ Als dieser Lehrer wegen verbotener Experimente inhaftiert wurde, orientierte Tec
 # Vorgeschichte vor Kampagnenstart
 
 - **Kindheit in Syngorn** – Teclis wächst als Halbelf in Syngorn auf und erlebt neben Bildung und familiärer Bindung auch soziale Reibung wegen seiner Herkunft.
-- **Tod des Vaters** – Als Teclis dreizehn ist, stirbt sein Vater bei einem Arbeitsunfall.
-- **Yurek Windkeeper** – Ein gewalttätiger magischer Zwischenfall im Wald bringt Teclis mit Yurek Windkeeper in Kontakt und prägt sein Interesse an verantwortungsvollem Umgang mit Magie.
+- **Eltern** – Der Vater ist Mensch und beaufsichtigt den Bau öffentlicher Gebäude in Syngorn; mit Sturheit und Verstand verschafft er sich in der Elfenstadt Achtung. Die Mutter ist Elfin und sehr fürsorglich. Teclis besucht verschiedene Schulen, überflügelt viele Mitschüler und eckt an, nach eigener Aussage weniger wegen seiner Herkunft als wegen Mundwerk und Arroganz.
+- **Tod des Vaters** – Als Teclis dreizehn ist, lässt ein Arbeiter im zweiten Stock einer Baustelle Steine fallen; zwei treffen den Vater am Kopf, er ist sofort tot. Nachbarn, Freunde und Kollegen des Vaters stützen die Mutter. Zu Teclis’ vierzehntem Geburtstag kehrt die Trauer zurück, diesmal versucht er, für seine Mutter stark zu sein.
+- **Yurek Windkeeper** – Kurz nach seinem vierzehnten Geburtstag stürmt im Wald ein Elf mit einem gestohlenen Artefakt auf Teclis zu und droht, ihn zu vernichten. Windkeeper taucht hinter Teclis auf („Runter mit dir, Junge.“), ein Fireball verfehlt beide, und Windkeeper bannt den Dieb mit dem Blick, bis seine Leute ihn fesseln. Er dankt Teclis für die Ablenkung. Von da an will Teclis Magier werden; die Mutter schimpft, unterstützt ihn dann aber.
 - **[Arcana Pansophical](fraktionen/Arcana-Pansophical.md)** – Durch eigene Recherchen stößt Teclis auf die Arcana Pansophical und beginnt, sich an deren Grundsätzen zum verantwortungsvollen Einsatz von Magie zu orientieren.
-- **Seanor Wiles** – Mit sechzehn versucht Teclis über ein Symposium Kontakt zu Seanor Wiles aufzunehmen. Eine Ausbildung entsteht daraus nicht, Wiles bleibt jedoch ein wichtiges Vorbild.
-- **Reise nach [Wildemount](orte/Wildemount.md)** – Nach dem Tod seiner Mutter verlässt Teclis Syngorn und sucht in Wildemount weitere Ausbildung und Zugang zu arkanem Wissen.
-- **Assembly-naher Lehrer** – Teclis studiert bei einem Lehrer mit Nähe zur [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) und erhält dadurch Einblick in deren Forschungsumfeld.
-- **Bruch** – Als der Lehrer wegen verbotener Experimente inhaftiert wird, distanziert Teclis sich von diesem Umfeld. [Cobalt Soul](fraktionen/Cobalt-Soul.md) und [Ioun](religion/Knowing-Mentor.md) werden danach stärkere Bezugspunkte.
+- **Seanor Wiles** – Mit sechzehn heuert Teclis als schlecht bezahlter Kellner beim Symposium an, das Wiles, der Ausbilder der Arcana Pansophical, in Syngorn hält, und bittet ihn, sein Lehrer zu werden. Wiles ist erst verärgert, mustert ihn, hält ihn für vielversprechend, hat aber keine Zeit. Sein Rat zum Abschied: „To become an accomplished mage means to be resourceful, thoughtful and to seek knowledge where you can find it.“
+- **Bis neunzehn** – Teclis findet keine Schule und keinen Lehrer, arbeitet für den Unterhalt der Familie und lernt aus Büchern. Mit neunzehn stirbt die Mutter an einer Krankheit; nichts hält ihn mehr in Syngorn.
+- **Reise nach [Wildemount](orte/Wildemount.md)** – Nach dem Tod seiner Mutter geht Teclis ins [Dwendalian Empire](fraktionen/Dwendalian-Empire.md) und arbeitet dort jahrelang als einfacher Arbeiter.
+- **Assembly-naher Lehrer** – Teclis findet einen unbekannten Magier, der sich der [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) anschließen will, und lebt bei ihm als Schüler und Diener. Der Unterricht ist schlecht; Teclis gleicht ihn mit Büchern aus und lernt dabei viel über Ziele und Tätigkeiten der Assembly. Name des Lehrers: offen.
+- **Bruch** – Die [Cobalt Soul](fraktionen/Cobalt-Soul.md) deckt die Experimente des Lehrers auf, er kommt ins Gefängnis. Weil Lehrer und Assembly den Ideen der Arcana Pansophical entgegenstehen, wendet Teclis sich der Cobalt Soul zu, verliert den Anschluss dort aber wieder und zieht durch Schulen, Akademien und Bibliotheken, um Kontakte zu knüpfen. Über die Cobalt Soul kommt er zu [Ioun](religion/Knowing-Mentor.md).
+
+Quelle der Ergänzungen: Original-Backstory, dem DM am 21.12.2026 vorgelegt.
 
 # Bereits geschehen in der Kampagne
 

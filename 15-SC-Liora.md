@@ -12,13 +12,15 @@ Liora floh nach [Zadash](orte/Zadash.md) und arbeitete dort als Schreiberin. Sp�
 
 # Vorgeschichte vor Kampagnenstart
 
-- **Familie bei [Blumenthal](orte/Blumenthal.md)** – Liora wächst bei ihren Historiker-Eltern in einer abgelegenen Hütte nahe Blumenthal auf. Ihre Eltern forschen zu Blutlinien, Genealogien und magischem Erbe.
-- **Drakonisches Erbe** – In Lioras Blutlinie liegt drakonische Magie, die vor der Entführung ihrer Eltern noch nicht offen hervorgetreten ist.
-- **Entführung** – [Vollstrucker](fraktionen/Volstrucker.md) dringen in das Haus ein. Liora wird unter den Dielen verborgen und hört Teile des Verhörs ihres Vaters, während ihre Eltern als Subjekte eingeordnet und abgeführt werden.
-- **Erwachen des Erbes** – Während der Entführungssituation bricht Lioras drakonische Magie erstmals hervor und trägt zu ihrem Überleben bei.
+- **Familie bei [Blumenthal](orte/Blumenthal.md)** – Liora wächst bei ihren Historiker-Eltern in einer abgelegenen Hütte nahe Blumenthal auf. Ihre Eltern forschen zu Blutlinien, Genealogien und magischem Erbe, vor allem zu alten gnomischen Genealogien. Das Medaillon, das Liora heute trägt, war der Siegelstempel ihres Vaters, mit dem er Verträge beglaubigte. Die Kindheit ist glücklich; manchmal sehnt Liora sich nach einer Ausbildung in der großen Stadt.
+- **Drakonisches Erbe** – In Lioras Blutlinie liegt drakonische Magie, die vor der Entführung ihrer Eltern noch nicht offen hervorgetreten ist. Die Familie weiß davon und lebt zurückgezogen, weil ein solches Erbe in der streng kontrollierten Magie-Ordnung des Empire besser verborgen bleibt. Durch einen unglücklichen Zufall erfährt die Assembly davon.
+- **Entführung** – [Vollstrucker](fraktionen/Volstrucker.md) dringen in das Haus ein. Der Vater, offenbar vorbereitet, versteckt Liora in einem Hohlraum unter den Dielen und schiebt eine schwere Truhe darüber. Im Verhör behauptet er, sie habe einen Tagesmarsch Vorsprung. Der Anführer lacht: „Wenn wir nicht deine Tochter bekommen, dann nehmen wir halt dich und deine Frau mit, alter Mann. Auch in eurem Blut kann ich die Magie spüren, die wir so dringend benötigen.“ Nach einem kurzen Kampf hört Liora, wie Körper über den Boden geschleift werden, und eine Meldung: „Subjekte der Kategorie DB gesichert. Verladung bestätigt. Lighttrapper wird erfreut sein, auch wenn wir das Mädchen nicht bekommen haben.“ Den Namen [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) hat Liora also seit jener Nacht im Ohr.
+- **Erwachen des Erbes** – Stunden später, in der Nacht, blockiert die Truhe den Ausgang. Nach vergeblichen Versuchen umklammert Liora das Medaillon; das Metall wird warm, und ihre drakonische Magie erwacht. Mit dieser Kraft wirft sie die Truhe um und hebt die Dielen an.
 - **[Quorras](npcs/Vaeril-Quorra.md) erste Spur** – Beim Packen findet Liora einen verkohlten Zettel mit Quorras Unterschrift und einem stilisierten Augensiegel.
 - **[Zadash](orte/Zadash.md)** – Liora flieht nach Zadash und arbeitet dort als Schreiberin. Dabei lernt sie die Verwaltungs- und Archivstrukturen kennen, die sie später für ihre Nachforschungen nutzt.
-- **Halls of Erudition** – Liora verschafft sich bewusst eine unauffällige Position innerhalb der Halls und nutzt ihre Arbeit, um Informationen über die [Assembly](fraktionen/Cerberus-Assembly.md), ihre Eltern und Quorra zu sammeln.
+- **Halls of Erudition** – Liora verschafft sich bewusst eine unauffällige Position innerhalb der Halls und nutzt ihre Arbeit, um Informationen über die [Assembly](fraktionen/Cerberus-Assembly.md), ihre Eltern und Quorra zu sammeln. Sie lernt Dienstpläne der Wächter, Sigil-Sequenzen der Türen und Codewörter der Verwaltung und erhält schließlich Zugang zu den „Transkriptions-Kerkern“, den Archiven für beschädigte Dokumente. Dort findet sie den Abschlussbericht zu DB-X-1-2 und daraus auch, dass Quorra aus einem versiegelten Flügel der Halls arbeitet.
+
+Quelle der Ergänzungen: Original-Backstory, dem DM am 21.12.2026 vorgelegt.
 
 # Bereits geschehen in der Kampagne
 

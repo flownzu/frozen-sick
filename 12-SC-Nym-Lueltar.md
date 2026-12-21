@@ -21,11 +21,14 @@ Nym entwickelte früh eine starke Neugier auf alte Artefakte, geheime Informatio
 
 # Vorgeschichte vor Kampagnenstart
 
-- **Mischherkunft** – Nym ist das Kind einer drowischen Luxon-Gläubigen und eines menschlichen Spions aus dem [Dwendalian Empire](fraktionen/Dwendalian-Empire.md).
-- **Fehlende Erinnerung** – Nym besitzt keine Erinnerungen an ein früheres Leben und kann sich deshalb nicht selbstverständlich in die Luxon-geprägte Vorstellung von Wiederkehr einordnen.
+- **Mischherkunft** – Nym ist das Kind einer drowischen Luxon-Gläubigen und eines menschlichen Spions aus dem [Dwendalian Empire](fraktionen/Dwendalian-Empire.md). Seine Geburt wurde geheim gehalten, weil Mischblut in vielen Kreisen der Dynastie als unrein gilt und seine Abstammung politisch gefährlich ist. Was aus seinen Eltern wurde, ist offen.
+- **Fehlende Erinnerung** – Nym besitzt keine Erinnerungen an ein früheres Leben und kann sich deshalb nicht selbstverständlich in die Luxon-geprägte Vorstellung von Wiederkehr einordnen. Als „Gesegneter“ galt er nie; das galt als bedeutungslos oder sogar unheilvoll.
 - **Suche nach Antworten** – Nym beschäftigt sich aktiv mit alten Artefakten, verborgenen Informationen und Fragen zu seiner eigenen Herkunft.
-- **Eiselcross-Expedition** – Nym wird Teil einer Forschungsdelegation nach [Eiselcross](orte/Eiselcross.md).
-- **Verrat durch [Nasim Wisetree](npcs/Nasim-Wisetree.md)** – Nasim liefert die Mission an die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aus; Nym gerät dadurch in deren Gewalt.
+- **Ein kleiner Name** – Mit Charme und Hartnäckigkeit verschafft Nym sich in bestimmten Kreisen einen Namen. Einem Mitglied der [Cobalt Soul](fraktionen/Cobalt-Soul.md) entlockt er Informationen über alte Artefakte, die in Eiselcross vermutet werden; die Cobalt Soul vermutet im Eis von Foren ein Artefakt aus der Zeit vor der Calamity. Wer der Informant war, ist offen.
+- **Eiselcross-Expedition** – Dadurch wird Nym Teil einer Delegation nach [Eiselcross](orte/Eiselcross.md), offiziell zur wissenschaftlichen Erkundung von Ruinen und gefrorenen Anomalien, tatsächlich mit dem Auftrag, der Spur nachzugehen und Funde nach Rosohna zu bringen.
+- **Verrat durch [Nasim Wisetree](npcs/Nasim-Wisetree.md)** – Nasim liefert die Mission an die [Cerberus Assembly](fraktionen/Cerberus-Assembly.md) aus; Nym gerät dadurch in deren Gewalt. In seiner Backstory endet es mit einem Massaker kurz vor Palebank: Nym wehrt sich noch, bis Nasim ihm von hinten einen Dolch in den Rücken stößt und er tot vom Schiff fällt. Er kommt am Strand ohne Erinnerungen zu sich und fühlt sich seltsam leer.
+
+Quelle der Ergänzungen: Original-Backstory, dem DM am 21.12.2026 vorgelegt.
 - **Kein Volstrucker** – Nym war nie [Volstrucker](fraktionen/Volstrucker.md). Seine Verbindung zu ihnen ist Nasim, sein Mörder. Der Hintergrund „Volstrucker Agent“ auf seinem Bogen in Foundry und D&D Beyond ist nur Regelwerk und sagt nichts über seine Vergangenheit (DM, 20.12.2026).
 
 # Bereits geschehen in der Kampagne
