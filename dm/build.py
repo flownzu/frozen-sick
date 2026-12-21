@@ -3,7 +3,7 @@
 # so the relative links between dossiers keep working, generates the dashboard (index.md),
 # the session overview, the idea board and folder indexes, and writes the Zensical config with the navigation.
 # Reads nothing it writes back: the knowledge base stays the only source.
-import json, os, pathlib, re, shutil, subprocess, sys
+import hashlib, json, os, pathlib, re, shutil, subprocess, sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -537,6 +537,10 @@ def build_nav(sess, used):
 
 def write_config(nav):
     tmpl = (DM / "mkdocs.base.yml").read_text(encoding="utf-8")
+    # Cache busting: each own asset gets ?v=<content hash>, so browsers fetch it again after a change
+    for f in sorted((DM / "assets").glob("*.*")):
+        digest = hashlib.sha1(f.read_bytes()).hexdigest()[:10]
+        tmpl = tmpl.replace(f"dm-assets/{f.name}\n", f"dm-assets/{f.name}?v={digest}\n")
     # JSON is valid YAML: the nav goes in as one flow sequence.
     (BUILD / "mkdocs.yml").write_text(tmpl + "\nnav: " + json.dumps(nav, ensure_ascii=False) + "\n", encoding="utf-8")
 
