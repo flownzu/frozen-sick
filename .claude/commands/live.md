@@ -11,7 +11,7 @@ Aktive Szene, falls angegeben: $ARGUMENTS
 
 **Modell.** Der Live-Betrieb ist für Sonnet gedacht. Läufst du auf einem anderen Modell, schreib unter die Startzeile einen kurzen Hinweis: welches Modell gerade aktiv ist und dass ich mit `/model sonnet` umschalten kann. Danach machst du normal weiter; nicht blockieren und nicht nachfragen.
 
-**Lifecycle.** Setze ihn **nicht** beim Start auf `PLAYED`, sondern erst mit der ersten echten Mitschrift — also wenn tatsächlich etwas am Tisch passiert ist, das du notierst. Ein aufgerufener Command ist kein gespieltes Spiel; eine Session, die doch nicht zustande kommt, darf nicht als `PLAYED` zurückbleiben.
+**Lifecycle.** Während des Abends bleibt der Status, wie er ist. `PLAYED` wird erst nach der Session gesetzt (Abschnitt 7 und 14), und nur, wenn tatsächlich gespielt und mitgeschrieben wurde. Kommt die Session nicht zustande, bleibt sie auf `PREP`.
 
 **Dann, für den Rest des Abends:**
 

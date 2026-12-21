@@ -1,3 +1,6 @@
 {
-  "promptSuggestionEnabled": false
+  "promptSuggestionEnabled": false,
+  "enabledPlugins": {
+    "superpowers@claude-plugins-official": false
+  }
 }
