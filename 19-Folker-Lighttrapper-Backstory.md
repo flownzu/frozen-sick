@@ -69,7 +69,7 @@ Folkers Verhältnis zu [Asmodeus](religion/Lord-of-the-Hells.md) ist ein kalkuli
 
 **DM-Wahrheit (21.12.2026):** Folkers Wappenzeichen ist ein stilisiertes Auge. Er trägt es als Tätowierung auf der Stirn. Es ist dasselbe Augensiegel, das [Liora](15-SC-Liora.md) neben [Quorras](npcs/Vaeril-Quorra.md) Unterschrift auf dem verkohlten Zettel im Kamin ihrer Eltern fand.
 
-Aussehen nach dem Porträt des DM (21.12.2026): kahler Kopf, hageres, blasses Gesicht mit tiefen Falten an Mund und Stirn, violette Augen, spitze Ohren. Er trägt einen schwarzen Mantel mit hohem Stehkragen und breitem Schulterkragen, bestickt mit goldenen und roten Ranken, vorn eine runde Fibel mit rotem Stein, dazu einen breiten Ledergürtel mit Tasche.
+Aussehen nach dem Porträt des DM (21.12.2026): kahler Kopf, hageres, blasses Gesicht mit tiefen Falten an Mund und Stirn, violette Augen. Auf dem Porträt hat er spitze Ohren; ob das zum Eintrag „Mensch“ passt, ist eine OPEN QUESTION. Er trägt einen schwarzen Mantel mit hohem Stehkragen und breitem Schulterkragen, bestickt mit goldenen und roten Ranken, vorn eine runde Fibel mit rotem Stein, dazu einen breiten Ledergürtel mit Tasche. Das Porträt liegt in Foundry im Journal „Folker Lighttrapper (DM)“.
 
 ## Auftreten am Tisch
 
