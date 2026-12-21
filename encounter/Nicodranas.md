@@ -320,6 +320,89 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Nicht gesetzt:** Nerea; ob der Agent des [Hauses Uludan](../fraktionen/Uludan-Family.md) den Pfad kennt.
 - **Herkunft:** nach „The Harpy's Passage“ (Ashworth, *The Game Master's Book of Random Encounters*, S. 226–227), adaptiert (DM, 20.12.2026).
 
+### Die Übergabe im Salzschuppen
+
+- **Bild:** Hinter dem Fischmarkt steht ein Salzschuppen, lang und niedrig, die Bretterwände weiß verkrustet. Drinnen ist es fast dunkel. Durch die Ritzen fällt Mondlicht in Streifen über Gestelle voller Stockfisch, die von der Decke hängen wie Wäsche, und über offene Bottiche mit Lake, deren Geruch in Nase und Augen beißt. Unter dem Boden gluckst Wasser: Ein Kanal läuft unter dem Schuppen hindurch zum Hafen, und durch eine Luke in den Dielen steigt die Kälte herauf. Oben unter dem Dach liegt ein Zwischenboden mit Netzen und Säcken. Draußen schlägt die Glocke vom Hafen zweimal. Dann knarrt die Tür an der Landseite, eine Laterne wird abgeblendet, und ein Mann in einem grauen Mantel tritt ein, sieht sich nicht um und geht geradewegs zu einem Pfosten in der Mitte. Er tastet nach einem losen Brett.
+- **Ablauf:** Der Salzschuppen ist der tote Briefkasten zwischen [Ostriani](../npcs/Ignazio-Ostriani.md) und dem Agenten des [Hauses Uludan](../fraktionen/Uludan-Family.md), dem Glied über Ostriani. Alle paar Nächte, zur zweiten Glocke, holt der Agent ab, was Ostrianis Schreiber hinter dem Brett hinterlegt hat, und legt seine Antwort hinein. Was die Gruppe hier tut, entscheidet sie: auflauern, beobachten und folgen, mit ihm reden oder eine Falle stellen.
+  - **Wie die Gruppe vom Schuppen erfährt** (jeder Weg reicht):
+    - *Ostriani* nennt den Ort, wenn er die Karten auf den Tisch legt ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Ostriani im Gespräch).
+    - *Der Schreiber:* Wer Ostrianis Kontor beobachtet, sieht einen Schreiber alle paar Nächte mit einer Mappe zum Fischmarkt gehen (Perception 13 aus einem Versteck, oder Teclis' Vertrauter).
+    - *Eine Nachricht des Agenten*, aus Ostrianis Kontor oder aus dem Briefkasten selbst. Sie ist chiffriert und trägt das Zeichen der [Assembly](../fraktionen/Cerberus-Assembly.md). Ort und Zeit stehen darin.
+  - **Alias Vorteil:** Alia erkennt die Chiffre ohne Probe: Mit derselben Chiffre und demselben Zeichen kam damals ihr Auftrag, [Nym](../12-SC-Nym-Lueltar.md) zu beobachten und bei Bedarf zu beseitigen ([Alia](../13-SC-Alia.md), Vorgeschichte). Sie liest jede Nachricht des Agenten mit, auch die im Briefkasten, und kennt das Zeichen, mit dem man ein Treffen außer der Reihe anfordert. Ohne sie bleibt eine Nachricht unlesbar; *Comprehend Languages* entschlüsselt keine Geheimschrift. Der Schuppen bleibt über die anderen Wege erreichbar.
+  - **Was die Gruppe dort tun kann:**
+    - *Auflauern* zur zweiten Glocke: Der Agent kommt mit Leibwächter und zwei Spähern auf den Dächern. Kampf um ihn und seine Papiere.
+    - *Beobachten und folgen:* Wer den Briefkasten nur beobachtet, kann dem Agenten zu seinem Quartier folgen (Stealth gegen die passive Perception der Späher, 16; über den Möwenpfad siehe „Der Möwenpfad“). Kein Kampf, die Clock bewegt sich nicht, und die Gruppe weiß danach, wo er wohnt und mit wem er sich trifft.
+    - *Mitlesen:* Mit Alia kann die Gruppe die Nachrichten im Briefkasten lesen und wieder zurücklegen, ohne dass jemand es merkt (Sleight of Hand 12 für das Siegel, Liora hat Calligrapher's Supplies, um ein gebrochenes Siegel nachzumachen). So erfährt sie Befehle, bevor sie ausgeführt werden, auch den Befehl zum Attentat, wenn die Clock steigt.
+    - *Reden:* Spricht die Gruppe ihn an, statt anzugreifen, flieht er zuerst. Wer ihm den Weg verstellt und ihm ein Angebot macht, bekommt eine Verhandlung: Er ist Auftragnehmer, kein Gläubiger, und wägt ab, ob er gegen sechs Bewaffnete gewinnt (siehe Verhör).
+    - *Eine Falle mit gefälschter Nachricht:* Alia fordert in der Chiffre ein Treffen außer der Reihe an, jemand ahmt Ostrianis Hand nach (Liora, Calligrapher's Supplies, Dexterity). Probe: bis 11 Der Agent kommt, aber misstrauisch, früher und mit allen Leuten / 12–16 er kommt wie verabredet / 17+ er kommt nur mit seinem Leibwächter. Ohne Fälschung, aber mit Alias Zeichen kommt er wie bei 12–16. Damit bestimmt die Gruppe die Nacht, statt auf die nächste Abholung zu warten.
+  - **Im Kampf:** Sobald der Agent die Gefahr erkennt, will er die Papiere in seiner Laterne verbrennen (eine Action) und durch die Bodenluke in den Kanal fliehen.
+  - **Verhör:** Gefasst gibt er zuerst nichts preis. Mit Druck (Intimidation 16) oder einem Handel (Persuasion 15: freies Geleit aus der Stadt) nennt er Athesias' Büro als Auftraggeber und bestätigt Lieferungen nach Rexxentrum. Folkers Namen kennt er nicht ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Kette der Ausnutzung).
+- **Zusammenstellung (gebaut am 22.12.2026, Stufe 7, sechs SC):** Die XP dienen nur der Berechnung der Schwierigkeit nach dem DMG 2024; die Kampagne steigt per Milestone auf.
+  - Budget: Low 750 × 6 = 4,500 · Moderate 1,300 × 6 = 7,800 · High 1,700 × 6 = 10,200.
+  - Agent des Hauses Uludan: Assassin (MM 2025, CR 8, 3,900 XP; AC 16, HP 97, Initiative +10, Evasion, drei Angriffe mit Poison-Schaden).
+  - Leibwächter: Tough Boss (MM 2025, CR 4, 1,100 XP; AC 16, HP 82, Pack Tactics).
+  - Zwei Späher auf den Dächern: 2 × Spy (MM 2025, CR 1, je 200 XP; AC 12, HP 27, Climb 30 ft).
+  - Summe 5,400 XP: über Low, unter Moderate. Lauert die Gruppe auf oder stellt eine Falle, hat sie den ersten Zug; kommt der Agent nur mit dem Leibwächter (Fälschung 17+), sind es 5,000 XP.
+- **Terrain:**
+  - Stockfischgestelle in Reihen: Half Cover, und wer durch sie hindurchgeht, braucht pro 5 ft das Doppelte an Bewegung.
+  - Lakebottiche: Wer hineingestoßen wird, ist bis zum Ende seines nächsten Zuges Blinded (Lake in den Augen).
+  - Bodenluke zum Kanal: der Fluchtweg des Agenten. Wer ihm nachspringt, landet in 5 ft tiefem Wasser unter dem Schuppen, dunkel, 40 ft bis zum Hafenbecken.
+  - Zwischenboden: 10 ft hoch, Leiter an der Seeseite. Von oben aus Advantage auf Fernangriffe gegen Ziele zwischen den Gestellen.
+- **Skalierung:** Für eine stärkere Gruppe ein zweiter Tough Boss an der Landtür (+1,100 XP, 6,500 XP). Schwächer: die Späher weglassen.
+- **Schnipsel:**
+  - Agent, als er die Falle erkennt, ruhig: „Ostriani schreibt nicht so ordentlich. Wer seid ihr?“
+  - Agent, wenn man ihm den Weg verstellt und redet statt angreift: „Ihr hättet schießen können. Also wollt ihr etwas. Sagt es schnell, meine Leute auf dem Dach sind weniger geduldig als ich.“
+  - Agent zum Leibwächter: „Tür. Niemand geht raus.“
+  - Agent, gefasst, nach einer Weile: „Ihr glaubt, ich weiß, wer oben sitzt. Ich weiß, wer bezahlt. Das ist nicht dasselbe.“
+  - Agent zu Alia, wenn er merkt, wer die Chiffre geschrieben hat: „Die Hand ist fremd, aber das Zeichen ist richtig. Wer hat dir das beigebracht?“
+- **Gruppe (Stand 22.12.2026):** Alia beherrscht Thieves' Cant und hat Stealth +10 mit Reliable Talent; sie kann den Schuppen vorher unbemerkt vorbereiten. Liora hat Calligrapher's Supplies (Hintergrund Scribe) und Speak with Small Beasts für die Ratten im Schuppen. Flieht der Agent, findet ihn Faith mit *Locate Creature* (vorbereitet, 1,000 ft), sobald sie ihn einmal gesehen hat. Nym (*Invisibility*) und Teclis' Vertrauter eignen sich, die Späher auf den Dächern auszumachen.
+- **Fail Forward:** Entkommt der Agent aus einem Kampf oder einer Falle, weiß er, dass sein Briefkasten verraten ist. Die Clock „Lose Enden“ steigt um ein Segment, der Schuppen wird nicht mehr benutzt, und neue Nachrichten kommen in einer anderen Chiffre. Bemerken die Späher eine Beschattung, verliert die Gruppe ihn im Hafenviertel, und er wechselt das Quartier (kein Segment, solange es nicht zum Kampf kommt). Verbrennt er die Papiere, bleibt ein angekohlter Rest mit dem Siegel von Athesias' Büro.
+- **Anknüpfung:**
+  - **Hängt an:** Die Kette [Ostriani](../npcs/Ignazio-Ostriani.md) ← [Haus Uludan](../fraktionen/Uludan-Family.md) ← [Athesias](../npcs/Athesias-Uludan.md) ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Akt VI); Alias Vergangenheit als Auftragsmörderin der Assembly.
+  - **Führt zu:** Athesias' Büro und Rexxentrum. Ein gefasster Agent kann kein Attentat mehr ausführen: Dann gilt für „Die Nacht im Kontor“ die Variante ohne ihn.
+  - **Clock:** bei einem Kampf, aus dem der Agent oder ein Späher entkommt. Beobachten, Mitlesen und eine leise Falle bewegen die Clock nicht.
+  - **Nicht gesetzt:** Name des Agenten und des Schreibers; wo der Agent wohnt; ob die Assembly dieselbe Chiffre für alle Auftragnehmer im Süden benutzt.
+- **Herkunft:** aus Alias Original-Backstory (Auftrag als verschlüsselte Nachricht mit dem Zeichen der Assembly), DM am 22.12.2026.
+
+### Die Nacht im Kontor
+
+- **Bild:** Das Kontor des Hauses Ostriani liegt still am Kai. Nur oben, im Arbeitszimmer, brennt noch Licht hinter den Läden. Unten im Schreibraum stehen die Pulte in Reihen, die Hauptbücher in Regalen bis unter die Decke, und es riecht nach Tinte, Wachs und Teer vom Hafen. Dann ein anderer Geruch: Lampenöl, scharf und süßlich. Aus dem Lagergang kommen zwei Männer mit Kannen und gießen es über die Regale, ohne Eile. Auf der Treppe nach oben steht ein Mann in einem grauen Mantel und lauscht nach oben. Neben ihm, an der Wand, lehnt jemand Hageres mit hochgekrempelten Ärmeln; auf seinen Unterarmen glänzen Narben, und schwarze Linien winden sich darüber wie ein Labyrinth. Er hält eine kleine Flamme in der hohlen Hand und hebt den Kopf, als hätte er etwas gerochen.
+- **Ablauf:** Die Clock „Lose Enden“ steht auf 4: Der Agent des [Hauses Uludan](../fraktionen/Uludan-Family.md) kommt in der Nacht, um [Ostriani](../npcs/Ignazio-Ostriani.md) zu töten und das Kontor zu verbrennen ([`CURRENT_WORK.md`](../CURRENT_WORK.md)). Mit ihm kommt ein [Vollstrucker](../fraktionen/Volstrucker.md), der Magie im Blut spüren kann. Ist die Gruppe nicht im Kontor, geschieht das Attentat ohne sie.
+  - **Der Spürer:** Sobald [Liora](../15-SC-Liora.md) in seiner Nähe einen Zauber wirkt, hält er inne. Von da an gilt ihm Liora mehr als Ostriani: Er will sie lebend und mit ihr verschwinden. Damit ändert sich das Ziel des Kampfes, und Ostriani kann überleben.
+  - **Was Liora hört:** Wirft der Vollstrucker seinen Brief ins Feuer, spricht er die Meldung halblaut mit: „Subjekt der Kategorie DB. Lebend. Nicodranas.“ Die Formel „Kategorie DB“ kennt Liora aus der Nacht, in der ihre Eltern verschleppt wurden ([Liora](../15-SC-Liora.md), Vorgeschichte). Keine Probe.
+  - **Ziele:** Ostriani schützen (sonst tritt der Fall aus der Clock ein: Ostriani tot, Kontor verbrannt, nur Olivias Brief bleibt); den Brief des Vollstruckers verhindern; das Feuer eindämmen, bevor die Bücher verbrannt sind.
+  - **Der Brief:** Volstrucker melden sich über Briefe in arkaner Tinte, die sie ins Feuer werfen ([Volstrucker](../fraktionen/Volstrucker.md)). Hat er Liora gespürt, will er als Action einen solchen Brief in eine Flamme werfen. Im brennenden Kontor fehlt es ihm nicht an Feuer. Wer ihn daran hindern will: ihn Incapacitated machen, ihm den Brief abnehmen (Sleight of Hand gegen seine Perception, oder Grapple und dann eine Action), oder jede Flamme in seiner Reichweite löschen.
+- **Zusammenstellung (gebaut am 22.12.2026, Stufe 7, sechs SC):** XP nur zur Berechnung der Schwierigkeit, wie oben.
+  - Budget: Low 4,500 · Moderate 7,800 · High 10,200.
+  - Agent des Hauses Uludan: Assassin (MM 2025, CR 8, 3,900 XP).
+  - Der Spürer: Mage (MM 2025, CR 6, 2,300 XP; AC 15, HP 81, Spell Save DC 14, *Counterspell* und *Shield* als Reaction, *Misty Step*, *Fireball*, *Fly*, *Invisibility*) mit dem Eigenbau-Trait unten.
+  - Brandstifter: Tough Boss (MM 2025, CR 4, 1,100 XP) und 4 × Tough (MM 2025, CR 1/2, je 100 XP; AC 12, HP 32, Pack Tactics).
+  - Summe 7,700 XP: knapp unter Moderate.
+  - **Ohne den Agenten** (gefasst in „Die Übergabe im Salzschuppen“): Mage, 2 × Tough Boss, 4 × Tough = 4,900 XP, knapp über Low. Den Befehl führt dann der Vollstrucker aus.
+- **Eigenbau-Trait des Spürers (ändert die CR nicht):**
+  - *Blutspur.* Wirkt innerhalb von 60 ft eine Kreatur einen Zauber, deren Magie aus ihrem Blut kommt (etwa ein Sorcerer mit Draconic Bloodline), kennt der Vollstrucker bis zum Ende seines nächsten Zuges ihre Position, auch durch Wände und *Invisibility*. Angriffe gegen sie erleiden in dieser Zeit keinen Disadvantage, weil er sie nicht sieht.
+  - *Arkaner Brief (1/Tag).* Action: Der Vollstrucker wirft einen vorbereiteten Brief in eine Flamme innerhalb von 5 ft. Der Brief verbrennt und erscheint beim Empfänger in Rexxentrum. Er braucht dafür eine freie Hand und eine offene Flamme.
+- **Terrain:**
+  - Lampenöl: Zu Beginn liegt es auf den Regalen im Schreibraum. Fängt es Feuer (jede Feuerquelle, auch Lioras *Fire Bolt*), breitet es sich jede Runde auf ein angrenzendes 10-ft-Feld aus. Wer seinen Zug im Feuer beginnt, nimmt 2d6 fire. Die Hauptbücher brennen nach drei Runden Feuer im Schreibraum.
+  - Treppe nach oben: 5 ft breit, eine Kreatur kann sie halten. Oben liegt Ostrianis Arbeitszimmer; er hat eine Armbrust und verschanzt sich.
+  - Balkon zur Kaiseite: 15 ft über dem Kai. Von dort springt der Agent, wenn es schlecht für ihn steht; der Vollstrucker nimmt *Misty Step* oder *Fly*.
+  - Wasser: Am Kai liegen Löscheimer und eine Pumpe für die Lager. Zwei Actions mit Eimern löschen ein 10-ft-Feld.
+- **Skalierung:** Für High einen zweiten Tough Boss am Lagertor (+1,100 XP, 8,800 XP). Schwächer: zwei Toughs weniger.
+- **Schnipsel:**
+  - Vollstrucker, als Liora zaubert, leise: „Da. Spürst du das nicht? Drakonisch. Und alt.“
+  - Vollstrucker zum Agenten: „Vergiss den Kaufmann. Die da nehmen wir mit.“
+  - Agent, gereizt: „Das war nicht der Auftrag.“ / Vollstrucker: „Dein Auftrag. Meiner ist älter.“
+  - Vollstrucker zu Liora, freundlich: „Du musst keine Angst haben. Wir behandeln Subjekte dieser Kategorie mit Sorgfalt.“
+  - Ostriani, oben hinter der Tür: „Wer ist da unten? Ich habe eine Armbrust, und ich habe Freunde!“
+- **Gruppe (Stand 22.12.2026):** Liora ist Draconic Sorcerer (Brass, Elemental Affinity Fire); jeder Zauber von ihr löst die Blutspur aus. Gegen den Mage helfen schnelle Angriffe vor seinem Zug, denn er hat *Counterspell* gegen Lioras größere Zauber (*Ice Storm*, *Fear*). Alia (Stealth +10, Sneak Attack, Cunning Action) und Nym sind die besten Kandidaten, den Brief zu verhindern. Das Feuer löscht man mit Eimern; *Ice Storm* löscht nichts. Ryxxars Sprengstoff ist im ölgetränkten Schreibraum gefährlich (Spielwerte offen).
+- **Fail Forward:** Kommt der Brief an, weiß die Assembly, dass ein Subjekt der Kategorie DB in Nicodranas ist. Das zahlt sich später aus, etwa in Rexxentrum, wo man auf Liora vorbereitet ist. Flieht der Vollstrucker, bleibt er ein Gegner mit Gesicht. Stirbt Ostriani, gilt der Fall aus der Clock: Olivias Brief ist der einzige Fund.
+- **Anknüpfung:**
+  - **Hängt an:** Clock „Lose Enden“ bei 4 ([`CURRENT_WORK.md`](../CURRENT_WORK.md)); [Lioras](../15-SC-Liora.md) Vorgeschichte (drakonisches Erbe, „Subjekte der Kategorie DB“).
+  - **Führt zu:** Der Agent bleibt auch nach dem Attentat das nächste Glied der Spur. Ein gefasster Vollstrucker kann über das [Shadow Network](../fraktionen/Shadow-Network.md) und die Akte „Kategorie DB“ befragt werden; was er weiß, legt der DM fest.
+  - **Clock:** steht bereits auf 4; dies ist ihr Ende.
+  - **Nicht gesetzt:** Name des Vollstruckers; warum er in Nicodranas ist (Vorschlag: Er kam mit dem eigenen Boten aus Rexxentrum, „Ein Abend im Lavish Chateau“, „Der Anleger der Herrschaften“); ob er der Anführer aus der Nacht bei Blumenthal ist (Vorschlag: nein, dieser bleibt für Rexxentrum).
+- **Herkunft:** aus Lioras Original-Backstory (der Anführer spürt Magie im Blut, „Subjekte der Kategorie DB“), DM am 22.12.2026.
+
 ## Vorzeichen
 
 ### Reif im Gefieder
