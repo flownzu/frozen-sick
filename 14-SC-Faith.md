@@ -24,9 +24,14 @@ Ihre Domäne ist die Blood Domain (laut D&D-Beyond-Bogen).
 - **Aufwachsen im Kult** – Faith wächst in einem kollektiv organisierten, infernal geprägten Kult auf, in dem Gehorsam, Funktion und ideologische Reinheit ihren Alltag bestimmen.
 - **Flügel und Sonderrolle** – Ihre Flügel machen Faith innerhalb des Kults zu einer Ausnahmeerscheinung und führen zu stärkerer Beobachtung und höheren Erwartungen.
 - **Herald of the Lord** – Faith wird darauf vorbereitet, als religiöse Repräsentantin Macht zu empfangen, Missionen zu erfüllen und das angebliche „Birthright“ des Kollektivs voranzubringen.
-- **Begegnung mit Izzy** – Auf einer Mission an der Ostküste Tal'Doreis trifft Faith die Tiefling-Cleric Izzy. Ihre Gespräche über Glaube und Selbstbestimmung bringen Faith erstmals dazu, die Lehren des Kults grundlegend infrage zu stellen.
-- **Bruch mit dem Kollektiv** – Izzy spricht offen aus, dass Faith manipuliert und als Werkzeug benutzt wurde. Faith akzeptiert die bisherige Deutung ihres Lebens nicht länger.
-- **[Matron of Ravens](religion/Raven-Queen.md)** – Nach Izzys Aufbruch wendet Faith sich an die Matron of Ravens und erhält von ihr göttliche Macht.
+- **Begegnung mit Izzy** – Auf einer Mission an der Ostküste Tal'Doreis trifft Faith die Tiefling-Cleric Izzy. Faith soll dort bei Händlern Hinweise auf eine heilige Reliquie beschaffen. Izzy ist etwa gleich alt und interessiert sich brennend für Faiths Lehren und Erziehung; daraus werden mehrere Nächte langer Gespräche über Glauben und Bestimmung. Faith findet Izzy auch körperlich anziehend.
+- **Sendesteine** – Nach der Mission bleiben beide über ein Paar Sendesteine in Kontakt. Faith versteckt ihren Stein vor dem Kollektiv. Die Gespräche weiten sich auf Izzys Glauben und das Leben außerhalb des Kults aus.
+- **Der Streit** – Izzys Ton wird mit der Zeit schärfer. Bei einem Treffen wirft sie Faith vor, ihre Familie manipuliere sie, und sagt, sie müsse sich befreien, statt eine Figur für andere zu sein. Faith will das zunächst nicht hören.
+- **Bruch mit dem Kollektiv** – Erst nach und nach erkennt Faith, dass Izzy recht hatte: Es gibt kein „Birthright“, und sie wurde für die Drecksarbeit des Kollektivs benutzt. Als sie das einsieht, ist Izzy bereits nach Wildemount aufgebrochen. Faith will ihr folgen, weiß aber nicht wie, und steht ohne Macht und allein da.
+- **[Matron of Ravens](religion/Raven-Queen.md)** – In Izzys Erzählungen über Glauben war immer wieder die Matron of Ravens vorgekommen. Faith bittet sie um Kraft für die Reise und erhält sie. Diese Macht fühlt sich anders an als das, was Izzy beschrieben hatte: wilder und körperlicher. Faith nimmt sie trotzdem vollständig an.
+- **Nach Wildemount** – Faith fragt nach einer Mitfahrt mit einem Luftschiff nach Wildemount; damit endet ihre Backstory.
+
+Quelle: Original-Backstory des Spielers, dem DM am 21.12.2026 vorgelegt.
 
 # Bereits geschehen in der Kampagne
 
