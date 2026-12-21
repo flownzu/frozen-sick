@@ -84,6 +84,8 @@
 }
 
 /* Encounter pages: filter bar, overview, one card per encounter (encounter.js, build.py) */
+/* Sprung zu einer Begegnung: unter Kopfzeile und Filterleiste landen (--enc-offset setzt encounter.js) */
+.enc-card, .enc-card h3 { scroll-margin-top: var(--enc-offset, 10rem); }
 .enc-tools {
   position: sticky; top: 2.4rem; z-index: 3;
   margin: 0 0 1em; padding: .6em .8em; border-radius: 6px;

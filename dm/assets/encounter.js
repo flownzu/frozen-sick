@@ -85,6 +85,20 @@
       });
     });
     apply();
+
+    // Sprungziele: Überschriften so tief halten, dass die klebende Filterleiste sie nicht verdeckt
+    function setOffset() {
+      var top = parseFloat(getComputedStyle(tools).top) || 0;
+      document.documentElement.style.setProperty("--enc-offset", (top + tools.offsetHeight + 16) + "px");
+    }
+    setOffset();
+    window.addEventListener("resize", setOffset);
+    // Die Karten entstehen erst nach dem Laden: den Anker aus der Adresse danach noch einmal anspringen
+    var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) {
+      var card = target.closest(".enc-card");
+      (card || target).scrollIntoView({ block: "start" });
+    }
   }
   if (window.document$) { window.document$.subscribe(setup); } else { document.addEventListener("DOMContentLoaded", setup); }
 })();
