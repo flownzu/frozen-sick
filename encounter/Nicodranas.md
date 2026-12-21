@@ -25,71 +25,131 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 
 - **Bild:** Die Hafenkneipe ist um diese Zeit halb leer. Es riecht nach verschüttetem Bier und gebratenem Fisch, und durch die offenen Fenster kommt das Kreischen der Möwen. In der hintersten Ecke sitzen drei Zwerge in guter, aber staubiger Reisekleidung, vor sich leere Krüge, die keiner nachfüllt. Einer von ihnen, mit grauem, zu Zöpfen geflochtenem Bart, trommelt mit den Fingern auf ein versiegeltes Schreiben, das er nicht aus der Hand legt. Sie reden nicht leise. Als ihr an ihnen vorbeigeht, schlägt der Graubart mit der flachen Hand auf den Tisch, dass die Krüge springen: „Sechs Tage!“
 - **Ablauf:** Gesandte der [Diarchy of Uthodurn](../fraktionen/Diarchy-of-Uthodurn.md), seit Tagen beim Marquis vorstellig und immer wieder vertröstet. Sie schimpfen laut genug, dass man zuhören kann: Die Assembly habe Syrinlya auf [Eiselcross](../orte/Eiselcross.md) besetzt, und Beschwerden liefen über die Diplomatic Union ins Leere. Uthodurn bleibt nicht proaktiv: Die Gesandten erzählen, laden aber nicht ein. Wer sich ernsthaft interessiert (Persuasion 14), bekommt einen Namen in Uthodurn.
+  - **Die drei:** Ragnvald Silberader, der Graubart, führt das Wort und hat die Geduld verloren. Eydis Stollenwart, Kartografin, hat das Lager Syrinlya mit eingemessen und kennt Leute, die dort waren. Ihr Schreiber Dvalin führt Buch über jede Abfuhr, mit Uhrzeit und Namen des Beamten.
+  - **Das versiegelte Schreiben:** Uthodurn verlangt den Abzug der Assembly aus Syrinlya und fragt nach dem Verbleib der eigenen Leute. Der Marquis nimmt es nicht an. Ein Sekretär hat ihnen geraten, es an die Diplomatic Union in Rexxentrum zu schicken. Dort liegen schon zwei Beschwerden, beide ohne Antwort.
+  - **Was die Gruppe beitragen kann:** Sie war in Syrinlya, als es schon in der Hand der Assembly war. Erzählt sie davon, stellt Eydis sofort Fragen: wie viele, welche Abzeichen, wer noch lebte. Ragnvald lässt die Krüge füllen. Die Probe für den Namen in Uthodurn entfällt dann. Dafür kennen die drei nun Leute, die auf Eiselcross waren, und Dvalin schreibt es auf, wenn ihn niemand bittet, es zu lassen.
+  - **Insight** bei Ragnvald: bis 11 er ist wütend / 12–16 er hat Angst, mit leeren Händen heimzukommen / 17+ er hat den Auftrag, bei einer weiteren Abfuhr abzureisen, und will es den anderen beiden noch nicht sagen.
+  - **Dvalins Liste** (zeigt er, wenn man sich für die Abfuhren interessiert): Am dritten Tag wurde ein Bote aus Rexxentrum an ihnen vorbei zum Marquis geführt, ohne zu warten. Er trug denselben grauen Umschlag, in dem ihre eigene Beschwerde zurückkam.
+  - **Wenn die Gruppe hilft:** Wer den dreien zu einer Audienz verhilft, etwa über Celestine Delmonte („Ein Abend im Lavish Chateau“), hat drei dankbare Zeugen dafür, dass der Marquis Post aus Rexxentrum anders behandelt als alle andere.
 - **Schnipsel:**
   - „Sechs Tage. Sechs Tage warten wir, um einem Mann ein Schreiben zu geben, der es nicht lesen will.“
   - „Die Assembly gräbt in unserem Eis. Und hier zuckt man mit den Schultern, weil es weit weg ist.“
   - Wenn die Gruppe fragt: „Ihr interessiert euch für Eiselcross? Dann seid ihr die Ersten in dieser Stadt.“
+  - Eydis: „Ich habe die Karte von Syrinlya gezeichnet. Jede Hütte. Jetzt soll ich beweisen, dass es uns gehört.“
+  - Dvalin, blätternd: „Vierter Tag, zweite Stunde nach Mittag. Der Marquis ist unpässlich. Fünfter Tag: Der Marquis ist ausgeritten. Er ist also genesen.“
+  - Ragnvald, wenn die Gruppe von Syrinlya erzählt: „Ihr wart dort? … Wirt! Vier Krüge. Nein, zehn. Und Ruhe.“
+  - Ragnvald, beim Abschied: „Ich lade niemanden ein. Ich sage nur, dass in Uthodurn zugehört wird. Das ist mehr, als ich von hier sagen kann.“
+- **Gruppe (Stand 22.12.2026):** Die Gruppe hat das besetzte Syrinlya selbst gesehen, [Teclis](../16-SC-Teclis-Aenerion.md) stieß dort zu ihr. [Alia](../13-SC-Alia.md) hat dort The Buyer die Phiolen übergeben und kann nach dieser Person fragen. Persuasion: Nym +7, Liora +6. Insight: Faith und Alia je +7, Alia durch Reliable Talent mindestens 17.
 - **Anknüpfung:**
   - **Hängt an:** Uthodurn ist ein Gegenspieler der [Assembly](../fraktionen/Cerberus-Assembly.md), weil sie auf [Eiselcross](../orte/Eiselcross.md) Syrinlya besetzt hat, aber nicht proaktiv (DM, 14.12.2026, [`CURRENT_WORK.md`](../CURRENT_WORK.md), Akt VI). Diese Begegnung ist der dort vorgesehene Gerüchte-Anker.
   - **Führt zu:** Ein Name in [Uthodurn](../orte/Uthodurn.md) und damit die [Diarchy](../fraktionen/Diarchy-of-Uthodurn.md) als möglicher Verbündeter; [The Buyer](../npcs/The-Buyer.md), dem Alia das Heilmittel übergab. Dass die Beschwerden über die Diplomatic Union ins Leere laufen, zeigt auf [Athesias](../npcs/Athesias-Uludan.md).
-  - **Nicht gesetzt:** der Name, den die Gesandten nennen.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** der Name, den die Gesandten nennen; Ragnvald, Eydis und Dvalin; ob sie etwas über The Buyer wissen; was in Dvalins Liste über den Boten steht.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Werber der Revelry
 
 - **Bild:** Am Ende des Kais, wo die Fischerboote liegen, lehnt ein Mann an einem Poller, als gehöre er ihm. Sein Mantel ist zu schön für den Hafen, dunkelgrün mit Messingknöpfen, und als er lächelt, blitzen zwei goldene Zähne. Er mustert jeden, der vorbeikommt, von den Stiefeln bis zum Hut, als schätze er den Preis. Bei euch bleibt sein Blick hängen, länger als bei den anderen: an euren Waffen, an euren Händen. Dann stößt er sich vom Poller ab und kommt auf euch zu, die Daumen im Gürtel. „Ihr seht aus wie Leute, die sich langweilen.“
 - **Ablauf:** Ein Werber der [Revelry](../fraktionen/The-Revelry.md). Der Krieg ist für Piraten ein Geschäft: Schiffe des Empire laufen über Concord-Häfen, und er sucht Leute, die mit Magie oder Klingen umgehen können, für eine „private Unternehmung“ gegen Frachter des Empire. Er bietet einen Anteil und Schutz in [Darktow](../orte/Darktow-Isle.md). Er weiß, welche Schiffe gerade für das Empire fahren, und verkauft das Wissen, wenn er nicht anwirbt.
+  - **Der Mann:** Corrado „Haibiss“ Brissac. Er arbeitet auf Anteil und wird nur bezahlt, wenn die Angeworbenen wirklich an Bord gehen. Darum redet er schnell und bietet zu früh zu viel.
+  - **Das Angebot:** Drei Tage auf See, ein Frachter mit Sattelzeug und Korn für das Empire, zwei Anteile pro Kopf. Der Mannschaft des Frachters soll nichts geschehen, „wenn sie vernünftig ist“. Wer nachfragt, wie oft sie vernünftig ist, bekommt keine Antwort.
+  - **Was er verkauft:** Für 15 Gold (Persuasion 13: für 5) nennt er drei Schiffe, die derzeit für das Empire laden, mit Liegeplatz und Tag des Auslaufens. Nach Ostriani gefragt, wird er vorsichtig: Dessen Schiffe rühre die Revelry nicht an, seit eines unter fremder Flagge mit Magiern an Bord unterwegs war. Mehr weiß er nicht.
+  - **Insight:** bis 11 ein Aufschneider / 12–16 er sieht alle paar Sätze zum Ende des Kais, wo die Wache steht / 17+ ihm fehlen Leute, weil die letzte Fahrt schlecht ausging, und er sagt es nur, wenn man ihn darauf anspricht.
+  - **Unterbrechung:** Während des Gesprächs kommen zwei Zhelezo den Kai herunter. Corrado hakt sich beim Nächstbesten unter und redet laut über Fischpreise. Spielt die Gruppe mit (Deception 12), gehen die Wachen vorbei, und er schuldet ihr eine Auskunft. Lässt sie ihn stehen, springt er in ein Boot und ist weg. Liefert sie ihn aus, muss sie eine Aussage mit Namen machen.
+  - **Eine Passage:** Wer nur ein Schiff nach Norden sucht, dem nennt er einen Preis (40 Gold pro Kopf) und eine Bedingung: Paloma will die Leute vorher sehen. Das führt zu „Die Hafenregatta“.
 - **Schnipsel:**
   - „Ehrliche Arbeit, unehrliche Kundschaft. Die beste Mischung.“
   - „Das Empire hat kein Meer, also borgt es sich unseres. Ich finde, es sollte dafür zahlen.“
   - Wenn man ablehnt: „Schade. Wenn ihr's euch anders überlegt, fragt nach Kapitänin Paloma Sturmlicht. Aber nicht zu laut.“
+  - „Zwei Anteile. Für jeden. Ich habe noch nie jemandem zwei Anteile angeboten. Heute.“
+  - Nach Ostriani gefragt, ohne Lächeln: „Von dem lassen wir die Finger. Eine Flagge kann man wechseln. Aber wer Magier im Laderaum hat, der transportiert keinen Wein.“
+  - Als die Wachen kommen, plötzlich laut: „Sardinen! Zu dem Preis! Ich bitte Euch!“
+  - Zu [Ryxxar](../18-SC-Ryxxar.md): „Du riechst nach Pulver, Freund. Das ist ein Kompliment. Wir zahlen gut für Leute, die danach riechen und noch alle Finger haben.“
+- **Gruppe (Stand 22.12.2026):** Nym (Persuasion und Deception +7) verhandelt am besten. Alia kommt mit Reliable Talent auf Insight mindestens 17 und bemerkt immer, dass ihm Leute fehlen. *Zone of Truth* (Faith, vorbereitet) würde wirken, macht aber mitten am Kai Aufsehen.
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden der Hauptspur. Der Krieg macht die [Revelry](../fraktionen/The-Revelry.md) reich, und die Gruppe sucht Wege über das Meer, die an Hafenmeisterei und Zhelezo vorbeiführen.
   - **Führt zu:** Eine Passage nach [Eiselcross](../orte/Eiselcross.md) außerhalb offizieller Wege; Wissen, welche Schiffe gerade für das Empire fahren; Kapitänin Paloma Sturmlicht in „Die Hafenregatta“; [Darktow](../orte/Darktow-Isle.md).
-  - **Nicht gesetzt:** Paloma Sturmlicht und der Werber sind Vorschläge.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Clock:** wenn die Gruppe ihn der Zhelezo ausliefert und dabei Namen nennt.
+  - **Nicht gesetzt:** Paloma Sturmlicht und der Werber sind Vorschläge; was die Revelry über Ostrianis Schiff wirklich weiß.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Der Uk'otoa-Flüsterer
 
 - **Bild:** Abends wird es am Fischersteg still. Die Boote sind vertäut, die Netze hängen zum Trocknen, und das Wasser schlägt leise gegen die Pfähle. Ganz am Ende des Stegs sitzt ein alter Seemann mit nackten Füßen über dem Wasser. Seine Arme sind voller verblasster Tätowierungen: Wellen, und dazwischen immer wieder ein einzelnes, offenes Auge. Er murmelt aufs Meer hinaus, immer dieselben paar Worte, wie ein Gebet oder ein Lied ohne Melodie. Als eure Schritte auf den Planken zu hören sind, verstummt er und dreht sich nicht um. „Setzt euch, wenn ihr wollt. Sie hört ohnehin zu.“
 - **Ablauf:** Er erzählt jedem, der sich setzt, von der Stimme im Meer, die wieder lauter werde. Fischer bringen weniger heim, und nachts sehe man Lichter unter Wasser vor dem Inkclaw Reef. Ein Vorzeichen, keine Auflösung. Religion 15 erkennt die Tätowierung als Zeichen von [Uk'otoa](../religion/Ukotoa.md). Insight 13: Er hat Angst, und er ist nicht verrückt.
+  - **Der Mann:** Evaristo „Teerfuß“, früher Steuermann. Er überlebte als Einziger, als sein Schiff vor vierzig Jahren am Inkclaw Reef sank. Die Augen auf seinen Armen hat er sich danach stechen lassen, eines für jeden aus der Mannschaft.
+  - **Die Muscheln:** Neben ihm liegt ein Häufchen Muscheln, und alle paar Minuten wirft er eine ins Wasser. Wer sich setzt, bekommt eine hingehalten. Wer sie wirft, bringt ihn zum Reden, ohne Probe. Wer sie einsteckt, den fragt er am Ende danach.
+  - **Zuhören:** Wer die Hand oder die Füße ins Wasser hält und still ist, macht einen Wisdom Save 12. Bei Erfolg hört man Wellen. Bei Fehlschlag hört man für einen Atemzug den eigenen Namen, tief und weit weg, und ist eine Minute lang frightened vor dem Wasser. Schaden entsteht nicht.
+  - **Religion:** bis 11 Seefahreraberglaube / 12–14 ein alter Kult der Küste / 15–18 [Uk'otoa](../religion/Ukotoa.md), der gefangene Leviathan / 19+ die Worte, die er murmelt, sind keine Bitte, sondern eine Antwort: „Noch nicht. Noch nicht. Noch nicht.“
+  - **Ein brauchbarer Hinweis:** Vom Steg aus sieht Evaristo jede Nacht, was ausläuft. Fragt man ihn nach Booten statt nach der Stimme, erzählt er von Booten ohne Laternen, die bei Ebbe nach Osten rudern und tief im Wasser liegend zurückkommen („Die Grotte bei Ebbe“).
 - **Schnipsel:**
   - „Sie ruft wieder. Nicht laut. Noch nicht laut.“
   - „Ich hab ihr einmal geantwortet, als ich jung war. Man hört nie wieder ganz auf, sie zu hören.“
   - „Wenn ihr aufs Meer fahrt, dann nicht über das Riff. Und wenn ihr singen hört, singt nicht mit.“
+  - „Sie“, sagt er, und wenn man nach Uk'otoa fragt: „Er, sie. Du hast nur ein Wort dafür, weil du es nie gehört hast.“
+  - Die Muschel hinhaltend: „Wirf. Nicht weit. Es geht nicht darum, wie weit.“
+  - Zu [Nym](../12-SC-Nym-Lueltar.md), nach einem langen Blick: „Dich ruft sie nicht. Alle ruft sie. Warum dich nicht?“
+  - Zu [Faith](../14-SC-Faith.md), beim Anblick des Rabensymbols: „Deine nimmt nur, was ohnehin fällt. Das ist anständig. Meine wartet nicht so lang.“
+- **Gruppe (Stand 22.12.2026):** Religion: Teclis +7, die übrigen höchstens +3. Insight: Faith und Alia je +7. Nym ist Hollow One und starb auf einem Schiff; das schwarze Wasser gehört zu seinen Visionen. Der Satz an ihn ist ein Angebot, keine Enthüllung, und Evaristo weiß nicht, warum es so ist. Lioras Speak with Small Beasts verrät, dass die Möwen den Steg nachts meiden.
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden der Hauptspur. Ein Vorzeichen für [Uk'otoa](../religion/Ukotoa.md), dessen Stimme an der Küste lauter wird.
   - **Führt zu:** „Etwas aus dem Wasser“ (gleiche Zeichen am Boot); die Seewege in [Auf-See](Auf-See.md) und der [Inseln](Inseln.md), dort „Der versunkene Schrein“. Interessant, falls die Gruppe übers Meer nach [Eiselcross](../orte/Eiselcross.md) will.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** Evaristo und sein Schiffbruch; warum Nym nicht gerufen wird.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Ein Kontakt des Myriad
 
 - **Bild:** Ihr sitzt in einer Garküche am Hafen, und das Essen ist besser, als der Laden aussieht. Die Tür geht auf, und ein Halbling kommt herein, rundlich, in einer Weste mit gestickten Zitronen, ein Tablett voller Gebäck auf der flachen Hand. Er grüßt den Wirt mit Namen, die Köchin mit einem Zwinkern, und dann geht er ohne zu zögern an allen freien Tischen vorbei zu eurem. Er zieht sich einen Hocker heran, setzt sich, ohne zu fragen, und schiebt jedem von euch ein Stück Mandelschnitte hin. „Nehmt. Ich bringe nie schlechte Nachrichten mit Mandelschnitten.“
 - **Ablauf:** Das [Myriad](../fraktionen/Myriad.md) hat bemerkt, dass Fremde in der Stadt sind, die sich bemühen, nicht aufzufallen. Der Halbling bietet Diskretion an: eine Unterkunft, die keiner kennt, oder das Verschwinden eines Problems. Bezahlt wird mit einem späteren Gefallen, Art offen. Er weiß nicht, wer die Gruppe ist, aber er weiß, dass sie etwas sucht. Lehnt die Gruppe ab, bleibt er freundlich und ist ab dann eine Partei, die zusieht.
+  - **Der Mann:** Poldi Mohnfeld, Zuckerbäcker mit eigenem Laden zwei Gassen weiter. Der Laden ist echt, die Mandelschnitten sind gut, und halb Nicodranas schuldet ihm etwas.
+  - **Was er weiß:** Sechs Fremde sind am 18. Fessuran aufgetaucht, die an keinem Tor und auf keinem Schiff gesehen wurden. Woher sie kommen und wen sie suchen, weiß er nicht. Er sagt offen, dass ihn das neugierig macht. Der Goblin auf dem Steckbrief ist ihm aufgefallen.
+  - **Drei Angebote,** jedes für einen Gefallen:
+    - *Ein Dach:* zwei Kammern über der Backstube, warm, mit einem zweiten Ausgang auf die Dächer („Der Möwenpfad“).
+    - *Papiere:* Eine Genehmigung der Compass Lodge auf falsche Namen, zwei Tage Wartezeit. Sie hält einer Stichprobe der Zhelezo stand, nicht aber einem Blick ins Buch der Lodge.
+    - *Ein Zettel weniger:* Der Steckbrief in der Hafenkneipe verschwindet. Das Kopfgeld selbst bleibt bestehen, und das sagt er dazu.
+  - **Der Gefallen:** Wer darauf besteht, vorher zu erfahren, worum es geht (Persuasion 15), bekommt einen festgelegten: ein Päckchen ungeöffnet mitnehmen, wenn die Gruppe die Stadt verlässt. Was darin ist und an wen es geht, legt der DM fest.
+  - **Insight:** bis 11 er ist genau so nett, wie er wirkt / 12–16 er prüft, wer in der Gruppe die Entscheidungen trifft / 17+ er ist beunruhigt, weil noch jemand anderes nach neuen Gesichtern fragt und dafür bezahlt. Das ist der Agent des [Hauses Uludan](../fraktionen/Uludan-Family.md), sofern die Clock schon mindestens ein Segment hat.
+  - **Bei Ablehnung** lässt er ein Kärtchen mit einer gemalten Zitrone liegen. Wer es später im Laden abgibt, bekommt dasselbe Angebot, dann aber für zwei Gefallen.
 - **Schnipsel:**
   - „Nehmt. Die Mandelschnitten sind die besten am Hafen. Und ich bringe nie schlechte Nachrichten mit Mandelschnitten.“
   - „Ihr seid sehr gut darin, nicht aufzufallen. Fast so gut wie wir.“
   - „Kein Gold. Nur einen Gefallen, irgendwann. Klein, versprochen. Meistens klein.“
+  - „Kein Tor. Kein Schiff. Ich habe herumgefragt, das gebe ich zu. Ihr seid sehr interessant, wisst ihr das?“
+  - Auf eine Drohung: „Ach, bitte. Ich bin Zuckerbäcker. Wenn mir was passiert, haben morgen zweihundert Leute kein Frühstück. Und die fragen dann, warum.“
+  - Zu [Ryxxar](../18-SC-Ryxxar.md): „Die Zeichnung wird dir nicht gerecht. Die Ohren, vor allem.“
+  - Beim Gehen: „Esst die Schnitten heute. Morgen sind sie trocken. Angebote auch.“
+- **Gruppe (Stand 22.12.2026):** Insight: Faith und Alia je +7, Liora +6; Alia kommt mindestens auf 17. Alia und Ryxxar haben den Hintergrund Criminal/Spy und wissen, was ein offener Gefallen beim Myriad kosten kann. Verhandeln: Nym (Persuasion +7).
 - **Anknüpfung:**
   - **Hängt an:** OPEN QUESTION „Myriad“ in [`CURRENT_WORK.md`](../CURRENT_WORK.md): Die Rolle des [Myriad](../fraktionen/Myriad.md) im Arc ist offen. Die Begegnung zeigt nur, dass jemand die Gruppe bemerkt hat.
   - **Führt zu:** Eine Unterkunft, die keiner kennt, oder ein Gefallen, der später eingefordert wird; „Die Garküche am Fischmarkt“, falls der DM sie dem Myriad zuordnet.
-  - **Nicht gesetzt:** der Halbling und was der Gefallen sein wird. Grenze: keine Verbindung zu Faiths Kult über Folkers Pakt.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Clock:** keins durch das Gespräch selbst. Nimmt die Gruppe die Papiere und fliegt damit auf, zählt das als offenes Auftreten.
+  - **Nicht gesetzt:** der Halbling Poldi Mohnfeld, was der Gefallen sein wird und was in dem Päckchen ist. Grenze: keine Verbindung zu Faiths Kult über Folkers Pakt.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Der Schreiber der Hafenmeisterei
 
 - **Bild:** Die Hafenmeisterei ist ein schmales Haus über der großen Waage, und die Treppe hinauf knarrt bei jedem Schritt. Oben ist ein einziges, enges Büro. Frachtbriefe stapeln sich bis unter die Decke, mit Bindfaden gebündelt, und es riecht nach Tinte, Staub und kaltem Tee. Hinter einem Pult, das unter Papier verschwindet, sitzt ein junger Mann mit Tintenfingern und Augenringen und schreibt, als hinge sein Leben daran. Er sieht nicht auf, als ihr eintretet. „Liegegebühren am Schalter unten. Beschwerden auch unten. Hier oben gibt's nur Arbeit.“
 - **Ablauf:** Er führt das Register der Liegeplätze und Schiffsbewegungen. Für 5–20 Gold oder einen guten Grund (Persuasion 14, Deception 15) zeigt er Einträge. Damit lässt sich klären, welche Schiffe des Hauses Ostriani wann ein- und ausgelaufen sind. Nach Ostriani zu fragen ist gefährlich: Der Schreiber erwähnt es seinem Vorgesetzten, und das läuft zum Haus Uludan.
+  - **Die Leute:** Der Schreiber heißt Lisandro Esposti. Sein Vorgesetzter, Hafenmeister Leandro Castellane, kommt selten vor Mittag. Was über Ostriani gefragt wird, meldet Castellane an das Haus Uludan. Lisandro weiß nur, dass solche Fragen „nach oben“ gehen und dass sein Vorgänger entlassen wurde, weil er eine vergessen hatte.
+  - **Unverfänglich fragen:** Wer nach allen Schiffen fragt, die in den letzten drei Monaten nach Norden fuhren, nach einem bestimmten Liegeplatz oder nach Schiffen mit einer bestimmten Ladung, bekommt dieselben Seiten zu sehen, ohne den Namen zu nennen. Dann gibt es keine Meldung und kein Segment.
+  - **Das Register lesen,** Investigation: bis 12 man findet die richtige Seite nicht / 13–16 Ein- und Ausläufe der Ostriani-Schiffe der letzten drei Monate / 17–20 dazu eine Lücke: Ein Schiff lief nach Norden aus und wurde nie als zurück eingetragen / 21+ die Seite mit der Rückkehr ist herausgeschnitten, und die Zeile davor ist mit anderer Tinte ergänzt. Ob dieses Schiff im Hafen liegt, legt der DM fest.
+  - **Insight 13** bei Lisandro: Er hat Angst vor dem Hafenmeister, nicht vor der Gruppe. **Ab 17:** Er hat die Lücke selbst bemerkt und niemandem davon erzählt.
+  - **Wenn er Vertrauen fasst** (die 17 beim Insight ansprechen, ihm eine Stunde Arbeit abnehmen oder Persuasion 16): Er führt heimlich ein zweites Heft mit allem, was im Register nachträglich geändert wurde, aus Ordnungsliebe. Er gibt es nicht her, lässt aber jemanden abschreiben.
+  - **Zeitdruck:** Zehn Minuten nach Beginn knarrt die Treppe: Castellane kommt heute früher. Wege: das Fenster zum Kran der Waage (Acrobatics 13), sich als Bittsteller ausgeben (Deception 14) oder zwischen den Frachtbriefen verschwinden (Stealth 13).
 - **Schnipsel:**
   - „Register sind öffentlich. Theoretisch. Praktisch sind sie unter dem Stapel da.“
   - Bei Bestechung: „Ich hab das nicht gesehen. Ich hab euch nicht gesehen. Ich hab heute niemanden gesehen.“
   - Bei Ostriani: „Ostriani? Das … muss ich mit dem Hafenmeister absprechen. Wartet hier.“
-- **Gruppe (Stand 19.12.2026):** Wer die Frage nicht selbst stellen will, kann ihn ablenken und die Register lesen: Investigation +7 bei Teclis, +6 bei Liora. Lioras Hintergrund als Scribe passt in ein Schreibbüro.
+  - Lisandro, wenn jemand einen Stapel richtig einsortiert: „Das … das ist die richtige Reihenfolge. Wer seid Ihr?“
+  - Lisandro, leise: „Eine Seite fehlt. Seiten fehlen nicht einfach. Ich habe die Fäden gezählt.“
+  - Castellane, in der Tür: „Das Register ist für Kapitäne. Seid ihr Kapitäne? Dann zeigt mir euer Schiff.“
+  - Castellane, nachdem die Gruppe gegangen ist: „Esposti. Wie sahen die aus? Der Reihe nach.“
+- **Gruppe (Stand 22.12.2026):** Investigation: Teclis +7, Liora +6. Lioras Hintergrund als Scribe und ihre Calligrapher's Supplies passen hierher; sie kann in kurzer Zeit abschreiben und erkennt die zweite Tinte. Alia ist mit Stealth +10 und Reliable Talent sicher aus dem Raum. Nym kann mit *Invisibility* bleiben, wenn Castellane kommt, und hört seinen letzten Satz.
 - **Anknüpfung:**
   - **Hängt an:** OPEN QUESTION „Liegt das Schiff im Hafen?“ ([`CURRENT_WORK.md`](../CURRENT_WORK.md)): Das Register zeigt, wann Schiffe des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) ein- und ausgelaufen sind, auch das Schiff, das den Beacon abtransportiert hat.
   - **Führt zu:** Ostrianis Lieferwege; Lücken im Register führen zu „Die Grotte bei Ebbe“. Wer zu offen fragt, wird über den Hafenmeister dem [Haus Uludan](../fraktionen/Uludan-Family.md) gemeldet.
   - **Clock:** wenn nach Ostriani gefragt wird.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** Lisandro Esposti, Leandro Castellane und das zweite Heft; was das Register tatsächlich zeigt. Unten an der Wachstube ist Izzys erstes Treffen geplant ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Modul Izzy); beides kann am selben Nachmittag spielen.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Ein Abend im Lavish Chateau
 
@@ -196,25 +256,50 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 
 - **Bild:** Am Kai wird ein Frachter entladen. Ein Kran aus dunklem, geteertem Holz schwenkt eine Netzladung Fässer über die Köpfe der Hafenarbeiter, und der Kranführer brüllt Kommandos, die keiner hört. Ihr geht gerade vorbei, als ein Knall wie ein Peitschenschlag über den Kai fährt. Ein Seil peitscht durch die Luft. Die Fässer sacken einen halben Meter ab und bleiben pendelnd hängen, an einem einzigen, knirschenden Strang, genau über einer Gruppe Arbeiter, die erstarrt nach oben sehen. Jemand schreit „Weg da!“, aber keiner bewegt sich.
 - **Ablauf:** Zwei Runden, bevor die Last fällt. Wege: Seil halten (Athletics 16, mehrere SC können helfen), Leute wegziehen (je eine Probe, Athletics oder Acrobatics 12), Magie (*Mage Hand* reicht nicht; *Levitate* hält eine Last bis 500 lb, *Feather Fall* schützt Menschen). Bei Fehlschlag 3d10 bludgeoning für Getroffene. Danach: Das Seil war angeschnitten.
+  - **Vor Ort:** Unter der Last stehen vier Arbeiter und ein Junge, Jaume, der Wasser verteilt. Oben in der Kabine sitzt der Kranführer Ugo und hält die Bremse mit beiden Füßen. Lässt er los, fällt alles sofort.
+  - **Runde 1:** Der Strang knirscht, zwei Fässer rutschen aus dem Netz und schlagen neben den Arbeitern auf (Dexterity Save 12 für alle im Umkreis von 10 ft, 1d10 bludgeoning). Einer der Arbeiter bekommt das Bein unter einem Fass eingeklemmt (Athletics 13 oder ein Hebel).
+  - **Runde 2:** Am Ende der Runde reißt der Strang. Der Kranarm schlägt zurück, und Ugo wird aus der Kabine geschleudert, 30 ft tief, wenn ihn niemand hält.
+  - **Zeit gewinnen:** Ein zweites Seil um das Netz und einen Poller (Fliegen oder Acrobatics 14 hinauf, dann Sleight of Hand oder Survival 12 für den Knoten) hält die Last eine weitere Runde.
+  - **Das Seil untersuchen,** Investigation: bis 11 es war alt / 12–16 drei der vier Litzen sind glatt durchtrennt, die vierte ist gerissen / 17+ der Schnitt ist mit Teer überstrichen, damit ihn morgens niemand sieht; der Teer war noch weich. Der Täter war also vor wenigen Stunden hier und kannte den Kran.
+  - **Danach:** Die Arbeiter wollen ihre Retter auf ein Bier einladen und fragen nach Namen. Ugo setzt sich auf den Boden und lacht, bis er weint. Ein Mann mit einer Frachtliste interessiert sich nur für die Fässer. Wer ihn danach fragt (Insight 13), merkt, dass er erschrickt, als vom Schnitt die Rede ist.
 - **Skalierung:** Mehr Arbeiter darunter, ein Fass mit Lampenöl, das beim Aufprall brennt.
-- **Gruppe (Stand 19.12.2026):** Athletics ist die Schwäche der Gruppe (bester Wert Faith +2). Lösungen kommen eher aus Magie: *Feather Fall* (Teclis) ist vorbereitet; *Levitate*°, *Feather Fall*° und *Enlarge*° auf den Stärksten, der das Seil hält, hätte Ryxxar nur nach Vorbereitung. Ohne Vorwarnung bleiben Teclis' *Feather Fall* und Leute wegziehen (Alia Acrobatics +10).
+- **Schnipsel:**
+  - Ugo, von oben: „Ich halt sie! Ich halt sie noch! Macht, dass ihr da wegkommt!“
+  - Arbeiter, erstarrt: „Wenn ich mich beweg, fällt's. Oder? Fällt's dann?“
+  - Jaume, danach: „Der Kran ist gestern noch geprüft worden. Von einem, den ich nicht kannte.“
+  - Der Mann mit der Frachtliste: „Drei Fässer. Wer bezahlt mir drei Fässer?“
+- **Gruppe (Stand 22.12.2026):** Athletics ist die Schwäche der Gruppe (bester Wert Faith +2). *Vortex Warp* (Teclis und Ryxxar, vorbereitet, 90 ft) holt pro Wirkung eine Person unter der Last weg. *Feather Fall* (Teclis, vorbereitet) wirkt nur auf fallende Kreaturen, rettet also Ugo, nicht aber die Leute unter den Fässern. Alia und Faith fliegen ohne Zauber hinauf, beide haben ein Seil dabei. *Web* (Ryxxar, vorbereitet) zwischen Kran und Lagerhaus kann die Fässer abfangen; der DM legt fest, wie viele. *Levitate*° hätte Ryxxar nur nach Vorbereitung.
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden. Eine Rettungsszene am Hafen, die die Gruppe sichtbar macht, und ein angeschnittenes Seil als Frage.
   - **Führt zu:** Wem die Ladung gehört, kann der DM an [Ostriani](../npcs/Ignazio-Ostriani.md), Schutzgeld wie in „Der Steg bei Flut“ oder einen Konkurrenten binden.
   - **Clock:** wenn die Gruppe sich für die Rettung feiern lässt oder ihre Namen nennt.
-  - **Nicht gesetzt:** wer das Seil angeschnitten hat.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** wer das Seil angeschnitten hat; Ugo und Jaume; wem die Fässer gehören.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Schmuggler im Lagerhaus
 
 - **Bild:** Das Lagerhaus sollte um diese Zeit leer sein. Aber durch die Ritzen im Tor fällt Laternenlicht, und drinnen hört ihr gedämpfte Stimmen und das Knarren von Kistendeckeln, die mit Brecheisen aufgestemmt werden. Durch einen Spalt seht ihr ein halbes Dutzend Gestalten zwischen hohen Stapeln. Einer hebt eine Armbrust aus dem Stroh, prüft die Sehne und legt sie zu den anderen. „Zwanzig hier, zwanzig da drüben. Die Hälfte für Norden, die Hälfte für Osten. Wer zuerst zahlt.“ Ein anderer lacht. Dann knarrt unter euren Füßen ein Brett, und drinnen wird es mit einem Schlag still.
 - **Ablauf:** Die Gruppe platzt in eine Waffenlieferung: Armbrüste und Bolzen, die an beide Kriegsparteien gehen, je nachdem, wer zahlt. Die Schmuggler wollen keine Zeugen, aber lieber einen Deal als Tote. Wege: Kampf, Deal (Persuasion 15; Schweigen gegen Information, etwa wer im Hafen was für wen verschifft), Rückzug.
+  - **Die Leute:** Séverine Brissac führt die Gruppe, eine frühere Zahlmeisterin der Flotte des Concord, die rechnet, bevor sie zieht. Der Mann mit der Armbrust ist ihr Bruder Tancredi, der es umgekehrt hält.
+  - **Vor dem Knarren:** Wer die Tür rechtzeitig bemerkt (Stealth 14 der Gruppe), kann eine Minute lauschen: Zwanzig Armbrüste sollen als „Wolle“ mit Fuhrwerken nach Norden, zwanzig mit einem Boot nach Osten. Der Käufer im Norden hat angezahlt, der im Osten noch nicht.
+  - **Ablauf der Entdeckung:** Eine Runde lang tut niemand etwas. Séverine hebt die Hand, Tancredi zielt auf die Tür. Wer zuerst spricht, bestimmt, wie es weitergeht. Wer die Waffe zieht, beginnt den Kampf.
+  - **Der Deal:** Persuasion 15 (12, wenn die Gruppe glaubhaft macht, dass auch sie nicht gesehen werden will). Séverine bietet eine Antwort auf eine Frage nach dem Hafen. Mögliche Antworten: welche Häuser nachts unverzollt löschen, darunter Ostriani an der Flusstreppe; wer den Illusionisten der Schmuggler bezahlt („Die Grotte bei Ebbe“); welcher Wachmann nimmt.
+  - **Insight** bei Séverine: bis 11 kalt und ruhig / 12–16 sie hat mehr Angst vor ihrem Bruder als vor der Gruppe / 17+ sie will aus dem Geschäft heraus und braucht dafür nur noch diese Lieferung.
+  - **Was mit den Waffen geschieht,** entscheidet die Gruppe: liegen lassen, unbrauchbar machen (alle Sehnen durchschneiden kostet zehn Minuten), eine der beiden Lieferungen aufhalten oder der [Zhelezo](../fraktionen/Zhelezo.md) einen Hinweis geben. Hält sie nur eine Lieferung auf, bekommt nur die andere Seite ihre Armbrüste.
+  - **Im Kampf:** Die Schmuggler schießen von den Kistenstapeln (10 ft hoch, Half Cover). Ein Stapel lässt sich umstoßen (Athletics 14: Dexterity Save 13 für alle in 10 ft, 2d6 bludgeoning und prone). Das Stroh in den Kisten brennt sofort. Fällt Séverine, fliehen die übrigen. Fällt Tancredi, ergibt sie sich.
 - **Skalierung:** Bandits und Thugs, ein Bandit Captain; für eine stärkere Gruppe ein angeheuerter Mage oder ein Gladiator als Leibwache.
+- **Schnipsel:**
+  - Séverine: „Sechs Leute, die nachts vor einem fremden Lagerhaus stehen. Ihr ruft die Wache auch nicht. Also reden wir.“
+  - Tancredi: „Reden. Immer reden. Die haben unsere Gesichter gesehen, Sév!“
+  - Séverine, auf den Vorwurf, beide Seiten zu beliefern: „Beide Seiten schießen auch ohne mich. Ich sorge nur dafür, dass die Rechnung aufgeht.“
+  - Séverine, beim Deal: „Eine Frage. Eine Antwort. Danach haben wir uns nie getroffen, und das meine ich wörtlich.“
+- **Gruppe (Stand 22.12.2026):** Nym verhandelt am besten (Persuasion und Deception +7, auch Intimidation +7). *Silence* (Faith, vorbereitet) verhindert, dass der Kampf draußen gehört wird. *Hold Person* (Faith und Nym) hält Tancredi auf, bevor er schießt. *Web* und *Grease* (Ryxxar) sperren die Gänge. *Fireball* (Teclis) und Lioras Feuerzauber setzen das Stroh in Brand, und ein brennendes Lagerhaus ruft das ganze Viertel herbei.
 - **Anknüpfung:**
   - **Hängt an:** Kriegshandel über den neutralen [Concord](../fraktionen/Clovis-Concord.md): Waffen gehen an beide Seiten.
   - **Führt zu:** Ein Deal bringt Wissen, wer im Hafen was für wen verschifft, und kann zu den Lagern von [Ostriani](../npcs/Ignazio-Ostriani.md) oder zu „Die Grotte bei Ebbe“ führen.
   - **Clock:** bei einem Kampf, bei dem Schmuggler entkommen.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** Séverine und Tancredi Brissac; ob Corrado Brissac („Werber der Revelry“) zur Familie gehört; wer die Käufer sind.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Shanghaien
 
@@ -222,35 +307,81 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 
   *(Für die Betroffenen, nach der Bewusstlosigkeit:)* Dunkelheit. Schaukeln. Der Geruch von Teer, nassem Holz und Bilgewasser. Ihr liegt auf rauen Planken, die Hände mit grobem Tau gebunden, und über euch schlagen Schritte auf ein Deck. Irgendwo ruft jemand: „Leinen los!“
 - **Ablauf:** Eine Pressgang heuert für ein auslaufendes Schiff an, auf ihre Art. Ein SC (oder mehrere) trinkt ein betäubtes Getränk (Constitution Save 13, bei Fehlschlag unconscious für eine Stunde; Faith kann es vorher mit *Detect Poison and Disease*° oder *Purify Food and Drink*° entdecken bzw. entschärfen, falls sie misstrauisch ist und vorbereitet hat) und wacht im Laderaum auf, während das Schiff noch im Hafen liegt oder gerade ablegt. Wege: Ausbruch und Kampf an Deck, Verhandlung mit dem Kapitän, Hilfe der übrigen Gruppe von außen.
+  - **Vorher eine Chance geben:** Wer trinkt, sagt es selbst; niemand wird ohne eigene Entscheidung betäubt. Beim Einschenken Perception oder Insight: bis 12 nichts / 13–16 der Matrose mit der Narbe trinkt aus einem anderen Krug / 17+ der Wirt sieht es ebenfalls, schaut weg und poliert weiter. Wer am Bier riecht (Nature 13 oder Alchemist's Supplies), erkennt Mohnsaft.
+  - **Die Pressgang:** Vasco, der Mann mit der Narbe, und vier Kräftige, die an der Hintertür warten. Seit Kriegsbeginn fehlen überall Matrosen, und für jeden Kopf gibt es 10 Gold. Spricht man ihn auf das Bier an, bevor jemand umfällt, versucht er es erst mit Lachen, dann mit Gehen.
+  - **An Bord:** Die „Späte Einsicht“, ein alter Dreimaster. Im Laderaum sitzen noch drei andere. Einer davon ist Horácio, sechzehn, Bäckerlehrling, der an diesem Abend sein erstes Bier getrunken hat.
+  - **Fesseln und Ausrüstung:** Tau (Sleight of Hand 13 oder Acrobatics 14, um sich zu befreien; Athletics 16, um es zu zerreißen). Waffen, Rüstung und Taschen liegen in einer Kiste in der Kapitänskajüte. Flügel sind mit festgebunden.
+  - **Die Uhr:** Beim Aufwachen liegt das Schiff noch am Kai. Nach zehn Minuten ist es los, nach dreißig Minuten außerhalb der Hafenmündung, danach muss man es zum Wenden bringen oder ein Boot stehlen.
+  - **Kapitänin Perpetua Valcorte** zahlt für Köpfe und fragt nicht, woher sie kommen. Wege mit ihr: 15 Gold pro Kopf Auslöse; Persuasion oder Intimidation 15 („ihr habt die Falschen“); oder das Argument, dass Zwangsheuer im Concord nahe an Sklaverei liegt, und die steht unter schwerer Strafe (Advantage auf die Probe). Dann lässt sie alle gehen und tut, als habe Vasco sie betrogen.
+  - **Von außen:** Der Wirt sagt nach etwas Druck (Intimidation 12 oder 5 Gold), dass Vasco für die „Späte Einsicht“ sammelt und an welchem Kai sie liegt.
 - **Skalierung:** Thugs als Pressgang, Sailors (Bandits) an Bord, der Kapitän als Bandit Captain oder Veteran; für eine stärkere Gruppe ein Bootsmann mit Zaubern.
+- **Schnipsel:**
+  - Vasco: „Auf den Krieg! Möge er lang sein und woanders!“
+  - Vasco, ertappt: „Bitter? Das ist der Hopfen. Hier an der Küste ist der … Ich muss dann auch.“
+  - Horácio, im Dunkeln: „Ist das hier ein Schiff? Ich muss um vier in der Backstube sein.“
+  - Perpetua: „Angeheuert habt ihr. Da ist euer Kreuz auf der Liste. Schönes Kreuz. Steht unter allen anderen auch.“
+  - Perpetua, wenn es kippt: „Vasco hat mir Matrosen verkauft, keine Schwierigkeiten. Runter von meinem Schiff, und nehmt den Jungen mit.“
+- **Gruppe (Stand 22.12.2026):** Constitution Save beim Einsetzen auf dem Bogen nachsehen. Fey Ancestry (Nym, Teclis, Ryxxar) hilft nicht, es ist Gift und kein Zauber. *Misty Step* (Nym, Teclis) braucht nur Worte und befreit auch gefesselt. *Locate Creature* (Faith, vorbereitet, 1.000 ft) findet Vermisste, solange das Schiff im Hafen liegt. *Detect Poison and Disease*° und *Purify Food and Drink*° sind nicht vorbereitet. Ryxxar kann mit seinen Alchemist's Supplies das Bier prüfen. Vor dem Einsetzen klären, ob die Spieler eine Szene mit Entführung und getrennter Gruppe mögen.
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden. Eine Gefahrenszene, die die Gruppe trennt.
   - **Führt zu:** Das Schiff kann eines sein, das die Gruppe ohnehin sucht, etwa eines des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) (OPEN QUESTION „Liegt das Schiff im Hafen?“, [`CURRENT_WORK.md`](../CURRENT_WORK.md)).
-  - **Nicht gesetzt:** welches Schiff es ist und wohin es fährt.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Clock:** wenn das Schiff mit sichtbarer Magie oder Feuer aufgehalten wird.
+  - **Nicht gesetzt:** welches Schiff es ist und wohin es fährt; Vasco, Perpetua Valcorte und Horácio.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Etwas aus dem Wasser
 
 - **Bild:** Es ist spät, und am Kai brennen nur noch wenige Laternen. Das Wasser ist schwarz und glatt, und die vertäuten Boote knarren leise gegeneinander. Ein alter Fischer sitzt in seinem Boot und flickt beim Licht einer Kerze ein Netz. Unter seinem Boot wird das Wasser dunkler, als zöge eine Wolke darüber, obwohl der Himmel klar ist. Dann greifen Hände mit Schwimmhäuten nach der Bordwand, zwei, drei, vier. Der Fischer schreit, das Boot kippt, und die Kerze erlischt.
 - **Ablauf:** Merrow oder Sahuagin überfallen ein Boot am Kai und zerren den Fischer ins Wasser. Kampf an der Kante: Wer ins Wasser fällt, ist im Nachteil. Danach finden sich am Boot geschnitzte Zeichen, ein Auge in einer Welle.
+  - **Der Fischer:** Damião, über siebzig, hält sich mit einer Hand am gekenterten Boot fest.
+  - **Runde für Runde:** In Runde 1 wird er unter das Boot gezogen, in Runde 2 zwanzig Fuß vom Kai weg, in Runde 3 in die Tiefe des Hafenbeckens. Danach ist er verloren, wenn ihn niemand erreicht. Die Angreifer wollen ihn lebend; sie kämpfen nur, um wegzukommen.
+  - **An der Kante:** Der Kai ist algig. Wer sich hier bewegt und kämpft, wird von unten gepackt (Athletics oder Acrobatics 13, sonst ins Wasser). Das Hafenbecken ist 20 ft tief und dunkel. Zwei Taue und ein Beiboot liegen in Reichweite.
+  - **Das Zeichen am Boot,** Religion: bis 11 eine Schnitzerei / 12–16 ein Auge in einer Welle, [Uk'otoa](../religion/Ukotoa.md) / 17+ solche Zeichen setzt man selbst, als Versprechen. Investigation 13: Die Kerben sind Jahrzehnte alt, aber das Auge in der Mitte ist frisch nachgezogen, von innen, mit Damiãos eigenem Messer.
+  - **Damiãos Geschichte** (überlebt er; Persuasion 12 oder einfach eine Decke und Geduld): Als junger Mann versprach er dem Meer „etwas“, wenn es ihn heimbrächte. Es brachte ihn heim. Vor drei Nächten wachte er auf und hatte das Messer in der Hand.
+  - **Ein Gefangener:** Wird ein Angreifer lebend gefasst, sagt er nur ein Wort, immer wieder. *Comprehend Languages* (Nym, vorbereitet) macht daraus „Schuldner“.
+  - **Danach:** Am Morgen fehlen an zwei weiteren Booten die Besitzer. Damião will nie wieder aufs Wasser und weiß nicht, wohin. Wer ihm hilft, die Kerben zu verbrennen, hat einen Freund am Kai, der alle Fischer kennt.
 - **Skalierung:** Merrow oder Sahuagin, Anzahl nach Gruppenstärke; für eine stärkere Gruppe eine Sahuagin Priestess oder ein Hunter Shark im Hafenbecken.
+- **Schnipsel:**
+  - Damião, im Wasser: „Nicht loslassen! Bitte! Ich hab nur …“
+  - Damião, unter der Decke: „Ich war zweiundzwanzig. Da verspricht man alles.“
+  - Fischer am Morgen: „Drei Boote, drei Namen. Alles Alte. Alles welche, die mal im Sturm waren und heimgekommen sind.“
+- **Gruppe (Stand 22.12.2026):** *Vortex Warp* (Teclis und Ryxxar, vorbereitet, 90 ft) holt Damião auf den Kai zurück, solange man ihn sieht. *Hold Person* wirkt nur, wenn die Angreifer Humanoids sind (Sahuagin je nach Statblock, Merrow nicht). Alia und Faith fliegen über dem Wasser und sind dort vor dem Packen sicher. Unter Wasser taugen Alias Dolche und Kurzschwert, Feuerzauber wenig. *Water Walk*° (Faith) und *Air Bubble*° (Ryxxar) gibt es nur nach Vorbereitung.
 - **Anknüpfung:**
   - **Hängt an:** [Uk'otoa](../religion/Ukotoa.md): Am Boot finden sich danach geschnitzte Zeichen, ein Auge in einer Welle.
   - **Führt zu:** Passt nach „Der Uk'otoa-Flüsterer“; die Zeichen kehren in „Der versunkene Schrein“ ([Inseln](Inseln.md)) wieder.
   - **Clock:** wenn der Kampf viele Zeugen hat und die Gruppe Magie zeigt.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** Damião und sein Versprechen; was Uk'otoa mit den Verschleppten will.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Explosion an einem Frachter
 
 - **Bild:** Ein dumpfer Schlag, den ihr eher in den Füßen spürt als hört. Die Planken des Kais zittern, Möwen fliegen kreischend auf. Drei Liegeplätze weiter schlägt aus dem Rumpf eines Frachters eine Stichflamme, und schwarzer Rauch steigt auf, der nach Schwefel und Teer riecht. Matrosen springen über die Reling ins Wasser, einer brennt am Ärmel. Auf dem Kai rennen Leute in alle Richtungen, die einen weg, die anderen mit Eimern hin. Aus dem Wasser ruft jemand um Hilfe und geht unter.
 - **Ablauf:** Sabotage an einem Schiff, das für das Empire bestimmt ist. Erst Rettung (Leute aus dem Wasser, Feuer eindämmen), dann die Frage, wer es war: Agenten der Dynasty, die Revelry oder jemand, der die Versicherung kassiert. Weil [Ryxxar](../18-SC-Ryxxar.md) Sprengstoff trägt und am Hafen bekannt ist, fällt der Verdacht schnell auf die Gruppe, falls die Zhelezo sie dort sieht.
+  - **Das Schiff:** die „Santa Livia“ mit Korn und Sattelzeug für das Empire. Vier Leute sind im Wasser, zwei noch unter Deck. In drei Runden erreicht das Feuer den Teervorrat, dann gibt es einen zweiten, größeren Schlag (Dexterity Save 14, 4d6 fire für alle an Bord und in 15 ft auf dem Kai, halb bei Erfolg).
+  - **Retten:**
+    - Aus dem Wasser: Athletics 12 oder ein Tau; einer ist bewusstlos und sinkt (nächste Runde fällig).
+    - Unter Deck: Constitution Save 12 gegen den Rauch, dann Perception 13, um die beiden zu finden. Einer ist der Schiffsjunge, der andere hält ihn fest und will nicht ohne die Kasse gehen.
+    - Das Feuer: Eimerkette organisieren (Persuasion oder Intimidation 13), das Schiff vom Kai losmachen, damit es die Nachbarn nicht ansteckt (Athletics 14 oder die Taue kappen).
+  - **Spuren,** Investigation am Leck: bis 12 es kam von innen / 13–16 eine Ladung in einem Kornsack, mit Zündschnur, also jemand mit Zugang zur Beladung / 17+ an einem Sackrest hängt ein Frachtsiegel, das am Vortag an der großen Waage gesetzt wurde.
+  - **Das Pulver:** [Ryxxar](../18-SC-Ryxxar.md) erkennt ohne Probe, dass es gestreckt ist, billig und mit zu viel Holzkohle. So streckte es die Bande in Rexxentrum, für die er einmal gearbeitet hat (Dossier, Vorgeschichte). Er weiß damit etwas, das ihn entlastet, und kann es nicht sagen, ohne zu erklären, woher.
+  - **Der Verdacht:** Hauptfrau Vittoria Montesal von der [Zhelezo](../fraktionen/Zhelezo.md) lässt den Kai absperren und jeden durchsuchen, der nach Schwefel riecht. Wer gerettet hat, wird zuerst höflich befragt. Persuasion 14 (mit einem geretteten Matrosen als Zeugen Advantage) genügt. Findet sie Pulverbeutel, nimmt sie den Träger mit, bis jemand beweist, dass das Pulver ein anderes ist.
+  - **Wer es war,** wählt der DM:
+    - *Dynasty:* Ein Agent, der den Nachschub treffen wollte und die Leute unter Deck nicht eingeplant hatte. Er hilft selbst beim Retten (Insight 15: Ihm zittern die Hände, bevor er ins Wasser springt).
+    - *Revelry:* Die Kasse sollte im Durcheinander verschwinden. Ein Boot wartet auf der anderen Seite.
+    - *Der Eigner:* Das Korn war verschimmelt, das Schiff versichert. Er steht auf dem Kai und fragt als Erstes, ob alles verbrannt ist.
 - **Skalierung:** Ohne Kampf, oder mit Saboteuren, die sich absetzen wollen (Spies, Scouts) und die man jagen kann.
+- **Schnipsel:**
+  - Matrose, im Wasser: „Der Kleine ist noch unten! Nino ist noch unten!“
+  - Vittoria Montesal: „Ihr habt drei Leute aus dem Wasser gezogen. Dafür danke ich euch. Und jetzt die Taschen, bitte.“
+  - Vittoria, bei Ryxxars Beuteln: „Ein Goblin mit Schutzbrille und einem Sack Pulver. An einem anderen Tag würde ich lachen.“
+  - Der Eigner, zu schnell: „Alles? Ist alles verbrannt? Auch die Bücher?“
+- **Gruppe (Stand 22.12.2026):** *Vortex Warp* (Teclis und Ryxxar) holt Leute aus dem Wasser oder vom Deck. Faith und Alia fliegen, Alia hat zusätzlich Evasion gegen den zweiten Schlag. *Healing Word* (Faith und Ryxxar) hilft dem Bewusstlosen aus der Entfernung. *Absorb Elements* (Teclis und Ryxxar) dämpft das Feuer. Ryxxars Pulverbeutel gehören vor der Durchsuchung in einen Bag of Holding (Nym oder Ryxxar); fliegen Funken, legt der DM fest, was mit offen getragenem Pulver geschieht (Spielwerte offen).
 - **Anknüpfung:**
   - **Hängt an:** Sabotage an einem Schiff für das [Empire](../fraktionen/Dwendalian-Empire.md). Weil [Ryxxar](../18-SC-Ryxxar.md) Sprengstoff trägt und in Nicodranas ein Kopfgeld auf ihn steht, fällt der Verdacht schnell auf die Gruppe.
   - **Führt zu:** Agenten der [Dynasty](../fraktionen/Kryn-Dynasty.md), die [Revelry](../fraktionen/The-Revelry.md) oder ein Versicherungsbetrug; der Kontrakt mit dem Fläschchen in „Die Garküche am Fischmarkt“ ist eine verwandte Spur.
   - **Clock:** wenn die Gruppe verdächtigt wird.
-  - **Nicht gesetzt:** wer es war.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** wer es war; die „Santa Livia“, Nino und Vittoria Montesal; ob das gestreckte Pulver wirklich aus Rexxentrum stammt.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Der Steg bei Flut
 
@@ -260,13 +391,21 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Den Steg halten oder eine Brücke schlagen: Seil, Bretter, Magie.
   - Eine Panik verhindern, die mehr Leute ins Wasser drückt: Persuasion oder Intimidation 13.
   - Nach der Rettung: Die Pfähle sind nicht morsch, jemand hat sie unter Wasser angesägt. Der Steg gehört einem Händler, der seine Liegeplatzgebühr nicht an die Zhelezo gezahlt hat.
+  - **Was in den drei Runden geschieht:** In Runde 1 sackt das äußere Ende weg, sechs Leute fallen, darunter ein Vater mit einem Kind auf den Schultern. In Runde 2 reißt die Mitte, die Leute draußen sind abgeschnitten. In Runde 3 treibt das große Schiff mit der Flut gegen die Trümmer und droht, die Schwimmenden einzuklemmen (jemand muss die Leinen fangen oder die Mannschaft warnen).
+  - **Der Händler:** Renato Bellandi steht am Fuß des Stegs und zählt laut die Leute, die herauskommen. Er weiß sofort, was passiert ist, und sagt es nicht. Insight 13: Er hat Schuldgefühle. Persuasion 14 oder ein Hinweis auf die Sägeschnitte: Vor einer Woche wollten zwei Männer 30 Gold „für die Sicherheit des Stegs“.
+  - **Die Pfähle untersuchen** (unter Wasser, Investigation 13): saubere Schnitte von einer Bootsbauersäge, alle in gleicher Tiefe. Der Täter hat bei Ebbe gearbeitet und gewusst, dass heute das große Schiff kommt.
 - **Skalierung:** Ohne Kampf. Für mehr Druck: kaltes Wasser und Strömung (Athletics 14), oder etwas aus „Etwas aus dem Wasser“ ist durch die Unruhe angelockt.
-- **Gruppe (Stand 19.12.2026):** Faith und Alia fliegen, Liora und Nym haben *Fly*, Teclis *Feather Fall*. Athletics ist schwach (bester Wert Faith +2); Alia hat Acrobatics +10. Die Rettung ist für die Gruppe leicht und sehr öffentlich (*Clock*).
+- **Schnipsel:**
+  - Bellandi, zählend: „Vierzehn … fünfzehn … Wo ist die Frau mit dem roten Tuch? Da war eine Frau mit einem roten Tuch!“
+  - Vater, im Wasser: „Nehmt sie! Nicht mich, sie!“
+  - Bellandi, später: „Ich hab gesagt, dreißig Gold sind mir zu viel. Dreißig Gold.“
+- **Gruppe (Stand 22.12.2026):** Faith und Alia fliegen, Liora und Nym haben *Fly*, Teclis *Feather Fall*. *Vortex Warp* (Teclis und Ryxxar, 90 ft) holt pro Wirkung eine Person auf festen Boden. Athletics ist schwach (bester Wert Faith +2); Alia hat Acrobatics +10. Die Rettung ist für die Gruppe leicht und sehr öffentlich (*Clock*).
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden der Hauptspur. Schutzgeld im Hafen: Die Pfähle sind angesägt, der Steg gehört einem Händler, der nicht an die [Zhelezo](../fraktionen/Zhelezo.md) gezahlt hat.
   - **Führt zu:** Ein Erpresser im Hafen; der DM kann ihn an die Zhelezo, das [Myriad](../fraktionen/Myriad.md) oder an niemanden binden.
   - **Clock:** die Rettung ist sehr öffentlich, wenn die Gruppe fliegt oder zaubert.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** Renato Bellandi und wer die Pfähle angesägt hat.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Die Hafenregatta
 
@@ -275,13 +414,22 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Skill Challenge: vier Erfolge vor drei Fehlschlägen. Segel und Ruder (Athletics 13 oder Water Vehicles), Wind lesen (Survival oder Nature 13), ein Konkurrent drängt ab (Acrobatics 12 oder ein guter Spruch, Intimidation 13), die Wende um die Boje (Dexterity 14).
   - Ein Konkurrent schummelt mit einem Unterwasserseil (Perception 15 erkennt es).
   - Magie ist erlaubt, solange niemand sie sieht. Wer sichtbar zaubert, wird disqualifiziert, und Paloma lacht.
+  - **Die Gegner:** die „Frommer Wunsch“ mit drei Schwestern, die seit vier Jahren gewinnen und singen, wenn sie überholen; die „Dicke Pilar“ mit zwei Zollschreibern, die sich über den Kurs streiten; und die „Sarg“ von Gaspard, dem Schummler mit dem Unterwasserseil. Wer das Seil bemerkt, kann es kappen, Gaspard auflaufen lassen oder ihn nach dem Rennen damit erpressen.
+  - **Platzierung:** vier Erfolge ohne Fehlschlag Sieg / mit einem Fehlschlag Zweiter / mit zwei Fehlschlägen Dritter, dann kommt es auf ein Fotofinish an: eine letzte Probe Dexterity 14 oder eine gute Idee. Bei drei Fehlschlägen kentert das Boot unter Applaus.
+  - **Unterwegs eine Wahl:** An der Boje geht einer der Zollschreiber über Bord und kann nicht schwimmen. Anhalten kostet einen Erfolg. Wer anhält und verliert, bekommt Palomas Antwort trotzdem, und die Zollschreiber merken sich, wer geholfen hat.
+  - **Palomas Antwort:** Ein Schiff Ostrianis fuhr nach Norden und kam mit halber Mannschaft zurück. Ob es noch im Hafen liegt, legt der DM fest.
 - **Skalierung:** Ohne Kampf. Höhere DCs oder ein Unwetter für eine stärkere Gruppe.
+- **Schnipsel:**
+  - Paloma: „Regeln? Ankommen. Und wer zaubert, soll's so machen, dass ich lügen kann.“
+  - Die Schwestern, beim Überholen, dreistimmig: „Schööön habt ihr's hier hinten!“
+  - Gaspard, ertappt: „Welches Seil?“
+  - Paloma, nach einer Niederlage: „Verloren habt ihr mit Stil. Der Gefallen kostet trotzdem.“
 - **Gruppe (Stand 19.12.2026):** Wer fliegt, darf nicht fliegen. Athletics ist schwach; Faiths *Guidance* hilft, Teclis' *Gift of Alacrity* nicht. Unauffällige Zauber: *Minor Illusion*, *Mage Hand* (Teclis).
 - **Anknüpfung:**
   - **Hängt an:** Die Schiffe des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Modul Hafen): Paloma beantwortet eine Frage, wenn die Gruppe gewinnt.
   - **Führt zu:** Ein Gefallen bei der [Revelry](../fraktionen/The-Revelry.md), wenn die Gruppe verliert; Hinweise auf „Die Grotte bei Ebbe“.
-  - **Nicht gesetzt:** was Paloma weiß. Paloma kennt die Gruppe nur, wenn „Werber der Revelry“ gespielt wurde; sonst hat sie sie am Hafen beobachtet.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Nicht gesetzt:** die Gegner und was Paloma weiß (die Antwort oben ist ein Vorschlag). Paloma kennt die Gruppe nur, wenn „Werber der Revelry“ gespielt wurde; sonst hat sie sie am Hafen beobachtet.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Die Grotte bei Ebbe
 
@@ -410,29 +558,71 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Bild:** Es ist ein warmer Nachmittag, die Sonne brennt auf die Steine des Kais, und die Fischer haben ihre Hemden ausgezogen. Zwischen zwei Pollern liegen drei tote Möwen nebeneinander, ordentlich in einer Reihe, als hätte sie jemand hingelegt. Als ihr näher kommt, seht ihr es: In ihrem Gefieder glitzert Reif. Weiß, fein wie Zucker, und er schmilzt nicht. Ein paar Schritte weiter sitzt ein Fischer auf einer offenen Kiste, die Hand auf der Brust, und atmet, als wäre er gerannt.
 - **Ablauf:** Ein Fischer hat am Morgen eine Kiste von einem Frachter aus dem Norden geöffnet, um nachzusehen, ob Fisch darin ist; seitdem fällt ihm das Atmen schwer. Medicine 12: keine Kältekrankheit wie in Palebank, aber etwas, das nicht natürlich kalt ist. Arcana 14 an der Kiste: Reste eines Konservierungszaubers, der beim Öffnen zerbrochen ist.
   - Auflösung nach Wahl des DM: harmlos (ein Händler aus [Icehaven](../orte/Icehaven.md) kühlt seine Ware magisch) oder eine Spur nach Norden, die mit Frozen Sick oder [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) zu tun hat.
+  - **Der Fischer:** Henrique, Mitte vierzig, hat die Kiste vom Kai „gerettet“, bevor ihr Besitzer sie abholte, und schämt sich dafür. Seine Lippen sind blass, die Finger der rechten Hand steif. Die Möwen haben an der offenen Kiste gepickt, er hat sie danach nebeneinandergelegt.
+  - **Medicine:** bis 11 Unterkühlung / 12–16 kein Fieber, kein Husten, keine blauen Sporen: Das ist nicht die Seuche aus Palebank / 17+ die Kälte sitzt dort, wo er die Kiste berührt hat, und zieht den Arm hinauf. Wer Frozen Sick selbst erlebt hat, sieht ohne Probe, dass es ähnlich anfängt und anders weitergeht.
+  - **Arcana an der Kiste:** bis 13 Kältemagie / 14–17 ein Konservierungszauber, beim Öffnen zerbrochen / 18+ der Zauber sollte nicht die Ware kühlen, sondern etwas ruhig halten.
+  - **Was in der Kiste ist:** Stroh, Reif und acht gepolsterte Fächer. Sieben enthalten versiegelte Tongefäße, das achte ist leer. Die Möwen hatten nichts im Schnabel; Henrique hat das Gefäß fallen lassen und ins Hafenbecken gekehrt.
+  - **Auflösung harmlos:** In den Gefäßen ist Rogen für die Tafel der Oberstadt, mit Kälte haltbar gemacht. Der Zauber hat sich beim Zerbrechen in alles entladen, was die Kiste berührte. Henrique braucht Wärme und eine Nacht Ruhe. Am Abend kommt ein aufgeregter Händler aus Icehaven und zahlt 20 Gold für die übrigen sieben.
+  - **Auflösung nach Norden:** Die Gefäße enthalten Eisproben aus Eiselcross, auf jedem steht eine Nummer in der Schrift eines Labors. Ein Bote holt die Kiste noch am selben Abend und zählt nach. Ihm zu folgen führt zum Empfänger, den der DM festlegt. Eine ansteckende Seuche wird daraus nur, wenn der DM einen Ausbruch in Nicodranas will.
+  - **Henrique helfen:** Wärme und Medicine 13 über eine Stunde lösen die Steifheit; *Cure Wounds* lindert sie sofort, bis zum nächsten Morgen kehrt sie abgeschwächt zurück.
+- **Schnipsel:**
+  - Henrique: „Ich wollte nur wissen, ob Fisch drin ist. Es war kein Fisch drin.“
+  - Henrique, auf die Möwen deutend: „Die haben nicht mal geschrien. Die haben sich einfach hingesetzt.“
+  - Eine Marktfrau, einen Schritt zurück: „Ist das ansteckend? Sagt mir, ob das ansteckend ist!“
+  - Händler aus Icehaven, falls harmlos: „Wer hat … acht! Es waren acht! Wisst Ihr, was der Marquis für diesen Rogen zahlt?“
+- **Gruppe (Stand 22.12.2026):** [Ryxxar](../18-SC-Ryxxar.md) hatte Frozen Sick und erkennt den Unterschied am eigenen Leib; er hat *Cure Wounds* und *Identify* vorbereitet. Teclis hat Arcana +10 und kann *Detect Magic* als Ritual wirken (10 Minuten), Medicine haben er und Faith je +4. Lioras Speak with Small Beasts: Die lebenden Möwen sagen nur „kalt“ und meiden den Kai.
 - **Anknüpfung:**
   - **Hängt an:** Der Kampagnenbeginn in [Palebank](../orte/Palebank-Village.md): Die Gruppe kennt Frozen Sick und reagiert darauf anders als jeder andere am Kai.
   - **Führt zu:** Je nach Auflösung harmlos (ein Händler aus [Icehaven](../orte/Icehaven.md) kühlt seine Ware magisch) oder eine Spur nach Norden zu [Eiselcross](../orte/Eiselcross.md) und [VESTRIS](../10-Projekt-VESTRIS-Dossier.md).
-  - **Nicht gesetzt:** die Auflösung.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Clock:** wenn sich das Wort „Seuche“ am Kai verbreitet und die Zhelezo die Gruppe als Zeugen aufnimmt.
+  - **Nicht gesetzt:** die Auflösung; Henrique; der Empfänger der Kiste.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Das alte Kopfgeld
 
 - **Bild:** Die Hafenkneipe ist dunkel und niedrig, und an der Rückwand hängen Zettel über Zetteln: Schiffe, die Mannschaft suchen, verlorene Hunde, Zimmer zu vermieten, Steckbriefe. Die meisten sind alt und gelb, die Ecken eingerollt. Halb überklebt von einem Aushang für eine Fährverbindung schaut ein verblasstes Blatt hervor: die Zeichnung eines Goblins mit Schutzbrille, gut getroffen, und darunter eine Summe. Jemand hat sie durchgestrichen und mit frischer, noch glänzender Tinte eine höhere daruntergeschrieben. Der Wirt poliert ein Glas und sieht euch dabei zu, wie ihr das Blatt anseht.
 - **Ablauf:** Das Kopfgeld der Familie des Jungen aus dem Eichhörnchen-Unfall ([Ryxxar](../18-SC-Ryxxar.md)) hängt noch, und jemand hat es kürzlich erneuert. Wer fragt, erfährt vom Wirt, dass „vor ein paar Tagen“ ein Mann danach gefragt hat, ob der Goblin noch einmal gesehen wurde.
   - Kein Kampf. Ryxxar kann das Blatt abreißen (dann weiß der Wirt, wer es war) oder hängen lassen.
+  - **Der Wirt:** Fulvio „Zwieback“ Orsolini. Er merkt sich Gesichter, nicht Namen, und lügt nicht gern: Fragt ihn später jemand nach dem Goblin, sagt er, was er gesehen hat. Für 5 Gold oder eine gute Begründung (Persuasion 13) sagt er stattdessen nichts.
+  - **Den Zettel genau ansehen,** Investigation oder Perception: bis 11 Zeichnung und Summe / 12–16 das „tot oder lebendig“ ist ebenfalls frisch durchgestrichen, stehen geblieben ist nur „lebendig“ / 17+ am unteren Rand steht mit Bleistift, klein, in junger Handschrift: „Er klemmt. Bitte.“
+  - **Der Mann, der gefragt hat,** war kein Jäger. Fulvio beschreibt einen älteren Diener in guten Schuhen, der die Frage auswendig gelernt hatte und beim Hinausgehen noch einmal umkehrte: ob der Goblin gesund ausgesehen habe. Zwei Tage später kam ein zweiter mit einem Netz am Gürtel und fragte dasselbe, ohne den letzten Satz.
+  - **Ryxxar ist im Raum:** Verkleidet oder mit Kapuze fällt er nicht auf (Stealth oder Deception 12). Sonst sieht ein Hafenarbeiter vom Zettel zu ihm und wieder zurück und trinkt sehr langsam aus. Einholen, ansprechen, bezahlen (3 Gold reichen) oder gehen lassen: Geht er, wissen die Jäger am nächsten Morgen, wo sie suchen müssen („Der Möwenpfad“).
+  - **Was danach möglich ist:** Fulvio weiß, wo man sich melden soll: bei Einbruch der Dunkelheit am Brunnen in der Oberstadt, wo der Diener jeden zweiten Abend wartet. So kann die Gruppe zuerst mit dem Haushalt reden, bevor die Jäger Ryxxar finden. Der weitere Verlauf gehört ins Modul Joyburst.
+- **Schnipsel:**
+  - Fulvio: „Wer an meine Wand will, zahlt zwei Kupfer. Wer was von meiner Wand runterreißt, zahlt mir mehr.“
+  - Fulvio, über den ersten Mann: „Hat gefragt, ob er gesund aussah. Das fragt man nicht, wenn man einen hängen sehen will.“
+  - Fulvio, zu Ryxxar, ohne vom Glas aufzusehen: „Schlechtes Licht hier drin. Ich erkenne heute keinen.“
+  - Hafenarbeiter, ertappt: „Ich? Ich hab nur gelesen. Ich kann gar nicht lesen.“
+- **Gruppe (Stand 22.12.2026):** [Ryxxar](../18-SC-Ryxxar.md) hat Stealth +6 und Deception +3; *Disguise Self*° ist nicht vorbereitet, Faith kann ihm den Hat of Disguise leihen (braucht Attunement, also eine kurze Rast). Alia sieht mit Perception mindestens 17 die Bleistiftzeile immer. Ob sie Ryxxar davon erzählt, entscheidet sie.
 - **Anknüpfung:**
   - **Hängt an:** [Ryxxars](../18-SC-Ryxxar.md) Kopfgeld in Nicodranas, geplant im Modul Joyburst ([`CURRENT_WORK.md`](../CURRENT_WORK.md)). Diese Begegnung kündigt es nur an und ersetzt die Planung nicht.
   - **Führt zu:** Der Mann, der „vor ein paar Tagen“ nach dem Goblin gefragt hat; der Kontrakt in „Die Garküche am Fischmarkt“; Jäger, die in „Der Möwenpfad“ folgen können.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Clock:** wenn Ryxxar erkannt und gemeldet wird.
+  - **Nicht gesetzt:** Fulvio, der Diener und die Bleistiftzeile. Sie setzen den Vorschlag „Der Junge mit dem Arm“ ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Modul Joyburst) voraus; entfällt er, bleiben nur die erhöhte Summe und der Jäger mit dem Netz.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Ein Name an der Wand
 
 - **Bild:** Am Morgen, auf dem Weg durch das Lagerviertel, bleibt ihr an einer Ecke stehen. An der Mauer eines Lagerhauses steht in roter Farbe, mannshoch, ein einziges Wort: OSTRIANI. Ein dicker Strich geht quer hindurch. Die Farbe ist noch nicht ganz trocken, sie ist in Fäden heruntergelaufen und glänzt in der Sonne. Zwei Arbeiter mit Eimern und Bürsten schrubben daran, ohne viel auszurichten, und reden leise miteinander. Vor dem Tor des Lagerhauses stehen zwei Männer mit Knüppeln, die gestern noch nicht da waren, und sehen jeden an, der vorbeigeht.
 - **Ablauf:** Jemand anderes hat Ostriani im Visier. Die Arbeiter wissen nur, dass es heute Nacht passiert ist und dass Ostrianis Leute seitdem die Lagerhäuser bewachen. Insight 13: Die Arbeiter haben Angst, nicht vor dem Schmierer, sondern vor Ostriani.
   - Wer die Farbe untersucht (Investigation 14): Schiffsfarbe, wie sie auf den Werften benutzt wird.
+  - **Die Arbeiter:** Orfeo und Noemi, Tagelöhner, nicht Ostrianis eigene Leute. Sie bekommen den doppelten Lohn, wenn die Wand bis Mittag sauber ist, und gar keinen, wenn jemand fragt, was da stand.
+  - **Die Farbe,** Investigation: bis 13 rot, frisch / 14–17 Schiffsfarbe von den Werften, Rot für Unterwasserschiffe / 18+ dazu Tropfen im Pflaster, die in Richtung Fluss führen und an der Treppe zum Wasser enden. Dort liegt ein Pinsel, dessen Griff mit Garn umwickelt ist, wie es Seeleute tun.
+  - **Auf der Werft:** Der Farbmeister vermisst seit gestern einen Topf Rot. Für 2 Gold oder mit Persuasion 13 erinnert er sich, wer sich dort herumgetrieben hat. Die Beschreibung passt zu dem, den der DM wählt.
+  - **Wer es war,** wählt der DM:
+    - *Ein Überlebender:* ein Matrose von Ostrianis Nordfahrt, die mit halber Mannschaft zurückkam. Er will, dass jemand nach den Toten fragt, und traut sich nicht, es laut zu tun. Findet ihn die Gruppe, ist er ein Zeuge.
+    - *Izzys Hafenarbeiter:* der Mann, der die Leute ohne Ketten an Bord gehen sah ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Modul Izzy). Er hat Izzy nichts gesagt, und sie wird wütend sein.
+    - *Der Agent des Hauses Uludan:* Er will, dass alle Welt weiß, dass Ostriani Feinde hat, bevor diesem etwas zustößt. Dann ist der Mann mit dem Pinsel nur bezahlt worden und weiß nicht, von wem.
+  - **Die Männer mit den Knüppeln** halten jeden an, der länger als einen Blick stehen bleibt. Persuasion oder Deception 13 genügt zum Weitergehen. Wer hilft, die Wand zu schrubben, darf bleiben und zuhören: Ostriani war heute früh selbst hier, hat das Wort lange angesehen und nur gesagt, man solle nachsehen, ob es seiner Tochter gut gehe.
+- **Schnipsel:**
+  - Noemi, ohne aufzusehen: „Da stand nichts. Da steht auch nichts. Geht weiter, bitte.“
+  - Orfeo: „Der alte Herr hat nicht geschrien. Wenn er geschrien hätte, wäre mir wohler.“
+  - Wächter: „Gibt's hier was zu lesen?“
+  - Farbmeister: „Wer Rot klaut, will gesehen werden. Zum Verstecken nimmt man Grau.“
+- **Gruppe (Stand 22.12.2026):** Investigation: Teclis +7, Liora +6. Alia kommt mit Perception auf mindestens 17 und sieht die Tropfen im Pflaster auch so. Teclis' Vertrauter kann der Spur folgen, ohne dass die Wächter jemanden bemerken. Liora (Persuasion +6) kommt mit Eimer und Bürste am leichtesten ins Gespräch.
 - **Anknüpfung:**
   - **Hängt an:** Clock „Lose Enden“ ([`CURRENT_WORK.md`](../CURRENT_WORK.md)): Bei 4 Segmenten folgt ein Attentat auf [Ostriani](../npcs/Ignazio-Ostriani.md). Diese Begegnung zeigt, dass die Uhr läuft; einsetzen ab 2 Segmenten.
   - **Führt zu:** Die Schiffsfarbe führt auf die Werften. Ostrianis Leute bewachen seine Lager; wer jetzt mit ihm reden will, muss vorsichtiger sein.
-  - **Nicht gesetzt:** wer die Nachricht geschrieben hat.
-- **Herkunft:** Brainstorming (DM, 19.12.2026).
+  - **Clock:** wenn die Gruppe an der Wand nach Ostriani fragt oder sich mit den Wächtern anlegt.
+  - **Nicht gesetzt:** wer die Nachricht geschrieben hat; Orfeo und Noemi; Ostrianis Satz über seine Tochter.
+- **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
