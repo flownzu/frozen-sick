@@ -145,7 +145,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Castellane, nachdem die Gruppe gegangen ist: „So. Wer war das, was wollten sie, und welche Seite war aufgeschlagen? Und hör auf zu zittern, du machst Kleckse.“
 - **Gruppe (Stand 22.12.2026):** Investigation: Teclis +7, Liora +6. Lioras Hintergrund als Scribe und ihre Calligrapher's Supplies passen hierher; sie kann in kurzer Zeit abschreiben und erkennt die zweite Tinte. Alia ist mit Stealth +10 und Reliable Talent sicher aus dem Raum. Nym kann mit *Invisibility* bleiben, wenn Castellane kommt, und hört seinen letzten Satz.
 - **Anknüpfung:**
-  - **Hängt an:** OPEN QUESTION „Liegt das Schiff im Hafen?“ ([`CURRENT_WORK.md`](../CURRENT_WORK.md)): Das Register zeigt, wann Schiffe des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) ein- und ausgelaufen sind, auch das Schiff, das den Beacon abtransportiert hat.
+  - **Hängt an:** Modul „Hafen / das Schiff“ ([`CURRENT_WORK.md`](../CURRENT_WORK.md); geplant: Es liegt umbenannt in einem Dock Ostrianis): Das Register zeigt, wann Schiffe des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) ein- und ausgelaufen sind, auch das Schiff, das den Beacon abtransportiert hat.
   - **Führt zu:** Ostrianis Lieferwege; Lücken im Register führen zu „Die Grotte bei Ebbe“. Wer zu offen fragt, wird über den Hafenmeister dem [Haus Uludan](../fraktionen/Uludan-Family.md) gemeldet.
   - **Clock:** wenn nach Ostriani gefragt wird.
   - **Nicht gesetzt:** Lisandro Esposti, Leandro Castellane und das zweite Heft; was das Register tatsächlich zeigt. Unten an der Wachstube ist Izzys erstes Treffen geplant ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Modul Izzy); beides kann am selben Nachmittag spielen.
@@ -324,7 +324,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Gruppe (Stand 22.12.2026):** Constitution Save beim Einsetzen auf dem Bogen nachsehen. Fey Ancestry (Nym, Teclis, Ryxxar) hilft nicht, es ist Gift und kein Zauber. *Misty Step* (Nym, Teclis) braucht nur Worte und befreit auch gefesselt. *Locate Creature* (Faith, vorbereitet, 1.000 ft) findet Vermisste, solange das Schiff im Hafen liegt. *Detect Poison and Disease*° und *Purify Food and Drink*° sind nicht vorbereitet. Ryxxar kann mit seinen Alchemist's Supplies das Bier prüfen. Vor dem Einsetzen klären, ob die Spieler eine Szene mit Entführung und getrennter Gruppe mögen.
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden. Eine Gefahrenszene, die die Gruppe trennt.
-  - **Führt zu:** Das Schiff kann eines sein, das die Gruppe ohnehin sucht, etwa eines des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) (OPEN QUESTION „Liegt das Schiff im Hafen?“, [`CURRENT_WORK.md`](../CURRENT_WORK.md)).
+  - **Führt zu:** Das Schiff kann eines sein, das die Gruppe ohnehin sucht, etwa eines des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) (aber nicht das Schiff der Delegation, das liegt laut Planung im Dock: [`CURRENT_WORK.md`](../CURRENT_WORK.md), „Modul Hafen / das Schiff“).
   - **Clock:** wenn das Schiff mit sichtbarer Magie oder Feuer aufgehalten wird.
   - **Nicht gesetzt:** welches Schiff es ist und wohin es fährt; Vasco, Perpetua Valcorte und Horácio.
 - **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
@@ -417,7 +417,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Die Gegner:** die „Frommer Wunsch“ mit drei Schwestern, die seit vier Jahren gewinnen und singen, wenn sie überholen; die „Dicke Pilar“ mit zwei Zollschreibern, die sich über den Kurs streiten; und die „Sarg“ von Gaspard, dem Schummler mit dem Unterwasserseil. Wer das Seil bemerkt, kann es kappen, Gaspard auflaufen lassen oder ihn nach dem Rennen damit erpressen.
   - **Platzierung:** vier Erfolge ohne Fehlschlag Sieg / mit einem Fehlschlag Zweiter / mit zwei Fehlschlägen Dritter, dann kommt es auf ein Fotofinish an: eine letzte Probe Dexterity 14 oder eine gute Idee. Bei drei Fehlschlägen kentert das Boot unter Applaus.
   - **Unterwegs eine Wahl:** An der Boje geht einer der Zollschreiber über Bord und kann nicht schwimmen. Anhalten kostet einen Erfolg. Wer anhält und verliert, bekommt Palomas Antwort trotzdem, und die Zollschreiber merken sich, wer geholfen hat.
-  - **Palomas Antwort:** Ein Schiff Ostrianis fuhr nach Norden und kam mit halber Mannschaft zurück. Ob es noch im Hafen liegt, legt der DM fest.
+  - **Palomas Antwort:** Ein Schiff Ostrianis fuhr nach Norden und kam mit halber Mannschaft zurück. Geplant ist, dass es umbenannt in einem Dock Ostrianis liegt ([`CURRENT_WORK.md`](../CURRENT_WORK.md), „Modul Hafen / das Schiff“); ob Paloma das weiß, legt der DM fest.
 - **Skalierung:** Ohne Kampf. Höhere DCs oder ein Unwetter für eine stärkere Gruppe.
 - **Schnipsel:**
   - Paloma: „Raus zur Boje, rum und wieder rein. Rammen ist erlaubt, Zaubern nicht. Also lasst euch nicht erwischen, sonst muss ich so tun, als wär ich empört.“
@@ -444,7 +444,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Skalierung:** Bandits und Thugs, Ximena als Bandit Captain. Für eine stärkere Gruppe ist der Illusionist dabei (Illusionist oder Mage) oder ein Veteran als Leibwache. Vom Wasser her können Merrow aus „Etwas aus dem Wasser“ dazukommen, wenn der DM die Spur zu [Uk'otoa](../religion/Ukotoa.md) hier haben will.
 - **Gruppe (Stand 20.12.2026):** Alle sechs haben Darkvision. Alia (Perception +7 mit Reliable Talent, also mindestens 17) findet Spuren und Fallgrube sicher; Faith (+7) und Liora (+6) haben gute Chancen. Für Investigation 18 sind Teclis (+7) und Liora (+6) die Besten. Gegen die Grube hat Teclis *Feather Fall* vorbereitet; Faith und Alia fliegen, Liora und Nym haben *Fly*. *Detect Magic* hat niemand vorbereitet. Teclis kann es als Ritual aus seinem Buch wirken, braucht dafür aber 10 Minuten, und das kostet Zeit gegen die Flut. Faith trägt einen Dispelling Stone. Im Wasser hat Faith in Scale Mail Disadvantage gegen die Strömung. *Air Bubble*° (Ryxxar) und *Water Walk*° (Faith) gibt es nur nach Vorbereitung. Athletics ist schwach (bester Wert Faith +2).
 - **Anknüpfung:**
-  - **Hängt an:** OPEN QUESTION „Liegt das Schiff im Hafen?“ und die Lieferwege von [Ostriani](../npcs/Ignazio-Ostriani.md) ([`CURRENT_WORK.md`](../CURRENT_WORK.md)).
+  - **Hängt an:** Modul „Hafen / das Schiff“ und die Lieferwege von [Ostriani](../npcs/Ignazio-Ostriani.md) ([`CURRENT_WORK.md`](../CURRENT_WORK.md)).
   - **Führt zu:** Auf die Grotte stößt die Gruppe über Lücken im Register („Der Schreiber der Hafenmeisterei“), über Paloma Sturmlicht („Die Hafenregatta“) oder über einen Fischer, der bei Ebbe Boote ohne Laternen auslaufen sieht. Der Illusionist, der die falsche Wand erneuert, ist eine eigene Spur in der Stadt.
   - **Clock:** wenn es zum Kampf kommt und Schmuggler entkommen.
   - **Nicht gesetzt:** wem das Lager gehört, was darin liegt, Ximena Halbmast.

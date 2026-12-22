@@ -70,6 +70,14 @@ Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostr
 - **Modul Handelshaus Ostriani:** Aufklärung, Kontaktaufnahme über Esseks Namen oder Zeichen oder Einbruch in Kontor und Bücher. Alia (Einbruch) und Liora (Bücher) haben hier natürliche Stärken, nicht erzwingen.
   - **Encounter (vom DM am 22.12.2026 zur Planung freigegeben, nicht gesetzt):** „Die Übergabe im Salzschuppen“ in [`encounter/Nicodranas.md`](encounter/Nicodranas.md): der tote Briefkasten zwischen Ostriani und dem Agenten des Hauses Uludan; auflauern, folgen, mitlesen, reden oder eine Falle stellen. Alia kann die Chiffre des Agenten lesen.
 - **Modul Hafen / das Schiff:** das Transportschiff der Delegation (DM). Laderaum als Auslöser für Nyms Resonanzszene ([#3](https://github.com/flownzu/frozen-sick/issues/3), dort auch Alias Moment).
+  - **Ausgestaltung (vom DM am 22.12.2026 zur Planung freigegeben, nicht gesetzt):** gedacht für etwa zwei bis drei Sessions nach „Die rote Naht“, damit Faiths und Nyms Vestige nicht direkt aufeinander folgen.
+    - **Wo es liegt:** umbenannt und neu gestrichen in einem Dock Ostrianis. Es kam mit halber Mannschaft zurück, und niemand will mehr darauf fahren (passt zu Palomas Antwort und zur fehlenden Seite im Hafenregister, [`encounter/Nicodranas.md`](encounter/Nicodranas.md)).
+    - **Warum jetzt:** Der Agent des Hauses Uludan hat befohlen, es zu versenken. Ostriani zögert, weil ihm die Geschichte vom Überfall nicht geheuer ist. In dieser Nacht soll es hinausgeschleppt werden.
+    - **Laderaum:** Der Beacon stand hier tagelang, seine Resonanz steckt noch im Holz. Zu sehen sind Halterungen für den Beacon und Fesseln an der Wand. Nym erinnert sich an die Versuche und die Protokollstimmen; vor dem Mord bricht es ab. Kein schriftliches Protokoll, keine Chiffre (DM, 22.12.2026).
+    - **Die Laterne:** Nym findet sein späteres Vestige ([#6](https://github.com/flownzu/frozen-sick/issues/6)). Auf dem Schiff kann sie noch nichts, nur wird jedes Licht in ihrer Nähe schwächer und geht aus. Sie erwacht erst später, wenn Nym sich entscheidet, auch seinen Tod anzusehen.
+    - **Alia** sieht von außen, wie sich Nym während der Erinnerung verändert. Was sie tut, entscheidet ihre Spielerin oder ihr Spieler.
+    - **Druck:** Während der Erinnerung kommen die Leute, die das Schiff versenken sollen. Kampf, verstecken oder mit dem Schiff fliehen.
+    - **OPEN QUESTION:** Name des Schiffs (alt und neu); wer die Leute zum Versenken sind; was aus dem Schiff wird, wenn die Gruppe es behält.
 - **Fraktionsreaktion:** Ostriani steht über den Marquis unter dem Schutz von Athesias. Wer gegen ihn vorgeht, ruft Zhelezo und Crownsguard auf den Plan. Das Myriad kann Ostrianis Beschützer oder sein Konkurrent sein, der ihn verkauft. Yussa als möglicher neutraler Hebel.
 - **Encounter-Kandidaten** (nur wenn sie sich aus den Spuren ergeben): Zhelezo oder Crownsguard nach einem Einbruch; Kopfgeldjäger der Familie; Ostrianis Leute im Hafen.
 - **Fail Forward:** Scheitert der Zugriff auf die Bücher, bleibt Izzy mit ihren Kontakten zu den Hafenarbeitern. Wird die Gruppe enttarnt, weiß die Assembly über Athesias, dass sie in Nicodranas ist.
@@ -77,7 +85,7 @@ Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostr
 ### Vom DM entschieden (21.11.2026)
 
 - **Anreise per Teleport** mit Mitteln der Dynasty. Keine Reise-Session; die Gruppe ist schnell wieder im Geschehen. Wer teleportiert und wohin genau: offen.
-- **Das Schiff:** Ein Schiff des Hauses Ostriani hat den Beacon von Eiselcross abtransportiert; auf ihm starb die Delegation und wurde Nym ermordet. Liegt es in Nicodranas, ist sein Laderaum der Auslöser für [#3](https://github.com/flownzu/frozen-sick/issues/3).
+- **Das Schiff:** Ein Schiff des Hauses Ostriani hat den Beacon von Eiselcross abtransportiert; auf ihm starb die Delegation und wurde Nym ermordet. Es liegt in Nicodranas (Planung, 22.12.2026; siehe Modul Hafen).
 - **Die acht Überlebenden aus Graukiel** kamen über Ostrianis Schiff nach Eiselcross und schuften dort für die Assembly. Izzys Vermutung beruht auf eigenen Nachforschungen und stimmt in diesem Kern.
 - **Ostriani** kennt nicht Lighttrapper selbst, sondern nur den nächsten Mittelsmann bzw. das Ziel von Lieferungen.
 - **Kein Treffen mit Malrik in Nicodranas:** zu riskant, Malrik und besonders Dwendal sind bekannt, und Nicodranas taugt nicht als Unterschlupf. Wo sich beide verstecken, ist offen.
@@ -86,7 +94,6 @@ Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostr
 
 - **OPEN QUESTION – Rückweg:** Wie kommt die Gruppe aus Nicodranas zurück? Ilyrra Vellisar (Arkanistin der Krone) hat sie gebracht.
 - **OPEN QUESTION – Ostriani:** Wer ist er, und welcher Mittelsmann oder welches Lieferziel ist der nächste Schritt?
-- **OPEN QUESTION – Liegt das Schiff im Hafen**, oder ist es gerade auf See (etwa nach Eiselcross)?
 - **OPEN QUESTION – Versteck von Malrik und Dwendal.**
 - **OPEN QUESTION – Myriad:** Rolle im Arc, wenn überhaupt. Vorerst nicht wichtig. Grenze: Die Assembly weiß nichts von Faiths Kult; keine Verbindung über Folkers Pakt (Faith-Dossier).
 
@@ -120,7 +127,7 @@ DESIGN / PROPOSAL (Claude, 14.12.2026, nicht angenommen):
 - **Die Kette konkret** (vom DM am 14.12.2026 in dieser Länge angenommen, nicht mehr Glieder): Ostriani ← Haus Uludan in Nicodranas ([Zhafe](npcs/Zhafe-Uludan.md) als Marionette) ← [Athesias Uludan](npcs/Athesias-Uludan.md), Archmage der Diplomatic Union in Rexxentrum ← Folker, der jedem Magister einen eigenen Grund zur Mitarbeit gibt. Ostriani ist auf Handelslizenzen und den Schutz des Marquis angewiesen und glaubt, für Athesias' Büro zu fahren. Den Namen Folker hat er nie gehört. Zhafe tut aus Angst vor der Assembly, was Athesias' Büro verlangt, ohne die Fracht zu kennen. **Athesias** (vom DM angenommen, 14.12.2026): Folker benutzt ihn, gerade weil die Assembly ihm keine Geheimnisse anvertraut. Athesias stellt sein diplomatisches Netz und die Lieferwege über den Concord und hält das für Gefälligkeiten unter Magistern. Was der Beacon ist, weiß er nicht; wohin die Lieferungen in Rexxentrum gingen, weiß er. Eitel genug, um zu reagieren, wenn er erfährt, dass man ihn benutzt hat.
 - **Weiterkommen von Ostriani:** Seine Bücher oder er selbst führen auf das nächste Glied, einen Agenten des Hauses Uludan in Nicodranas, über den Aufträge, Siegel und Zahlungen laufen. Von dort zeigt die Kette nach Rexxentrum.
 - **Rexxentrum als Ziel:** Hauptstadt des Gegners im Krieg; die Gruppe gilt dort als Kryn-Agenten. Zugang über die Dwendal-Linie ([Malrik](npcs/Malrik-Dornell.md), [Dwendal](npcs/Bertrand-Dwendal.md)), die die Beweise der Gruppe braucht. Hängt an Teclis' Antwort auf Malrik.
-- **Eiselcross als eigener, freiwilliger Strang:** die acht Überlebenden aus [Graukiel](orte/Graukiel.md) (Izzy, Faith), [Uthodurn](fraktionen/Diarchy-of-Uthodurn.md), dem die Assembly Syrinlya genommen hat (Kontakt: [The Buyer](npcs/The-Buyer.md), dem Alia das Heilmittel übergab), Aeor und Nyms Dolch (#6). Diplomatische Beschwerden Uthodurns liefen über Athesias' Diplomatic Union ins Leere, ein möglicher Gerüchte-Anker (z. B. in Nicodranas, wo Uthodurns Gesandte beim Marquis vorsprechen).
+- **Eiselcross als eigener, freiwilliger Strang:** die acht Überlebenden aus [Graukiel](orte/Graukiel.md) (Izzy, Faith), [Uthodurn](fraktionen/Diarchy-of-Uthodurn.md), dem die Assembly Syrinlya genommen hat (Kontakt: [The Buyer](npcs/The-Buyer.md), dem Alia das Heilmittel übergab), Aeor (Fundort von Nyms Laterne, [#6](https://github.com/flownzu/frozen-sick/issues/6)). Diplomatische Beschwerden Uthodurns liefen über Athesias' Diplomatic Union ins Leere, ein möglicher Gerüchte-Anker (z. B. in Nicodranas, wo Uthodurns Gesandte beim Marquis vorsprechen).
 
 Offene Fragen:
 
