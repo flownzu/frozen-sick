@@ -72,6 +72,7 @@ Ein Git-Commit allein macht eine Information nicht zu Kanon – die Regeln oben 
 - Konkrete Fakten und Kausalketten statt bedeutungsschwerer Prosa.
 - Keine Meta-Kommentare darüber, warum etwas dramaturgisch „stark“ sei.
 - Operative DM-Information und Vorlesetext klar getrennt halten; Szenenbeschreibungen dürfen immersiv und sinnlich sein.
+- Vorlesetexte und NPC-Zitate klingen menschlich, nicht nach KI; was zu vermeiden ist, steht dort unter „Vorlesetexte und NPC-Zitate“.
 - Bei relevanten NPCs mehrere konkrete, situationsabhängige Gesprächsschnipsel direkt in der Szene anbieten.
 
 ## Herkunft

@@ -14,6 +14,18 @@ Arbeitsregeln, Beispiele, Lore, Plotpunkte, Figurenfakten und offene Fragen geh�
 - **Kausal statt ornamental schreiben.** Bevorzugt werden nachvollziehbare Entwicklungsketten wie „Ereignis → Reaktion → Entscheidung → Konsequenz“ statt abstrakter Charakteressays.
 - **Persönlichkeit durch Verhalten zeigen.** Wo möglich, sollen konkrete Handlungen, Entscheidungen, Beziehungen und gespielte Referenzmomente die Persönlichkeit tragen, statt sie nur mit Adjektiven oder Meta-Kommentaren zu beschreiben.
 
+### Vorlesetexte und NPC-Zitate
+
+Gilt von vornherein für jeden neuen Text am Tisch: Encounter, Session-Dokumente, Foundry-Journale (DM, 22.12.2026).
+
+- **Vorlesetexte dürfen beschreiben, sollen aber menschlich klingen.** Atmosphäre entsteht durch konkrete Beobachtungen in normaler Satzfolge, so wie ein Mensch am Tisch erzählt. Zu vermeiden sind:
+  - „Dann …“ als ständiger Umschlag („Dann hört ihr es.“)
+  - deutende Vergleiche mit „als …“ („lehnt am Poller, als gehöre er ihm“); ein Vergleich bleibt nur, wenn er wirklich etwas zeigt
+  - nachgeschobene Adjektive („stirbt, langsam und ausführlich“) und dramatische Kurzsätze („Er lebt.“)
+  - Rätselformeln („etwas, das kein Feuer ist“, „still, zu still für einen Wald“)
+  - immer derselbe Aufbau: Geruchsliste, Figur sieht nicht auf, Blick bleibt an der Gruppe hängen, Zitat
+- **NPCs reden wie Leute, jeder auf seine Art.** Wortwahl und Ton folgen aus Herkunft, Beruf, Lage und dem, was die Figur gerade will; Zwerge am Hafen sind zum Beispiel schroffer. Umgangssprache, Abbrüche und banale Details sind willkommen. Keine Aphorismen, keine Pointe am Ende jedes Satzes, keine Dreierfiguren, kein Stakkato.
+
 ### Session-Planung und Szenentexte
 
 - **Planungstext ist funktional.** Bei Events, Entwicklungen, Fraktionsreaktionen, Konsequenzen, Übergängen und möglichen Spielerentscheidungen soll die Session-Prep knapp und konkret beschreiben, **was passiert, wodurch es ausgelöst wird und welche unmittelbaren Folgen entstehen**.
