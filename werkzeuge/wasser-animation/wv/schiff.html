@@ -1,0 +1,48 @@
+<canvas id=c width=2240 height=1260></canvas><script>
+const FS=`#version 300 es
+precision highp float; uniform sampler2D W,D; uniform float ph; out vec4 o; const float P=6.2831853;
+float s(float k){return P*k*ph;}
+float swell(vec2 p){ // grosse, langsame Duenung; ganze Umlaeufe je Schleife
+ return .5+.5*(.40*sin(dot(p,vec2(.55,.31))+s(-2.))+.30*sin(dot(p,vec2(-.38,.71))+s(-1.)+1.7)+.30*sin(dot(p,vec2(.93,-.52))+s(-3.)+.6*sin(p.y*.4)+4.1));}
+vec2 flow(vec2 p){return vec2(sin(p.y*.42+1.3)+.6*sin(p.x*.23+p.y*.31),.8*cos(p.x*.37+.4)+.5*sin(p.y*.27-p.x*.19))*.5+vec2(.35,.18);}
+vec2 wob(vec2 p){return .035*vec2(sin(p.y*2.1+s(3.))+.6*sin(p.x*1.3+p.y*2.9+s(-4.)),sin(p.x*1.9+s(-3.)+1.)+.6*sin(p.y*1.7-p.x*2.3+s(4.)));}
+vec3 flowTex(vec2 p,float sc,float cyc,float amp,vec2 off){
+ float jt=.35*sin(p.x*.62+1.1+.8*sin(p.y*.5))+.35*sin(p.y*.81-p.x*.27+off.x*9.); float a=fract(ph*cyc+jt),b=fract(ph*cyc+jt+.5); vec2 f=flow(p); vec2 q=p+wob(p);
+ vec3 A=texture(W,(q-f*(a-.5)*amp)*sc/16.+off).rgb,B=texture(W,(q-f*(b-.5)*amp)*sc/16.+off+vec2(.37,.61)).rgb;
+ float w=.5-.5*cos(P*a); return mix(B,A,w);}
+void main(){
+ vec2 p=vec2(gl_FragCoord.x,1260.-gl_FragCoord.y)/70.; float sw=swell(p);
+ vec3 t=flowTex(p,1.35,2.,.75,vec2(0.)); vec3 u=flowTex(p*1.0+vec2(3.),2.3,3.,.5,vec2(.21,.43));
+ float lt=dot(t,vec3(.3,.5,.2)),lu=dot(u,vec3(.3,.5,.2));
+ vec3 deep=vec3(.030,.120,.205),mid=vec3(.060,.270,.370);
+ float body=smoothstep(.18,.62,lt)*.75+.25*sw; vec3 c=mix(deep,mid,body);
+ float veins=smoothstep(.50,.82,lt+.10*(sw-.5)); c+=veins*vec3(.42,.60,.66)*(.28+.62*sw);
+ c+=smoothstep(.52,.8,lu)*vec3(.12,.20,.23)*(.35+.65*sw);
+ float gl=swell(p+vec2(.06,.05))-sw; c*=1.+gl*3.;
+ // Gischt an Rumpf, Pfaehlen und Booten
+ float d=texture(D,vec2(p.x/32.,p.y/18.)).r*52./35.;
+ float br=.5+.5*sin(s(3.)+p.x*.9+1.5*sin(p.y*.8)); br=mix(br,sw,.4);
+ vec3 z=flowTex(p*1.13+vec2(7.,2.),3.1,3.,.35,vec2(.55,.13)); float lz=dot(z,vec3(.3,.5,.2));
+ float n=.55*lu+.45*lz; float reach=.42+.55*br; float k=clamp(d/reach,0.,1.);
+ float th=mix(.20,.56,pow(k,.62)); float lace=smoothstep(th,th+.17,n)*(1.-smoothstep(.7,1.,k));
+ float rim=(1.-smoothstep(.015,.05+.05*br,d))*smoothstep(.18,.36,n)*.8;
+ float ring=pow(max(0.,sin(P*(d/.5)-s(4.)+2.*lt+p.x*.5)),8.)*exp(-d*2.2)*smoothstep(.1,.35,d)*smoothstep(.24,.44,n);
+ float F=clamp(max(lace*(.55+.45*br),rim)+ring*.4,0.,1.);
+ c=mix(c,vec3(.80,.91,.93),F*.88);
+ o=vec4(c,1.);}`;
+const g=c.getContext('webgl2',{preserveDrawingBuffer:true}); const sh=(t,s)=>{const x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);if(!g.getShaderParameter(x,g.COMPILE_STATUS))throw g.getShaderInfoLog(x);return x};
+const post=(u,b)=>fetch(u,{method:'POST',body:b});
+(async()=>{try{
+const pr=g.createProgram();g.attachShader(pr,sh(g.VERTEX_SHADER,`#version 300 es
+void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}`));g.attachShader(pr,sh(g.FRAGMENT_SHADER,FS));g.linkProgram(pr);g.useProgram(pr);
+const load=async(u,i,rep)=>{const b=await createImageBitmap(await(await fetch(u)).blob());g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,b);const w=rep?g.REPEAT:g.CLAMP_TO_EDGE;g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,w);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,w);if(rep){g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR)}else g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR)};
+await load('water.jpg',0,1);await load('dist.png',1,0);g.uniform1i(g.getUniformLocation(pr,'W'),0);g.uniform1i(g.getUniformLocation(pr,'D'),1);const U=g.getUniformLocation(pr,'ph');
+const draw=x=>{g.uniform1f(U,x);g.drawArrays(g.TRIANGLES,0,3)};
+const q=new URLSearchParams(location.search);
+if(q.get('m')=='still'){for(const x of[0,.08,.16]){draw(x);await post('/f?n=still'+x+'.png',await new Promise(r=>c.toBlob(r)))}}
+else{const N=288,fps=24,out=[];const enc=new VideoEncoder({output:(k)=>{const b=new Uint8Array(k.byteLength);k.copyTo(b);out.push([k.type=='key'?1:0,b])},error:e=>post('/f?n=err.txt',''+e)});
+const cfg={codec:'vp09.00.50.08',width:2240,height:1260,bitrate:+q.get('b')||6e6,framerate:fps,latencyMode:'quality'};const sup=await VideoEncoder.isConfigSupported(cfg);if(!sup.supported)throw'codec';enc.configure(cfg);
+for(let i=0;i<N;i++){draw(i/N);const f=new VideoFrame(c,{timestamp:Math.round(i*1e6/fps),duration:Math.round(1e6/fps)});enc.encode(f,{keyFrame:i%96==0});f.close();while(enc.encodeQueueSize>4)await new Promise(r=>setTimeout(r,2))}
+await enc.flush();const parts=[];for(const[k,b]of out){const h=new DataView(new ArrayBuffer(5));h.setUint8(0,k);h.setUint32(1,b.length,true);parts.push(h.buffer,b)}await post('/f?n=chunks.bin',new Blob(parts))}
+}catch(e){await post('/f?n=err.txt',''+e)}await post('/done','')})();
+</script>

@@ -1,0 +1,7 @@
+# Kartenbilder liegen auf dem Pi, siehe README.md
+*.webp
+*.png
+*.jpg
+*.webm
+*.bin
+err.txt
