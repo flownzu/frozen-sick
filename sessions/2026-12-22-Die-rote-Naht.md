@@ -12,7 +12,7 @@ Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbe
 
 **Vor der Session:**
 
-- [ ] Weltzeit in Foundry auf 18. Fessuran 835, 12:00 stellen. Beim Build stand sie auf dem 19. Fessuran, 11:00; der HEAD sagt 18., 12:00.
+- [x] Weltzeit in Foundry steht auf 18. Fessuran 835, 12:00.
 - Der rote Faden liegt in Foundry unter Items, Ordner „Beute – Die rote Naht“, als *The Red Thread (Dormant)*. Erst in Szene 5 auf Faiths Bogen ziehen.
 - [ ] Der Aeorian Reverser steht verborgen auf der Karte „Die rote Naht – Speicher an der Flusstreppe“. Vor Szene 5 aufdecken, wenn die Kiste aufbricht.
 - [ ] Malriks Nachricht für Sören bereitlegen (Zettel oder Flüstern in Foundry), Szene 6.
