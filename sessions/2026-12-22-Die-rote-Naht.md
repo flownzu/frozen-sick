@@ -13,7 +13,7 @@ Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbe
 **Vor der Session:**
 
 - [ ] Weltzeit in Foundry auf 18. Fessuran 835, 12:00 stellen. Beim Build stand sie auf dem 19. Fessuran, 11:00; der HEAD sagt 18., 12:00.
-- [ ] Der rote Faden liegt noch nicht als Gegenstand in Foundry. Bis dahin gelten die Werte in Szene 5.
+- Der rote Faden liegt in Foundry unter Items, Ordner „Beute – Die rote Naht“, als *The Red Thread (Dormant)*. Erst in Szene 5 auf Faiths Bogen ziehen.
 - [ ] Der Aeorian Reverser steht verborgen auf der Karte „Die rote Naht – Speicher an der Flusstreppe“. Vor Szene 5 aufdecken, wenn die Kiste aufbricht.
 - [ ] Malriks Nachricht für Sören bereitlegen (Zettel oder Flüstern in Foundry), Szene 6.
 - Die Helligkeit beider Karten folgt der Weltzeit. Es ist Tag, von Hand muss nichts eingestellt werden.
@@ -738,7 +738,7 @@ Izzy:
 - **Blutsbande:** 1/Long Rest zeigt der Faden mit einem Tropfen Blut die Richtung zum Besitzer des Bluts oder zu dessen nächstem lebenden Verwandten, egal wie weit weg. Entfernung und Zustand verrät er nicht.
 - **Nadelstich:** 1/Short Rest als Reaction, wenn jemand in 60 ft Faith oder einen Verbündeten verletzt. Constitution Save, sonst nimmt der Angreifer die Hälfte dieses Schadens als necrotic.
 
-*Regie:* Die höheren Stufen nicht verraten. Dass es eine weitere gibt, darf *Identify* andeuten.
+*Regie:* *The Red Thread (Dormant)* auf Faiths Bogen ziehen. Die +1 zählen, sobald er equipped und attuned ist (kurze Rast). Den Schaden von *Needle Prick* und die längere Dauer von *Crimson Bond* von Hand führen. Die höheren Stufen nicht verraten. Dass es eine weitere gibt, darf *Identify* andeuten.
 
 ### Spielerwege & Fail Forward
 
