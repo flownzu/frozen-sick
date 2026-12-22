@@ -559,7 +559,11 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Vorher:** Arcana an der großen Kiste: bis 11 sie kommt aus Aeor / 12–16 darin schläft etwas Lebendiges / 17+ der Faden hält es im Schlaf.
   - **Auslöser:** Faith nimmt die Nadel. Lässt sie sie liegen, erwacht die Bestie, sobald jemand die große Kiste öffnet oder bewegt.
   - **Die Wächter:** Zwei Nachtwächter kommen nachsehen und stehen der Bestie im Weg. Sie kämpfen nicht.
-  - **Die Naht auftrennen:** Wer die Nadel hält, löst als Action in 30 ft einen Stich: Medicine oder Spellcasting Ability Check, DC 14. Bei einem Fehlschlag löst sich der Stich auch, kostet aber 2d6 HP.
+  - **Die Naht treibt sie an** (Eigenbau): Pro Runde hat die Bestie eine Zusatzaktion je Stich, der noch hält, anfangs also drei. Sie nutzt sie jeweils am Ende des Zugs eines SC, jede Option höchstens einmal pro Runde:
+    - *Reißen:* ein Angriff mit den Claws.
+    - *Zucken:* Sie bewegt sich 20 ft, auch an der Wand hoch, ohne Opportunity Attacks auszulösen.
+    - *Rammen:* Sie wirft einen Kistenstapel in 5 ft um; Wirkung wie unter Terrain.
+  - **Die Naht auftrennen:** Wer die Nadel hält, löst als Action in 30 ft einen Stich: Medicine oder Spellcasting Ability Check, DC 14. Bei einem Fehlschlag löst sich der Stich auch, kostet aber 2d6 HP. Mit jedem Stich verliert die Bestie auch eine Zusatzaktion.
     - *Stich 1:* Die Bestie verliert *Reversal*, Heilung wirkt wieder.
     - *Stich 2:* Sie verliert *Magic Resistance*.
     - *Stich 3:* Sie verliert die Immunity gegen necrotic und radiant. Der Faden ist frei.
@@ -567,13 +571,13 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Der Faden ist frei** (Vorlesetext): Der letzte Stich geht auf. Der Faden gleitet aus dem Fell, läuft über den Boden zu dir und legt sich um dein Handgelenk. Er ist warm. Du merkst, dass er im selben Takt pocht wie dein Puls.
 - **Zusammenstellung (gebaut am 22.12.2026, Stufe 7, sechs SC):** XP nur zur Berechnung der Schwierigkeit, wie oben.
   - Budget: Low 4,500 · Moderate 7,800 · High 10,200.
-  - Aeorian Reverser (*Explorer's Guide to Wildemount*, CR 8, 3,900 XP; AC 15, HP 133, drei Angriffe mit +8, Speed 40 ft, Climb 40 ft). Allein unter Low.
+  - Aeorian Reverser (*Explorer's Guide to Wildemount*, 2014er Stat Block, CR 8, 3,900 XP; AC 15, drei Angriffe mit +8, Speed 40 ft, Climb 40 ft). Allein unter Low, deshalb verstärkt (Eigenbau): HP 180 statt 133 und die Zusatzaktionen der Naht. Die XP bilden das nicht ab.
 - **Terrain:** Raumskizze: [`karten/Die-rote-Naht.png`](karten/Die-rote-Naht.png), 5 ft je Feld.
   - Kistenstapel: 10 ft hoch, Half Cover. Umstoßen mit Athletics 14: Dexterity Save 13 für alle in 10 ft, 2d6 bludgeoning und Prone.
   - Lastenkran: In der Mitte hängt eine Ladung. Wer die Winde an der Südwand löst (Action), lässt sie fallen: Dexterity Save DC 14, 4d6 bludgeoning.
   - Tranfässer: Fangen sie Feuer, brennt das Feld; wer seinen Zug darin beginnt, nimmt 2d6 fire.
   - Tor zur Flusstreppe: 10 ft breit. Dorthin will die Bestie, sobald sie Bloodied ist.
-- **Skalierung:** Für mehr Druck kommen in Runde 3 die Abholer des Agenten durch das Tor: 2 × Tough Boss (je 1,100 XP) und 4 × Tough (je 100 XP). Summe 6,500 XP, zwischen Low und Moderate. Sie wollen nur die Kisten.
+- **Skalierung:** Läuft es trotzdem zu leicht, kommen in Runde 3 die Abholer des Agenten durch das Tor: 2 × Tough Boss (je 1,100 XP) und 4 × Tough (je 100 XP). Summe 6,500 XP ohne die Verstärkung der Bestie, zwischen Low und Moderate. Sie wollen nur die Kisten.
 - **Schnipsel:**
   - Erster Wächter: „Ist da wer? Wir haben hier nix, was sich lohnt, ehrlich, das ist alles Tran und … was ist DAS denn?!“
   - Zweiter Wächter: „Die Kiste sollte zubleiben! Das stand drauf! Ich hab's dir gesagt!“
