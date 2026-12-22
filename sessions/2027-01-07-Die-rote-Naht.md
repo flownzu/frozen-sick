@@ -75,6 +75,7 @@ In dieser Session je ein Segment für:
 - **Ziel / Konflikt:** Aus dem Haus kommen, ohne aufzufallen. Der Seilermeister verwechselt Faith.
 - **Szene endet, wenn:** Die Gruppe zum Hafen aufbricht.
 - **Foundry:** Szene „Nicodranas“
+- **Handout:** Bild vom Lagerboden, in Foundry im Journal „Nicodranas – Orte (DM)“, Seite „Lagerboden über der Seilerei“ (über das Bild fahren, „Show Players Image“)
 
 ### Ablauf
 
