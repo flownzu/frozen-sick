@@ -6,7 +6,7 @@
 >
 > **Canonical outcome:** not yet committed
 >
-> **Geplantes Spieldatum:** offen (gebaut am 22.12.2026) · Ingame: 18. Fessuran 835 PD, Mittag bis Abend
+> **Geplantes Spieldatum:** 07.01.2027 (gebaut am 22.12.2026) · Ingame: 18. Fessuran 835 PD, Mittag bis Abend
 
 Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbereitete Ereignisse sind kein gespielter Kanon. Nach der Session zählt ausschließlich, was tatsächlich am Tisch passiert ist.
 

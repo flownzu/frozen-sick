@@ -2,7 +2,7 @@
 
 > **PLANNING STATE – NOT CANON**
 >
-> **Active Build:** [`sessions/2026-12-22-Die-rote-Naht.md`](sessions/2026-12-22-Die-rote-Naht.md)
+> **Active Build:** [`sessions/2027-01-07-Die-rote-Naht.md`](sessions/2027-01-07-Die-rote-Naht.md)
 >
 > **Lifecycle:** PREP
 >
