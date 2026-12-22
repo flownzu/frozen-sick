@@ -16,6 +16,7 @@ Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbe
 - Der rote Faden liegt in Foundry unter Items, Ordner „Beute – Die rote Naht“, als *The Red Thread (Dormant)*. Erst in Szene 5 auf Faiths Bogen ziehen.
 - [ ] Der Aeorian Reverser steht verborgen auf der Karte „Die rote Naht – Speicher an der Flusstreppe“. Vor Szene 5 aufdecken, wenn die Kiste aufbricht.
 - [ ] Malriks Nachricht für Sören bereitlegen (Zettel oder Flüstern in Foundry), Szene 6.
+- [ ] Einmal alle Browser neu laden (F5), damit die Abfrage für *Needle Prick* überall da ist.
 - Die Helligkeit beider Karten folgt der Weltzeit. Es ist Tag, von Hand muss nichts eingestellt werden.
 
 # 1. Spieler-Recap
@@ -738,7 +739,7 @@ Izzy:
 - **Blutsbande:** 1/Long Rest zeigt der Faden mit einem Tropfen Blut die Richtung zum Besitzer des Bluts oder zu dessen nächstem lebenden Verwandten, egal wie weit weg. Entfernung und Zustand verrät er nicht.
 - **Nadelstich:** 1/Short Rest als Reaction, wenn jemand in 60 ft Faith oder einen Verbündeten verletzt. Constitution Save, sonst nimmt der Angreifer die Hälfte dieses Schadens als necrotic.
 
-*Regie:* *The Red Thread (Dormant)* auf Faiths Bogen ziehen. Die +1 zählen, sobald er equipped und attuned ist (kurze Rast). Den Schaden von *Needle Prick* und die längere Dauer von *Crimson Bond* von Hand führen. Die höheren Stufen nicht verraten. Dass es eine weitere gibt, darf *Identify* andeuten.
+*Regie:* *The Red Thread (Dormant)* auf Faiths Bogen ziehen. Die +1 zählen, sobald er equipped und attuned ist (kurze Rast). *Needle Prick* fragt Faith von selbst, wenn ein Gegner in 60 ft sie oder einen Verbündeten verletzt, und zieht den halben Schaden nach einem misslungenen Save ab. *Crimson Bond* über den Eintrag am Faden wirken, nicht über den alten auf dem Bogen: Nur der am Faden hält 8 Stunden und verbraucht Channel Divinity. Die höheren Stufen nicht verraten. Dass es eine weitere gibt, darf *Identify* andeuten.
 
 ### Spielerwege & Fail Forward
 
