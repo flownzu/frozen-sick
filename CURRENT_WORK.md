@@ -9,6 +9,27 @@
 > **Nächster Planungsstrang:** Nicodranas-Arc (unten). Die Gruppe steht am 18. Fessuran gegen Mittag auf dem Lagerboden über der Seilerei am Ostende des Hafens; Kharne ist mit Taz’na nach Bazzoxan unterwegs.
 >
 > **Last committed session:** [SESSION – Der Morgen danach](sessions/2026-11-26-Der-Morgen-danach.md) (Recap: „Der Morgen danach“, gespielt 26.11.2026)
+
+## Nächste Session – Zuschnitt (vom DM am 22.12.2026 angenommen, Planung, nicht gesetzt)
+
+Zwei Stunden, 18. Fessuran nachmittags, bei Tageslicht. Details stehen in den verlinkten Quellen, nicht hier.
+
+| Zeit | Szene | Quelle |
+|---|---|---|
+| 0:00–0:10 | Seilerei: Der Seilermeister hält Faith für eine Bekannte der Frau „mit der Liste“ | „Izzys Einführung“ unten |
+| 0:10–0:50 | Izzy an der Hafenmeisterei, danach ruhiger Ort: Kollektiv, Graukiel, die 39 Toten, Ewald | „Izzys Einführung“ unten |
+| 0:50–1:05 | Weg zum Speicher: Izzys Hafenarbeiter hat dort Kisten aus dem Norden abgeladen; Einstieg planen | „Die rote Naht“ |
+| 1:05–1:50 | Die rote Naht: Kampf gegen den Aeorian Reverser, Faiths Vestige ([#7](https://github.com/flownzu/frozen-sick/issues/7)), Frachtpapiere aus Balenpost | [`encounter/Nicodranas.md`](encounter/Nicodranas.md) |
+| 1:50–2:00 | Malriks zweites Sending an Teclis, Ende der Session | „Vorgemerkt“ unten |
+
+- **Clock „Lose Enden“:** je ein Segment für offene Hilfe an der Wache und für einen draußen hörbaren Kampf; möglicher Stand danach 2 von 4.
+- **Dauert es länger:** Schluss vor der großen Kiste, wenn sich der Faden strafft. Kampf und Malrik rücken in die Session danach.
+- **Reserve:** „Das alte Kopfgeld“ (Ryxxar) in der Hafenkneipe.
+- **Nicht in dieser Session geplant:** Ostriani selbst, „Die Übergabe im Salzschuppen“, „Die Nacht im Kontor“, Joyburst.
+- **Beim Build anpassen:** „Die rote Naht“ ist für die Nacht geschrieben; hier wird sie bei Tag gespielt.
+- **Izzy im Speicher (DM, 22.12.2026):** Sie hält Wache und kämpft nicht mit, braucht also keine Spielwerte. Vorschlag für die Ausführung: Sie steht am Tor zur Flusstreppe, bringt die beiden Wächter hinaus, sobald die Bestie losbricht, und sieht danach den Faden an Faiths Handgelenk. Als Cleric der Matron of Ravens ahnt sie, von wem er kommt: „Der ist von ihr, oder? … Zeig mal. Nein, warte, lieber nicht anfassen.“
+- **Malriks Sending:** Geplant ist die Fassung *Deutlich* („Der König lebt …“, unter „Vorgemerkt“); Vorschlag, vom DM ohne Einwand stehen gelassen.
+
 ## Offen aus „Der Morgen danach“
 
 - **Sprengstoff für Ryxxar:** kleiner brauner Sack mit 15 bis 20 faustgroßen Beuteln Pulver. Spielwerte legt der DM noch fest.
@@ -24,7 +45,7 @@
     - *Mit Druck:* „Malrik. Letzter Versuch über diesen Weg. Der Tote bietet der Königin Frieden an. Nur ihr könnt es überbringen. Schweigen heißt Nein.“
   - **Optionaler Bezug zu Nicodranas:** Erfährt die Gruppe, dass Ostrianis vermeintlicher Friedenskanal bei der Assembly endet (Variante *Der Friedensstifter* unten), erklärt das im Nachhinein, warum Dwendal keinen offiziellen Weg nutzt. Keine Voraussetzung.
   - **Herkunft:** Idee aus der Vorgängerkampagne (dort sollte Dwendal ein Friedensangebot schicken), an den heutigen Stand angepasst; Malrik statt Essek als Weg (DM, 19.12.2026).
-  - **OPEN QUESTION – Fassung:** welche der drei.
+  - **Fassung:** *Deutlich*, siehe „Nächste Session – Zuschnitt“.
   - **OPEN QUESTION – Dwendals Ziel:** Das Friedensangebot beantwortet einen Teil der offenen Frage im Dossier. Ob er [VESTRIS](10-Projekt-VESTRIS-Dossier.md) beenden oder selbst nutzen will, bleibt davon getrennt zu entscheiden.
   - **OPEN QUESTION – Treffen:** Wo Malrik und Dwendal ein Treffen anbieten würden, ist offen (nicht Nicodranas, siehe unten). Treffen und Leylas’ Reaktion auf einen lebenden Dwendal erst nach Teclis’ tatsächlicher Antwort planen.
 - **Nicodranas / Menagerie Coast (DESIGN / PROPOSAL, DM 21.11.2026):** Die Gruppe verfolgt Esseks Kontakt ([Ignazio Ostriani](npcs/Ignazio-Ostriani.md), Handelshaus in [Nicodranas](orte/Nicodranas.md)) und ist dort angekommen. Ryxxar trifft dort auf seine Vergangenheit in Nicodranas (Kopfgeld der Familie des verletzten Jungen). Wer Ostriani genau ist und wie weit seine Spur Richtung [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) reicht, ist offen.
