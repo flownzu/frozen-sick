@@ -2,33 +2,17 @@
 
 > **PLANNING STATE – NOT CANON**
 >
-> **Active Build:** keiner
+> **Active Build:** [`sessions/2026-12-22-Die-rote-Naht.md`](sessions/2026-12-22-Die-rote-Naht.md)
 >
-> **Lifecycle:** —
+> **Lifecycle:** PREP
 >
 > **Nächster Planungsstrang:** Nicodranas-Arc (unten). Die Gruppe steht am 18. Fessuran gegen Mittag auf dem Lagerboden über der Seilerei am Ostende des Hafens; Kharne ist mit Taz’na nach Bazzoxan unterwegs.
 >
 > **Last committed session:** [SESSION – Der Morgen danach](sessions/2026-11-26-Der-Morgen-danach.md) (Recap: „Der Morgen danach“, gespielt 26.11.2026)
 
-## Nächste Session – Zuschnitt (vom DM am 22.12.2026 angenommen, Planung, nicht gesetzt)
+## Übergeben an den Active Build (22.12.2026)
 
-Zwei Stunden, 18. Fessuran nachmittags, bei Tageslicht. Details stehen in den verlinkten Quellen, nicht hier.
-
-| Zeit | Szene | Quelle |
-|---|---|---|
-| 0:00–0:10 | Seilerei: Der Seilermeister hält Faith für eine Bekannte der Frau „mit der Liste“ | „Izzys Einführung“ unten |
-| 0:10–0:50 | Izzy an der Hafenmeisterei, danach ruhiger Ort: Kollektiv, Graukiel, die 39 Toten, Ewald | „Izzys Einführung“ unten |
-| 0:50–1:05 | Weg zum Speicher: Izzys Hafenarbeiter hat dort Kisten aus dem Norden abgeladen; Einstieg planen | „Die rote Naht“ |
-| 1:05–1:50 | Die rote Naht: Kampf gegen den Aeorian Reverser, Faiths Vestige ([#7](https://github.com/flownzu/frozen-sick/issues/7)), Frachtpapiere aus Balenpost | [`encounter/Nicodranas.md`](encounter/Nicodranas.md) |
-| 1:50–2:00 | Malriks zweites Sending an Teclis, Ende der Session | „Vorgemerkt“ unten |
-
-- **Clock „Lose Enden“:** je ein Segment für offene Hilfe an der Wache und für einen draußen hörbaren Kampf; möglicher Stand danach 2 von 4.
-- **Dauert es länger:** Schluss vor der großen Kiste, wenn sich der Faden strafft. Kampf und Malrik rücken in die Session danach.
-- **Reserve:** „Das alte Kopfgeld“ (Ryxxar) in der Hafenkneipe.
-- **Nicht in dieser Session geplant:** Ostriani selbst, „Die Übergabe im Salzschuppen“, „Die Nacht im Kontor“, Joyburst.
-- **Beim Build anpassen:** „Die rote Naht“ ist für die Nacht geschrieben; hier wird sie bei Tag gespielt.
-- **Izzy im Speicher (DM, 22.12.2026):** Sie hält Wache und kämpft nicht mit, braucht also keine Spielwerte. Vorschlag für die Ausführung: Sie steht am Tor zur Flusstreppe, bringt die beiden Wächter hinaus, sobald die Bestie losbricht, und sieht danach den Faden an Faiths Handgelenk. Als Cleric der Matron of Ravens ahnt sie, von wem er kommt: „Der ist von ihr, oder? … Zeig mal. Nein, warte, lieber nicht anfassen.“
-- **Malriks Sending:** Geplant ist die Fassung *Deutlich* („Der König lebt …“, unter „Vorgemerkt“); Vorschlag, vom DM ohne Einwand stehen gelassen.
+Izzys Einführung, der Weg in Ostrianis Speicher, „Die rote Naht“ und Malriks zweites Sending stehen im Session-Dokument und werden nur noch dort geändert.
 
 ## Offen aus „Der Morgen danach“
 
@@ -39,13 +23,10 @@ Zwei Stunden, 18. Fessuran nachmittags, bei Tageslicht. Details stehen in den ve
 
 - **Malriks zweites Sending (DESIGN / PROPOSAL, DM 19.12.2026):** Teclis hat auf das erste Sending (17. Fessuran) nicht geantwortet. [Malrik](npcs/Malrik-Dornell.md) hakt früher nach als bisher vorgemerkt (24. Fessuran): noch am 18. Fessuran in [Nicodranas](orte/Nicodranas.md), also in der nächsten Session, und konkreter als beim ersten Mal.
   - **Inhalt:** [Dwendal](npcs/Bertrand-Dwendal.md) will den Krieg beenden und der [Bright Queen](npcs/Leylas-Kryn.md) ein Friedensangebot machen. Offizielle Wege kann er nicht nutzen: Er ist öffentlich tot, die Grenzen werden mit Wahrheitszaubern kontrolliert, und der Diplomatie traut er nicht. Die Gruppe hat zwei Dinge, die er braucht: direkten Zugang zu Leylas und die Zadash-Beweise. Er bietet sein Wort bzw. sein Auftreten als Lebender, das Trents Kriegsgrund zerstört.
-  - **Drei Fassungen** (je unter 25 Wörtern, Teclis hat eine Antwort mit höchstens 25 Wörtern):
-    - *Vorsichtig, König ungenannt:* „Malrik. Keine Antwort erhalten. Der Tote will den Krieg beenden. Er braucht euren Weg zur Königin. Zadash-Beweise gegen sein Wort. Antwortet.“
-    - *Deutlich:* „Malrik. Der König lebt. Er will Frieden mit der Dynastie, traut aber keinem Boten. Ihr kennt die Königin. Ein Treffen? Antwort genügt.“
-    - *Mit Druck:* „Malrik. Letzter Versuch über diesen Weg. Der Tote bietet der Königin Frieden an. Nur ihr könnt es überbringen. Schweigen heißt Nein.“
+  - **Fassung und Szene:** im Active Build (Fassung *Deutlich*).
   - **Optionaler Bezug zu Nicodranas:** Erfährt die Gruppe, dass Ostrianis vermeintlicher Friedenskanal bei der Assembly endet (Variante *Der Friedensstifter* unten), erklärt das im Nachhinein, warum Dwendal keinen offiziellen Weg nutzt. Keine Voraussetzung.
   - **Herkunft:** Idee aus der Vorgängerkampagne (dort sollte Dwendal ein Friedensangebot schicken), an den heutigen Stand angepasst; Malrik statt Essek als Weg (DM, 19.12.2026).
-  - **Fassung:** *Deutlich*, siehe „Nächste Session – Zuschnitt“.
+  - **OPEN QUESTION – Woher Malrik weiß,** dass die Gruppe Zugang zu Leylas hat.
   - **OPEN QUESTION – Dwendals Ziel:** Das Friedensangebot beantwortet einen Teil der offenen Frage im Dossier. Ob er [VESTRIS](10-Projekt-VESTRIS-Dossier.md) beenden oder selbst nutzen will, bleibt davon getrennt zu entscheiden.
   - **OPEN QUESTION – Treffen:** Wo Malrik und Dwendal ein Treffen anbieten würden, ist offen (nicht Nicodranas, siehe unten). Treffen und Leylas’ Reaktion auf einen lebenden Dwendal erst nach Teclis’ tatsächlicher Antwort planen.
 - **Nicodranas / Menagerie Coast (DESIGN / PROPOSAL, DM 21.11.2026):** Die Gruppe verfolgt Esseks Kontakt ([Ignazio Ostriani](npcs/Ignazio-Ostriani.md), Handelshaus in [Nicodranas](orte/Nicodranas.md)) und ist dort angekommen. Ryxxar trifft dort auf seine Vergangenheit in Nicodranas (Kopfgeld der Familie des verletzten Jungen). Wer Ostriani genau ist und wie weit seine Spur Richtung [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) reicht, ist offen.
@@ -79,31 +60,13 @@ Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostr
   - **Der Junge mit dem Arm (DESIGN / PROPOSAL, 21.12.2026, vom DM zur Aufnahme in die Planung freigegeben, nicht gesetzt):** Der Junge aus dem Eichhörnchen-Unfall ist gewachsen; der mechanische Arm, den Ryxxar ihm gebaut hat, passt nicht mehr und klemmt. Er hat nach dem Goblin gefragt, der ihn gebaut hat, und deshalb hat die Familie das Kopfgeld vor wenigen Tagen erhöht („Das alte Kopfgeld“, [`encounter/Nicodranas.md`](encounter/Nicodranas.md)). Er schleicht sich zu Joyburst, weil nur Ryxxar den Arm richten kann; die Leute seiner Eltern suchen ihn dort. Ryxxar kann den Arm reparieren, die Schuld nicht (Dossier: „etwas, das er nicht reparieren kann“).
     - **OPEN QUESTION:** Name und Alter des Jungen, Name der Familie; ob der Junge Ryxxar die Schuld gibt.
 - **Modul Izzy:** Izzy wird bei der Zhelezo oder im Palast des Marquis abgewiesen, oder sie beobachtet Ostrianis Haus, als die Gruppe es ebenfalls tut. Faith erkennt sie. Austausch: Izzy hat Kontakte und den Verdacht, die Gruppe hat die Graukiel-Akten (39 Tote). Faith muss ihr sagen, dass die meisten tot sind.
-  - **Erstes Treffen (DM, 21.12.2026, Planung, nicht gespielt):** an der Zhelezo-Wachstube in der Hafenmeisterei am Ostkai, wenige Minuten vom Lagerboden. Izzy fragt dort laut nach Ostrianis Schiffen und wird abgewiesen. Rückfall, wenn die Gruppe nicht zur Hafenmeisterei geht: Izzy beobachtet Ostrianis Haus zur selben Zeit wie die Gruppe. Vorlesetext und Ort stehen als Vorschlag auf der Seite „Hafenmeisterei und große Waage“ im Foundry-Journal „Nicodranas – Orte (DM)“; der Ablauf unten ersetzt die dortige Kurzfassung.
-  - **Izzys Einführung (DESIGN / PROPOSAL, vom DM am 21.12.2026 mit den Empfehlungen angenommen, nicht gesetzt):**
-    - **Grundlage aus Faiths Original-Backstory:** Die letzte Begegnung war ein Streit, in dem Izzy Faiths Familie Manipulation vorwarf. Faith sah es erst ein, als Izzy schon nach Wildemount aufgebrochen war. **Izzy weiß nicht, dass Faith mit dem Kollektiv gebrochen hat**; zuletzt kannte sie Faith als Herald, die den Kult verteidigt. Den Namen der Matron of Ravens hatte Faith aus Izzys Erzählungen; Faiths Macht (Blood Domain) fühlt sich anders an als das, was Izzy beschrieb. Beide hatten Sendesteine, die Faith vor dem Kollektiv versteckte; auf Faiths Bogen ist keiner mehr.
-    - **Faiths Mittel (Foundry, 21.12.2026):** Sending° (nicht vorbereitet), Locate Creature (vorbereitet, 1.000 ft). Wirkt Faith Sending auf Izzy, antwortet Izzy sofort: „Faith?! Bei allen … Ich bin in Nicodranas, am Hafen. Wo bist du? Sag mir, dass sie dich nicht geschickt haben.“ Dann entfällt die Wache, das Misstrauen kommt im Gespräch.
-    - **Wie die Gruppe hinkommt** (alle drei führen am 18. Fessuran nachmittags zur Hafenmeisterei; verpasst sie es, steht Izzy am nächsten Morgen ab Öffnung wieder da):
-      - *Seilerei unten:* Izzy hat Hafenarbeiter abgeklappert, auch die Seiler. Der Seilermeister (Vorschlag: Baltasar Tavernier) hält Faith für eine Bekannte: „Noch eine? Gehörst du zu der mit der Liste? Die war gestern hier und wollte wissen, ob wir für Ostriani Tauwerk geliefert haben.“ / „Die steht jeden Tag an der Waage und brüllt den Zoll an. Wenn ihr sie sucht, hört ihr sie.“
-      - *Ostriani-Spur:* Wer Ostrianis Schiffe sucht, landet beim Register der Hafenmeisterei.
-      - *Im Vorbeigehen:* Die Hafenmeisterei liegt zwischen Lagerboden, Ostriani und Open Quay; den Streit hört man über den Kai.
-    - **Ablauf:**
-      1. *An der Wache:* Faith erkennt Izzy ohne Probe. Perception 14 (alle): Oben an der Treppe notiert der Schreiber etwas über Izzy; ihre Beschreibung geht an den Hafenmeister.
-      2. *Faith spricht sie an:* erst Erleichterung, dann Misstrauen. „Faith? … Du. Hier. Ausgerechnet in einem Zollamt.“ / leiser, mit Blick auf die Gruppe: „Wer sind die? Hat das Kollektiv dich geschickt?“ / bei verdeckten Flügeln: „Du versteckst sie. Früher hast du sie gezeigt, als wären sie ein Orden.“ Keine Probe: Erzählt Faith offen, dass sie gegangen ist, glaubt Izzy ihr. Weicht sie aus, bleibt Izzy höflich und gibt bis zum ruhigen Ort nichts preis.
-      3. *Raus hier:* Izzy: „Nicht hier. Die hören hier alles mit.“ Stellt sich die Gruppe an der Wache offen an ihre Seite, ist das ein Segment der Clock „Lose Enden“. Ruhiger Ort: Lagerboden oder Hinterzimmer der Garküche.
-      4. *Was seit damals war:* „Ich hab dir Dinge gesagt, die du nicht hören wolltest. Und dann hast du nicht mehr geantwortet. Ich dachte, sie haben gewonnen.“ / Wenn Faith vom Bruch erzählt: „Wann?“ – „Da war ich schon auf dem Schiff. Natürlich war ich das.“ / Beim Rabensymbol: „Du betest zu ihr? Ich hab dir von ihr erzählt, nicht damit du …“ (bricht ab) „Wie fühlt sie sich an, bei dir?“ / Beschreibt Faith ihre Macht als blutig und heftig: „So kenne ich sie nicht. Bei mir ist sie still. Wie eine Hand auf der Schulter, wenn jemand stirbt.“
-      5. *Izzys Graukiel:* „Ich war im Frühjahr dort. Sieben Wochen. Ich hab gedacht, vielleicht bleibe ich. Die hatten Platz am Tisch, für jeden.“ / „Als ich zurückkam, war keiner mehr da. Kein Kampf, kein Feuer. Und keine Gräber, Faith. Wer stirbt, wird begraben. Also sind sie nicht gestorben. Also hat sie jemand weggebracht.“ / „Jedes Mal, wenn ich frage, fällt derselbe Name. Ostriani. Und jedes Mal macht jemand eine Tür zu.“
-      6. *Die Akten:* Faith (oder wer es übernimmt) sagt ihr von den 39 Toten. „Neununddreißig. … Das ist fast das ganze Dorf.“ / „Sag es nicht so, wie es da steht. Sag es so, wie du es mir sagen würdest.“ / „Und die anderen? Sag mir, dass es andere gibt.“
-      7. *Die acht:* Die Akte führt die Überlebenden als „eingeheiratete oder zugezogene Personen“ (Fragment V B). Izzy geht ihre Liste durch und benennt sie: „Eingeheiratet … Ewald. Der Böttcher, von der Küste. Er war mit Friedl verheiratet. Friedl war eine von den Alten.“ Danach hat die Gruppe Namen statt einer Zahl. Ewald ist derselbe wie in „Der Mann aus Graukiel“ ([`encounter/Eiselcross.md`](encounter/Eiselcross.md)); der Eiselcross-Strang wird damit nicht aufgenommen.
-      8. *Was Izzy hat und will:* einen Hafenarbeiter, der damals ein Ostriani-Schiff belud: „Leute ohne Ketten, die nicht wie Matrosen aussahen. Er sagt, sie hatten Angst vor dem Wasser.“ Sie will die acht holen, sofort: „Ich geh heute Nacht zu Ostriani und frage ihn selbst.“ Bremst die Gruppe sie nicht, zählt ihr Alleingang als Segment der Clock.
-    - **Proben:** Insight bei Izzy: bis 11 sie ist wütend / 12–16 sie hat seit Tagen kaum geschlafen und kein Geld mehr für ein Zimmer / 17+ ihre Wut gilt auch ihr selbst, weil sie im Frühjahr gegangen ist. Perception auf dem Weg zum ruhigen Ort: bis 11 nichts / 12–15 derselbe Mann zweimal hinter ihnen / 16+ ein Zhelezo in Zivil folgt Izzy und meldet den Treffpunkt, wenn die Gruppe ihn nicht abschüttelt (Stealth oder Magie).
-    - **Zwischen den beiden:** Die Anziehung aus der Backstory führt Faiths Spieler; keine eigene Szene dafür. Izzy reagiert warm, wenn Faith Nähe sucht, macht aber nicht den ersten Schritt. Beim Abschied etwa: „Du bist mir nachgereist, oder? … Sag nichts. Ist schon gut.“
+  - **Erstes Treffen und Einführung:** im Active Build (Szenen 1 bis 3). Hier bleibt nur, was über die Session hinausgeht.
     - **Entscheidungen (DM, 21.12.2026, Planung):**
       - Izzy ist Cleric der **Matron of Ravens** (Grave Domain). Beide sind an dieselbe Göttin gebunden und erleben sie verschieden; daher auch „keine Gräber“.
       - **Sendesteine, Variante C (IDEA, Kult-Faden):** Faith ließ ihren Stein beim Kollektiv zurück. Izzy: „Vor ein paar Monaten hat mich dein Stein gerufen. Das warst nicht du.“ Was das Kollektiv sagte, ist offen. Rückfall, falls der Kult noch nicht ins Spiel soll: Variante A, Izzys Stein ging bei der Überfahrt verloren, jede hielt die andere für verstummt.
       - **Izzys Rückkehr nach Graukiel:** Sie war im Frühjahr sieben Wochen dort, ging weiter und kam zurück, als das Dorf schon leer war; sie bemerkte als Erste den Abbruch (passt zum Intervall von fünf bis acht Wochen in Fragment V B).
       - **Ewald und Friedl** aus „Der Mann aus Graukiel“ werden für Izzys Liste übernommen.
-    - **OPEN QUESTION:** Was das Kollektiv über Faiths Stein zu Izzy sagte; Izzys Aussehen, Stufe und Spielwerte; die übrigen Namen der acht; wo die 39 Toten geblieben sind (in Graukiel fand die Gruppe keine).
+    - **OPEN QUESTION:** Was das Kollektiv über Faiths Stein zu Izzy sagte; Izzys Aussehen, Stufe und Spielwerte (im Active Build kämpft sie nicht); die übrigen Namen der acht; wo die 39 Toten geblieben sind (in Graukiel fand die Gruppe keine).
 - **Modul Handelshaus Ostriani:** Aufklärung, Kontaktaufnahme über Esseks Namen oder Zeichen oder Einbruch in Kontor und Bücher. Alia (Einbruch) und Liora (Bücher) haben hier natürliche Stärken, nicht erzwingen.
   - **Encounter (vom DM am 22.12.2026 zur Planung freigegeben, nicht gesetzt):** „Die Übergabe im Salzschuppen“ in [`encounter/Nicodranas.md`](encounter/Nicodranas.md): der tote Briefkasten zwischen Ostriani und dem Agenten des Hauses Uludan; auflauern, folgen, mitlesen, reden oder eine Falle stellen. Alia kann die Chiffre des Agenten lesen.
 - **Modul Hafen / das Schiff:** das Transportschiff der Delegation (DM). Laderaum als Auslöser für Nyms Resonanzszene ([#3](https://github.com/flownzu/frozen-sick/issues/3), dort auch Alias Moment).
