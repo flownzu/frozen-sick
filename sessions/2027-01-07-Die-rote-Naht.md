@@ -166,6 +166,7 @@ Baltasar, auf Nachfrage:
 - **Ziel / Konflikt:** Faith erkennt Izzy. Wer ihr hier offen hilft, fällt auf.
 - **Szene endet, wenn:** Izzy mit der Gruppe weggeht.
 - **Foundry:** Szene „Nicodranas“
+- **Handout:** Bild der Waage, im Journal „Nicodranas – Orte (DM)“, Seite „Hafenmeisterei und große Waage“; Izzy ist nicht darauf
 
 ### Ablauf
 
