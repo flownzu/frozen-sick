@@ -91,6 +91,7 @@ Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon is
 | Namenslisten für improvisierte NPCs | [`namen/`](namen/), Übersicht [`26-Namen.md`](26-Namen.md) |
 | Begegnungen ohne Termin, nach Region | [`encounter/`](encounter/README.md) |
 | Skripte für animiertes Wasser auf Foundry-Karten | [`werkzeuge/wasser-animation/`](werkzeuge/wasser-animation/README.md) |
+| Dungeondraft-Karten (bearbeitbar) | lokal unter `Dokumente/battlemap-mcp/`, Kopie auf dem Pi unter `/root/foundrydata/Data/worlds/frozen-sick/assets/maps/quellen-dungeondraft/`; nach Änderungen neu kopieren |
 | Spielbare Session-Prep | [`sessions/`](sessions/) |
 | Arbeitsregeln | [`CAMPAIGN_WORKFLOW.md`](CAMPAIGN_WORKFLOW.md) |
 | Dauerhafte kreative DM-Präferenzen | [`CAMPAIGN_MEMORY.md`](CAMPAIGN_MEMORY.md) |
