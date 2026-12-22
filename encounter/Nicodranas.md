@@ -551,6 +551,42 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Nicht gesetzt:** Name des Vollstruckers; warum er in Nicodranas ist (Vorschlag: Er kam mit dem eigenen Boten aus Rexxentrum, „Ein Abend im Lavish Chateau“, „Der Anleger der Herrschaften“); ob er der Anführer aus der Nacht bei Blumenthal ist (Vorschlag: nein, dieser bleibt für Rexxentrum).
 - **Herkunft:** aus Lioras Original-Backstory (der Anführer spürt Magie im Blut, „Subjekte der Kategorie DB“), DM am 22.12.2026.
 
+### Die rote Naht
+
+- **Bild:** Im Speicher riecht es nach Teer und feuchtem Stroh. Ganz hinten stehen die Kisten aus dem Norden, die Bretter sind weiß vom Salz. In der kleinsten liegt auf grauem Filz eine silberne Nadel, so lang wie ein Finger. Faith, als du dich darüberbeugst, dreht sie sich langsam im Filz, bis die Spitze auf dich zeigt. Hinter dir knackt Holz. Die Kiste an der Wand ist so groß wie ein Fuhrwerk, und aus einer Ritze hängt ein Stück roter Faden, das sich gerade strafft.
+- **Ablauf:** [Ostrianis](../npcs/Ignazio-Ostriani.md) Speicher an der Flusstreppe, nachts. Zwischen den Funden aus Balenpost liegt [Faiths](../14-SC-Faith.md) Vestige, der rote Faden ([#7](https://github.com/flownzu/frozen-sick/issues/7), dort die Spielwerte). In der kleinen Kiste ist nur die Nadel. Der Faden steckt in der großen Kiste im Fell eines Aeorian Reverser: Forscher in [Aeor](../geschichte/Aeor.md) haben die Bestie damit zugenäht, und so schläft sie seit Jahrhunderten. Wer den Faden will, muss die Naht auftrennen.
+  - **Wie die Gruppe davon erfährt** (jeder Weg reicht): eine Frachtliste in Ostrianis Kontor; Izzys Hafenarbeiter; Séverine beim Deal („Schmuggler im Lagerhaus“).
+  - **Vorher:** Arcana an der großen Kiste: bis 11 sie kommt aus Aeor / 12–16 darin schläft etwas Lebendiges / 17+ der Faden hält es im Schlaf.
+  - **Auslöser:** Faith nimmt die Nadel. Lässt sie sie liegen, erwacht die Bestie, sobald jemand die große Kiste öffnet oder bewegt.
+  - **Die Wächter:** Zwei Nachtwächter kommen nachsehen und stehen der Bestie im Weg. Sie kämpfen nicht.
+  - **Die Naht auftrennen:** Wer die Nadel hält, löst als Action in 30 ft einen Stich: Medicine oder Spellcasting Ability Check, DC 14. Bei einem Fehlschlag löst sich der Stich auch, kostet aber 2d6 HP.
+    - *Stich 1:* Die Bestie verliert *Reversal*, Heilung wirkt wieder.
+    - *Stich 2:* Sie verliert *Magic Resistance*.
+    - *Stich 3:* Sie verliert die Immunity gegen necrotic und radiant. Der Faden ist frei.
+  - **Verschonen:** Ohne Naht ist die Bestie verwirrt und will nur weg. Sie versteht Draconic; wer es spricht, kann sie beruhigen (Persuasion 15).
+  - **Der Faden ist frei** (Vorlesetext): Der letzte Stich geht auf. Der Faden gleitet aus dem Fell, läuft über den Boden zu dir und legt sich um dein Handgelenk. Er ist warm. Du merkst, dass er im selben Takt pocht wie dein Puls.
+- **Zusammenstellung (gebaut am 22.12.2026, Stufe 7, sechs SC):** XP nur zur Berechnung der Schwierigkeit, wie oben.
+  - Budget: Low 4,500 · Moderate 7,800 · High 10,200.
+  - Aeorian Reverser (*Explorer's Guide to Wildemount*, CR 8, 3,900 XP; AC 15, HP 133, drei Angriffe mit +8, Speed 40 ft, Climb 40 ft). Allein unter Low.
+- **Terrain:** Raumskizze: [`karten/Die-rote-Naht.png`](karten/Die-rote-Naht.png), 5 ft je Feld.
+  - Kistenstapel: 10 ft hoch, Half Cover. Umstoßen mit Athletics 14: Dexterity Save 13 für alle in 10 ft, 2d6 bludgeoning und Prone.
+  - Lastenkran: In der Mitte hängt eine Ladung. Wer die Winde an der Südwand löst (Action), lässt sie fallen: Dexterity Save DC 14, 4d6 bludgeoning.
+  - Tranfässer: Fangen sie Feuer, brennt das Feld; wer seinen Zug darin beginnt, nimmt 2d6 fire.
+  - Tor zur Flusstreppe: 10 ft breit. Dorthin will die Bestie, sobald sie Bloodied ist.
+- **Skalierung:** Für mehr Druck kommen in Runde 3 die Abholer des Agenten durch das Tor: 2 × Tough Boss (je 1,100 XP) und 4 × Tough (je 100 XP). Summe 6,500 XP, zwischen Low und Moderate. Sie wollen nur die Kisten.
+- **Schnipsel:**
+  - Erster Wächter: „Ist da wer? Wir haben hier nix, was sich lohnt, ehrlich, das ist alles Tran und … was ist DAS denn?!“
+  - Zweiter Wächter: „Die Kiste sollte zubleiben! Das stand drauf! Ich hab's dir gesagt!“
+  - Abholer: „Uns ist egal, wer ihr seid. Die Kisten gehen mit, und das Vieh auch, wenn's noch lebt.“
+- **Gruppe (Stand 22.12.2026):** Faiths *Toll the Dead* und *Spirit Guardians* richten bis zum dritten Stich nichts aus, *Hold Person* wirkt auf die Bestie nie. Der Check zum Auftrennen liegt bei Faith bei +7 (Wisdom) oder +4 (Medicine). *Healing Word* und *Cure Wounds* in 30 ft lösen *Reversal* aus, solange Stich 1 hält. *Silence* (Faith, vorbereitet) schützt vor der Clock, verhindert darin aber alle Zauber mit Verbal-Komponente. *Vortex Warp* (Teclis und Ryxxar) holt die Wächter aus dem Weg. Liora spricht Draconic (Persuasion +6). *Fireball* und Lioras Feuerzauber entzünden Stroh und Tran.
+- **Fail Forward:** Muss die Gruppe fliehen, behält Faith die Nadel, und die zeigt ab jetzt zum Faden. Die Bestie bricht in den Hafen aus oder wird abgeholt.
+- **Anknüpfung:**
+  - **Hängt an:** Faiths Vestige und ihre Bindung an die [Matron of Ravens](../religion/Raven-Queen.md); die Kette [Ostriani](../npcs/Ignazio-Ostriani.md) ← [Haus Uludan](../fraktionen/Uludan-Family.md) ([`CURRENT_WORK.md`](../CURRENT_WORK.md)); die Grabungen der [Assembly](../fraktionen/Cerberus-Assembly.md) in Aeor.
+  - **Führt zu:** Mit dem Faden kann Faith nach den Überlebenden aus Graukiel suchen (#7, Blutsbande). Die Frachtpapiere der Kisten belegen Lieferungen aus Balenpost.
+  - **Clock:** ein Segment, wenn der Kampf draußen gehört wird oder ein Abholer entkommt.
+  - **Nicht gesetzt:** Lage und Inhalt des Speichers; dass die Assembly den Faden gefunden hat und was sie darüber weiß; die Naht als Mechanik gilt nur für diese Szene.
+- **Herkunft:** Planung von Faiths Vestige (DM, 22.12.2026).
+
 ## Vorzeichen
 
 ### Reif im Gefieder

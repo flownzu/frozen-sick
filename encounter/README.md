@@ -33,7 +33,7 @@ Eine Datei je Region. Die allgemeinen Stadtbegegnungen passen in jede größere 
 | [Städte (allgemein)](Staedte-allgemein.md) | 15 | Sozial, Physisch |
 | [Dwendalian Empire](Empire.md) | 18 | Sozial, Physisch, Vorzeichen |
 | [Provinzen des Empire](Empire-Provinz.md) | 16 | Sozial, Physisch, Vorzeichen |
-| [Nicodranas](Nicodranas.md) | 24 | Sozial, Physisch, Vorzeichen |
+| [Nicodranas](Nicodranas.md) | 25 | Sozial, Physisch, Vorzeichen |
 | [Menagerie Coast und Concord-Städte](Menagerie-Coast.md) | 15 | Sozial, Physisch |
 | [Auf See](Auf-See.md) | 9 | Sozial, Physisch |
 | [Inseln der Menagerie Coast](Inseln.md) | 16 | Sozial, Physisch, Vorzeichen |
