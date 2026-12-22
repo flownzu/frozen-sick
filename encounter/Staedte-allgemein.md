@@ -20,10 +20,10 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Der Markt ist voll, und ihr schiebt euch zwischen Ständen hindurch, an denen Kohl, Messer und lebende Hühner verkauft werden. Jemand rempelt euch an, ein Händler schreit seine Preise, ein Esel steht quer im Weg. Dann spürt einer von euch einen Ruck am Gürtel, leicht, fast zärtlich. Als ihr hinseht, ist da ein dünner Junge, barfuß, die Ärmel viel zu lang, eine frische Schramme auf der Wange. Er hat euren Beutel in der Hand. Für einen Herzschlag sieht er euch an, mit großen, erschrockenen Augen. Dann dreht er sich um und taucht zwischen zwei Ständen weg.
 - **Ablauf:** Das Kind sucht sich den unaufmerksamsten SC aus. Ein SC bemerkt den Griff (passive Perception gegen Sleight of Hand des Kindes, etwa 13). Das Kind heißt beliebig, ist acht bis zehn und stiehlt für einen Hehler, der eine Handvoll Kinder für sich arbeiten lässt und sie schlägt, wenn sie zu wenig bringen. Lässt die Gruppe es laufen oder gibt ihm etwas, führt es sie auf Nachfrage zum Hehler. Der Hehler kennt die Unterwelt der Stadt und kann Wege, Schlafplätze und Leute vermitteln, die nicht fragen.
 - **Schnipsel:**
-  - Kind, ertappt: „Hab nix! Guck doch, hab nix!“ (hat es doch)
-  - Kind, wenn man ihm etwas gibt: „Wenn ich ohne Ware komme, kriegt Mika meine Suppe.“
-  - Hehler: „Ihr habt mir mein Kind zurückgebracht. Das ist nett. Was wollt ihr?“
-  - Hehler, wenn man ihm droht: „Ich bin nicht der Schlimmste in dieser Gasse. Ich bin nur der, der noch redet.“
+  - Kind, ertappt: „Hab nix! Lass los, ich hab nix!“ (hat es doch)
+  - Kind, wenn man ihm etwas gibt: „Darf ich das behalten? Echt? Sagt aber dem Dicken nix, der nimmt mir das sonst weg.“
+  - Hehler: „Ach, da ist der Racker ja. Hat er was angestellt? Kommt, wir klären das drinnen, muss ja nicht die ganze Gasse zuhören.“
+  - Hehler, wenn man ihm droht: „He, he, langsam. Die Kinder kriegen bei mir zu essen, ja? Fragt mal rum, was der Kerl am Gerberhof mit seinen macht.“
 - **Gruppe (Stand 19.12.2026):** Passive Perception 17 bei Alia und Faith, 16 bei Liora; sie bemerken das Kind sicher. Ziel ist deshalb Teclis, Nym oder Ryxxar (10–11).
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden der Hauptspur. Die Gruppe bekommt Zugang zur Unterwelt der Stadt, ohne offizielle Stellen zu fragen; nützlich, wenn sie anonym bleiben muss.
@@ -33,12 +33,12 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 
 ### Der Straßenprediger
 
-- **Bild:** An einer Straßenecke, wo eine Mauer ein Stück Schatten wirft, steht ein hagerer Mann in einem ausgeblichenen Gewand, das einmal gelb war. Hinter ihm an der Mauer hat jemand ein Sonnenzeichen gemalt, und jemand anderes hat es mit grauer Farbe übermalt, nicht ganz, die Strahlen schauen noch heraus. Vor ihm sitzen drei alte Frauen auf einer Bank und ein Hund, der schläft. Der Mann reckt die Hände in die Luft, und seine Stimme ist größer als er. „Sie hören nicht mehr zu! Ihr betet, und eure Gebete fallen in einen Brunnen ohne Boden! Habt ihr das nicht gespürt?“ Er dreht sich, und sein Blick fällt auf euch, und er zeigt mit dem Finger. „Ihr! Ihr habt es gespürt. Ich sehe es euch an.“
+- **Bild:** An einer Straßenecke, wo eine Mauer ein Stück Schatten wirft, steht ein hagerer Mann in einem ausgeblichenen Gewand, das einmal gelb war. Hinter ihm an der Mauer hat jemand ein Sonnenzeichen gemalt, und jemand anderes hat es mit grauer Farbe übermalt, nicht ganz, die Strahlen schauen noch heraus. Vor ihm sitzen drei alte Frauen auf einer Bank und ein Hund, der schläft. Der Mann reckt die Hände in die Luft, und seine Stimme ist größer als er. „Die hören euch nicht mehr! Ihr könnt beten, so viel ihr wollt, da ist keiner! Merkt ihr das denn nicht?“ Er dreht sich, und sein Blick fällt auf euch, und er zeigt mit dem Finger. „Ihr da! Ihr habt's auch gemerkt, oder? Ja! Ich seh's euch doch an!“
 - **Ablauf:** Er deutet den Krieg als Zeichen, dass „die Götter nicht mehr zuhören“. Er hat das aufgeschnappt, nicht erfahren; seine Gemeinde besteht aus drei Alten und einem Hund. Für [Faith](../14-SC-Faith.md) und jeden Gläubigen in der Gruppe klingt es näher an Divine Echo, als ihm bewusst ist. Aufgelöst wird nichts. Religion 13: Er zitiert falsch aus Texten der Everlight und des Lawbearer. Insight 15: Er glaubt es wirklich.
 - **Schnipsel:**
-  - „Betet nur! Betet! Und dann horcht, ob jemand antwortet!“
-  - Zu einem Gläubigen in der Gruppe: „Du. Wann hat dein Gott zuletzt zurückgesprochen?“
-  - Leise, wenn man ihm zuhört: „Meine Frau hat jeden Morgen gebetet. Ist trotzdem gestorben. Irgendwer muss doch erklären, warum.“
+  - „Betet doch! Na los, betet! Und dann sagt mir, ob was zurückkommt! Bei mir kommt nämlich nichts!“
+  - Zu einem Gläubigen in der Gruppe: „Du da, mit dem Symbol. Mal ehrlich. Hast du in letzter Zeit was gehört?“
+  - Leise, wenn man ihm zuhört: „Meine Frau hat jeden Morgen gebetet. Jeden. Und dann war's die Lunge, in drei Wochen. Ich versteh das nicht. Verstehst du das?“
 - **Anknüpfung:**
   - **Hängt an:** Das Thema Divine Echo ([VESTRIS](../10-Projekt-VESTRIS-Dossier.md)), ohne etwas offenzulegen. Für [Faith](../14-SC-Faith.md) klingt es näher an der Wahrheit, als der Prediger ahnt.
   - **Führt zu:** Ein Gespräch über Glauben; „Pilger an einem Küstenschrein“ (Menagerie Coast) ist eine verwandte Begegnung.
@@ -49,9 +49,9 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Ihr seid auf der Straße unterwegs, als euch jemand von hinten am Arm packt, so fest, dass es wehtut. Ein Mensch, außer Atem, als wäre er gerannt, und er sieht einen von euch an, als hätte er einen Geist gesehen. Sein Gesicht arbeitet. Dann bricht es aus ihm heraus, so laut, dass sich die Leute umdrehen: „Du! Ich hab gewusst, dass du nicht tot bist! Wo warst du?“
 - **Ablauf:** Ein Fremder hält einen SC für jemand anderen. Varianten: ein Schuldner, der seit Wochen untergetaucht ist; ein Ex-Liebhaber; der lang verschollene Erbe einer Händlerfamilie. Je nach Ton der Session lästig oder komisch. Der SC kann aufklären (Persuasion) oder die Rolle annehmen (Deception), was Türen öffnet und einen echten Gläubiger, eine eifersüchtige Ehefrau oder einen Notar auf den Plan ruft.
 - **Schnipsel:**
-  - Wütend: „Drei Monate! Drei Monate, und du traust dich, hier herumzuspazieren?“
-  - Gerührt: „Du siehst aus wie dein Vater. Gott, du siehst wirklich aus wie dein Vater.“
-  - Wenn der Irrtum auffliegt: „Dann … wo ist er? Wenn du nicht er bist, wo ist er dann?“
+  - Wütend: „Drei Monate! Und dann läufst du hier über den Markt, als wär nichts! Wo ist mein Geld?“
+  - Gerührt: „Lass dich ansehen. Du hast ja die Nase von deinem Vater. Dass ich das noch erlebe. Hast du Hunger?“
+  - Wenn der Irrtum auffliegt: „Aber … der Gang, und die Haare. Ich war mir so sicher. Entschuldigt. Ihr habt nicht zufällig jemanden gesehen, der so aussieht wie Ihr?“
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden, Stimmungsbegegnung. Komik oder Ärger, je nach Ton der Session.
   - **Führt zu:** Ein echter Gläubiger, eine eifersüchtige Ehefrau oder ein Notar, wenn der SC die Rolle annimmt; „Hinterhalt in der Gasse“, wenn Schuldeneintreiber den Falschen erwischen.
@@ -63,9 +63,9 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Ein Krachen, dann Geschrei, und über den Köpfen der Leute fliegt eine Orange. Vor euch ist ein Stand umgekippt, Orangen rollen über das Pflaster in alle Richtungen, Kinder sammeln sie ein und rennen weg. Zwei Händler stehen sich über den Trümmern gegenüber und brüllen sich an, Nase an Nase. Der eine ist alt, mit Schürze und ruhigen Händen; der andere jung und fremd, an der Kleidung sieht man, dass er nicht von hier ist. Daneben steht ein Wachmann, die Daumen im Gürtel, und schaut sehr deutlich nur einen von beiden an. Dann sagt er zu dem Jungen: „Du hast hier keinen Stand gemietet. Pack zusammen.“
 - **Ablauf:** Der eine Händler hat den Wachmann bestochen, der andere ist neu in der Stadt. Die Gruppe kann schlichten (Persuasion 13), die Bestechung aufdecken (Insight 14, dann Intimidation oder ein öffentliches Wort) oder weitergehen. Jede Einmischung fällt auf. Der neue Händler erinnert sich an Hilfe und kann später ein Lager, eine Unterkunft oder einen Kontakt bieten.
 - **Schnipsel:**
-  - Wachmann: „Gibt's ein Problem? Nein? Dann geht weiter.“
-  - Neuer Händler: „Ich hab Standgeld gezahlt! Zweimal! Einmal an die Stadt und einmal an ihn!“
-  - Alter Händler: „Hier hat jeder seinen Platz. Manche haben ihn sich nur früher gekauft.“
+  - Wachmann: „Ist was? Nein? Dann weitergehen, ihr steht im Weg.“
+  - Neuer Händler: „Ich hab bezahlt! Beim Marktamt, und dann hat der da auch noch mal die Hand aufgehalten! Ich hab doch die Quittung, wartet, die ist hier irgendwo …“
+  - Alter Händler: „Mein Vater stand schon hier, da gab's den seinen Karren noch gar nicht. Soll er sich halt hinten zu den Fischköpfen stellen.“
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden der Hauptspur. Korruption der Stadtwache und ein Fremder, der Hilfe braucht.
   - **Führt zu:** Der neue Händler erinnert sich an Hilfe und kann ein Lager, eine Unterkunft oder einen Kontakt bieten.
@@ -77,9 +77,9 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Zwischen zwei Häusern steht ein Zelt aus geflickten Tüchern, rot, violett und gold, und vor dem Eingang hängt eine Hand aus Blech an einer Schnur. Der Vorhang ist halb zurückgeschlagen. Drinnen ist es dunkel und warm, es riecht nach Weihrauch und Kerzenwachs. Eine Frau mit vielen Ringen sitzt an einem niedrigen Tisch und legt Karten aus, langsam, eine nach der anderen. Sie sieht nicht auf. „Kommt rein, ihr lasst die Wärme raus. Und setzt euch, ihr macht mich nervös.“
 - **Ablauf:** Kalte Lesung, routiniert und meistens harmlos. Ein Satz trifft aber, und zwar einer, den der DM spontan wählt, passend zu einem offenen Faden eines SC. Ob sie wirklich etwas sieht, bleibt offen. Insight 16: Sie ist selbst erschrocken über diesen einen Satz.
 - **Schnipsel:**
-  - „Du suchst etwas, das dir genommen wurde. Alle suchen das. Setz dich.“
-  - „Die Karten sagen: eine Reise, ein Verlust, eine Tür.“ (Pause) „Die Tür gefällt mir nicht.“
-  - Nach dem Treffer: „Das hab ich nicht gesagt. Das … nein. Das macht zwei Silber.“
+  - „So, Hand her. Die andere. Hm. Du suchst was, stimmt's? Etwas Verlorenes. Oder jemanden.“
+  - „Eine Reise, na ja, die habt ihr alle, ihr habt ja Dreck an den Stiefeln. Und hier eine Tür.“ (Pause) „Die leg ich noch mal neu.“
+  - Nach dem Treffer: „Was hab ich gesagt? Nein. Nein, das … so was sag ich sonst nicht. Zwei Silber, und dann ist Schluss für heute.“
 - **Anknüpfung:**
   - **Hängt an:** Freie Hand für den DM: Ein Satz der Wahrsagerin trifft einen offenen Faden eines SC (etwa aus den OPEN-QUESTION-Abschnitten der SC-Dossiers), ohne ihn aufzulösen.
   - **Nicht gesetzt:** ob sie wirklich etwas sieht; welcher Satz trifft.
@@ -90,9 +90,9 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Die Straße ist voll, Menschen schieben sich in beide Richtungen, und ihr kommt nur langsam vorwärts. Jemand drängt sich eng an einem von euch vorbei, ihr spürt eine Hand an eurer, und dann habt ihr etwas zwischen den Fingern: einen gefalteten Brief, das Papier noch warm. Als ihr aufseht, ist da nur noch ein Rücken in einem braunen Mantel, der in der Menge verschwindet. Kein Gesicht. Der Brief ist mit einem Wachsfleck versiegelt, ohne Zeichen. Auf der Außenseite steht nichts.
 - **Ablauf:** Der Brief war für jemand anderen bestimmt, der ähnlich gekleidet ist oder am verabredeten Ort stand. Inhalt nach Wahl: eine heimliche Verabredung zweier Liebender aus verfeindeten Häusern; eine Liste von Lagerhäusern und Uhrzeiten (Schmuggel); eine Erpressung („Wir wissen, was in der Kiste war“). Der eigentliche Empfänger sucht den Brief, ebenso der Absender.
 - **Schnipsel:**
-  - Brief (Verabredung): „Heute, wenn die Glocke zehn schlägt. Am Brunnen ohne Wasser. Komm allein, sonst komm nicht.“
-  - Brief (Erpressung): „Wir wissen, was in der Kiste war. Hundert Gold, oder alle wissen es.“
-  - Eigentlicher Empfänger, später: „Ihr habt etwas, das mir gehört. Ich will keinen Ärger. Ich will nur den Brief.“
+  - Brief (Verabredung): „Heute um zehn am alten Brunnen, dem trockenen. Mein Bruder ist beim Kartenspiel. Bring bitte niemanden mit, auch nicht Deinen Vetter. Ich hab solche Angst. V.“
+  - Brief (Erpressung): „Wir wissen, was in der Kiste war. Hundert Gold bis Ende der Woche, sonst erfährt es Euer Schwiegervater.“
+  - Eigentlicher Empfänger, später: „Verzeihung, das ist mir jetzt unangenehm. Hat Euch heute jemand einen Brief zugesteckt? Der war für mich. Habt Ihr ihn … habt Ihr ihn etwa gelesen?“
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden, Stimmungsbegegnung. Ein Nebenplot, beliebig lang.
   - **Führt zu:** Je nach Inhalt: zwei verfeindete Häuser, ein Schmugglerring (in Nicodranas „Schmuggler im Lagerhaus“) oder ein Erpresser. Der eigentliche Empfänger und der Absender suchen den Brief.
@@ -104,9 +104,9 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Vor einer Apotheke steht eine Schlange bis auf die Straße, dreißig, vierzig Leute, und sie ist nicht ruhig. Leute husten, laut und demonstrativ, in ihre Ärmel, und wer neben einem Huster steht, rückt ab. Eine Mutter hält ein Kind mit rotem Gesicht auf dem Arm. Im Fenster der Apotheke hängt ein frisch gemaltes Schild, die Farbe noch feucht: „Kein Mittel gegen Kältefieber vorrätig.“ Als ihr vorbeigeht, hört ihr eine Frau sagen: „Aus dem Norden kommt es. Aus Palebank. Da sind sie erfroren, in ihren Betten, mitten im Sommer.“
 - **Ablauf:** Das Gerücht geht um, aus dem Norden komme eine Kältekrankheit, „die aus Palebank“. Die meisten haben eine gewöhnliche Erkältung. Der Apotheker ist überfordert und verkauft Kräutertee zu Wucherpreisen, aus Angst, nicht aus Gier. Die Gruppe kennt Frozen Sick und weiß, wie es aussieht (Medicine 12: hier ist es nicht). Faith kann es mit *Detect Poison and Disease*° sicher ausschließen; *Lesser Restoration*° (Faith, Ryxxar) heilt einen echten Kranken in der Schlange. Sie kann beruhigen oder schweigen. Wer zu viel weiß, fällt auf: Woher kennen Fremde die Seuche so genau?
 - **Schnipsel:**
-  - Apotheker: „Ich hab Tee. Ich hab Salbe. Ich hab keine Ahnung, was ich sonst habe.“
-  - Frau in der Schlange: „Meine Schwägerin sagt, in Palebank sind sie erfroren. In ihren eigenen Betten. Bei geschlossenen Fenstern.“
-  - Apotheker, wenn die Gruppe hilft: „Ihr redet, als hättet ihr's gesehen.“
+  - Apotheker: „Bitte nicht drängeln! Kamille hab ich noch, Salbei, und da hinten ist Hustensaft vom letzten Jahr. Gegen das andere hab ich nichts. Das hab ich doch jetzt schon zwanzigmal gesagt!“
+  - Frau in der Schlange: „Meine Schwägerin kennt einen, der war in Palebank. Steif wie Bretter sind die gewesen, im Bett! Und bei mir hat's gestern Nacht im Zeh gekribbelt.“
+  - Apotheker, wenn die Gruppe hilft: „Ihr kennt das. Also, das richtige. Wart ihr etwa da? … Und das hier ist es bestimmt nicht? Könnt Ihr das denen da draußen sagen? Mir hören sie nicht mehr zu.“
 - **Anknüpfung:**
   - **Hängt an:** Der Kampagnenbeginn in [Palebank](../orte/Palebank-Village.md): Die Gruppe kennt Frozen Sick und weiß, wie es aussieht. [Teclis](../16-SC-Teclis-Aenerion.md) trägt eine zurückgehaltene Probe des Heilmittels.
   - **Führt zu:** Wer zu viel weiß, fällt auf: Woher kennen Fremde die Seuche so genau? In Nicodranas passt „Reif im Gefieder“ als Steigerung.
@@ -117,9 +117,9 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Im Hinterzimmer der Schenke ist es verraucht und laut. Um einen runden Tisch drängen sich Leute, Würfel klackern auf Holz, und bei jedem Wurf geht ein Stöhnen oder Johlen durch den Raum. In der Mitte sitzt ein Mann mit hübschem Lächeln und offenem Hemd, vor sich einen Haufen Münzen, der mit jeder Runde wächst. Er gewinnt. Er gewinnt wieder. Sein Gegenüber, ein dicker Kaufmann, wischt sich den Schweiß von der Stirn. Dann sieht der Mann mit dem Lächeln zu euch auf, schiebt einen leeren Stuhl mit dem Fuß zurück und klappert mit den Würfeln. „Neue Gesichter. Wie schön. Spielt ihr?“
 - **Ablauf:** Er spielt mit gezinkten Würfeln (Perception oder Sleight of Hand 15, um es zu bemerken; Alia schafft das mit Reliable Talent immer, wenn sie zusieht). Als Pfand setzt er einen Schuldschein mit einem bekannten Namen der Stadt, etwa eines Ratsmitglieds oder eines Kaufmanns. Wer den Schuldschein gewinnt, hat ein Druckmittel gegen diese Person, und ihre Leute wollen ihn zurück.
 - **Schnipsel:**
-  - „Glück ist eine Frage der Haltung. Meine Haltung ist hervorragend.“
-  - Wenn er verliert: „Nehmt den Schein. Der ist mehr wert als Gold. Nur … sagt nicht, von wem ihr ihn habt.“
-  - Wenn man ihn erwischt: „Gezinkt? Mein Freund, das Leben ist gezinkt. Ich gleiche nur aus.“
+  - „Ich sag euch gleich, ich hab heute einen furchtbar guten Tag. Nicht, dass sich nachher einer beschwert.“
+  - Wenn er verliert: „Ich bin gerade nicht flüssig. Aber hier, der Schein, der ist gut, schaut, wer da unterschrieben hat. Nur, äh, von mir habt ihr den nicht.“
+  - Wenn man ihn erwischt: „Gezinkt? Zeig her. Tatsächlich! Die muss mir einer untergeschoben haben. Leute, setzt euch wieder hin, wir können doch reden!“
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden der Hauptspur. Ein Hebel gegen eine Person der Stadt: Der Falschspieler setzt einen Schuldschein mit einem bekannten Namen.
   - **Führt zu:** Die Leute der Person auf dem Schuldschein, die ihn zurückwollen. In Nicodranas kann es jemand aus dem Umfeld des Marquis [Zhafe Uludan](../npcs/Zhafe-Uludan.md) sein.
@@ -133,9 +133,9 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
   - Wer freundlich zum Kind ist (keine Probe), bekommt von ihm ein Geschenk: einen glatten Stein, ein Band, eine gestohlene Rosine. Das Kind wartet am nächsten Tag an derselben Stelle.
   - Insight 12 an der Mutter: Sie hat keine Angst vor Flügeln, sondern davor, dass man ihr Kind mit Fremden sieht. In ihrer Straße wurde jemand abgeholt.
 - **Schnipsel:**
-  - Mädchen: „Bist du ein Engel? Kannst du fliegen? Wie hoch? Bis zum Kirchturm?“
-  - Mutter: „Weg da! Weg von ihr! Hast du nicht gehört, was sie über die mit Flügeln sagen?“
-  - Mädchen, am nächsten Tag: „Mama sagt, ich darf nicht mit dir reden. Ich rede ja nicht. Ich steh nur hier.“
+  - Mädchen: „Kannst du fliegen? Bis zum Kirchturm? Da oben ist nämlich mein Ball. Tut das weh, wenn man da zieht?“
+  - Mutter: „Lisbeth! Komm da weg! Sofort! Hat sie dich angefasst? Zeig mir deine Hände!“
+  - Mädchen, am nächsten Tag: „Ich darf nicht mit dir reden, hat Mama gesagt.“ Sie bleibt stehen. „Hast du meinen Ball geholt?“
 - **Abwandlung:** Im Empire ist das Abholen der Crownsguard der Grund für die Angst der Mutter; in der Dynasty sind Tieflinge kein Anblick, sondern Flügel; in Nicodranas ist es der Ausrufer vom Vortag (*Clock*, wenn die Mutter es weitererzählt).
 - **Anknüpfung:**
   - **Hängt an:** Die [Assembly](../fraktionen/Cerberus-Assembly.md) sucht ein „Subjekt mit Flügeln“ ([Faith](../14-SC-Faith.md)). Die Szene zeigt, wie weit diese Beschreibung im Umlauf ist, ohne dass jemand die Gruppe sucht. Trifft auch [Alia](../13-SC-Alia.md).

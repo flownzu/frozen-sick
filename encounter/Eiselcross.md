@@ -8,17 +8,17 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
 
 ### Das Lager der Eisnomaden
 
-- **Bild:** Seit Stunden nichts als Weiß, und der Wind schneidet durch jede Naht. Dann riecht ihr Rauch, fettig und schwer, und hinter einem Eisrücken liegen drei niedrige Zelte aus Robbenfell, geduckt in den Windschatten. Dazwischen brennt ein Feuer aus Tran, das mehr qualmt als wärmt. Bevor ein Mensch etwas sagt, heben die Hunde die Köpfe, Reif im Fell, und knurren. Aus den Zelten kommen Gestalten, Menschen und Halblinge, die Gesichter unter den Augen mit Ruß geschwärzt gegen das Schneelicht. Ein Mann mit einem Speer bleibt im Hintergrund. Ein Halblingsjunge drängt sich nach vorn, zeigt auf euch und zählt laut an den Fingern, und bei den Flügeln kommt er durcheinander und fängt von vorn an. Eine alte Frau legt ihm die Hand auf den Kopf. „Ihr erfriert, wenn ihr da stehen bleibt. Kommt ans Feuer. Und dann sagt ihr uns, wer euch schickt.“
+- **Bild:** Seit Stunden nichts als Weiß, und der Wind schneidet durch jede Naht. Dann riecht ihr Rauch, fettig und schwer, und hinter einem Eisrücken liegen drei niedrige Zelte aus Robbenfell, geduckt in den Windschatten. Dazwischen brennt ein Feuer aus Tran, das mehr qualmt als wärmt. Bevor ein Mensch etwas sagt, heben die Hunde die Köpfe, Reif im Fell, und knurren. Aus den Zelten kommen Gestalten, Menschen und Halblinge, die Gesichter unter den Augen mit Ruß geschwärzt gegen das Schneelicht. Ein Mann mit einem Speer bleibt im Hintergrund. Ein Halblingsjunge drängt sich nach vorn, zeigt auf euch und zählt laut an den Fingern, und bei den Flügeln kommt er durcheinander und fängt von vorn an. Eine alte Frau legt ihm die Hand auf den Kopf. „Was steht ihr da rum? Kommt rein, ihr holt euch ja den Tod. Und Zeltklappe zu!“
 - **Ablauf:** Der kleine Stamm aus Menschen und Halblingen (Soft Canon, [Eiselcross](../orte/Eiselcross.md)) meidet die Ruinen von Aeor und lebt von Robben und Fisch. Die Älteste Aslaug führt das Wort, der Jäger Eskil Robbenschläger hält sich mit dem Speer im Hintergrund, der Junge Tobbe ist neugierig auf alles.
   - Die Nomaden tauschen Tran, Felle und Wegwissen gegen Metall, Salz und Medizin. Ein Jäger liegt mit einer brandigen Wunde im Zelt; wer ihn behandelt (Medicine 13 oder Heilmagie), hat ihr Vertrauen.
   - Was sie gesehen haben (Vorschlag): Seit dem Herbst laufen mehr Schiffe nach Balenpost, Schlitten fahren über ihre Robbenplätze, und einmal saßen Leute in Ketten auf einem Schlitten. Die Ruinen „schlafen nicht mehr“, seit dort gegraben wird.
   - Vorschlag, nicht gesetzt: Ein Mann aus Balenpost hat dem Stamm Salz und Messer versprochen, wenn sie melden, wo „Fremde mit Flügeln“ auftauchen. Aslaug hat noch nicht entschieden, ob sie das tut.
   - Gespräch, Persuasion: bis 11 die Nomaden tauschen, erzählen aber nichts; in der Nacht geht ein Schlitten nach Osten ab, Richtung Balenpost / 12–16 sie erzählen von Schiffen, Schlitten und Ketten / 17+ Aslaug erzählt auch von der Belohnung und bietet Eskil als Führer über Foren an.
 - **Schnipsel:**
-  - Aslaug: „Setzt euch, aber nicht zu nah ans Feuer. Wer aus dem Süden kommt, verbrennt sich immer zuerst die Stiefel.“
-  - Eskil, über die Ruinen: „Wir jagen nicht dort. Was in diesem Eis liegt, ist nicht gestorben, nur liegen geblieben.“
-  - Tobbe, zu Faith oder Alia: „Kannst du über das Meer fliegen? Bis ganz rüber? Dann bist du schneller als die Schiffe von den Magiern.“
-  - Aslaug, wenn sie die Belohnung zugibt: „Salz ist Salz. Aber ihr habt meinem Jäger das Bein gelassen. Das wiegt schwerer.“
+  - Aslaug: „Setzt euch, rückt zusammen. Stiefel aus und die Füße nicht ans Feuer, sonst platzt euch die Haut. Tobbe, gib ihnen Brühe.“
+  - Eskil, über die Ruinen: „Da gehen wir nicht hin. Mein Onkel ist hin, wegen Metall. Wir haben ihn im Frühjahr gesehen, er stand am Rand und hat gewinkt. Wir haben nicht zurückgewinkt.“
+  - Tobbe, zu Faith oder Alia: „Wie weit kannst du fliegen? Bis zum Schiff von den Magiern? Bis übers Meer? Frierst du da oben nicht am Bauch?“
+  - Aslaug, wenn sie die Belohnung zugibt: „Salz und Messer haben sie geboten, wenn wir euch melden. Das ist viel, das sag ich ganz offen. Aber mein Jäger da hinten hat sein Bein noch, und das wart ihr. Also esst.“
 - **Gruppe (Stand 19.12.2026):** Nym (Persuasion +7) und Liora (+6) führen das Gespräch; Faith hat Persuasion −2. Die Hunde beruhigt Faith (Animal Handling +4). Den Verwundeten versorgen Faith oder Teclis (Medicine +4), Faith oder Ryxxar mit Heilzaubern; Ryxxar kann die Wunde mit Alchemist's Supplies ausbrennen und säubern.
 - **Anknüpfung:**
   - **Hängt an:** Faiths Meldung als „Subjekt mit Flügeln“ (DM-Wahrheit im [Faith-Dossier](../14-SC-Faith.md)); die Leute in Ketten, die die Nomaden gesehen haben, als Spur zu den acht Überlebenden aus [Graukiel](../orte/Graukiel.md) ([`CURRENT_WORK.md`](../CURRENT_WORK.md)).
@@ -36,10 +36,10 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Vorschlag für Faith: Ewald erinnert sich an eine Tieflingspriesterin, die im Frühjahr in Graukiel war und mit allen am Tisch saß. Ob er Izzy meint, legt der DM fest.
   - Nach einigen Stunden kommt ein Suchtrupp aus Balenpost mit Hunden (siehe „Jagd auf das Subjekt mit Flügeln“ für Gegner); ihn zu verstecken verlangt Stealth oder Magie.
 - **Schnipsel:**
-  - Ewald: „Nicht zurück. Bitte. Ich grab für euch, wo ihr wollt, aber nicht zurück.“
-  - Ewald, über die Arbeit: „Wir graben, und sie schreiben auf, wie wir graben. Wer hustet, wird aufgeschrieben. Wer nicht hustet, auch.“
-  - Ewald, über die Überfahrt: „Sie haben gesagt, wir sind begnadigt. Begnadigt wofür? Ich hab nie was getan.“
-  - Ewald, leise: „Meine Friedl ist im Dorf geblieben. Habt ihr Graukiel gesehen? Steht noch Licht in den Häusern?“
+  - Ewald: „Bringt mich nicht zurück. Bitte. Ich kann arbeiten, ich kann graben, ich brauch auch nicht viel zu essen. Nur nicht zurück.“
+  - Ewald, über die Arbeit: „Da steht immer einer mit einem Brett und schreibt. Wenn du hustest, schreibt er. Wenn der neben dir umfällt, schreibt er auch, und dann musst du weitergraben.“
+  - Ewald, über die Überfahrt: „Begnadigt sind wir, haben sie gesagt. Ich hab gefragt, wofür denn. Ich hab doch bloß Rüben. Ich hatte Rüben.“
+  - Ewald, leise: „Wart ihr in Graukiel? Meine Friedl ist dageblieben, die hat sich im Keller … Haben da noch Lichter gebrannt? Das dritte Haus vom Brunnen aus.“
 - **Gruppe (Stand 19.12.2026):** Faith und Teclis haben Medicine +4, Faith hat *Healing Word*, Ryxxar *Cure Wounds*. Insight (Alia, Faith) zeigt, dass er die Wahrheit sagt. *Zone of Truth* ist vorbereitet, aber unnötig.
 - **Anknüpfung:**
   - **Hängt an:** Die acht abgeführten Überlebenden aus den Graukiel-Akten ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md), Spielerwissen); „begnadigte Sträflinge“ ist die Version, die [Ostriani](../npcs/Ignazio-Ostriani.md) verkauft wurde ([`CURRENT_WORK.md`](../CURRENT_WORK.md)). Izzy als [Faiths](../14-SC-Faith.md) offener Faden.
@@ -49,17 +49,17 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
 
 ### Die Vermesserin über Syrinlya
 
-- **Bild:** Der Eisgrat ist schmal, und der Wind reißt an euren Mänteln. Unter euch, in der Bucht, liegt Syrinlya: Mauern aus Eis und Stein, Rauch aus Schornsteinen, Schiffe im Hafen, und auf den Türmen Fahnen, die nicht zwergisch sind. Ein Stück weiter auf dem Grat liegt eine weiße Plane, so gut ins Weiß gelegt, dass ihr fast darauftretet. Darunter ragt ein Fernrohr hervor. Dann hebt sich die Plane, und eine Zwergin im Schneeanzug sieht zu euch hoch, eine Glutschale zwischen den Knien, auf der ein Kupferkessel summt. Neben ihr liegt ein Notizbuch voller Striche in Fünferbündeln, Seite um Seite. Sie sieht euch an, dann eure Waffen, dann wieder euch. „Wenn ihr von denen da unten seid, bin ich Vermesserin. Wenn nicht, setzt euch hin, bevor sie euch sehen.“
+- **Bild:** Der Eisgrat ist schmal, und der Wind reißt an euren Mänteln. Unter euch, in der Bucht, liegt Syrinlya: Mauern aus Eis und Stein, Rauch aus Schornsteinen, Schiffe im Hafen, und auf den Türmen Fahnen, die nicht zwergisch sind. Ein Stück weiter auf dem Grat liegt eine weiße Plane, so gut ins Weiß gelegt, dass ihr fast darauftretet. Darunter ragt ein Fernrohr hervor. Dann hebt sich die Plane, und eine Zwergin im Schneeanzug sieht zu euch hoch, eine Glutschale zwischen den Knien, auf der ein Kupferkessel summt. Neben ihr liegt ein Notizbuch voller Striche in Fünferbündeln, Seite um Seite. Sie sieht euch an, dann eure Waffen, dann wieder euch. „Runter mit euch, Himmel noch mal! Man sieht euch ja bis zum Steg! Gehört ihr zu denen da unten?“
 - **Ablauf:** Thora Glimmerstein vermisst im Auftrag der Diarchie das Eis, das ist ihre offizielle Arbeit. Tatsächlich zählt sie seit Wochen Schiffe, Schlitten und Wachen in Syrinlya, damit Uthodurn Belege für seine Beschwerden hat. Die Beschwerden laufen über die Diplomatic Union ins Leere (Planung, `CURRENT_WORK.md`; vgl. „Uthodurns Gesandte in der Hafenkneipe“ in [`Nicodranas.md`](Nicodranas.md)).
   - Uthodurn ist nicht proaktiv (DM, 14.12.2026): Thora wirbt niemanden an. Sie tauscht Wissen gegen Wissen.
   - Sie hat von der Geflügelten gehört, die The Buyer die Phiolen zugespielt hat, und weiß, dass Palebank damit versorgt wurde. Wer sich als diese Gruppe zu erkennen gibt, wird ernst genommen.
   - Was aus [The Buyer](../npcs/The-Buyer.md) geworden ist, legt der DM fest (Vorschläge: nach Uthodurn entkommen, in Syrinlya unter Zwang, verschwunden). Thora weiß nur, dass die Steinkiste seit der Übernahme nichts mehr nach Palebank geschickt hat.
   - Persuasion oder ein Tausch: bis 11 Thora erzählt nur, was jeder sehen kann / 12–16 sie zeigt ihre Liste: Wachwechsel, Zahl der Gefangenen, Ankunft der Schiffe / 17+ sie zeichnet einen Lageplan und sagt, wo die Zwerge aus Syrinlya schlafen.
 - **Schnipsel:**
-  - Thora: „Hundertzwölf Schlitten seit dem Erntefest. Ich zähle, weil sonst niemand zählt. In Uthodurn glaubt man mir nämlich auch nur Zahlen.“
-  - Thora, über die Gesandten: „Wir schreiben Briefe. Die Assembly schreibt Quittungen. Rate, wer gewinnt.“
-  - Thora, zu Alia: „Die mit den Phiolen über die Mauer? Dann schulde ich dir einen Tee. Mein Neffe lebt in Palebank.“
-  - Thora, wenn man sie um mehr bittet: „Ich bin Vermesserin. Ich messe. Was ihr damit macht, habe ich nicht gesehen.“
+  - Thora: „Hundertzwölf Schlitten seit dem Erntefest. Ich lieg hier auf dem Bauch und mach Striche, mir ist schon alles eingefroren, was einfrieren kann. Aber wenn ich ‚viele‘ schreibe, lachen die mich in Uthodurn aus.“
+  - Thora, über die Gesandten: „Briefe schreiben sie. Mit Siegel und Schleife. Und derweil karren die da unten alles weg. Eine Axt hätten sie schicken sollen, keinen Brief.“
+  - Thora, zu Alia: „Du warst das mit den Phiolen? Über die Mauer? Mein Neffe wohnt in Palebank, der Hundskerl lebt noch. Hier, trink. Ist noch halb warm.“
+  - Thora, wenn man sie um mehr bittet: „Kämpfen tu ich nicht. Ich bin zum Messen hier. Aber der Posten da links, der pennt immer nach dem Essen. Hab ich halt so gemessen.“
 - **Gruppe (Stand 19.12.2026):** Alias Manöver in Syrinlya ist hier ein Türöffner. Teclis (History +7) kennt die Diarchie; Liora und Nym verhandeln.
 - **Anknüpfung:**
   - **Hängt an:** [Uthodurn](../fraktionen/Diarchy-of-Uthodurn.md) als Gegenspieler der [Assembly](../fraktionen/Cerberus-Assembly.md) und möglicher Verbündeter, nicht proaktiv ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Akt VI). Die Beschwerden laufen über die Diplomatic Union ins Leere.
@@ -77,10 +77,10 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Die Gruppe kommt als Leylas’ Leute; Ilyrra hat sie von Rosohna aus geschickt. Insight auf Tyrsa: bis 11 sie wirkt einfach müde / 12–16 sie verschweigt etwas über das Lager / 17+ sie hat Angst, dass die Assembly ihr Lager längst kennt und nur wartet.
   - Tyrsa bittet: eine Nachricht nach Rosohna, Vorräte, oder die Expedition aus dem Eis holen.
 - **Schnipsel:**
-  - Kolm: „Wer schickt euch? Und sagt nicht ‚die Königin‘. Das sagen alle, die etwas wollen.“
-  - Tyrsa: „Wir haben ein Sending bekommen. Sechs Worte. Ich habe sie so oft gelesen, dass sie keinen Sinn mehr ergeben.“
-  - Tyrsa, über das verlassene Lager: „Sie sind gegangen, ohne die Kocher zu löschen. Niemand verlässt in diesem Land ein warmes Feuer.“
-  - Wezzle, zu Ryxxar: „Du bist doch einer von uns. Sag ihnen, dass Goblins nicht von Luft leben. Mir glaubt das hier keiner.“
+  - Kolm: „Wer schickt euch? Den Namen, und zwar den von eurem Offizier. Mit ‚die Königin‘ brauchst du mir nicht kommen, das hat der letzte Händler auch gesagt.“
+  - Tyrsa: „Ein Sending haben wir bekommen, eins! Krieg, bleibt, keine Schiffe. Ich hab es mir aufgeschrieben, weil ich dachte, ich hätte etwas überhört. Wie lange geht das denn noch?“
+  - Tyrsa, über das verlassene Lager: „Die Kocher waren noch an. Da stand Suppe drauf. Wir haben gerufen, eine Stunde lang. Ich gebe es ungern zu, aber wir haben die Suppe dann gegessen.“
+  - Wezzle, zu Ryxxar: „Du! Sag denen mal, dass Zwieback kein Essen ist! Seit neun Tagen Zwieback! Auf mich hört ja keiner. Hast du Wurst?“
 - **Gruppe (Stand 19.12.2026):** Nym kann über die Sending Stones keine Verbindung nach Rosohna herstellen, nur zum Gegenstück seines Steins. Teclis (Arcana +10) ist Tyrsas Gesprächspartner in Fachfragen; Nym (Persuasion +7) als Drow-Halbelf ihr nächster Landsmann.
 - **Anknüpfung:**
   - **Hängt an:** [Nyms](../12-SC-Nym-Lueltar.md) Faden und die verschollene Delegation (DM-Wahrheit dort); der Krieg schneidet die Expeditionen der [Dynasty](../fraktionen/Kryn-Dynasty.md) ab. Ein Angebot für Nym, kein Muss.
@@ -97,10 +97,10 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Mathildes Abschriften sind aeorische Edikte gegen den Götterdienst (History oder Arcana 13). Mit VESTRIS haben sie nichts zu tun.
   - Ihre Bitte: die Abschriften aus dem Eis bringen, bevor die Assembly sie holt. Wohin, wenn nicht nach Rexxentrum, weiß sie nicht.
 - **Schnipsel:**
-  - Mathilde: „Zur Sicherung. So schreiben sie es. Ich sichere seit fünf Monaten, und niemand hat mir dabei geholfen.“
-  - Gregor: „Ich habe Befehl, die Archivarin zu schützen. Gegen wen, stand nicht dabei.“
-  - Mathilde, wenn Teclis von der Lage der Cobalt Soul erzählt: „Verräter? Wir? Wir schreiben auf, was war. Seit wann ist das Verrat?“
-  - Gregor, über den Krieg: „Mein Bruder steht an der Grenze. Und ich bewache Steine.“
+  - Mathilde: „‚Zur Sicherung‘, schreiben sie. Ich habe jede Scherbe einzeln in Wolle gewickelt! In meine eigene Wolle, ich habe seither keine Handschuhe mehr! Was wollen die denn da noch sichern?“
+  - Gregor: „Ich soll auf die Archivarin aufpassen. Steht so im Befehl. Wenn da jetzt welche von der Assembly kommen, dann … ja, keine Ahnung. Das steht da nicht.“
+  - Mathilde, wenn Teclis von der Lage der Cobalt Soul erzählt: „Wie, Verräter? Wer sagt das? Aber doch nicht Zadash. Geht es Desaund gut? Ich … entschuldigt, ich muss mich mal setzen.“
+  - Gregor, über den Krieg: „Mein Bruder liegt bei Ashguard, wenn er noch liegt. Und ich steh hier und pass auf Töpfe auf. Sagt der Archivarin nicht, dass ich Töpfe gesagt hab.“
 - **Gruppe (Stand 19.12.2026):** Teclis ist Cobalt Scholar und hat einen Kontakt zu [Desaund](../npcs/Desaund.md); er ist der naheliegende Gesprächspartner, das ist ein Angebot. Persuasion bei Gregor übernehmen Nym oder Liora; mit Hat of Disguise kann Faith ihre Flügel verbergen.
 - **Anknüpfung:**
   - **Hängt an:** Die [Cobalt Soul](../fraktionen/Cobalt-Soul.md) unter Druck ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md), Politischer Weltzustand); der Krieg zieht Soldaten aus dem Eis ab, und die [Assembly](../fraktionen/Cerberus-Assembly.md) übernimmt die Funde anderer.

@@ -10,17 +10,17 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
 
 ### Kontrolle an der Amber Road
 
-- **Bild:** Die Amber Road ist voll, aber nichts bewegt sich. Karren stehen hintereinander, Ochsen kauen gelangweilt, Bauern sitzen auf ihren Säcken und warten. Vorn liegt ein Schlagbaum aus frisch geschältem Holz quer über der Straße, und daneben steht ein Zelt mit dem Wappen der Krone. Vier Leute der Crownsguard in kastanienbraunen Roben mit Bronzeschuppen auf Brust und Armen lassen einen nach dem anderen ins Zelt. Drinnen, durch den offenen Eingang, seht ihr eine Frau ohne Rüstung an einem Tisch, mit einem Buch und einem Siegelring. Vor ihr steht eine Kerze, die nicht flackert, obwohl der Wind am Zelt zerrt. Ein Händler vor euch kommt aus dem Zelt, bleich, und sagt im Vorbeigehen leise: „Die fragen alles. Und man muss antworten.“ Dann winkt die Wache am Schlagbaum. „Die Nächsten. Einzeln.“
+- **Bild:** Die Amber Road ist voll, aber nichts bewegt sich. Karren stehen hintereinander, Ochsen kauen gelangweilt, Bauern sitzen auf ihren Säcken und warten. Vorn liegt ein Schlagbaum aus frisch geschältem Holz quer über der Straße, und daneben steht ein Zelt mit dem Wappen der Krone. Vier Leute der Crownsguard in kastanienbraunen Roben mit Bronzeschuppen auf Brust und Armen lassen einen nach dem anderen ins Zelt. Drinnen, durch den offenen Eingang, seht ihr eine Frau ohne Rüstung an einem Tisch, mit einem Buch und einem Siegelring. Vor ihr steht eine Kerze, die nicht flackert, obwohl der Wind am Zelt zerrt. Ein Händler vor euch kommt aus dem Zelt, bleich, und sagt im Vorbeigehen leise: „Die fragen einen alles. Und man sagt's dann auch, man kann gar nichts machen.“ Dann winkt die Wache am Schlagbaum. „Die Nächsten. Einzeln.“
 - **Ablauf:** Seit Kriegsbeginn wird jeder befragt, der zwischen den Städten reist. Die Frau am Tisch ist eine Gelehrte im Dienst der Krone und hält *Zone of Truth* aufrecht (Save DC 13–15 nach Gruppenstärke); Leutnant Kessler stellt die Fragen. Jeder SC tritt einzeln in den Kreis. Wer den Save schafft, weiß es; die Frau am Tisch weiß es auch und vermerkt es: Ein geschaffter Save macht verdächtig, wenn man danach zu glatt antwortet.
   - Die Fragen, in dieser Reihenfolge: „Name und Herkunft.“ / „Wohin, und warum?“ / „Steht Ihr im Dienst oder Sold der Kryn?“ / „Wart Ihr in den letzten zwei Wochen in Zadash?“ / „Führt Ihr Waffen, Gifte oder Sprengstoffe mit?“
   - Ausweichen ist erlaubt, Lügen nicht. Für jede ausweichende Antwort eine Probe Persuasion oder Deception gegen Kesslers Insight (passiv 13): bis 11 Kessler hakt nach und lässt die Taschen durchsuchen / 12–16 er notiert etwas und winkt weiter, der Eintrag liegt am Abend in der nächsten Wachstube / 17+ er hält die Antwort für Bauernschläue und lacht.
   - Gefährlich sind die Frage nach Zadash, die nach dem Kryn-Dienst (Leylas’ Auftrag) und die nach Sprengstoff ([Ryxxars](../18-SC-Ryxxar.md) Pulverbeutel). Wer ehrlich „Ja“ sagt, wird festgenommen; das ist ein Kampf gegen eine Übermacht an einem offenen Ort oder eine Flucht.
   - Wege daran vorbei: die Straße meiden (Survival 13, einen halben Tag Umweg durch Felder, Begegnung mit einem Bauern, der Fremde meldet oder nicht), den Zauber brechen (*Counterspell* oder *Dispel Magic*° von Teclis; sichtbar, danach ist es ein Kampf), sich unter die Schlange mischen und durchwinken lassen, während ein anderer SC für Ablenkung sorgt.
 - **Schnipsel:**
-  - Kessler: „Ich habe heute schon zwei Kryn-Spione gefunden. Beide waren Kesselflicker aus Trostenwald. Macht es mir leicht.“
-  - Frau am Tisch, ohne aufzusehen: „Der da hat bestanden, Leutnant.“
-  - Kessler, wenn jemand auffällig ausweicht: „Interessant, wie lange Ihr für ein Ja oder Nein braucht.“
-  - Händler in der Schlange, halblaut: „Drei Stunden. Drei Stunden für eine Frage, die man mit Lügen gar nicht beantworten kann.“
+  - Kessler: „Gestern haben sie mir zwei Kesselflicker aus Trostenwald als Kryn-Spione gebracht. Das waren vier Seiten Bericht. Also antwortet bitte einfach, dann sind wir beide schnell fertig.“
+  - Frau am Tisch, ohne aufzusehen: „Leutnant? Bei dem hat es nicht gegriffen.“
+  - Kessler, wenn jemand auffällig ausweicht: „Das war nicht die Frage. Noch mal: Ja oder nein?“
+  - Händler in der Schlange, halblaut: „Seit drei Stunden steh ich hier. Mir läuft der Käse weg. Und dann fragen sie dich, ob du ein Spion bist. Ich verkauf Käse!“
 - **Gruppe (Stand 19.12.2026):** [Nym](../12-SC-Nym-Lueltar.md) hat durch den Mantle of Spell Resistance Advantage auf den Save, Fey Ancestry hilft hier nicht. Teclis hat *Counterspell* vorbereitet. Nym (Deception +7) und Liora (Persuasion +6) sind die Stimmen der Gruppe; Faith (CHA −2) und Ryxxar (Persuasion 0, Deception +3) sollten möglichst wenig sagen. Ryxxars Pulver gehört in einen Bag of Holding, bevor die Gruppe die Schlange erreicht.
 - **Anknüpfung:**
   - **Hängt an:** Dichte Grenzen und Wahrheitszauber im Empire ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md), Politischer Weltzustand).
@@ -37,10 +37,10 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Die zwei Soldaten am Hof aufhalten oder täuschen (Stealth 13 für das Verstecken, Deception 14 an der Tür).
   - Wer Gewalt anwendet, macht aus Matthis einen Deserteur und aus dem Dorf einen Ort, an dem die Crownsguard nachfragt.
 - **Schnipsel:**
-  - Mutter: „Einer reicht doch. Sie haben schon einen. Einer reicht doch.“
-  - Feldwebel: „Ich habe auch Kinder, Frau Feldner. Meine sind an der Front, seit dem ersten Tag.“
-  - Feldwebel, wenn man ihm den Fehler in der Liste zeigt: „Fünfzehn. Gut. Dann komme ich nächstes Jahr wieder.“
-  - Matthis, aus dem Heu: „Ich will ja gehen. Ich will nur nicht, dass Mutter allein ist.“
+  - Mutter: „Den Großen habt ihr doch schon. Ihr habt doch schon den Großen! Wer soll mir denn das Heu reinholen?“
+  - Feldwebel: „Frau Feldner, machen Sie es uns nicht so schwer. Ich hab selber zwei draußen. Ich hab seit Wochen keinen Brief mehr von ihnen.“
+  - Feldwebel, wenn man ihm den Fehler in der Liste zeigt: „Zeig her. … Fünfzehn. Welcher Depp hat das geschrieben? Na gut. Streich ihn. Nächstes Jahr steh ich aber wieder da, das wisst ihr.“
+  - Matthis, aus dem Heu: „Sind sie weg? … Ich würd ja gehen. Der Hannes ist auch gegangen. Aber dann ist die Mutter ganz allein mit den Viechern.“
 - **Gruppe (Stand 19.12.2026):** Lioras Hintergrund als Scribe hilft an der Liste (Investigation +6). Teclis kann den Feldwebel mit *Suggestion*° überzeugen, wenn er es vorbereitet hat.
 - **Anknüpfung:**
   - **Hängt an:** Der Krieg mit der [Dynasty](../fraktionen/Kryn-Dynasty.md) aus Sicht der Bevölkerung: Die [Righteous Brand](../fraktionen/Righteous-Brand.md) hebt aus.
@@ -55,9 +55,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Religion 13, um zu antworten wie jemand, der die Ordnung kennt: bis 11 Torbeck notiert „ungeweiht, Herkunft unklar“ und meldet es dem Tempel der Stadt / 12–16 er verlangt, dass sie sich binnen drei Tagen am Tempel der Matron vorstellt / 17+ er hält sie für eine Wanderpriesterin aus dem Grenzland und lässt sie mit einer Ermahnung gehen.
   - Insight 14: Torbeck interessiert sich weniger für ihren Glauben als für ihre Flügel. Seit dem Frühjahr gibt es eine Weisung, „Auffälligkeiten“ an die Halls of Erudition zu melden. Er weiß nicht, wozu.
 - **Schnipsel:**
-  - Torbeck: „Die Matron. Eine respektable Wahl. Und an welchem Tempel hat man Euch die Weihe erteilt?“
-  - Torbeck, wenn Faith ausweicht: „Ich frage nicht aus Neugier. Ich frage, weil ich es aufschreiben muss.“
-  - Torbeck, über die Weisung: „Man hat uns gebeten, Besonderheiten zu melden. Ich halte mich an das, worum man mich bittet.“
+  - Torbeck: „Die Matron, sehr schön, da haben wir in Rexxentrum ja einen ganz vorzüglichen Tempel. Dann kennt Ihr sicher Pater Alwin? Nein? An welchem Tempel seid Ihr denn geweiht?“
+  - Torbeck, wenn Faith ausweicht: „Seht, ich habe hier eine Zeile, da muss ein Tempel hinein. Wenn ich die leer lasse, bekomme ich den Bogen zurück, und dann sitzen wir beide noch einmal hier.“
+  - Torbeck, über die Weisung: „Es gibt da ein Rundschreiben. Besonderheiten sollen gemeldet werden, seit dem Frühjahr erst. Und Ihr müsst zugeben, die Flügel sind eine Besonderheit.“
 - **Gruppe (Stand 19.12.2026):** Faiths Religion ist +2, Persuasion −2. Hilfe kommt von Teclis (Religion +7) als Fürsprecher. Faith kann die Flügel mit dem Hat of Disguise verbergen, aber dann muss das schon vor dem Gebet geschehen sein.
 - **Anknüpfung:**
   - **Hängt an:** Die [Assembly](../fraktionen/Cerberus-Assembly.md) sucht ein „Subjekt mit Flügeln“ ([Faith](../14-SC-Faith.md), DM-Wahrheit Salsvault). Idolmasters überwachen die Glaubenspraxis ([`23-Religion.md`](../23-Religion.md)); Faith ist an keinem Staatstempel geweiht und wirkt Blutmagie.
@@ -67,16 +67,16 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
 
 ### Eine Archivarin auf der Flucht
 
-- **Bild:** Die Tür des Gasthauses geht auf, und eine Frau kommt herein, zu schnell, und bleibt gleich hinter der Schwelle stehen. Sie trägt einen Bauernkittel, der ihr zu groß ist, und darunter blitzt am Saum ein Stoff in Kobaltblau hervor. Im Arm hält sie ein Bündel, wie man ein Kind hält, aber es ist zu flach und zu eckig für ein Kind. Sie sieht sich im Raum um, und ihr Blick bleibt an euch hängen, an euren Waffen, an euren fremden Gesichtern. Dann sieht sie zum Fenster. Draußen kommen zwei Leute der Crownsguard über den Platz, gemächlich, und einer zeigt auf das Gasthaus. Die Frau kommt drei Schritte auf euren Tisch zu und spricht so leise, dass nur ihr es hört. „Bitte. Nur das Bündel. Nur bis sie wieder weg sind.“
+- **Bild:** Die Tür des Gasthauses geht auf, und eine Frau kommt herein, zu schnell, und bleibt gleich hinter der Schwelle stehen. Sie trägt einen Bauernkittel, der ihr zu groß ist, und darunter blitzt am Saum ein Stoff in Kobaltblau hervor. Im Arm hält sie ein Bündel, wie man ein Kind hält, aber es ist zu flach und zu eckig für ein Kind. Sie sieht sich im Raum um, und ihr Blick bleibt an euch hängen, an euren Waffen, an euren fremden Gesichtern. Dann sieht sie zum Fenster. Draußen kommen zwei Leute der Crownsguard über den Platz, gemächlich, und einer zeigt auf das Gasthaus. Die Frau kommt drei Schritte auf euren Tisch zu und spricht so leise, dass nur ihr es hört. „Könnt ihr das kurz nehmen? Bitte. Unter den Tisch, ganz schnell, die sind gleich hier.“
 - **Ablauf:** Hedda Lindmayr ist Archivarin der [Cobalt Soul](../fraktionen/Cobalt-Soul.md). Seit die Cobalt Soul als verdächtig gilt, werden Archive „gesichert“. Sie hat drei Bände aus der Cobalt Reserve gerettet, bevor die Crownsguard kam, und will sie zu einem anderen Archiv bringen. Sie bittet die Gruppe, sie zu verstecken oder das Bündel zu nehmen. Die Crownsguard kommt in zwei Runden herein und fragt nach „einer Frau mit Büchern“.
   - Verstecken: Stealth 13 für Hedda (mit Hilfe der Gruppe), Deception 14 gegenüber der Crownsguard.
   - Das Bündel nehmen: Die Crownsguard durchsucht nur Hedda, wenn sie sie findet.
   - Was in den Büchern steht, legt der DM fest. Vorschläge: Akten über Zahlungen der Krone an die Halls of Erudition, Aufzeichnungen über Gefangenentransporte ohne Prozess (wie sie Liora in Zadash gesehen hat), Abschriften zur Geschichte des Luxon.
   - Hedda kennt Laisa Torven nicht persönlich, kann aber einen Weg zur Cobalt Soul nennen, der nicht über die Hauptarchive läuft.
 - **Schnipsel:**
-  - Hedda: „Ihr müsst nichts tun. Nur nicht hinsehen, wenn ich mich zu euch setze.“
-  - Hedda, wenn sie in Sicherheit ist: „Man nennt uns Verräter. Wir haben nur nicht aufgehört, Dinge aufzuschreiben.“
-  - Crownsguard: „Eine Frau, so groß, mit Büchern. Wer sie versteckt, wird ihr Schicksal teilen.“
+  - Hedda: „Tut so, als wär ich schon den ganzen Abend hier. Bitte. Ich heiße Grete. Nein, Grete ist blöd, so heißt meine Schwester.“
+  - Hedda, wenn sie in Sicherheit ist: „Verräter nennen die uns jetzt. Ich hab achtzehn Jahre lang Ernteberichte sortiert! Die haben die Regale einfach umgeworfen. Einfach umgeworfen.“
+  - Crownsguard: „Wir suchen eine Frau, ungefähr so groß, hat Bücher dabei. Wer die deckt, kommt gleich mit. Also? Hat einer was gesehen?“
 - **Gruppe (Stand 19.12.2026):** [Teclis](../16-SC-Teclis-Aenerion.md) steht der Cobalt Soul nahe und kennt Desaund in Rexxentrum; ob Hedda Desaund kennt, entscheidet der DM. [Liora](../15-SC-Liora.md) hatte vor der Gruppe Kontakt zur Cobalt Soul über Laisa.
 - **Anknüpfung:**
   - **Hängt an:** Malriks Nachricht, dass die [Cobalt Soul](../fraktionen/Cobalt-Soul.md) als Verräter bedrängt wird ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md)); Archive werden „gesichert“.
@@ -93,9 +93,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Ihn umstimmen oder einschüchtern: Intimidation 13 wirkt bis zum Morgen, danach meldet er umso schneller. Persuasion 17 mit Geld, das mehr ist als die Prämie.
   - Gegen ihn vorgehen, öffentlich oder heimlich, ist ein Weg, aber die Crownsguard sucht dann einen Täter.
 - **Schnipsel:**
-  - Gerber, freundlich: „Neu hier? Woher, wenn ich fragen darf? Nur so, man unterhält sich ja.“
-  - Gerber, wenn man ihn ertappt: „Ich tue meine Pflicht als Bürger. Ihr habt doch nichts zu verbergen, oder?“
-  - Wirtin, leise, beim Nachschenken: „Der da hat den Weidlich auf dem Gewissen. Ich sag nur, passt auf, was ihr redet.“
+  - Gerber, freundlich: „Ach, Gäste! Von weiter her, ja? Ich hör das am Zungenschlag, da hab ich ein Ohr für. Lasst mich raten. Nicht aus der Gegend, oder?“
+  - Gerber, wenn man ihn ertappt: „Das da? Das ist … ich führe Buch. Fürs Geschäft. Und überhaupt, man wird ja wohl noch die Augen offen halten dürfen, es ist schließlich Krieg!“
+  - Wirtin, leise, beim Nachschenken: „Redet nicht so laut. Der Gerber da drüben, der hat den Weidlich gemeldet. Den haben sie geholt, und seine Frau kriegt keine Auskunft. Noch Brot?“
 - **Gruppe (Stand 19.12.2026):** Nym (Drow-Halbelf) und Ryxxar (Goblin) sind sein Ziel. Nym hat Intimidation +7. Ryxxar kann sich mit *Disguise Self*° oder *Alter Self*° tarnen, wenn er vorbereitet ist; Faiths Hat of Disguise wirkt nur auf sie selbst.
 - **Anknüpfung:**
   - **Hängt an:** „Nationale Sicherheit“ als Vorwand für Repression ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md)): Die [Crownsguard](../fraktionen/Crownsguard.md) zahlt Prämien für Hinweise auf „Kryn-Freunde“. Trifft vor allem [Nym](../12-SC-Nym-Lueltar.md) und [Ryxxar](../18-SC-Ryxxar.md).
@@ -110,9 +110,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Ein Zuschauer erkennt in einem SC „einen Kryn“ (Nym) und ruft es laut. Die aufgeheizte Menge: Persuasion oder Performance 14, um sie zu lenken, Intimidation 12, um Platz zu schaffen, sonst wird es ein Handgemenge mit Bürgern (keine Gegner, die man töten sollte).
   - Ottilie bietet an, einen Brief mitzunehmen oder Leute als Bühnenhelfer durch eine Kontrolle zu bringen. Sie will dafür, dass die Gruppe einmal etwas für die Knights erledigt.
 - **Schnipsel:**
-  - Ottilie, auf der Bühne: „Und ich schwöre bei meiner Treue zur Krone: Ich werde die Wahrheit finden, und sie wird lauten, wie ich es sage!“
-  - Ottilie, hinter dem Wagen: „Die Leute klatschen an den falschen Stellen. Das ist das Einzige, was ich ihnen beibringen kann.“
-  - Zuschauer, auf Nym zeigend: „Da! Da steht doch einer von denen!“
+  - Ottilie, auf der Bühne: „Und ich schwöre bei meiner Treue zur Krone: Ich werde die Wahrheit finden, und sie wird lauten, wie ich es sage!“ Sie wartet auf den Applaus. Er kommt.
+  - Ottilie, hinter dem Wagen: „Die haben geklatscht. Bei dem Satz! Jeden Abend klatschen die da, und ich denk mir, Leute, hört ihr denn nicht zu? Habt ihr was zu trinken da? Das Korsett bringt mich um.“
+  - Zuschauer, auf Nym zeigend: „Da ist einer! Da steht einer von denen! Der lacht auch noch!“
 - **Gruppe (Stand 19.12.2026):** Performance ist in der Gruppe schwach (bester Wert Nym +4), Persuasion bei Nym +7 und Liora +6.
 - **Anknüpfung:**
   - **Hängt an:** Trents Propaganda zum Königsmord ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md)).
@@ -128,8 +128,8 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Ein alter Mann bleibt nicht stehen, weil er nicht hört. Zwei Crownsguard gehen auf ihn zu.
 - **Schnipsel:**
   - Herold: „Im Namen seiner Hoheit, des Prinzen Eidys, der in Trauer und mit fester Hand regiert …“
-  - Händlerin, zur Gruppe: „Ein Band, die Herrschaften? Ist billiger als die Fragen.“
-  - Alter Mann, als die Crownsguard ihn packt: „Was? Ich hab nichts gemacht! Was ist denn?“
+  - Händlerin, zur Gruppe: „Ihr habt ja gar keine Bänder. Ihr braucht Bänder! Ein Silber, ich bind's euch auch um, schnell, die gucken schon rüber.“
+  - Alter Mann, als die Crownsguard ihn packt: „Was ist denn? Ich hör so schlecht! Was hab ich denn gemacht?“
 - **Anknüpfung:**
   - **Hängt an:** Dwendal gilt als tot, hat aber überlebt (DM-Wahrheit, [Bertrand Dwendal](../npcs/Bertrand-Dwendal.md)). Für [Teclis](../16-SC-Teclis-Aenerion.md), der von [Malrik](../npcs/Malrik-Dornell.md) weiß, ist die Szene schwerer zu ertragen.
   - **Führt zu:** Die Proklamation bringt Neuigkeiten von der Front und einen neuen Titel für [Trent Ikithon](../npcs/Trent-Ikithon.md); das Gerücht, der König sei gar nicht tot.
@@ -185,7 +185,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
 
 ### Grubenunglück in Druvenlode
 
-- **Bild:** Eine Sirene aus Messing heult über der Stadt, auf und ab, und hört nicht auf. Überall lassen Leute fallen, was sie tragen, und laufen den Hang hinauf. Ihr lauft mit. Aus einem Stolleneingang am Hang quillt Staub, grau und dick, und Leute stehen davor mit Laternen und Seilen und wissen nicht, was sie tun sollen. Eine Frau steht direkt am Eingang, im Staub, und schreit Namen hinein, einen nach dem anderen. Eine stämmige Zwergin mit Grubenhelm drängt sich durch die Menge und packt Leute am Arm, einen nach dem anderen, und lässt sie wieder los. Dann packt sie euch. „Ihr seid kräftig. Ihr seid nicht von der Mine. Gut, ihr habt keine Angst vor dem, was da unten ist, weil ihr's nicht kennt. Kommt mit runter.“
+- **Bild:** Eine Sirene aus Messing heult über der Stadt, auf und ab, und hört nicht auf. Überall lassen Leute fallen, was sie tragen, und laufen den Hang hinauf. Ihr lauft mit. Aus einem Stolleneingang am Hang quillt Staub, grau und dick, und Leute stehen davor mit Laternen und Seilen und wissen nicht, was sie tun sollen. Eine Frau steht direkt am Eingang, im Staub, und schreit Namen hinein, einen nach dem anderen. Eine stämmige Zwergin mit Grubenhelm drängt sich durch die Menge und packt Leute am Arm, einen nach dem anderen, und lässt sie wieder los. Dann packt sie euch. „Ihr da! Habt ihr zwei gesunde Arme? Dann steht nicht rum, nehmt euch einen Helm. Da unten hocken zwölf von meinen Leuten.“
 - **Ablauf:** In einer Silbermine von [Druvenlode](../orte/Druvenlode.md) ist ein Stollen eingestürzt. Unten sind ein Dutzend Bergleute eingeschlossen; die Luft reicht für ein paar Stunden. Die Grubenmeisterin, Brigga Tiefstollen, braucht Leute, die mit hinuntergehen.
   - Skill Challenge: fünf Erfolge vor drei Fehlschlägen. Möglich: Stützen setzen (Athletics oder Tinker's Tools 13), den sicheren Weg lesen (Survival oder Investigation 14), Verschüttete orten (Perception 13), Verletzte versorgen (Medicine 12), Felsen bewegen (Magie, Werkzeug).
   - Bei der Hälfte bricht von unten etwas durch die Wand: Der Einsturz war keine Schwäche im Fels, ein Tier hat sich durchgegraben.
@@ -216,7 +216,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
 
 ### Eine Nacht in der Wachstube
 
-- **Bild:** Die Eichentür mit den Eisenbeschlägen fällt hinter euch zu, und ein Schlüssel dreht sich zweimal. Ihr steht in einer Wachstube der Crownsguard: ein Tisch mit Würfeln und einem Becher kaltem Tee, ein Brett an der Wand mit beschlagnahmten Waffen, eure darunter. Ein Gang führt nach hinten, an Gittern vorbei. Es riecht nach nassem Stein und Pisse. Ein gelangweilter Wachmann schiebt euch in eine Zelle und setzt sich wieder an den Tisch. Aus einer anderen Zelle singt jemand, leise und ziemlich gut, ein Lied über einen König, der sich in seinem eigenen Mantel verheddert. Der Wachmann stöhnt. Der Sänger hört auf. „Neue Gäste! Willkommen im besten Haus der Stadt. Frühstück gibt's keins, aber das Verhör ist kostenlos.“
+- **Bild:** Die Eichentür mit den Eisenbeschlägen fällt hinter euch zu, und ein Schlüssel dreht sich zweimal. Ihr steht in einer Wachstube der Crownsguard: ein Tisch mit Würfeln und einem Becher kaltem Tee, ein Brett an der Wand mit beschlagnahmten Waffen, eure darunter. Ein Gang führt nach hinten, an Gittern vorbei. Es riecht nach nassem Stein und Pisse. Ein gelangweilter Wachmann schiebt euch in eine Zelle und setzt sich wieder an den Tisch. Aus einer anderen Zelle singt jemand, leise und ziemlich gut, ein Lied über einen König, der sich in seinem eigenen Mantel verheddert. Der Wachmann stöhnt. Der Sänger hört auf. „Oh, Besuch! Hat einer von euch was zu essen dabei? Hier gibt's nämlich nichts. Und nehmt nicht die Pritsche links, da hat gestern einer draufgekotzt.“
 - **Ablauf:** Die Gruppe sitzt fest, nach einer Kontrolle, einer Razzia oder einer Prügelei („Kontrolle an der Amber Road“, „Razzia im Gasthaus“). Die Wachstube ist für Trunkenbolde und Kleindiebe gebaut, nicht für Leute wie sie. Wer Zeit, Einfälle und etwas Glück hat, kommt hinaus. Bis zum Verhör am nächsten Morgen bleibt die Nacht. Kommt dann ein Magier der [Assembly](../fraktionen/Cerberus-Assembly.md) mit Wahrheitszauber, wird es ernst.
   - **Die Wachstube (1):** vier bis sechs Crownsguard, nachts müde. Waffen, Taschen und Zauberbücher liegen auf dem Brett hinter dem Tisch.
   - **Gemeinschaftszellen (2):** links und rechts neben der Tür. Schloss DC 16. Hier landen Betrunkene, Streithähne und alle, die man nicht für gefährlich hält.
@@ -226,9 +226,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - **Der Sänger:** Fridolin Nachtigall sitzt seit drei Tagen hier, weil er auf dem Markt ein Spottlied auf Trents Fassung des Königsmords gesungen hat. Er weiß von der Rattenwand und hat sie nicht benutzt, weil er nicht weiß, wohin er danach soll. Er kann singen, bis die Wachen herüberkommen und sich beschweren, und so für Ablenkung sorgen. Dafür will er mit hinaus.
   - **Wer sonst hier sitzt (1d6, ein- bis dreimal würfeln):** 1 eine Kesselflickerin aus Trostenwald, die als Kryn-Spionin gilt, weil sie Kryn-Münzen bei sich hatte; 2 ein Deserteur der [Righteous Brand](../fraktionen/Righteous-Brand.md), der nicht mehr spricht; 3 ein Novize der [Cobalt Soul](../fraktionen/Cobalt-Soul.md), der jedem erzählt, dass er nichts weiß; 4 ein Taschendieb von zwölf Jahren, der die Schlüsselrunde der Wachen auswendig kennt; 5 ein Betrunkener, der morgen früh entlassen wird und alles weitererzählt, was er hört; 6 ein Spitzel der Crownsguard, der sich als Gefangener ausgibt (Insight 15).
 - **Schnipsel:**
-  - Fridolin, durch das Gitter: „Ihr seht aus wie Leute, die hier nicht übernachten wollen. Ich auch nicht. Ich singe, ihr arbeitet?“
-  - Fridolin, über sein Lied: „Ich habe nur gesungen, was alle denken. Das war offenbar der Fehler.“
-  - Wachmann, beim Rundgang: „Schlaft. Morgen früh kommt jemand, der euch die Fragen stellt, die ich nicht stellen darf.“
+  - Fridolin, durch das Gitter: „Sagt mal, wollt ihr hier raus? Ich nämlich schon. Ich kann ziemlich laut singen, da hört der vorne nichts mehr. Kann einer von euch Schlösser?“
+  - Fridolin, über sein Lied: „Das Lied ist gar nicht schlimm! Na gut, die dritte Strophe. In der dritten kommt der Berater vor. Und das Schwein.“
+  - Wachmann, beim Rundgang: „Gebt Ruhe und schlaft. Morgen früh kommt wer aus der Stadt wegen euch. Wer, weiß ich nicht, aber der Hauptmann putzt seine Stiefel.“
 - **Gruppe (Stand 20.12.2026):** Ohne Ausrüstung bleiben die Zauber. Teclis hat *Misty Step* vorbereitet; das bringt ihn durch die Gitter, wenn er den Zielpunkt sieht. Seine Ritualzauber und alles Unvorbereitete fehlen ohne das Zauberbuch. Nym hat *Invisibility* über Shadow Touched, Liora *Alter Self* (zum Beispiel als Wachmann). Faiths Hat of Disguise und Ryxxars Bag of Holding liegen auf dem Brett. Ob jemand ohne Werkzeug ein Schloss öffnen kann, legt der DM fest; ein Dietrich muss erst hineingeschmuggelt werden. Alia spricht Thieves' Cant mit dem Taschendieb.
 - **Anknüpfung:**
   - **Hängt an:** Die Gruppe sitzt fest nach einer Kontrolle, einer Razzia oder einer Prügelei; bis zum Verhör bleibt die Nacht. Kommt ein Magier der [Assembly](../fraktionen/Cerberus-Assembly.md) mit Wahrheitszauber, wird es ernst.

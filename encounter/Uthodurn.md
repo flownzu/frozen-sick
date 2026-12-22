@@ -10,7 +10,7 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
 
 ### Am Kreis der Vellum Steeple
 
-- **Bild:** Das Silber unter euren Füßen glimmt noch einen Atemzug nach, dann erlischt es. Ihr steht in einem runden Raum hoch oben in einem Turm, der Boden aus poliertem Schiefer, und der Kreis, aus dem ihr gekommen seid, ist in Silberdraht eingelegt. Durch schmale, hohe Fenster mit Eisblumen am Rand seht ihr Dächer, die halb in den Fels gebaut sind, und Rauch aus hundert Schornsteinen, der kerzengerade nach oben steigt, weil kein Wind geht. Es riecht nach Lampenöl, Pergament und warmem Stein. An einem Stehpult wartet eine Zwergin in Schuppenpanzer, über der Brust ein weißer Baum. Neben ihr lehnt ein Elf mit einem Stab an der Wand und sieht euch nacheinander an, einen nach dem anderen, ohne etwas zu sagen. Die Zwergin taucht eine Feder ein. „Willkommen in Uthodurn. Namen, Herkunft, Anliegen. Der Reihe nach, bitte.“
+- **Bild:** Das Silber unter euren Füßen glimmt noch einen Atemzug nach, dann erlischt es. Ihr steht in einem runden Raum hoch oben in einem Turm, der Boden aus poliertem Schiefer, und der Kreis, aus dem ihr gekommen seid, ist in Silberdraht eingelegt. Durch schmale, hohe Fenster mit Eisblumen am Rand seht ihr Dächer, die halb in den Fels gebaut sind, und Rauch aus hundert Schornsteinen, der kerzengerade nach oben steigt, weil kein Wind geht. Es riecht nach Lampenöl, Pergament und warmem Stein. An einem Stehpult wartet eine Zwergin in Schuppenpanzer, über der Brust ein weißer Baum. Neben ihr lehnt ein Elf mit einem Stab an der Wand und sieht euch nacheinander an, einen nach dem anderen, ohne etwas zu sagen. Die Zwergin taucht eine Feder ein. „Willkommen in Uthodurn. Runter vom Kreis, einer nach dem anderen, und zu mir ans Pult.“
 - **Ablauf:** Seit Syrinlya gefallen ist, wird jeder, der über den Kreis kommt, in ein Buch eingetragen (Vorschlag, nicht gesetzt). Hulda Kupferbart, die Kreiswartin, fragt der Reihe nach. Kein Wahrheitszauber; der Elf neben ihr achtet auf Gesichter (passive Insight 15).
   - Die Fragen: „Name, Herkunft, Zweck.“ / „Wart Ihr in den letzten zwei Monaten auf Foren?“ / „Steht Ihr im Dienst der Assembly in Rexxentrum?“
   - Wer lügt oder ausweicht: Deception oder Persuasion gegen die passive Insight 15. bis 11 der Elf tippt Hulda an, sie schreibt „Rückfrage“ neben den Namen, und am nächsten Tag fragt die Stadtwache in der Unterkunft nach / 12–16 der Eintrag bleibt dünn, aber unauffällig / 17+ Hulda trägt ein, was gesagt wird, und schiebt einen Zettel mit einer brauchbaren Unterkunft über das Pult.
@@ -19,10 +19,10 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - [Ryxxars](../18-SC-Ryxxar.md) Pulverbeutel sind in Uthodurn nicht verboten, Sprengpulver braucht jeder Stollen. Sie werden eingetragen, und Hulda fragt, ob er welches verkauft (siehe „Durchbruch in den Tiefen“).
   - Das Buch ist eine undichte Stelle: Wer einen Schreiber besticht, kann es lesen (siehe „Uraliss“).
 - **Schnipsel:**
-  - Hulda: „Name, Herkunft, Zweck. Und bevor Ihr antwortet: Wart Ihr in den letzten zwei Monaten auf Foren?“
-  - Hulda, wenn die Gruppe Syrinlya nennt: „So. Dann schreibe ich das groß. Ob es jemanden interessiert, entscheidet nicht der Kreis.“
-  - Der Elf, als jemand zu lange überlegt: „Lasst Euch Zeit. Wir haben hier oben viel davon.“
-  - Hulda, zu [Faith](../14-SC-Faith.md) oder [Alia](../13-SC-Alia.md), ohne aufzusehen: „Flügel. Notiert. Fliegt nicht über die Schmieden, da steigt heiße Luft, und die Leute schauen nicht nach oben.“
+  - Hulda: „Name, Herkunft, was wollt Ihr hier. Wart Ihr in den letzten zwei Monaten auf Foren? Und runter vom Kreis, da kommt gleich der Nächste, sonst habt Ihr den auf den Füßen.“
+  - Hulda, wenn die Gruppe Syrinlya nennt: „Syrinlya. So.“ Sie drückt die Feder so fest auf, dass sie spritzt. „Mist. Ihr seid die Fünften, die das melden. Oben lesen sie's nicht. Ich schreib's trotzdem rein.“
+  - Der Elf, als jemand zu lange überlegt: „Es war nur nach dem Namen gefragt. Aber bitte, ich habe bis Sonnenuntergang Dienst.“
+  - Hulda, zu [Faith](../14-SC-Faith.md) oder [Alia](../13-SC-Alia.md), ohne aufzusehen: „Flügel, zwei Stück. Über den Schmieden wird nicht geflogen, da reißt's Euch rauf bis an die Decke. Letztes Jahr hatten wir da einen mit einem Greif. Schöne Sauerei.“
 - **Gruppe (Stand 19.12.2026):** [Nym](../12-SC-Nym-Lueltar.md) (Deception +7) und [Liora](../15-SC-Liora.md) (Persuasion +6) sind die Stimmen der Gruppe; Faith (Persuasion −2) und Ryxxar (Persuasion 0) besser nicht. Faith kann die Flügel mit dem Hat of Disguise verbergen, wenn sie es vor dem Sprung tut; Alia kann es nicht. Die Assembly sucht ein „Subjekt mit Flügeln“; in Uthodurn kümmert das niemanden, im Buch steht es trotzdem.
 - **Anknüpfung:**
   - **Hängt an:** Der Kreis zwischen Vellum Steeple und [Palebank](../orte/Palebank-Village.md) ([Uthodurn](../orte/Uthodurn.md)); seit dem Fall von Syrinlya ist Uthodurn vorsichtig.
@@ -32,7 +32,7 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
 
 ### Gulrim Shalebrow
 
-- **Bild:** Das Stollenhaus ist niedrig, und wer größer ist als ein Zwerg, zieht den Kopf ein. Im Arbeitszimmer liegen Karten von Foren übereinander auf dem Tisch, an den Ecken mit Erzbrocken beschwert, und darauf Kohlestriche, durchgestrichen und neu gezogen, so oft, dass das Papier an manchen Stellen durchgescheuert ist. Ein Kohlebecken glüht, und trotzdem trägt der Zwerg am Tisch einen Pelz über den Schultern, als friere er von innen. Sein Bart ist an einer Seite kürzer, als hätte ihn jemand abgeschnitten. Er sieht nicht auf, als ihr hereinkommt, er zieht gerade einen neuen Strich. Dann wirft er die Kohle hin, dass sie zerbricht, und sieht euch an. „Wer schickt euch? Und lügt nicht, ich habe einen Monat lang Lügnern zugehört.“
+- **Bild:** Das Stollenhaus ist niedrig, und wer größer ist als ein Zwerg, zieht den Kopf ein. Im Arbeitszimmer liegen Karten von Foren übereinander auf dem Tisch, an den Ecken mit Erzbrocken beschwert, und darauf Kohlestriche, durchgestrichen und neu gezogen, so oft, dass das Papier an manchen Stellen durchgescheuert ist. Ein Kohlebecken glüht, und trotzdem trägt der Zwerg am Tisch einen Pelz über den Schultern, als friere er von innen. Sein Bart ist an einer Seite kürzer, als hätte ihn jemand abgeschnitten. Er sieht nicht auf, als ihr hereinkommt, er zieht gerade einen neuen Strich. Dann wirft er die Kohle hin, dass sie zerbricht, und sieht euch an. „Wer seid ihr? Wer schickt euch? Wenn ihr von der Assembly seid, dann könnt ihr mich am Arsch lecken.“
 - **Ablauf:** [Gulrim Shalebrow](../npcs/Gulrim-Shalebrow.md) ist wieder in Uthodurn (DM-Wahrheit). Er hat nach der Übernahme Syrinlyas einen Monat unter Zwang für die Assembly gearbeitet und ihr Wege in die Ruinen von [Aeor](../geschichte/Aeor.md) gezeigt. Das wurmt ihn mehr als alles, was ihm dort angetan wurde. Die Gruppe findet ihn über die Kanzlei, über Hulda oder über den Namen, den die Gesandten in Nicodranas nennen ([`Nicodranas.md`](Nicodranas.md), „Uthodurns Gesandte in der Hafenkneipe“). Er spricht mit jedem, der gegen die Assembly steht, und prüft das zuerst.
   - Persuasion 13, um ihn vom Schimpfen zu den Einzelheiten zu bringen; mit einem Beleg (die Gruppe war in Salsvault und Syrinlya, die Graukiel-Akten) gelingt es ohne Probe.
   - Insight 14: Er schämt sich. Unter Zwang hat er der Assembly mehr gezeigt, als er Uthodurn bisher gesagt hat.
@@ -43,11 +43,11 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
     - Was die Assembly aus den Ruinen holte: keine Schätze, sondern Teile von etwas Großem, Stück für Stück verpackt.
   - Über [The Buyer](../npcs/The-Buyer.md) weiß er nur, dass er in Syrinlya geblieben ist. Wie es ihm geht, ist offen.
 - **Schnipsel:**
-  - Gulrim: „Einen Monat. Einen Monat habe ich denen Wege ins Eis gezeigt, nach denen ich zwanzig Jahre gesucht habe. Und sie haben sich nicht einmal bedankt.“
-  - Gulrim, wenn die Gruppe Syrinlya erwähnt: „Ihr wart da? Wann? Stand mein Kran noch? Der blaue, am Hang?“
-  - Gulrim, über die Arbeiter: „Da waren Leute, die konnten keine Schaufel halten, als sie ankamen. Nach zwei Wochen konnten sie es. Niemand hat sie gefragt, ob sie wollten.“
-  - Gulrim, über den Buyer: „Geblieben. Ob freiwillig, frage ich mich jede Nacht.“
-  - Gulrim, am Ende: „Die Königin hat mir zugehört. Ob sie mir glaubt, ist eine andere Frage. Ihr glaubt mir. Das ist schon mal was.“
+  - Gulrim: „Zwanzig Jahre hab ich nach den Wegen da rein gesucht. Zwanzig! Und wie ich sie endlich hab, steht so ein Rotzlöffel im Mantel hinter mir und sagt: weiter. Und ich Depp bin weiter.“
+  - Gulrim, wenn die Gruppe Syrinlya erwähnt: „Ihr wart da? Steht mein Kran noch? Der blaue, am Hang. Den hab ich selber gebaut, den darf man nicht über acht Zentner … ach, die machen den kaputt. Die machen den bestimmt kaputt.“
+  - Gulrim, über die Arbeiter: „Einfache Leute, vom Dorf. Der eine hat die Schaufel verkehrt rum gehalten. Ich hab ihm gezeigt, wie's geht. Hätt ich ihm mal lieber gezeigt, wo's rausgeht.“
+  - Gulrim, über den Buyer: „Der ist dageblieben. Ob er wollte oder musste, weiß ich nicht, und das lässt mich nachts nicht schlafen. Schenk mir nach.“
+  - Gulrim, am Ende: „Die Königin hat genickt. Eine Stunde red ich, und sie nickt. Was heißt das bei denen, wenn sie nicken? Na, ihr habt's ja selber gesehen. Tut gut, dass mal einer nicht nickt.“
 - **Gruppe (Stand 19.12.2026):** [Faith](../14-SC-Faith.md) hat über Izzy und Graukiel einen Grund, nach den Arbeitern zu fragen; [Nym](../12-SC-Nym-Lueltar.md) über die Delegation und den Fund in Aeor; [Alia](../13-SC-Alia.md) über den Buyer. [Teclis](../16-SC-Teclis-Aenerion.md) (History +7, Arcana +10) kann mit Gulrim über Aeor fachsimpeln, was ihn schneller öffnet als jede Probe.
 - **Anknüpfung:**
   - **Hängt an:** [Eiselcross](../orte/Eiselcross.md) als freiwilliger Strang ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Vorschlag vom 14.12.2026): [Gulrim Shalebrow](../npcs/Gulrim-Shalebrow.md) hat nach der Übernahme Syrinlyas einen Monat für die [Assembly](../fraktionen/Cerberus-Assembly.md) gearbeitet und ihr Wege nach [Aeor](../geschichte/Aeor.md) gezeigt (DM-Wahrheit).
@@ -57,17 +57,17 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
 
 ### Die aus Palebank
 
-- **Bild:** Im unteren Ring der Stadt riecht es nach Salz und Tran, und die Gassen sind eng und warm von den Essen. Hinter einem Karren mit gesalzenem Fisch steht eine Frau in einer dicken Wolljacke, und sie trägt Fäustlinge, obwohl es hier unten warm ist. Ihr kennt die Art, wie sie die Fische schichtet; so macht man das an der Küste im Norden. Als sie einen Fäustling abstreift, um Münzen zu zählen, seht ihr ihre Fingerspitzen: grau, die Haut darüber dünn und glänzend wie nach Erfrierungen. Sie sieht auf. Ihr Blick bleibt an einem von euch hängen, an dem Goblin. Die Münzen fallen ihr aus der Hand und rollen über das Pflaster. „Du. Du bist der, der es selbst hatte.“
+- **Bild:** Im unteren Ring der Stadt riecht es nach Salz und Tran, und die Gassen sind eng und warm von den Essen. Hinter einem Karren mit gesalzenem Fisch steht eine Frau in einer dicken Wolljacke, und sie trägt Fäustlinge, obwohl es hier unten warm ist. Ihr kennt die Art, wie sie die Fische schichtet; so macht man das an der Küste im Norden. Als sie einen Fäustling abstreift, um Münzen zu zählen, seht ihr ihre Fingerspitzen: grau, die Haut darüber dünn und glänzend wie nach Erfrierungen. Sie sieht auf. Ihr Blick bleibt an einem von euch hängen, an dem Goblin. Die Münzen fallen ihr aus der Hand und rollen über das Pflaster. „Dich kenn ich doch! Du bist doch der, der's selber gehabt hat!“
 - **Ablauf:** Sigrun Kaltwasser ist Fischerin aus Palebank und mit dem Kreis heraufgekommen, um zu verkaufen. Sie erkennt die Gruppe aus der Zeit des Ausbruchs, vor allem Ryxxar, den Goblin, „der es selbst hatte“. Die Gruppe weiß nicht sicher, ob die Heilung in Palebank angekommen ist; Teclis schrieb an Desaund, die Präsenz der Assembly verhindere die Bestätigung. Sigrun weiß es.
   - **Wie es in Palebank ausging, legt der DM fest.** Vorschläge: Die vier Phiolen kamen über die Kiste des Buyers an und wurden aufgeteilt; wer eine volle Dosis bekam, lebt, bei den verdünnten blieb etwas zurück, wie Sigruns Finger. Oder: Es reichte für die Kinder und nicht für alle Alten.
   - Insight 12: Sie ist dankbar und zugleich bitter, weil ihr Bruder keine Dosis bekam. Sie gibt der Gruppe keine Schuld, aber sie fragt, warum es nur vier waren.
   - Was nach der Seuche kam (Vorschlag): Leute in Reisekleidung, die nach „den Fremden“ fragten, die zuerst da waren, und nach dem, der „mit der Kiste“ zu tun hatte. Palebank hat nichts gesagt, weil niemand etwas wusste.
   - Medicine 13 an ihren Fingern: keine aktive Krankheit mehr, ein Rest wie nach Frostbrand. [Teclis](../16-SC-Teclis-Aenerion.md) hat noch eine Probe des Heilmittels; ob er sie hier zeigt, ist seine Sache.
 - **Schnipsel:**
-  - Sigrun: „Du. Der Grüne. Du lagst im Netzschuppen und hast Eis gehustet. Und jetzt stehst du hier und kaufst Fisch?“
-  - Sigrun: „Vier Phiolen. Ich habe sie gezählt, als sie aus der Kiste kamen. Vier. Für ein ganzes Dorf.“
-  - Sigrun, über ihre Finger: „Ich spüre den Haken nicht mehr, wenn ich Netze flicke. Aber ich flicke Netze. Das ist mehr, als mein Bruder kann.“
-  - Sigrun, leiser: „Da waren welche, nach euch. Feine Mäntel. Haben gefragt, wer euch gesehen hat. Ich habe gesagt, ich hatte Fieber.“
+  - Sigrun: „Der Grüne! Du lagst doch bei uns im Netzschuppen und hast Eis gespuckt! Ich hab gewettet, dass du die Woche nicht überstehst. Zwei Kupfer hat mich das gekostet. Komm her, lass dich drücken.“
+  - Sigrun: „Angekommen sind sie, ja. Vier Stück. Vier! Wir sind ja nun mal ein paar mehr. Die Ragna hat's entscheiden müssen, die arme Sau.“
+  - Sigrun, über ihre Finger: „Die drei hier merken nix mehr. Kannst reinstechen, da, probier. Beim Netzeflicken blut ich manchmal alles voll und seh's erst hinterher. Für meinen Bruder war keine mehr übrig. Warum waren's denn bloß vier?“
+  - Sigrun, leiser: „Da waren welche nach euch da. Feine Mäntel, saubere Stiefel. Wer euch gesehen hat, wollten sie wissen. Ich hab gesagt, ich hatte Fieber, ich hab nur rosa Fische gesehen.“
 - **Anknüpfung:**
   - **Hängt an:** Der Kampagnenbeginn in [Palebank](../orte/Palebank-Village.md): Die Gruppe weiß nicht sicher, ob die Heilung angekommen ist; [Teclis](../16-SC-Teclis-Aenerion.md) schrieb an [Desaund](../npcs/Desaund.md), die Präsenz der Assembly verhindere die Bestätigung. Sigrun weiß es. [Ryxxar](../18-SC-Ryxxar.md) hat in Palebank gelebt.
   - **Führt zu:** Die Lage in Palebank und die Präsenz der Assembly dort; „Lawine am Pass“ mit Arznei für Palebank.
@@ -83,10 +83,10 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Die Gruppe kann Talyth helfen (Persuasion 15 bei Fennik; mit dem Argument, dass die Assembly Syrinlya mit dem Geld des Empire besetzt, Persuasion 12): Leylas erfährt davon, und Kaltenloch auch. Sie kann Kaltenloch schaden (Sleight of Hand 15 an seiner Mappe, darin Abschriften aus dem Buch der Vellum Steeple). Oder sie hält sich heraus.
   - Fennik gibt keinem den Vertrag. Was die Gruppe ihm sagt, trägt er zur Kanzlei.
 - **Schnipsel:**
-  - Fennik: „Ich schmiede für jeden, der zahlt. Ich liefere an jeden, den die Throne nennen. Bisher nennen sie niemanden.“
-  - Kaltenloch, freundlich, zur Gruppe: „Ihr seid nicht von hier. Rexxentrum? Nein? Dann eher Süden. Oder Osten.“
-  - Talyth, auf Undercommon, leise, im Vorbeigehen: „Ihr wart bei der Königin. Sagt nichts, er hört zu.“
-  - Fennik, über Kaltenloch: „Der Mann kauft seit drei Tagen nichts und fragt viel. Ich mag Kunden, die kaufen.“
+  - Fennik: „Ich hau den Stahl, und die Throne sagen, wer ihn kriegt. Die sagen aber nix. Jetzt liegt das ganze Zeug hier rum, und ich stolper drüber, und die zwei da gehen mir auf den Sack.“
+  - Kaltenloch, freundlich, zur Gruppe: „Wie angenehm, einmal andere Gesichter! Ihr kommt von weit her, nehme ich an? Ich komme aus Rexxentrum, schrecklich, die Straßen im Moment. Welche Strecke habt Ihr genommen?“
+  - Talyth, auf Undercommon, leise, im Vorbeigehen: „Schaut mich nicht an. Ich kenne Euch vom Hof. Der mit dem Kragen fragt jeden aus, sagt ihm nichts.“
+  - Fennik, über Kaltenloch: „Drei Tage steht der jetzt hier. Hat nix gekauft, nicht mal einen Nagel. Aber wissen will er, wie viele Gesellen ich hab. Ich hab gesagt, elf. Sind sieben.“
 - **Gruppe (Stand 19.12.2026):** Wer in der Gruppe Undercommon spricht (Nym als Drow-Halbelf am ehesten), beim Einsetzen in Foundry prüfen; wer es kann, antwortet Talyth, ohne dass Kaltenloch mithört. Ryxxar interessiert sich als Tüftler für die Essen (Tinker's Tools, Tool Expertise); Fennik zeigt einem Kenner mehr.
 - **Anknüpfung:**
   - **Hängt an:** Der Krieg zwischen [Empire](../fraktionen/Dwendalian-Empire.md) und [Dynasty](../fraktionen/Kryn-Dynasty.md); die Haltung der [Diarchie](../fraktionen/Diarchy-of-Uthodurn.md) ist offen.
@@ -96,7 +96,7 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
 
 ### Der Priester am weißen Baum
 
-- **Bild:** Die Halle ist still, nach dem Lärm der Schmieden fast unheimlich still. Durch einen Schacht im Fels fällt Tageslicht herein, ein einziger heller Strahl, in dem Staub tanzt. Darunter steht in einem Becken aus behauenem Stein ein junger Baum mit Rinde so weiß wie Kreide. Seine Blätter bewegen sich, obwohl kein Luftzug geht. An den Wänden ist ein Zeichen eingemeißelt, zwei Mondsicheln über einem Stern. Am Becken kniet ein alter Elf und gießt Wasser aus einer Schale, so langsam, als zähle er die Tropfen. Er hört euch kommen und gießt weiter, bis die Schale leer ist. Dann sagt er, ohne sich umzudrehen: „Er wächst nicht, wenn man ihn ansieht. Aber er merkt, wenn man ihn ansieht. Setzt euch, wenn ihr wollt.“
+- **Bild:** Die Halle ist still, nach dem Lärm der Schmieden fast unheimlich still. Durch einen Schacht im Fels fällt Tageslicht herein, ein einziger heller Strahl, in dem Staub tanzt. Darunter steht in einem Becken aus behauenem Stein ein junger Baum mit Rinde so weiß wie Kreide. Seine Blätter bewegen sich, obwohl kein Luftzug geht. An den Wänden ist ein Zeichen eingemeißelt, zwei Mondsicheln über einem Stern. Am Becken kniet ein alter Elf und gießt Wasser aus einer Schale, so langsam, als zähle er die Tropfen. Er hört euch kommen und gießt weiter, bis die Schale leer ist. Dann sagt er, ohne sich umzudrehen: „Nehmt ruhig Platz. Nur bitte nicht auf die Wurzel, da ist er empfindlich.“
 - **Ablauf:** Der weiße Baum ist das Zeichen von [Molaesmyr](../orte/Molaesmyr.md) und steht im Wappen Uthodurns; dass hier ein lebender steht, ist ein Vorschlag. Der Elf ist ein Priester des Arch Heart, der als Kind aus Molaesmyr kam. Will der DM [Imathan Talviel](../npcs/Imathan-Talviel.md) selbst auftreten lassen, ist er es; der König ist Priester des Arch Heart und kommt hierher. Den Namen eines anderen Priesters legt der DM fest (keine Namensliste für Elfen).
   - Erwähnt die Gruppe die Assembly, fragt der Elf, ob „Da’leth“ noch in ihrem Rat sitzt. Er kannte [Ludinus](../npcs/Ludinus-Daleth.md) in Molaesmyr: ein Ratsmitglied, das mit den Priestern über die Götter stritt, bis die Krone seine Forschung nicht mehr bezahlte. Dass Ludinus den Untergang verursacht hat, weiß der Elf nicht; das ist kaum bekannt (Soft Canon) und wird hier nicht aufgedeckt.
   - Was er weiß (Soft Canon, [Imathan Talviel](../npcs/Imathan-Talviel.md)): 585 PD wurde ein Gegenstand aus Aeor nach Molaesmyr gebracht, danach kam die Seuche. Deshalb ist ihm jede Ausgrabung in Aeor unheimlich, und die der Assembly am meisten.
@@ -104,10 +104,10 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Insight 13: Er fragt nicht aus Neugier nach Ludinus. Er hat ihm nie getraut.
   - Spricht Faith über das Verstummen der Götter oder über Divine Echo, hört er lange zu und fragt dann nur, ob die Assembly in Aeor nach etwas sucht, das Götter verletzen kann.
 - **Schnipsel:**
-  - Priester: „Sitzt Da’leth noch in ihrem Rat? Natürlich sitzt er. Er hat immer gesessen, wo man ihn nicht wegschicken konnte.“
-  - Priester: „Er hat mit unseren Priestern über die Götter gestritten wie andere über das Wetter. Laut, und als wüsste er, wie es morgen wird.“
-  - Priester, über Aeor: „Wir haben schon einmal etwas aus dem Eis in eine Stadt getragen. Ich war jung. Ich habe den Wald brennen sehen, der nicht brannte, sondern grau wurde.“
-  - Priester, zum Baum: „Ich gieße ihn jeden Tag. Er wächst einen Finger breit in zehn Jahren. Wir sind geduldig. Die da oben im Eis sind es nicht.“
+  - Priester: „Da’leth sitzt immer noch im Rat? Ach je. Ja, das sieht ihm ähnlich. Er ist auch bei uns beim Essen immer als Letzter aufgestanden.“
+  - Priester: „Er kam jeden dritten Tag in den Tempel, um mit uns zu streiten. Über die Götter, bis spät in die Nacht. Mein Lehrer hat sich irgendwann krankgemeldet, wenn er ihn auf der Treppe hörte.“
+  - Priester, über Aeor: „Damals hieß es auch, es sei nur ein Fundstück. Ich war ein Junge, wir haben am Waldrand gespielt. Eines Morgens waren die Blätter grau, und sie fühlten sich an wie nasses Papier. Verzeiht. Ich rede nicht gern davon.“
+  - Priester, zum Baum: „Mein Vorgänger hat ihn zu viel gegossen, das hat uns zwanzig Jahre gekostet. Eine Schale am Morgen, mehr nicht. Könntet Ihr mir kurz aufhelfen?“
 - **Gruppe (Stand 19.12.2026):** Teclis (History +7, Religion +7) ist Halbelf aus Syngorn und kennt elfische Geschichte; Faith (Religion +2) bringt das Thema der göttlichen Bindung mit.
 - **Anknüpfung:**
   - **Hängt an:** Ludinus und [Folker](../19-Folker-Lighttrapper-Backstory.md) sind Rivalen (DM-Wahrheit im Dossier); Ludinus' Interesse an Aeor und Balenpost (Soft Canon, [Ludinus Daleth](../npcs/Ludinus-Daleth.md)). [Predathos und Ruidus](../geschichte/Predathos-und-Ruidus.md) als Hintergrund, nicht als Spielerwissen.
@@ -125,10 +125,10 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Ergebnis: bis 11 die Kanzlei nimmt die Aussage zu Protokoll und verspricht nichts / 12–16 eine Seite überzeugt: Eisenmantel gibt Gulrims Karten und einen Platz auf einem Boot aus Palebank, oder die Kanzlerin eine Bescheinigung, die am Kreis Türen öffnet / 17+ beide Siegel: Uthodurn hilft der Gruppe auf dem Weg nach Eiselcross, ohne dass es nach außen sichtbar wird.
   - Offen bleibt ein Bündnis mit der Dynasty. Die Kanzlei sagt es deutlich: Uthodurn hilft gegen die Assembly, nicht im Krieg (Vorschlag).
 - **Schnipsel:**
-  - Eisenmantel: „Ihr wart in Syrinlya. Gut. Dann sagt mir, wie viele Wachen am Steg standen. Nicht ungefähr. Wie viele.“
-  - Die Kanzlerin: „Wir glauben Euch. Glauben ist nur nichts, was man an Rexxentrum schicken kann.“
-  - Eisenmantel, zur Kanzlerin: „Sechs Tage haben unsere Leute in Nicodranas gewartet. Wie viele Tage wollt Ihr noch warten?“
-  - Die Kanzlerin, wenn Leylas’ Siegel auf dem Tisch liegt: „Legt das weg. Ich habe es nicht gesehen. Ich möchte es nicht gesehen haben müssen.“
+  - Eisenmantel: „Syrinlya. Wie viele Wachen am Steg? … ‚Ein paar‘ ist keine Zahl. Denkt nach. Wer stand wo, was hatten die in der Hand?“
+  - Die Kanzlerin: „Ich zweifle nicht an Euch. Aber wenn ich das nach Rexxentrum schreibe, antwortet man mir, es handle sich um ein Missverständnis. Das dritte in diesem Jahr. Habt Ihr irgendetwas, das ich beilegen kann?“
+  - Eisenmantel, zur Kanzlerin: „Sechs Tage haben die unsere Leute in Nicodranas hocken lassen! In einer Kneipe! Und Ihr wollt noch einen Brief schreiben?“
+  - Die Kanzlerin, wenn Leylas’ Siegel auf dem Tisch liegt: „Oh nein. Nein, nehmt das bitte vom Tisch. Wenn der Schreiber hereinkommt und das sieht, muss er es eintragen, und dann reden wir morgen über nichts anderes mehr.“
 - **Gruppe (Stand 19.12.2026):** Liora (Persuasion +6, Hintergrund Scribe) kann die Aussage gleich in die Form bringen, die eine Kanzlei annimmt; mit Investigation +6 auch die Graukiel-Akten so auszugsweise vorlegen, dass nichts Gefährliches aus der Hand gegeben wird. Nym (Persuasion +7). Teclis’ Nähe zur [Cobalt Soul](../fraktionen/Cobalt-Soul.md) ist ein Argument für die Kanzlerin.
 - **Anknüpfung:**
   - **Hängt an:** Uthodurn als möglicher Verbündeter gegen die [Assembly](../fraktionen/Cerberus-Assembly.md), nicht proaktiv ([`CURRENT_WORK.md`](../CURRENT_WORK.md), DM 14.12.2026). Nur, wenn die Gruppe die [Diarchie](../fraktionen/Diarchy-of-Uthodurn.md) selbst aufsucht.
@@ -144,9 +144,9 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Vorschlag, nicht gesetzt: Das Fractured Eye of Ioun reagiert auf das Stück, ein Druck hinter dem Auge, wie bei den Phasenfeldern (IDEA in `CURRENT_WORK.md`). Keine Richtung, kein „Kompass“.
   - Was Kelda im Tausch bietet: Einsicht in das Verzeichnis. Darin die Grabungsstellen, aus denen der Buyer kaufte, und die Stellen, an denen andere gruben. Vorschlag: ein Eintrag aus dem Sommer, „Lager einer Kryn-Expedition, verlassen aufgefunden, Spuren von Kampf, nichts Verwertbares“. Das wäre die Delegation, mit der [Nym](../12-SC-Nym-Lueltar.md) nach Eiselcross kam; ob es diesen Eintrag gibt, legt der DM fest (offene Frage in `CURRENT_WORK.md`, ob ein Wrack oder Spuren der Expedition gefunden wurden).
 - **Schnipsel:**
-  - Kelda: „Fasst es nicht an. Nicht, weil es gefährlich ist. Weil ich nicht weiß, ob es gefährlich ist.“
-  - Kelda: „Jedes Stück hat eine Nummer, einen Fundort und einen Preis. Seit zwei Monaten habe ich nur noch Nummern.“
-  - Kelda, wenn Teclis etwas erkennt: „Das schreibe ich auf. Mit Eurem Namen, wenn Ihr wollt. Ohne, wenn Ihr klug seid.“
+  - Kelda: „Nicht anfassen! Entschuldigung. Es ist nur, der Letzte, der es angefasst hat, war ich, und mir war zwei Tage lang übel. Kann auch der Fisch gewesen sein.“
+  - Kelda: „Früher lag immer ein Zettel dabei: wo gefunden, wie tief, was bezahlt. Eine Sauklaue hatte der Mann, aber es stand alles drauf. Seit zwei Monaten: nichts. Und das hier ist das Letzte, was kam.“
+  - Kelda, wenn Teclis etwas erkennt: „Moment, Moment, langsam, ich schreib mit! Wie schreibt man das? Und soll Euer Name dazu? Ich würd ihn ja weglassen, wenn ich Ihr wär. Es lesen neuerdings so viele mit.“
 - **Gruppe (Stand 19.12.2026):** Teclis hat Arcana +10 und *Identify* über das Fractured Eye; *Detect Magic*° kann er als Ritual wirken. Ryxxar hat *Identify* vorbereitet und Tinker's Tools mit Expertise für die Mechanik.
 - **Anknüpfung:**
   - **Hängt an:** Der [Buyer](../npcs/The-Buyer.md) als Händler der [Diarchie](../fraktionen/Diarchy-of-Uthodurn.md): Kelda führt das Verzeichnis der Relikte, die er aus Syrinlya schickte. Ein Angebot für [Teclis](../16-SC-Teclis-Aenerion.md), nicht zwingend.
@@ -158,7 +158,7 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
 
 ### Am Rand der Verderbnis
 
-- **Bild:** Wo der Wald beginnt, endet die Farbe. Die Stämme sind grau, die Rinde schält sich in violetten Streifen ab, und das Moos darunter ist trocken wie Asche. Es riecht nach nassem Papier und nach etwas Süßem, das nicht hierhergehört. Am Waldrand steht eine Linie aus Pfählen mit weißen Stoffstreifen, die schlaff herunterhängen. Daneben ein Trupp aus Uthodurn, Zwerge und Elfen mit Äxten und Fackeln, und eine Zwergin mit einem Helm unter dem Arm zählt ihre Leute, zum zweiten Mal, mit dem Finger. Sie kommt bei sieben an und fängt wieder an. Dann sieht sie euch, eure Flügel, und kommt mit großen Schritten auf euch zu. „Ihr könnt fliegen. Gut. Einer von meinen ist da drin, seit heute Morgen. Und der Wald sieht nicht aus, als wollte er ihn zurückgeben.“
+- **Bild:** Wo der Wald beginnt, endet die Farbe. Die Stämme sind grau, die Rinde schält sich in violetten Streifen ab, und das Moos darunter ist trocken wie Asche. Es riecht nach nassem Papier und nach etwas Süßem, das nicht hierhergehört. Am Waldrand steht eine Linie aus Pfählen mit weißen Stoffstreifen, die schlaff herunterhängen. Daneben ein Trupp aus Uthodurn, Zwerge und Elfen mit Äxten und Fackeln, und eine Zwergin mit einem Helm unter dem Arm zählt ihre Leute, zum zweiten Mal, mit dem Finger. Sie kommt bei sieben an und fängt wieder an. Dann sieht sie euch, eure Flügel, und kommt mit großen Schritten auf euch zu. „Ihr da, mit den Flügeln! Könnt ihr damit was anfangen, oder sind die zur Zierde? Mir fehlt einer. Seit heut früh ist der da drin.“
 - **Ablauf:** Uthodurn hält die Verderbnis aus dem Savalirwood zurück (Ziel der Diarchie, Soft Canon): Wo sie über die Pfahllinie kriecht, wird gefällt und verbrannt. Hauptfrau Svala Ambossgrund vermisst einen ihrer Leute, den Elfen, der die Pfähle setzt; er ist seit dem Morgen im Wald. Die Gruppe stößt dazu oder wird um Hilfe gebeten, weil sie fliegen kann.
   - Suchen: Survival 13 oder Perception 14 (aus der Luft mit Vorteil, wenn das Blätterdach dünn ist). Bei Misserfolg findet die Gruppe ihn trotzdem, aber die Verderbten finden sie zuerst.
   - Der Elf hängt zwischen Wurzeln, die um ihn gewachsen sind, lebend, die Haut an den Händen grau. Ihn loszuschneiden dauert zwei Runden, während angegriffen wird.
@@ -221,7 +221,7 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
 
 ### Ein Stück Aeor unter der Theke
 
-- **Bild:** Der Wirt der Schenke am unteren Tor führt euch durch die Küche in ein Hinterzimmer, Fässer an den Wänden, eine Lampe auf einem Fass, die Tür hinter euch zu. Auf einer Decke am Boden liegt ein Ding aus mattem Metall, faustgroß, mit feinen Rillen, und in den Rillen bewegt sich etwas wie Licht, nur langsamer, wie Honig. Daneben steht eine Kiste, mit Stroh gefüllt, und unter dem Stroh zeichnet sich etwas Längliches mit Gelenken ab. Ein Zwerg steht dabei, die Hände in den Ärmeln, und schwitzt, obwohl es kühl ist. Er sieht zur Tür, dann zu euch. „Ich sag nicht, woher. Ich sag nur: Das gibt's nicht zweimal. Und ich will's heute Abend los sein.“
+- **Bild:** Der Wirt der Schenke am unteren Tor führt euch durch die Küche in ein Hinterzimmer, Fässer an den Wänden, eine Lampe auf einem Fass, die Tür hinter euch zu. Auf einer Decke am Boden liegt ein Ding aus mattem Metall, faustgroß, mit feinen Rillen, und in den Rillen bewegt sich etwas wie Licht, nur langsamer, wie Honig. Daneben steht eine Kiste, mit Stroh gefüllt, und unter dem Stroh zeichnet sich etwas Längliches mit Gelenken ab. Ein Zwerg steht dabei, die Hände in den Ärmeln, und schwitzt, obwohl es kühl ist. Er sieht zur Tür, dann zu euch. „Da, schaut. Aber Hand drüber, der Wirt braucht das nicht sehen. Echt Aeor. Macht mir einen Preis, ich will das Ding heut noch loswerden.“
 - **Ablauf:** Durrek Schieferhand verkauft ein Relikt aus Aeor, das über Palebanker Boote aus Foren kam; er sagt, ein Arbeiter in Balenpost habe es gestohlen. Die Kiste enthält, was er für Schrott hält: ein aeorianisches Konstrukt, ruhend. Das Relikt in der Hand ist sein Schlüssel. Sobald in seiner Nähe ein Zauber gewirkt wird (*Detect Magic*, *Identify*), erwacht das Ding in der Kiste.
   - Insight 12: Durrek lügt nicht über die Herkunft, aber über den Preis, den er selbst bezahlt hat (nichts; er hat den Boten betrunken gemacht).
   - Arcana 14 vor dem Zauber: Das Relikt ist kein Schmuck, sondern ein Steuerteil. Wer das weiß, kann die Kiste zulassen.

@@ -10,12 +10,12 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
 
 ### Zentauren-Wegzoll
 
-- **Bild:** Der Weg führt durch offenes Grasland, und der Wind drückt das Gras in Wellen nieder. Auf einer Anhöhe über euch stehen plötzlich Gestalten gegen den Himmel, und ihr wisst nicht, wie lange sie schon dort stehen. Zentauren, sechs oder sieben, die Speere locker in der Hand, die Spitzen nach unten. Sie sehen zu, wie ihr näher kommt. Dann löst sich einer von der Gruppe und trabt den Hang herunter, ein älterer, mit grauem Fell an den Flanken und Federn im Haar. Zwanzig Schritte vor euch bleibt er stehen, hebt die offene Hand und spricht in Sylvan, dann, als ihr nicht antwortet, in holprigem Common. „Dieses Gras gehört uns. Wer durch unser Gras will, zahlt. Was habt ihr?“
+- **Bild:** Der Weg führt durch offenes Grasland, und der Wind drückt das Gras in Wellen nieder. Auf einer Anhöhe über euch stehen plötzlich Gestalten gegen den Himmel, und ihr wisst nicht, wie lange sie schon dort stehen. Zentauren, sechs oder sieben, die Speere locker in der Hand, die Spitzen nach unten. Sie sehen zu, wie ihr näher kommt. Dann löst sich einer von der Gruppe und trabt den Hang herunter, ein älterer, mit grauem Fell an den Flanken und Federn im Haar. Zwanzig Schritte vor euch bleibt er stehen, hebt die offene Hand und spricht in Sylvan, dann, als ihr nicht antwortet, in holprigem Common. „Halt! Ihr seid auf unserem Gras. Das kostet was. Was habt ihr dabei?“
 - **Ablauf:** Kein Kampf, solange die Gruppe verhandelt. Der Clan verlangt Wegzoll für die Durchquerung seines Gebiets. Gold nimmt er, aber er schätzt eine gut erzählte Geschichte höher. Wer zahlt, darf am nächsten Tag weiterziehen. Performance oder Persuasion für die Geschichte: bis 11 der Clan will zusätzlich Gold oder Vorräte / 12–16 der Zoll gilt als bezahlt / 17+ der Clan bietet einen Lagerplatz oder einen Hinweis auf den Weg an. Wer Sylvan spricht, hat Advantage.
 - **Schnipsel:**
-  - „Dieses Land trägt euch nicht umsonst. Was gebt ihr ihm?“
-  - „Gold? Gold liegt im Boden. Erzählt uns etwas, das nicht im Boden liegt.“
-  - Nach einer guten Geschichte: „Die erzählen wir weiter. Ihr dürft passieren, morgen früh.“
+  - „Ihr steht auf unserem Gras. Eure Karren machen Spuren, die sieht man noch in einem Jahr. Also, was gebt ihr dafür?“
+  - „Gold? Was sollen wir damit, das frisst ja nicht mal die Ziege. Erzählt was. Aber keine mit Göttern, davon hatten wir drei diese Woche.“
+  - Nach einer guten Geschichte: „Ha! Und der ist da wirklich reingefallen? Die muss mein Bruder hören. Schlaft hier, morgen zeigt euch einer den Weg.“
 - **Skalierung:** Kampf nur, wenn die Gruppe angreift; dann Centaurs, Anzahl nach Gruppenstärke.
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden, Stimmungsbegegnung. Taugt für eine Reise durch Xhorhas, die sich nach Fremde anfühlen soll; eine Geschichte zählt mehr als Gold.
@@ -24,17 +24,17 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
 
 ### Werber in Charis
 
-- **Bild:** Charis liegt in einer Senke des Waldes, und es sieht aus, als hätten zwei Dörfer beschlossen, eines zu werden. Runde Halblingstüren in grasbewachsenen Erdhügeln, dazwischen Häuser aus Bruchstein mit Türen so hoch, dass ein Drachenblütiger aufrecht hindurchgeht. Aus den Erdkaminen steigt Rauch, und es riecht nach nassem Laub und Brotteig. Auf dem Dorfplatz steht ein Klapptisch mit einer Kassette und einem Stapel Papier. Dahinter sitzt ein Drow im Reisemantel, und neben ihm stehen zwei Hobgoblin-Soldaten. Vor dem Tisch warten vier junge Drachenblütige, die Hände in den Taschen. Eine Halblingsfrau mit Schürze und verschränkten Armen steht daneben und sieht aus, als wolle sie den Tisch umwerfen. Als sie euch sieht, kommt sie auf euch zu. „Ihr seid Fremde. Gut. Sagt dem da, dass er hier nichts verloren hat. Auf mich hört er nicht.“
+- **Bild:** Charis liegt in einer Senke des Waldes, und es sieht aus, als hätten zwei Dörfer beschlossen, eines zu werden. Runde Halblingstüren in grasbewachsenen Erdhügeln, dazwischen Häuser aus Bruchstein mit Türen so hoch, dass ein Drachenblütiger aufrecht hindurchgeht. Aus den Erdkaminen steigt Rauch, und es riecht nach nassem Laub und Brotteig. Auf dem Dorfplatz steht ein Klapptisch mit einer Kassette und einem Stapel Papier. Dahinter sitzt ein Drow im Reisemantel, und neben ihm stehen zwei Hobgoblin-Soldaten. Vor dem Tisch warten vier junge Drachenblütige, die Hände in den Taschen. Eine Halblingsfrau mit Schürze und verschränkten Armen steht daneben und sieht aus, als wolle sie den Tisch umwerfen. Als sie euch sieht, kommt sie auf euch zu. „Ihr da, ihr kommt grad recht! Sagt ihr dem mal, dass er verschwinden soll! Ich red mir seit heut früh den Mund fusselig!“
 - **Ablauf:** Ressik Talvex ist Werber der Dynasty. Charis gehört nicht zum Kryn-Gebiet, eine Aushebung darf er nicht anordnen; er wirbt Freiwillige mit Sold und dem Versprechen, dass die Dynasty ihre Verbündeten schützt, falls der Krieg nach Süden kommt. Die Dorfälteste Betta Rübsam (Halbling) will ihn loswerden. Ihr Mitältester Korrash (Drachenblütiger) zögert, weil die jungen Drachenblütigen des Dorfs gehen wollen: Sold ist mehr, als Charis ihnen bieten kann.
   - Beide Seiten sprechen die Gruppe an, weil sie von Norden kommt. Wer sich als Leute der Königin zu erkennen gibt, wird von Ressik wie ein Vorgesetzter behandelt und vom Dorf wie seine Verstärkung.
   - Insight 13 an Ressik: bis 11 ein Beamter, der seine Arbeit macht / 12–16 er glaubt, was er sagt, und er steht unter Druck / 17+ er hat eine Quote, zehn Freiwillige aus Charis; verfehlt er sie, wird er selbst an die Front versetzt.
   - Vermitteln: Persuasion 14 (Advantage, wer die Quote kennt). bis 11 das Dorf jagt Ressik vom Platz, er meldet Charis als „unzuverlässig“ / 12–16 Kompromiss: Charis liefert Vorräte statt Leute, zwei Freiwillige gehen trotzdem / 17+ Ressik nimmt nur, wer gehen will, und gibt dem Dorf eine schriftliche Zusicherung, dass es nicht als Feind geführt wird.
   - Am Abend bittet eine junge Drachenblütige die Gruppe heimlich, ihr den Weg nach Rosohna zu beschreiben, falls Korrash es verbietet.
 - **Schnipsel:**
-  - Ressik: „Niemand muss gehen. Ich schreibe nur auf, wer will. Und ich schreibe auf, wer nicht will. Das ist alles.“
-  - Betta Rübsam: „Wir haben keinen König und keine Königin. Wir haben Brot, Holz und Kinder. Die Kinder bleiben hier.“
-  - Korrash, zur Gruppe: „Ihr kommt von dort, wo gekämpft wird. Sagt mir ehrlich: Kommt der Krieg bis hierher?“
-  - Ressik, wenn er die Gruppe als Leylas’ Leute erkennt: „Dann wisst Ihr ja, was auf dem Spiel steht. Helft mir, es ihnen zu erklären.“
+  - Ressik: „Ich zwinge hier keinen. Es gibt Sold, es gibt Stiefel, und wer nicht will, der will eben nicht. Ich notier mir das nur. Für die Vollständigkeit.“
+  - Betta Rübsam: „Und ich notier dir gleich was auf die Nase, Bürschchen! Das sind Kinder! Der Kleine da hinten kann noch nicht mal alleine den Ofen anmachen!“
+  - Korrash, zur Gruppe: „Meine Enkelin will mitgehen. Ihr kommt doch aus der Richtung. Wie schlimm ist es? Sagt es mir so, wie es ist.“
+  - Ressik, wenn er die Gruppe als Leylas’ Leute erkennt: „Ihr seid das! Den Göttern sei Dank. Könnt Ihr mal mit der Frau reden? Ich soll zehn Leute bringen, und bisher habe ich einen, und der hinkt.“
 - **Gruppe (Stand 19.12.2026):** Nym (Persuasion +7) und Liora (+6) vermitteln; Alia und Faith (Insight +7) lesen Ressik. Faith (Persuasion −2) und Ryxxar (0) sollten nicht die Wortführer sein.
 - **Anknüpfung:**
   - **Hängt an:** Der Krieg mit dem Empire aus Sicht der Grenzdörfer, die nicht zur [Dynasty](../fraktionen/Kryn-Dynasty.md) gehören.
@@ -44,17 +44,17 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
 
 ### Am Feuer der Koshtask
 
-- **Bild:** Das Moor ist schwarz und nass, und der Pfad aus Bohlen schwankt unter jedem Schritt. Dann steht vor euch eine Plattform aus Pfählen über dem Wasser, und in der Mitte brennt ein Torffeuer, das mehr qualmt als brennt. Der Rauch riecht süßlich und beißt in den Augen. Ringsum quaken Frösche, so laut, dass man sich anschreien müsste. Um das Feuer sitzen Orks in nassen Fellen im Kreis, die Speere quer über den Knien, und alle sehen euch an. Keiner steht auf. Eine Orkfrau mit grau gewordenen Zöpfen und einer Kette aus Fischknochen hebt die Hand und winkt euch heran, ohne sich zu erheben. „Ans Feuer. Bis zum Morgen seid ihr Gäste. Danach sehen wir.“
+- **Bild:** Das Moor ist schwarz und nass, und der Pfad aus Bohlen schwankt unter jedem Schritt. Dann steht vor euch eine Plattform aus Pfählen über dem Wasser, und in der Mitte brennt ein Torffeuer, das mehr qualmt als brennt. Der Rauch riecht süßlich und beißt in den Augen. Ringsum quaken Frösche, so laut, dass man sich anschreien müsste. Um das Feuer sitzen Orks in nassen Fellen im Kreis, die Speere quer über den Knien, und alle sehen euch an. Keiner steht auf. Eine Orkfrau mit grau gewordenen Zöpfen und einer Kette aus Fischknochen hebt die Hand und winkt euch heran, ohne sich zu erheben. „Was wollt ihr? … Na, kommt schon ans Feuer. Bis morgen früh seid ihr Gäste.“
 - **Ablauf:** Der [Koshtask-Clan](../fraktionen/Koshtask-Clan.md) wollte sich den [Many Hosts of Igrathad](../fraktionen/Many-Hosts-of-Igrathad.md) nicht anschließen und teilt sich das Moor mit dem Dolorav-Stamm. Ghazra führt den Clan; Gastrecht am Feuer gilt bis zum Morgen. Seit Kriegsbeginn ziehen Versorgungszüge der Dynasty durch das Moor, und der Dolorav-Stamm hat mit ihnen Handel getrieben und dafür Weideland bekommen, das Koshtask beansprucht (Vorschlag, nicht gesetzt; das Volk des Dolorav-Stamms legt der DM fest).
   - Am Feuer sitzt ein Drow ohne Hauszeichen, Iscra, die sich als Händlerin ausgibt. Sie bietet Ghazra Waffen für einen Überfall auf den nächsten Kryn-Zug. Sie arbeitet für die [Children of Malice](../fraktionen/Children-of-Malice.md), die mit Außenseitern gegen Kryn-Siedlungen arbeiten.
   - Perception 14: An Iscras Gürtel ein Beutel mit Seidenfäden, wie sie Spinnen spinnen. Insight 15 an Iscra: Sie will den Überfall, nicht den Handel; ob Koshtask dabei draufgeht, ist ihr gleich. Religion 15: Die Fäden sind Opferseide der [Spider Queen](../religion/Spider-Queen.md).
   - Ghazra fragt die Gruppe, was sie tun soll: Sie traut der Dynasty nicht, und sie traut der Händlerin nicht. Persuasion 15, Ghazra vom Überfall abzubringen: bis 11 sie hört zu und sagt Ja zu Iscra / 12–16 sie wartet ab, Iscra zieht weiter zu den Dolorav / 17+ sie wirft Iscra vom Feuer und verlangt von der Gruppe, dass jemand in Rosohna von ihrem Weideland erfährt.
   - Angebot an [Ryxxar](../18-SC-Ryxxar.md), nicht erzwingen: Ghazra erfährt, dass er aus Broonbobah stammt und gehen musste. Bei Koshtask, sagt sie, sitzen viele, die aus den Hosts geworfen wurden. Er hätte hier einen Platz am Feuer.
 - **Schnipsel:**
-  - Ghazra: „Setzt euch. Wer am Feuer sitzt, ist bis morgen früh kein Feind. Danach sehen wir weiter.“
-  - Iscra, freundlich: „Ich verkaufe Eisen. Was die Leute damit machen, ist ihre Sache, nicht meine.“
-  - Ghazra, über die Dynasty: „Die Königin hat uns nie gefragt. Sie hat die Dolorav gefragt. Jetzt fressen deren Ziegen unser Gras.“
-  - Ghazra, zu Ryxxar: „Broonbobah. Die haben dich weggejagt? Dann bist du hier nicht der Erste. Und nicht der Schlechteste.“
+  - Ghazra: „Hinsetzen. Essen. Bis die Sonne da ist, tut euch keiner was. Wer sein Messer zieht, fliegt ins Moor, das gilt auch für meine Leute.“
+  - Iscra, freundlich: „Eisen halt. Töpfe, Nägel, Klingen, was gebraucht wird. Ich frag doch keinen, ob er mit dem Messer Brot schneidet. Schaut mal, die hier ist hübsch.“
+  - Ghazra, über die Dynasty: „Die Dolorav haben sie gefragt, uns nicht. Jetzt stehen da Ziegen. Auf UNSERER Weide! Eine hab ich gegessen. Eigentlich vier.“
+  - Ghazra, zu Ryxxar: „Broonbobah? Und die haben dich rausgeworfen? Pah. Die haben auch meinen Onkel rausgeworfen, und der war ein Arschloch, aber ein guter Koch. Iss.“
 - **Gruppe (Stand 19.12.2026):** Faith (Insight und Perception +7) und Alia (Reliable Talent) durchschauen Iscra am ehesten; Teclis (Religion +7) erkennt die Seide. Faith kann Iscra unter *Zone of Truth* setzen, das bricht aber das Gastrecht. Nym (Persuasion +7) spricht mit Ghazra.
 - **Anknüpfung:**
   - **Hängt an:** Die [Children of Malice](../fraktionen/Children-of-Malice.md) nutzen den Krieg und die Außenseiter von Xhorhas; der [Koshtask-Clan](../fraktionen/Koshtask-Clan.md) steht außerhalb der [Many Hosts](../fraktionen/Many-Hosts-of-Igrathad.md).
@@ -71,9 +71,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Insight 13 an Ashkarra: Sie benutzt ihren Bruder für ihre Rede, und sie hat Angst um ihn. Beides stimmt.
   - Ashkarra will einen Weg nach New Haxon oder jemanden, der dort fragen kann. Sie bietet dafür Unterkunft, eine Gondelfahrt ohne Fragen und ihr Wort im Rat.
 - **Schnipsel:**
-  - Ashkarra, zur Menge: „Sie zahlen in Gold, und sie schicken Briefe. Erst lange, dann kurze, dann keine.“
-  - Ashkarra, zur Gruppe: „Ihr kommt aus dem Norden. Wisst Ihr, was Magier mit Söldnern machen, die man sich genau ansieht?“
-  - Ashkarra, wenn die Gruppe ausweicht: „Ich frage nicht im Rat. Ich frage hier, auf der Treppe. Hier lügt man weniger.“
+  - Ashkarra, zur Menge: „Mein Bruder hat jede Woche geschrieben! Dann jeden Monat! Seit dem Sommer kommt nichts mehr! Und bei wem ist es genauso? Hände hoch! Seht euch um!“
+  - Ashkarra, zur Gruppe: „Ihr kommt aus dem Norden, Ihr kennt solche Magier vielleicht. In seinem letzten Brief stand, sie messen ihn jeden Tag. Wozu misst man einen Söldner?“
+  - Ashkarra, wenn die Gruppe ausweicht: „Ihr wisst doch was. Ich frage Euch nicht als Rätin, die Kette habe ich in der Tasche, seht Ihr? Es geht um meinen Bruder.“
 - **Gruppe (Stand 19.12.2026):** [Liora](../15-SC-Liora.md) (Investigation +6) kennt die Rekonstruktion am besten; ihre Draconic-Brass-Magie fällt in Xarzith Kitril auf, und sie spricht Draconic (Draconic Bloodline). Teclis (Investigation +7) liest den Brief ebenfalls richtig.
 - **Anknüpfung:**
   - **Hängt an:** [VESTRIS](../10-Projekt-VESTRIS-Dossier.md) und die Zielprofile (Spielerwissen); die [Assembly](../fraktionen/Cerberus-Assembly.md) in [New Haxon](../orte/New-Haxon.md), die mit Söldnern aus dem früheren Draconia arbeitet.
@@ -90,9 +90,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Heilen: Ryxxar mit Herbalism Kit und Alchemist’s Supplies (vier Stunden, Probe 15 mit Tool Expertise), oder Faith mit *Lesser Restoration*° gegen die Vergiftung. Danach braucht das Tier einen Tag, bevor es läuft.
   - Den Rat überzeugen, einen Tag zu warten: Persuasion 15 beim Ratsboten, der zurückkommt, um das Viertel zu holen. Wer das Tier geheilt hat, hat Advantage.
 - **Schnipsel:**
-  - Saska: „Mein Großvater ist auf diesem Panzer geboren. Ich steige nicht ab, nur weil der Rat es eilig hat.“
-  - Fipp: „Sie frisst nicht, sie trinkt nicht, sie schaut nur. So schaut man, wenn man was Falsches gegessen hat.“
-  - Ratsbote: „Urzin wartet nicht. Urzin hat noch nie gewartet. Deshalb lebt Urzin noch.“
+  - Saska: „Mein Großvater ist hier oben geboren! Und meine Mutter, und ich, da vorne, wo jetzt der Hühnerstall ist! Der Rat kann mich mal!“
+  - Fipp: „Fressen tut sie nicht, saufen auch nicht. Hinten kommt auch nichts, ich hab nachgeschaut. Ich mach sonst Hustensaft! Ich weiß doch nicht, was man einer Schildkröte gibt!“
+  - Ratsbote: „Saska, ich hab das nicht beschlossen, ich soll's nur ausrichten. Morgen früh zieht die Stadt weiter. Macht es mir doch nicht so schwer.“
 - **Gruppe (Stand 19.12.2026):** Ryxxar (Tool Expertise in Herbalism Kit und Alchemist’s Supplies) ist hier der natürliche Heiler. Faith kennt *Lesser Restoration*° und *Purify Food and Drink*°. Speak with Small Beasts (Liora) hilft am Tier nicht, aber bei den Fröschen am Turmweg.
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden der Hauptspur. Wer [Urzin](../orte/Urzin.md) hilft, hat eine wandernde Stadt als Freund.
@@ -102,14 +102,14 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
 
 ### Was der Steinriese gesehen hat
 
-- **Bild:** Am Fuß der Felsen liegt ein Block aus grauem Stein mit weißen Adern, so groß wie ein Haus, und ihr geht schon daran vorbei, als er sich bewegt. Ein Steinriese sitzt dort, so still, dass Flechten auf seinen Schultern wachsen. In der Hand hält er einen Meißel, so lang wie euer Arm, und schlägt damit Bilder in die Felswand vor sich, Schlag um Schlag. Der Klang trägt weit über das Geröll. Ihr seht hin: Reiter auf Würmern. Ein brennender Wagen. Eine Gestalt in einem langen Mantel, die mit den Reitern spricht. Der Riese hält inne, den Meißel erhoben, und dreht langsam den Kopf zu euch. „Ihr seid auch im Traum. Bleibt still. Ich will euch nicht falsch meißeln.“
+- **Bild:** Am Fuß der Felsen liegt ein Block aus grauem Stein mit weißen Adern, so groß wie ein Haus, und ihr geht schon daran vorbei, als er sich bewegt. Ein Steinriese sitzt dort, so still, dass Flechten auf seinen Schultern wachsen. In der Hand hält er einen Meißel, so lang wie euer Arm, und schlägt damit Bilder in die Felswand vor sich, Schlag um Schlag. Der Klang trägt weit über das Geröll. Ihr seht hin: Reiter auf Würmern. Ein brennender Wagen. Eine Gestalt in einem langen Mantel, die mit den Reitern spricht. Der Riese hält inne, den Meißel erhoben, und dreht langsam den Kopf zu euch. „Noch mehr Traum. Bleibt mal so stehen. Nein, der Kleine ein Stück nach links.“
 - **Ablauf:** Die Steinriesen von The Braan stehen nicht unter Kryn-Kontrolle. Steinriesen halten die Welt unter freiem Himmel für einen Traum, in dem Taten weniger zählen als im Stein (Soft Canon, allgemeine D&D-Lore). Der Riese, er nennt sich Grauhang, meißelt, was ihm in diesem „Traum“ begegnet. Auf der Wand: Reiter auf Würmern, ein brennender Wagen, eine Gestalt im langen Mantel, die mit den Reitern spricht.
   - Investigation 13 an der Wand: bis 11 Reiter und Würmer / 12–16 die Reiter tragen keine Zeichen, der Wagen trägt eines, das der Dynasty / 17+ die Gestalt im Mantel trägt etwas auf der Brust, das der Riese besonders tief gemeißelt hat; was, legt der DM fest.
   - Grauhang erzählt nur, wenn man ihm etwas für die Wand gibt: eine Geschichte, die er meißeln kann, oder einen Traum. Performance oder Persuasion 14; wer ihm einen echten eigenen Traum erzählt, hat Advantage. bis 11 er meißelt weiter und schweigt / 12–16 er sagt, aus welcher Richtung die Reiter kamen und wann / 17+ er sagt, dass die Gestalt im Mantel zweimal kam und das zweite Mal Gold dabeihatte.
 - **Schnipsel:**
-  - Grauhang, ohne aufzusehen: „Ihr seid laut für einen Traum.“
-  - Grauhang: „Hier oben geschieht nichts wirklich. Aber ich schreibe es trotzdem auf. Damit unten jemand weiß, was man hier träumt.“
-  - Grauhang, wenn ihm die Geschichte gefällt: „Das kommt an die Wand. Links, neben den Würmern.“
+  - Grauhang, ohne aufzusehen: „Hmm. Sprecht leiser. Ich bin gerade an einer Nase.“
+  - Grauhang: „Ihr seid nur geträumt, das ist nicht schlimm. Ich schlage euch trotzdem ein. Meine Schwester unten glaubt mir sonst wieder nicht, was hier alles herumläuft.“
+  - Grauhang, wenn ihm die Geschichte gefällt: „Das ist gut. Das kommt neben die Würmer, da ist noch Platz. Wie viele Beine hatte es?“
 - **Gruppe (Stand 19.12.2026):** Performance ist die Schwäche der Gruppe (Nym +4); Persuasion über Nym (+7) oder Liora (+6) geht. Teclis (History +7) kann einordnen, was die Steinriesen von Braan meißeln.
 - **Anknüpfung:**
   - **Hängt an:** Löst oder vertieft „Drow auf Reitwürmern ohne Insignien“: Der Riese bezeugt nur, was er gesehen hat.
@@ -119,16 +119,16 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
 
 ### Ein Hauptmann aus Dumaran
 
-- **Bild:** Das Feuer ist heruntergebrannt, und wer Wache hält, hat die Augen halb geschlossen. Kein Ast knackt, kein Stein rollt. Aber plötzlich steht jemand am Rand des Feuerscheins, als wäre er aus der Dunkelheit herausgetreten. Ein Hobgoblin in schwarzer Rüstung, den Helm unter dem linken Arm, die rechte Hand offen und leer, mit der Handfläche zu euch. Auf seinem Brustpanzer ist eine Stelle blank gekratzt, frisch, als hätte dort bis vor kurzem ein Zeichen gesessen. Er bewegt sich nicht. „Ich bin allein. Meine Hand ist leer. Ich will reden, und ich habe nicht viel Zeit, bevor man mich vermisst.“
+- **Bild:** Das Feuer ist heruntergebrannt, und wer Wache hält, hat die Augen halb geschlossen. Kein Ast knackt, kein Stein rollt. Aber plötzlich steht jemand am Rand des Feuerscheins, als wäre er aus der Dunkelheit herausgetreten. Ein Hobgoblin in schwarzer Rüstung, den Helm unter dem linken Arm, die rechte Hand offen und leer, mit der Handfläche zu euch. Auf seinem Brustpanzer ist eine Stelle blank gekratzt, frisch, als hätte dort bis vor kurzem ein Zeichen gesessen. Er bewegt sich nicht. „Nicht schießen! Ich bin allein. Ich will nur reden, und ich muss bald wieder zurück sein.“
 - **Ablauf:** Dumaran ist eine Hobgoblin-Festung und das Hauptquartier der [Children of Malice](../fraktionen/Children-of-Malice.md). Kardoth ist Hauptmann der Garnison. Seine Leute dienen den Drow-Priestern nicht aus Glauben, sondern für Sold und Waffen. Seit Kriegsbeginn schicken die Priester sie in Überfälle auf Kryn-Siedlungen, und Kardoth verliert Soldaten für eine Göttin, die er nicht verehrt. Er will verkaufen, was er weiß, gegen eine Zusage der Dynasty: Amnestie für seine Einheit, wenn sie Dumaran verlässt. Vorschlag, nicht gesetzt.
   - Warum er gerade die Gruppe anspricht, legt der DM fest: Er hat von Leuten der Königin gehört, die durch den Süden ziehen, oder er spricht jeden an, der von Norden kommt.
   - Was er anbietet: einen Treffpunkt der Children in Rosohna oder die Zahl der Priester in Dumaran. Was er verlangt: dass jemand am Hof sein Angebot überbringt.
   - Insight 15: bis 11 man kann ihn nicht lesen / 12–16 er hasst die Priester / 17+ er hat Angst, dass sie es schon wissen. Ob das Angebot ehrlich ist oder eine Falle der Priester, legt der DM fest; Faiths *Zone of Truth* klärt es.
   - Nimmt die Gruppe an, braucht sie einen Weg zu Leylas (*Sending* über Nyms Sending Stones, wenn das andere Ende in Rosohna liegt; sonst ein Bote).
 - **Schnipsel:**
-  - Kardoth: „Ich bin allein. Wenn ich euch töten wollte, wäre ich nicht allein.“
-  - Kardoth: „Die Priester beten. Meine Leute sterben. Das ist die Arbeitsteilung in Dumaran.“
-  - Kardoth, wenn man nach dem Zeichen fragt: „Das Netz. Ich habe es abgekratzt, bevor ich losging. Kommt es wieder drauf, weiß ich, dass ihr mich verraten habt.“
+  - Kardoth: „Ich hab keine Leute dabei. Ihr könnt nachsehen, ich warte. Aber beeilt euch, um Mitternacht zählen sie die Betten.“
+  - Kardoth: „Letzte Woche elf Tote. Für ein Dorf mit einer Mühle! Und die Priester sagen, die Göttin freut sich. Ich hab den Müttern zu schreiben, nicht die Göttin.“
+  - Kardoth, wenn man nach dem Zeichen fragt: „Das Netz? Hab ich vorhin abgekratzt, mit dem Löffel. Wenn die mich erwischen, brennen sie's mir neu ein, und dann weiß ich, wer geredet hat.“
 - **Gruppe (Stand 19.12.2026):** Faith hat *Zone of Truth* vorbereitet und Insight +7; Alia hat Reliable Talent auf Insight. Nym besitzt Sending Stones.
 - **Anknüpfung:**
   - **Hängt an:** Die [Children of Malice](../fraktionen/Children-of-Malice.md) und ihr Hauptquartier in Dumaran: Kardoths Leute dienen den Priestern für Sold, nicht aus Glauben.
