@@ -55,8 +55,8 @@ Die Reihenfolge von Szene 1 bis 3 ist offen. Die Gruppe entscheidet, wohin sie g
 | Hinweis | Wie die Gruppe ihn bekommt |
 |---|---|
 | Izzy ist in der Stadt | Sie schimpft an der Waage und ist vom Kai aus zu hören. Baltasar oder Mogsy sprechen Faith oder Alia auf sie an. |
-| Ostriani ist nachmittags beim Marquis | Brígida oder der Diener an seinem Haus, sobald die Gruppe nach ihm fragt |
-| Kisten im Speicher an der Flusstreppe | Pascal und Haruk streiten darüber; zwei Träger reden am Kai; der Diener an Ostrianis Haus; Izzy in Szene 3 |
+| Ostriani ist nachmittags beim Marquis | Brígida oder Giada Fontanaro in seinem Kontor, sobald die Gruppe nach ihm fragt |
+| Kisten im Speicher an der Flusstreppe | Pascal und Haruk streiten darüber; zwei Träger reden am Kai; Giada in Ostrianis Kontor; Izzy in Szene 3 |
 
 Zum Speicher reicht der dritte Hinweis. Izzy braucht die Gruppe dafür nicht.
 
@@ -101,9 +101,9 @@ In dieser Session je ein Segment für:
 
 - [ ] **Der Blick aus der Luke** (wenn jemand hinausschaut, sonst beim Verlassen des Hauses)
 
-> Unter euch liegt der Kai. Links steht eine große Waage mit einer Schlange davor, und dort schimpft eine Frau so laut, dass man sie bis hier oben hört. Geradeaus ist eine Kneipe, vor der Hafenarbeiter in der Sonne sitzen und essen. Rechts stehen die Handelshäuser, mit Namen über den Türen.
+> Unter euch liegt der Kai. Links den Kai hinunter steht eine große Waage mit einer Schlange davor, und dort schimpft eine Frau so laut, dass man sie bis hier oben hört. Dahinter ragt eine Landzunge ins Hafenbecken, voll mit blau und violett gestrichenen Lagerhäusern. Über dem größten Tor hängt ein silberner Anker. Gegenüber, auf der anderen Seite des Wassers, leuchtet ein rundes blaues Dach, und davor sitzen Leute in der Sonne und essen.
 
-*Regie:* Die Gruppe wählt selbst.
+*Regie:* Die Luke geht nach Westen. Die Häuser mit dem Anker gehören Ostriani, das weiß am Hafen jeder. Unter dem blauen Dach ist die Hafenkneipe „Die Muschel“. Das Lagerviertel am Fluss liegt im Rücken der Gruppe und ist von hier nicht zu sehen. Die Gruppe wählt selbst.
 
 **a) Zur Waage.** Szene 2.
 
@@ -111,7 +111,7 @@ In dieser Session je ein Segment für:
 
 **c) In die Hafenkneipe.** Die drei Seiler machen dort Mittag, Pascal sitzt mit am Tisch. Wirt ist Fulvio Orsolini. An der Rückwand hängt Ryxxars Steckbrief, siehe Reserve in Szene 4.
 
-**d) Zu Ostrianis Haus.** Ein Diener öffnet: „Herr Ostriani ist beim Marquis. Lieferungen nehmen wir hier nicht an, die gehen in den Speicher an der Flusstreppe.“ Izzy steht gegenüber hinter einem Stapel Fässer und beobachtet das Haus.
+**d) Zu Ostrianis Haus.** Ostriani ist kurz vor Mittag zum Marquis gefahren und kommt erst am Abend zurück. Im Kontor empfängt Giada Fontanaro, die Vorsteherin: „Herr Ostriani ist vorhin zum Marquis gefahren. Wenn Ihr etwas aus dem Norden abholen wollt, das liegt im Speicher an der Flusstreppe.“ Izzy steht gegenüber hinter einem Stapel Fässer und beobachtet das Haus.
 
 **e) Einfach den Kai entlang.** Die beiden Träger, unten.
 
@@ -237,7 +237,7 @@ Zweiter Träger:
 
 **Wenn die Gruppe nach Ostriani fragt**
 
-> „Das Haus ist drüben bei den anderen Händlern, der Name steht über der Tür. Nachmittags ist er aber beim Marquis. Habt ihr einen Termin?“
+> „Das ist das Haus auf der Landzunge, mit dem Anker über dem Tor. Nachmittags ist er aber beim Marquis. Was wollt ihr denn von ihm?“
 
 **Wenn man länger bei ihr steht**
 
@@ -378,7 +378,7 @@ Izzy, leiser:
 
 Izzy:
 
-> „Nicht hier. Die hören alles mit, und der da oben schreibt schon die ganze Woche.“
+> „Nicht hier. Die hören alles mit, und der da oben schreibt schon seit Tagen mit.“
 
 *Regie:* An einem anderen Ort als der Waage nur: „Nicht hier, ja?“
 
@@ -523,7 +523,7 @@ Izzy:
 
 > „Es gibt einen, der redet mit mir. Pascal, der schleppt drüben am Fluss Kisten. Der hat damals ein Schiff von Ostriani beladen, und da sind Leute mit an Bord. Ohne Ketten, aber Matrosen waren das keine. Er sagt, die hatten Angst vor dem Wasser.“
 
-> „Und letzte Woche kam wieder was aus dem Norden. Kisten, für Ostrianis Speicher an der Flusstreppe. Eine davon wollte keiner tragen. Pascal schwört, da hat sich drin was bewegt.“
+> „Und letzte Woche kam wieder was aus dem Norden. Kisten, für Ostrianis Speicher an der Flusstreppe. Eine ist so groß wie ein Fuhrwerk. Pascal hat geholfen, die reinzuschieben, und er schwört, da hat sich drin was bewegt.“
 
 - [ ] **Izzy will los** (entfällt, wenn die Gruppe schon zum Speicher will; dann kommt sie einfach mit)
 
@@ -633,6 +633,8 @@ Izzy:
 
 *Regie:* Weiter in Szene 2 bei „Faith spricht sie an“, danach das Nötigste aus Szene 3 oder alles nach dem Kampf.
 
+*Regie:* Der Zhelezo in Zivil aus Szene 3 („Der Mann hinter ihnen“) ist Izzy auch hierher gefolgt und steht oben an der Gasse. Perception und Abschütteln wie dort. Bleibt er stehen, sieht er den Einstieg und zählt als Zeuge (das Segment aus dieser Szene).
+
 - [ ] **Auskundschaften**
 
 **Perception oder ein Vertrauter am Fenster:**
@@ -656,7 +658,7 @@ Izzy:
 
 Izzy:
 
-> „Ich bleib hier draußen und pass auf. Wenn einer kommt, quatsch ich den an, das hört ihr dann schon.“
+> „Ich bleib hier draußen und pass auf. Wenn einer kommt, quatsch ich den an, das hört ihr dann schon. Macht mir innen den Riegel auf, ja? Sonst komm ich nicht rein.“
 
 *Regie:* Sie steht auf dem Kai am Tor zur Flusstreppe. Sie kämpft in Szene 5 nicht mit.
 
@@ -778,7 +780,7 @@ Gilberto:
 
 > „Die sollte zubleiben! Das stand drauf! Ich hab's dir gesagt!“
 
-*Regie:* Sie stehen 40 ft von der Bestie in ihrem Weg und bewegen sich nicht. Izzy reißt das Flusstor auf und brüllt sie an: „Ihr zwei! Hierher! Lauft, verdammt!“ In der zweiten Runde sind sie draußen auf dem Kahn, wenn jemand die Bestie so lange beschäftigt oder die beiden mit *Vortex Warp* versetzt. Sonst trifft es Gilberto (*Rend*, er liegt bei 0 HP und kann stabilisiert werden).
+*Regie:* Sie stehen 40 ft von der Bestie in ihrem Weg und bewegen sich nicht. Izzy reißt das Flusstor auf und brüllt sie an: „Ihr zwei! Hierher! Lauft, verdammt!“ Ist der Riegel noch zu, hämmert sie von außen dagegen, und jemand muss ihn öffnen (eine Action). In der zweiten Runde sind sie draußen auf dem Kahn, wenn jemand die Bestie so lange beschäftigt oder die beiden mit *Vortex Warp* versetzt. Sonst trifft es Gilberto (*Rend*, er liegt bei 0 HP und kann stabilisiert werden).
 
 - [ ] **Die Naht auftrennen**
 
