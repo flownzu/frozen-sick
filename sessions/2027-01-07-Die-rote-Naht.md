@@ -913,6 +913,25 @@ Izzy:
 
 *Regie:* *The Red Thread (Dormant)* auf Faiths Bogen ziehen. Die +1 zählen, sobald er equipped und attuned ist (kurze Rast). *Needle Prick* fragt Faith von selbst, wenn ein Gegner in 60 ft sie oder einen Verbündeten verletzt, und zieht den halben Schaden nach einem misslungenen Save ab. *Crimson Bond* über den Eintrag am Faden wirken, nicht über den alten auf dem Bogen: Nur der am Faden hält 8 Stunden und verbraucht Channel Divinity. Die höheren Stufen nicht verraten. Dass es eine weitere gibt, darf *Identify* andeuten.
 
+**Wohin der Faden zieht** (Planung, NOT CANON)
+
+*Blutsbande* geht nur einmal pro Long Rest, an diesem Abend bekommt also höchstens eine Person eine Antwort.
+
+- Faith entscheidet vorher, ob der Faden den Besitzer des Bluts oder dessen Verwandte sucht.
+- Es zählt die engste Verwandtschaft, nicht die kürzeste Entfernung.
+- Lebt niemand mehr, bleibt der Faden schlaff.
+
+| Blut von | Richtung ab Nicodranas | Offen (nicht am Tisch beantworten) |
+|---|---|---|
+| Nym | Nordosten, Richtung Xhorhas | ob es die Mutter ist oder jemand anderes |
+| Liora | Westen, übers Meer | wer das ist und ob die Eltern davon wussten |
+| Ryxxar | Osten, Richtung Xhorhas | ob Elternteil, Geschwister oder andere |
+| Teclis | Westen, Richtung Syngorn | welche Seite der Familie; es ist entfernte Verwandtschaft |
+| Faith | Westen, übers Meer | ob die Person zum Kollektiv gehört |
+| Alia | Norden | alles andere |
+
+*Regie:* Nur die Richtung nennen. Lioras Eltern sind tot (Akte), deshalb zieht ihr Faden nicht nach Norden ins Empire. Fragt Izzy nach den Leuten aus Graukiel: Dafür braucht Faith Blut von ihnen oder von ihren Verwandten, und das hat heute niemand.
+
 ### Spielerwege & Fail Forward
 
 - Lässt Faith die Nadel liegen, schläft die Bestie weiter. Die Gruppe hat die Papiere und kann gehen. Die Kisten werden am Abend abgeholt, und der Faden wird zur Spur zum Agenten.
