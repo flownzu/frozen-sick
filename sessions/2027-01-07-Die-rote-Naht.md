@@ -105,6 +105,8 @@ In dieser Session je ein Segment für:
 
 *Regie:* Die Luke geht nach Westen. Die Häuser mit dem Anker gehören Ostriani, das weiß am Hafen jeder. Unter dem blauen Dach ist die Hafenkneipe „Die Muschel“. Das Lagerviertel am Fluss liegt im Rücken der Gruppe und ist von hier nicht zu sehen. Die Gruppe wählt selbst.
 
+*Regie, Zeitgrenze:* Hat die Gruppe nach etwa 15 Minuten Spielzeit noch kein Ziel, kommen die beiden Träger vorbei („Zwei Träger am Kai“), egal wo die Gruppe gerade ist.
+
 **a) Zur Waage.** Szene 2.
 
 **b) Hinunter in die Seilerei.** Baltasar steht an der Leiter, die drei Seiler sind an der Bahn. Pascal holt gerade ein Tau ab.
@@ -161,7 +163,7 @@ Mogsy, in der Seilerei:
 
 > „Dann stell dich an die Kurbel.“
 
-- [ ] **Zwei Träger am Kai** (nur wenn die Gruppe bis dahin mit niemandem geredet hat)
+- [ ] **Zwei Träger am Kai** (wenn die Gruppe mit niemandem geredet hat oder nach etwa 15 Minuten noch kein Ziel hat)
 
 > Vor euch gehen zwei Träger mit leeren Tragegurten über der Schulter. Der eine redet auf den anderen ein.
 
@@ -902,9 +904,9 @@ Izzy:
 - Teclis: *Banishment* (Charisma Save +2, mit Advantage bis Stich 2) nimmt sie bis zu eine Minute aus dem Kampf. Solange sie weg ist, lässt sich nichts auftrennen.
 - Ryxxar: *Web*, *Grease* und *Vortex Warp*. *Web* brennt.
 - *Fireball* (Teclis) und Lioras Feuerzauber entzünden Stroh und Tran. Das ist erlaubt, macht aber Rauch, den das ganze Viertel sieht.
-- Ryxxars Pulverbeutel: Dexterity Save DC 12, 3d6 fire in 5 ft, laut. Entzündet wie *Fireball* Stroh und Tran.
+- Ryxxars Pulverbeutel (*Powder Pouch* auf dem Bogen): Wurf bis 20 ft, Dexterity Save DC 12, 3d6 fire in 5 ft, laut. Entzündet wie *Fireball* Stroh und Tran.
 
-**Reserve: die Abholer** (nur wenn es zu leicht läuft und genug Zeit ist): In Runde 3 kommen 2 × Tough Boss und 4 × Tough durchs Flusstor. Sie wollen nur die Kisten.
+**Reserve: die Abholer** (nur wenn es zu leicht läuft und genug Zeit ist): In Runde 3 kommen 2 × Tough Boss und 4 × Tough durchs Flusstor. Sie wollen nur die Kisten. Beide liegen in Foundry unter Actors.
 
 > „Wir holen hier nur die Kisten ab. Geht mal zur Seite, dann gibt's auch keinen Ärger. Lebt das Vieh noch? Das muss auch mit.“
 
