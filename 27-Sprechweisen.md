@@ -71,4 +71,6 @@ Vor dem ersten Satz festlegen: Feierabend, Geld, jemanden loswerden, Angst verbe
 
 - **Session-Dokument:** im NPC-Block unter „Stimme“, z. B. `knapp; Seilermeister, duzt; will seine Ruhe; arbeitet nebenher weiter`.
 - **Encounter:** als erste Zeile unter **Schnipsel**, z. B. `*Stimmen:* Kessler: amtlich, übermüdet · Händler: aufbrausend`.
-- **Improvisiert am Tisch:** Grundart aussuchen, Anrede nach Stand, fertig.
+- **Improvisiert am Tisch:** Grundart aussuchen, Anrede nach Stand, fertig. Oder `/npc-neu`: Der [NPC-Generator](werkzeuge/npc-generator/README.md) wählt aus diesen Tabellen.
+
+Der Generator liest die Tabellen unter 1 und 2 und die Liste unter 4 ein. Wer dort etwas ändert, führt danach `werkzeuge/npc-generator/deploy.sh` aus.

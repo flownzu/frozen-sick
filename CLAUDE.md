@@ -31,6 +31,7 @@ Die wiederkehrenden Rituale des Workflows liegen in `.claude/commands/`:
 | `/live` | Co-DM während des Spielabends |
 | `/spielerwissen` | was die Gruppe zu einem Thema weiß, und was nicht |
 | `/npc` | einen NPC im Rahmen seines Dossiers sprechen lassen |
+| `/npc-neu` | einen neuen NPC würfeln: Aussehen, Kontakte, Geheimnis, Stimme und Zitate |
 | `/name` | schnell einen Namen für einen improvisierten NPC aus `namen/` bauen (Haiku) |
 | `/encounter` | Encounter gegen das XP-Budget bauen |
 | `/was-wenn` | Konsequenzen ableiten, ohne etwas festzulegen |

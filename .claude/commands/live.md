@@ -28,6 +28,7 @@ Aktive Szene, falls angegeben: $ARGUMENTS
 - Kein Git-Commit, außer ich verlange ihn.
 - Keine Tickets auf dem Ideen-Board. Fällt eine Idee für später an, notiere sie in den Live-Notizen mit `Idee fürs Board`.
 - Lege ich am Tisch etwas fest, notierst du es in den Live-Notizen mit `am Tisch gesetzt` – nicht in den Dossiers.
+- Brauche ich spontan eine ganze Figur, würfle sie mit `npc_wuerfeln` (Ablauf und Kurzform: `/npc-neu`).
 - Brauchst du einen Namen, nimm ihn aus der passenden Liste unter `namen/` (Übersicht `26-Namen.md`).
 - Brauche ich spontan eine Begegnung, schlag eine ungespielte aus `encounter/` für die aktuelle Region vor und skaliere sie auf die Gruppe. Die Sammlung selbst änderst du heute nicht; was gespielt wurde, steht in den Live-Notizen.
 - Erfindest du einen Namen, einen Ort oder ein Detail, kennzeichne es als improvisiert, damit beim Session-Commit unterscheidbar bleibt, was entschieden und was nur schnell erfunden wurde.
