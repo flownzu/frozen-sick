@@ -41,12 +41,24 @@ Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbe
 
 ### Ablauf auf einen Blick
 
-- Szene 1 – Unten in der Seilerei (CORE, kurz)
+- Szene 1 – Ankunft am Ostende (CORE, kurz)
 - Szene 2 – Die Frau an der Waage (CORE)
 - Szene 3 – Was Izzy weiß (CORE)
 - Szene 4 – Zum Speicher (CORE, kurz)
 - Szene 5 – Die rote Naht (CORE)
 - Szene 6 – Fünfundzwanzig Wörter (Abschluss)
+
+Die Reihenfolge von Szene 1 bis 3 ist offen. Die Gruppe entscheidet, wohin sie geht; die Hinweise kommen dort zu ihr.
+
+### Drei Hinweise, egal wo
+
+| Hinweis | Wie die Gruppe ihn bekommt |
+|---|---|
+| Izzy ist in der Stadt | Sie schimpft an der Waage und ist vom Kai aus zu hören. Baltasar oder Mogsy sprechen Faith oder Alia auf sie an. |
+| Ostriani ist nachmittags beim Marquis | Brígida oder der Diener an seinem Haus, sobald die Gruppe nach ihm fragt |
+| Kisten im Speicher an der Flusstreppe | Pascal und Haruk streiten darüber; zwei Träger reden am Kai; der Diener an Ostrianis Haus; Izzy in Szene 3 |
+
+Zum Speicher reicht der dritte Hinweis. Izzy braucht die Gruppe dafür nicht.
 
 **Für zwei Stunden:** Szene 5 sollte nach gut einer Stunde beginnen. Sind danach weniger als 40 Minuten übrig, an der Abbruchstelle in Szene 5 aufhören. Malriks Sending rückt dann mit in die nächste Session.
 
@@ -59,21 +71,21 @@ Dieses Dokument ist die spielbare Vorbereitung für eine einzelne Session. Vorbe
 
 In dieser Session je ein Segment für:
 
-- offenes Einstehen für Izzy an der Wache oder Fragen nach Ostriani am Hafen (Szene 2)
+- offenes Einstehen für Izzy an der Wache oder Fragen nach Ostriani vor der Hafenmeisterei (Szene 2); Fragen in der Seilerei oder am Kneipentisch kosten nichts
 - Izzys Alleingang bei Ostriani, wenn die Gruppe sie nicht davon abhält (Szene 3)
 - einen Kampf, der draußen gehört wird, oder einen Einstieg mit Zeugen (Szene 4 und 5), zusammen höchstens eins
 
 # 3. Szenen
 
-## Szene 1 – Unten in der Seilerei
+## Szene 1 – Ankunft am Ostende
 
 ### Auf einen Blick
 
 - **Priorität:** CORE, kurz
-- **Ort:** Lagerboden und Seilerei am Ostende des Hafens, [Nicodranas](../orte/Nicodranas.md).
+- **Ort:** Lagerboden über der Seilerei am Ostende des Hafens, [Nicodranas](../orte/Nicodranas.md); danach Seilerei, Hafenkneipe oder Kai.
 - **Start / Trigger:** Direkt nach dem Recap.
-- **Ziel / Konflikt:** Aus dem Haus kommen, ohne aufzufallen. Der Seilermeister verwechselt Faith.
-- **Szene endet, wenn:** Die Gruppe zum Hafen aufbricht.
+- **Ziel / Konflikt:** Aus dem Haus kommen, ohne aufzufallen, und sich in der Stadt zurechtfinden.
+- **Szene endet, wenn:** Die Gruppe ein Ziel hat: die Waage (Szene 2), Izzy (Szene 3) oder den Speicher (Szene 4).
 - **Foundry:** Szene „Nicodranas“
 - **Handout:** Bild vom Lagerboden, in Foundry im Journal „Nicodranas – Orte (DM)“, Seite „Lagerboden über der Seilerei“ (über das Bild fahren, „Show Players Image“)
 
@@ -81,17 +93,33 @@ In dieser Session je ein Segment für:
 
 - [ ] **Der Lagerboden**
 
-> Unter den Dachbalken könnt ihr kaum aufrecht stehen. Durch die Ritzen zwischen den Schindeln fallen dünne Lichtstreifen, und es riecht nach Hanf und Teer. Unter euren Füßen knarrt es gleichmäßig, dazu schlurfen Schritte. Unten laufen Männer rückwärts die lange Bahn entlang und drehen Fasern zu Seil. Durch die Luke im Giebel seht ihr das Ende des Hafenbeckens und dahinter eine Menge Masten. Die Luft ist warm. Nach der Zeit in Rosohna müsst ihr erst mal blinzeln.
+> Unter den Dachbalken könnt ihr kaum aufrecht stehen. Durch die Ritzen zwischen den Schindeln fallen dünne Lichtstreifen, und es riecht nach Hanf und Teer. Unter euren Füßen knarrt es gleichmäßig, dazu schlurfen Schritte. Unten laufen Leute rückwärts die lange Bahn entlang und drehen Fasern zu Seil. Durch die Luke im Giebel seht ihr das Ende des Hafenbeckens und dahinter eine Menge Masten. Die Luft ist warm. Nach der Zeit in Rosohna müsst ihr erst mal blinzeln.
 
 *Regie:* Hier ist Zeit für die Frage, wie die Gruppe auftritt. Zu verstecken sind die Flügel von Faith und [Alia](../13-SC-Alia.md), [Ryxxars](../18-SC-Ryxxar.md) Gesicht (Kopfgeld), Leylas’ Siegel und der Sack mit den Pulverbeuteln. Faith hat den Hat of Disguise, er reicht nur für eine Person. [Liora](../15-SC-Liora.md) kann sich mit *Alter Self* verändern.
 
 *Regie:* Sieht sich jemand um: In einer Ecke steht eine Truhe mit dem Zeichen der Krone am Schloss, darin verrottetes Leinen. Mehr ist dazu nicht vorbereitet.
 
+- [ ] **Der Blick aus der Luke** (wenn jemand hinausschaut, sonst beim Verlassen des Hauses)
+
+> Unter euch liegt der Kai. Links steht eine große Waage mit einer Schlange davor, und dort schimpft eine Frau so laut, dass man sie bis hier oben hört. Geradeaus ist eine Kneipe, vor der Hafenarbeiter in der Sonne sitzen und essen. Rechts stehen die Handelshäuser, mit Namen über den Türen.
+
+*Regie:* Die Gruppe wählt selbst.
+
+**a) Zur Waage.** Szene 2.
+
+**b) Hinunter in die Seilerei.** Baltasar steht an der Leiter, die drei Seiler sind an der Bahn. Pascal holt gerade ein Tau ab.
+
+**c) In die Hafenkneipe.** Die drei Seiler machen dort Mittag, Pascal sitzt mit am Tisch. Wirt ist Fulvio Orsolini. An der Rückwand hängt Ryxxars Steckbrief, siehe Reserve in Szene 4.
+
+**d) Zu Ostrianis Haus.** Ein Diener öffnet: „Herr Ostriani ist beim Marquis. Lieferungen nehmen wir hier nicht an, die gehen in den Speicher an der Flusstreppe.“ Izzy steht gegenüber hinter einem Stapel Fässer und beobachtet das Haus.
+
+**e) Einfach den Kai entlang.** Die beiden Träger, unten.
+
 - [ ] **Hinaus** (nur würfeln, wenn sie heimlich gehen)
 
 **Stealth der Gruppe:** 12 über die Außenluke, 15 durch die Seilerei. Bei einem Fehlschlag sieht der Seilermeister sie. Das ist kein Schaden, nur ein Gespräch.
 
-- [ ] **Der Seilermeister spricht Faith an**
+- [ ] **Der Seilermeister spricht Faith an** (nur in der Seilerei)
 
 > Unten an der Leiter steht ein breiter Mann mit einem Bündel Hanf über der Schulter. Er schaut an euch vorbei zur Decke, zuckt mit den Achseln und will schon weitergehen. Bei Faith bleibt er stehen.
 
@@ -105,7 +133,47 @@ Baltasar, auf Nachfrage:
 
 > „Die steht jeden Tag an der Waage und brüllt den Zoll an. Wenn ihr sie sucht, hört ihr sie.“
 
-- [ ] **Übergang** → Szene 2
+- [ ] **Der Streit um die Kiste** (Seilerei oder Hafenkneipe)
+
+*Regie:* Haruk und Pascal streiten schon, als die Gruppe dazukommt. In der Kneipe ist nur am Nebentisch Platz. Niemand spricht die Gruppe an, sie hört es mit.
+
+> An der Wand sitzt eine alte Goblinfrau kerzengerade vor ihrer Suppe. Neben ihr isst eine hagere Frau mit schwarzem Zopf. Ein kräftiger junger Halbork und ein Hafenarbeiter mit einem Tuch um den Nacken reden so laut, dass man nicht weghören kann.
+
+*Regie:* In der Seilerei stehen die Goblinfrau und der Halbork an der Kurbel, die Frau mit dem Zopf läuft rückwärts die Bahn entlang, und der Hafenarbeiter wartet mit leeren Händen.
+
+Haruk:
+
+> „Fünf Silber für eine Kiste, und du lässt sie stehen? Ich hätte die allein getragen.“
+
+Pascal:
+
+> „Dann geh doch hin. Die steht in Ostrianis Speicher an der Flusstreppe. Ich fass die nicht noch mal an, da ist was Lebendiges drin.“
+
+Haruk:
+
+> „Heute geht's nicht, ich muss das Schlepptau fertig machen.“
+
+Mogsy, in der Kneipe:
+
+> „Dann iss auf und komm.“
+
+Mogsy, in der Seilerei:
+
+> „Dann stell dich an die Kurbel.“
+
+- [ ] **Zwei Träger am Kai** (nur wenn die Gruppe bis dahin mit niemandem geredet hat)
+
+> Vor euch gehen zwei Träger mit leeren Tragegurten über der Schulter. Der eine redet auf den anderen ein.
+
+Erster Träger:
+
+> „Kommst du heute Abend mit zur Flusstreppe? Bei Ostriani holen sie die großen Kisten ab, da können wir uns was dazuverdienen.“
+
+Zweiter Träger:
+
+> „Nee, frag wen anders. Ich war dabei, wie sie die eine reingeschoben haben. Pascal ist mittendrin heimgegangen.“
+
+- [ ] **Übergang** → Szene 2, 3 oder 4, je nachdem, wohin die Gruppe geht
 
 ### NPC – Baltasar Tavernier
 
@@ -129,15 +197,105 @@ Baltasar, auf Nachfrage:
 
 > „Der kauft bei uns Tauwerk, ja. Wieso, was wollt ihr denn von dem? … Na, geht mich nichts an. Aber fragt hier am Hafen lieber nicht so rum, das hören die nicht gern.“
 
+### NPC – Mogsy
+
+- **Dossier:** keins; Vorschlag (NPC-Generator, 23.12.2026)
+- **Wer:** Goblinfrau, 52, Seilerin. Zierlich, gelbgrüne Haut, orange Augen, schiefe Zähne, sehr aufrechte Haltung.
+- **Motivation in dieser Szene:** Sie sucht einen Lehrling, der bleibt. Ihr Bruder ist krank, und sie will früher heim.
+- **Haltung / Verhalten gegenüber der Gruppe:** Geduldig, kann schlecht Nein sagen. Unter Druck wird sie still.
+- **Stimme:** sachlich; sagt „die Leute“, wenn sie sich selbst meint
+- **Geheimnis (DM):** Sie bekommt Briefe ohne Absender und verbrennt sie ungelesen. Jemand weiß davon.
+
+**Wenn sie Faith oder Alia als Tiefling erkennt** (nur wenn Baltasar es nicht schon getan hat)
+
+> „Gehörst du zu der Frau an der Waage? Die steht seit heute früh am Schalter, und dahinter wird die Schlange immer länger.“
+
+**Wenn die Gruppe die Leiter herunterkommt**
+
+> „Die dritte Sprosse ist locker. Haltet euch links.“
+
+**Wenn sie Ryxxar unverkleidet sieht** (Reserve, führt zu „Das alte Kopfgeld“)
+
+> „In der Hafenkneipe hängt ein Zettel mit einem Goblin drauf. Mit Schutzbrille. Setz die lieber ab.“
+
+**Wenn jemand mit ihr über die Arbeit redet**
+
+> „Der letzte Lehrling war vier Tage da. Die Leute hier werden auch nicht jünger.“
+
+### NPC – Brígida Quaresma
+
+- **Dossier:** keins; Vorschlag (NPC-Generator, 23.12.2026)
+- **Wer:** Mensch, 36, Seilerin. Hager, gerötete Haut, schwarzer Zopf, geflickte Knie, Trauerband. Seit zwei Jahren in der Stadt.
+- **Motivation in dieser Szene:** Ein Bootsbauer schuldet ihr Geld. Den Schuldschein trägt sie bei sich.
+- **Haltung / Verhalten gegenüber der Gruppe:** Will wissen, wer die Fremden sind. Unter Druck ruft sie nach Baltasar.
+- **Stimme:** amtlich; arbeitet weiter und redet zwischendurch mit den anderen
+- **Geheimnis (DM):** Sie kann nicht lesen, das weiß niemand. Außerdem ist sie in Haruk verliebt, und der merkt es nicht.
+
+**Wenn die Gruppe hereinkommt**
+
+> „Halt, wer seid ihr? Und zu wem wollt ihr?“
+
+**Wenn die Gruppe nach Ostriani fragt**
+
+> „Das Haus ist drüben bei den anderen Händlern, der Name steht über der Tür. Nachmittags ist er aber beim Marquis. Habt ihr einen Termin?“
+
+**Wenn man länger bei ihr steht**
+
+> „Könnt ihr mir mal vorlesen, was hier als Datum steht? Ich hab Teer an den Händen.“
+
+### NPC – Haruk Graufurt
+
+- **Dossier:** keins; Vorschlag (NPC-Generator, 23.12.2026)
+- **Wer:** Halbork, 24, Seiler. Kräftig, leichter Bauch, olivfarbene Haut, brauner Zopf, kurze Hauer, Trauerband.
+- **Motivation in dieser Szene:** Er muss bis morgen ein Schlepptau fertig haben und hat kaum angefangen.
+- **Haltung / Verhalten gegenüber der Gruppe:** Hilft gern, solange er dabei gut aussieht. Unter Druck will er sofort weg.
+- **Stimme:** großspurig
+- **Geheimnis (DM):** Er hat gesehen, wie ein befreundeter Fuhrmann in der Nachbarschaft eingebrochen ist, und schweigt.
+
+**Wenn die Gruppe sich dazusetzt oder etwas sucht**
+
+> „Braucht ihr was am Hafen? Dann fragt mich, mich kennt hier jeder.“
+
+**Wenn die Gruppe nach Ostriani fragt**
+
+> „Ostriani? Für den hab ich schon gearbeitet. Der zahlt pünktlich.“
+
+**Wenn es brenzlig wird**
+
+> „Du, ich muss los, mein Cousin wartet.“
+
+*Regie:* Haruk und Brígida tragen das Band für den alten Vorarbeiter, der vor einem Monat gestorben ist.
+
+### NPC – Pascal
+
+- **Dossier:** keins; Izzys Bekannter, siehe Szene 3
+- **Wer:** Hafenarbeiter, schleppt am Fluss Kisten.
+- **Motivation in dieser Szene:** Er will, dass ihm jemand die Sache mit der Kiste glaubt.
+- **Haltung / Verhalten gegenüber der Gruppe:** Redet, sobald ihn jemand ernst nimmt.
+- **Was weiß der NPC?** Die Kiste, die Landtür in der Gasse und zwei Wächter im Speicher. Dass Leute mit Angst vor dem Wasser auf ein Schiff von Ostriani gingen, erzählt er nur, wenn Izzy dabei ist oder die Gruppe sie erwähnt.
+- **Stimme:** knapp; duzt
+
+**Wenn die Gruppe nach der Kiste fragt**
+
+> „Die kam letzte Woche aus dem Norden. Wir haben die zu acht auf Rollen reingeschoben, und da hat's von innen gegen das Holz gedrückt.“
+
+**Wenn die Gruppe hineinwill**
+
+> „Zur Gasse raus ist eine kleine Tür. Da sitzen aber zwei drin, Mauro und Gilberto.“
+
 ### Secrets & Clues
 
 - [ ] Eine Tieflingsfrau mit einer Liste fragt am Hafen nach Ostriani.
 - [ ] Sie steht jeden Tag an der großen Waage.
+- [ ] Ostriani ist heute Nachmittag beim Marquis.
+- [ ] In Ostrianis Speicher an der Flusstreppe steht eine Kiste aus dem Norden, in der sich etwas bewegt.
 
 ### Spielerwege & Fail Forward
 
-- Will die Gruppe zuerst zu Ostriani, kommt sie an der Hafenmeisterei vorbei und hört den Streit über den Kai.
-- Umgeht sie den Hafen ganz, steht Izzy gegenüber von Ostrianis Haus hinter einem Stapel Fässer und beobachtet es. Szene 2 entfällt, Szene 3 beginnt dort.
+- **NPCs sind austauschbar.** Mogsy, Brígida, Haruk und Pascal sitzen dort, wo die Gruppe hinkommt: Seilerei, Kneipe oder auf den Stufen am Kai. Fehlt jemand, übernimmt ein anderer den Hinweis.
+- **Durch die Luke hinaus, ohne die Seilerei zu betreten:** Der Blick aus der Luke nennt drei Ziele. Baltasar entfällt.
+- **Direkt zum Speicher:** Izzy sitzt schon auf der Flusstreppe und beobachtet das Tor, weil Pascal ihr von der Kiste erzählt hat. Das Wiedersehen aus Szene 2 („Faith spricht sie an“) spielt dann dort, das Gespräch aus Szene 3 auf der Treppe oder nach dem Kampf.
+- **Zu Ostrianis Haus:** Izzy steht gegenüber hinter den Fässern. Das Wiedersehen spielt dort, der Streit an der Waage entfällt.
 - Wirkt Faith *Locate Creature* (vorbereitet, 1.000 ft) auf Izzy, zeigt es vom Kai aus zur Waage.
 - *Sending* hat Faith nicht vorbereitet. Wirkt sie es nach einer langen Rast doch, antwortet Izzy sofort: „Faith?! Bei allen … Ich bin in Nicodranas, am Hafen. Wo bist du? Sag mir, dass sie dich nicht geschickt haben.“
 
@@ -147,7 +305,7 @@ Baltasar, auf Nachfrage:
 
 ### Übergang
 
-- **Regulärer Übergang:** Zu Fuß den Kai hinunter, wenige Minuten.
+- **Regulärer Übergang:** Zu Fuß den Kai hinunter, wenige Minuten. Zum Speicher weiter bei Szene 4.
 - **Falls die Szene übersprungen wird:** Der Streit an der Waage ist auch ohne Baltasars Hinweis nicht zu überhören.
 
 ### Live-Notizen
@@ -162,7 +320,7 @@ Baltasar, auf Nachfrage:
 
 - **Priorität:** CORE
 - **Ort:** Hafenmeisterei am Ostkai, unten an der Wachstube der [Zhelezo](../fraktionen/Zhelezo.md).
-- **Start / Trigger:** Die Gruppe kommt am Ostkai vorbei.
+- **Start / Trigger:** Die Gruppe kommt am Ostkai vorbei. Trifft sie Izzy an Ostrianis Haus oder an der Flusstreppe, beginnt die Szene bei „Faith spricht sie an“.
 - **Ziel / Konflikt:** Faith erkennt Izzy. Wer ihr hier offen hilft, fällt auf.
 - **Szene endet, wenn:** Izzy mit der Gruppe weggeht.
 - **Foundry:** Szene „Nicodranas“
@@ -222,6 +380,8 @@ Izzy:
 
 > „Nicht hier. Die hören alles mit, und der da oben schreibt schon die ganze Woche.“
 
+*Regie:* An einem anderen Ort als der Waage nur: „Nicht hier, ja?“
+
 *Regie:* Stellt sich die Gruppe offen an ihre Seite oder fragt selbst nach Ostriani, ein Segment. Wer ihr erst draußen folgt, löst keins aus.
 
 - [ ] **Übergang** → Szene 3
@@ -244,7 +404,7 @@ Izzy:
 
 > „Ich geh ja schon. Ich bin morgen wieder da, das wisst Ihr, oder?“
 
-**Wenn jemand fragt, was sie mit Ostriani hat**
+**Wenn jemand vor der Wache Ostriani erwähnt**
 
 > „Schrei doch noch lauter. Draußen, ja?“
 
@@ -270,7 +430,7 @@ Izzy:
 ### Übergang
 
 - **Regulärer Übergang:** Izzy geht voran, die Gruppe bestimmt den Ort.
-- **Falls die Szene übersprungen wird:** Izzy beobachtet Ostrianis Haus. Verpasst die Gruppe sie heute ganz, steht sie morgen ab Öffnung wieder an der Waage.
+- **Falls die Szene übersprungen wird:** Izzy taucht an Ostrianis Haus oder an der Flusstreppe auf. Verpasst die Gruppe sie heute ganz, steht sie morgen ab Öffnung wieder an der Waage.
 
 ### Live-Notizen
 
@@ -283,7 +443,7 @@ Izzy:
 ### Auf einen Blick
 
 - **Priorität:** CORE
-- **Ort:** Der Lagerboden über der Seilerei oder das Hinterzimmer der Garküche am Fischmarkt.
+- **Ort:** Wo die Gruppe ungestört ist: der Lagerboden über der Seilerei, das Hinterzimmer der Garküche am Fischmarkt oder die Flusstreppe.
 - **Start / Trigger:** Izzy und die Gruppe sind unter sich.
 - **Ziel / Konflikt:** Izzy hält die Leute aus Graukiel für verschleppt. Die Gruppe weiß, dass 39 von ihnen tot sind.
 - **Szene endet, wenn:** Der Speicher als Ziel feststeht.
@@ -357,13 +517,15 @@ Izzy:
 
 - [ ] **Der Hafenarbeiter**
 
+*Regie:* Hat die Gruppe Pascal schon gehört, erzählt Izzy nur vom Schiff und lässt die Kisten weg.
+
 Izzy:
 
 > „Es gibt einen, der redet mit mir. Pascal, der schleppt drüben am Fluss Kisten. Der hat damals ein Schiff von Ostriani beladen, und da sind Leute mit an Bord. Ohne Ketten, aber Matrosen waren das keine. Er sagt, die hatten Angst vor dem Wasser.“
 
 > „Und letzte Woche kam wieder was aus dem Norden. Kisten, für Ostrianis Speicher an der Flusstreppe. Eine davon wollte keiner tragen. Pascal schwört, da hat sich drin was bewegt.“
 
-- [ ] **Izzy will los**
+- [ ] **Izzy will los** (entfällt, wenn die Gruppe schon zum Speicher will; dann kommt sie einfach mit)
 
 Izzy:
 
@@ -421,7 +583,7 @@ Izzy:
 ### Spielerwege & Fail Forward
 
 - *Zone of Truth* (Faith, vorbereitet) würde Izzy zulassen, aber sie merkt sich, wer es vorgeschlagen hat. Sie sagt in allem die Wahrheit.
-- Will die Gruppe Pascal selbst sprechen: Er sitzt nach Feierabend am Kanal, bestätigt beides und nennt die Landtür in der Gasse. Mehr weiß er nicht.
+- Will die Gruppe Pascal selbst sprechen: Mittags sitzt er in der Hafenkneipe, nach Feierabend am Kanal (NPC-Block in Szene 1). Er bestätigt beides und nennt die Landtür in der Gasse.
 - Will die Gruppe erst zu Ostriani: Er ist nachmittags beim Marquis. Der Speicher ist das, was heute geht.
 
 ### SC-Spotlights
@@ -450,7 +612,7 @@ Izzy:
 
 - **Priorität:** CORE, kurz
 - **Ort:** Lagerviertel am Fluss, Ostrianis Speicher an der Flusstreppe.
-- **Start / Trigger:** Die Gruppe bricht zum Speicher auf.
+- **Start / Trigger:** Die Gruppe bricht zum Speicher auf, mit oder ohne Umweg über Szene 2 und 3.
 - **Ziel / Konflikt:** Am helllichten Tag hineinkommen, ohne dass das Viertel es merkt.
 - **Szene endet, wenn:** Die Gruppe im Speicher steht.
 - **Foundry:** Szene „Die rote Naht – Speicher an der Flusstreppe“
@@ -464,6 +626,12 @@ Izzy:
 - [ ] **Das Lagerviertel**
 
 > Die Lagerhäuser am Fluss stehen so dicht, dass kaum Sonne aufs Pflaster kommt. Über den Toren hängen Kräne, ein Karren blockiert die halbe Gasse, zwei Träger streiten, wer zurücksetzen muss. Ostrianis Speicher ist das letzte Haus vor dem Wasser. Zur Gasse hin hat er eine schmale Tür, zum Kai ein breites Tor. Davor führt eine Steintreppe in den Fluss, an der ein Lastkahn liegt.
+
+- [ ] **Izzy auf der Treppe** (nur wenn die Gruppe sie noch nicht getroffen hat)
+
+> Auf den Stufen zum Fluss sitzt eine Tieflingsfrau in einem abgetragenen Reisemantel und schaut zum Tor hinüber.
+
+*Regie:* Weiter in Szene 2 bei „Faith spricht sie an“, danach das Nötigste aus Szene 3 oder alles nach dem Kampf.
 
 - [ ] **Auskundschaften**
 
@@ -786,7 +954,7 @@ Izzy:
 
 - [ ] **Der Abend**
 
-> Unten in der Seilerei ist es still, die Männer sind längst nach Hause. Vom Hafen hört man noch jemanden singen, ziemlich schlecht. Izzy ist im Sitzen eingeschlafen, mit dem Zettel in der Hand.
+> Unten in der Seilerei ist es still, alle sind längst nach Hause. Vom Hafen hört man noch jemanden singen, ziemlich schlecht. Izzy ist im Sitzen eingeschlafen, mit dem Zettel in der Hand.
 
 *Regie:* Ist die Gruppe woanders, die Umgebung anpassen. Wer noch etwas zu Faden, Papieren oder Izzy sagen will, bekommt hier Raum.
 
