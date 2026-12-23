@@ -621,7 +621,7 @@ Izzy:
 - **Start / Trigger:** Die Gruppe bricht zum Speicher auf, mit oder ohne Umweg über Szene 2 und 3.
 - **Ziel / Konflikt:** Am helllichten Tag hineinkommen, ohne dass das Viertel es merkt.
 - **Szene endet, wenn:** Die Gruppe im Speicher steht.
-- **Foundry:** Szene „Die rote Naht – Speicher an der Flusstreppe“; die Punkte S1–S12 auf der Karte öffnen die Texte dieser Szene (Journal „Die rote Naht – Speicher (DM)“). Bei Änderungen hier dort nachziehen.
+- **Foundry:** Szene „Die rote Naht – Speicher an der Flusstreppe“; die Punkte L1–L12 auf der Karte öffnen die Texte dieser Szene (Journal „Die rote Naht – Speicher (DM)“). Bei Änderungen hier dort nachziehen.
 
 ### Ablauf
 
@@ -730,7 +730,7 @@ Izzy:
 - **Start / Trigger:** Die Gruppe sucht zwischen den Kisten.
 - **Ziel / Konflikt:** Faith bekommt den Faden nur, wenn sie die Naht einer Bestie auftrennt.
 - **Szene endet, wenn:** Der Faden frei ist oder die Gruppe flieht.
-- **Foundry:** Szene „Die rote Naht – Speicher an der Flusstreppe“; die Punkte S1–S12 auf der Karte öffnen die Texte dieser Szene (Journal „Die rote Naht – Speicher (DM)“). Bei Änderungen hier dort nachziehen.
+- **Foundry:** Szene „Die rote Naht – Speicher an der Flusstreppe“; die Punkte L1–L12 auf der Karte öffnen die Texte dieser Szene (Journal „Die rote Naht – Speicher (DM)“). Bei Änderungen hier dort nachziehen.
 
 ### Ablauf
 
