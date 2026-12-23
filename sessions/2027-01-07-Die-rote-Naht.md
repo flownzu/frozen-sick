@@ -111,7 +111,7 @@ In dieser Session je ein Segment für:
 
 **c) In die Hafenkneipe.** Die drei Seiler machen dort Mittag, Pascal sitzt mit am Tisch. Wirt ist Fulvio Orsolini. An der Rückwand hängt Ryxxars Steckbrief, siehe Reserve in Szene 4.
 
-**d) Zu Ostrianis Haus.** Ostriani ist kurz vor Mittag zum Marquis gefahren und kommt erst am Abend zurück. Im Kontor empfängt Giada Fontanaro, die Vorsteherin: „Herr Ostriani ist vorhin zum Marquis gefahren. Wenn Ihr etwas aus dem Norden abholen wollt, das liegt im Speicher an der Flusstreppe.“ Izzy steht gegenüber hinter einem Stapel Fässer und beobachtet das Haus.
+**d) Zu Ostrianis Haus.** Ostriani ist kurz vor Mittag zum Marquis gefahren und kommt erst am Abend zurück. Im Kontor empfängt Giada Fontanaro, die Vorsteherin: „Herr Ostriani ist vorhin zum Marquis gefahren. Geht es um eine Lieferung? Die nehmen wir im Speicher an der Flusstreppe an, nicht hier.“ Izzy steht gegenüber hinter einem Stapel Fässer und beobachtet das Haus.
 
 **e) Einfach den Kai entlang.** Die beiden Träger, unten.
 
@@ -378,7 +378,7 @@ Izzy, leiser:
 
 Izzy:
 
-> „Nicht hier. Die hören alles mit, und der da oben schreibt schon seit Tagen mit.“
+> „Nicht hier. Die hören alles mit, und der da oben macht sich schon seit Tagen Notizen.“
 
 *Regie:* An einem anderen Ort als der Waage nur: „Nicht hier, ja?“
 
