@@ -61,7 +61,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - „Dem Empire seine Pötte liegen hier rum, voll bis obenhin, und die Bewachung ist ein Witz. Da wär man doch blöd, oder?“
   - Wenn man ablehnt: „Na gut, na gut, war nur eine Frage. Falls doch noch was ist: Kapitänin Sturmlicht, Paloma Sturmlicht. Aber fragt bitte nicht ausgerechnet die Wache nach ihr.“
   - „Wisst ihr was, zwei Anteile. Pro Nase! Das kriegt sonst keiner, und wenn die Kapitänin fragt, habt ihr mich dazu gezwungen.“
-  - Nach Ostriani gefragt, ohne Lächeln: „Nee. Lasst mal. An dem seine Schiffe gehen wir nicht ran. Da waren auf einem mal Magier drauf, unter falscher Flagge. Mehr weiß ich nicht und mehr will ich auch nicht wissen.“
+  - Nach Ostriani gefragt, ohne Lächeln: „Nee. Lasst mal. An dem seine Schiffe gehen wir nicht ran. Da waren auf einem mal Magier drauf, unter falscher Flagge. Die Kapitänin war stinksauer.“
   - Als die Wachen kommen, plötzlich laut, den Arm um den Nächstbesten: „… und da sagt der mir ins Gesicht, vier Kupfer! Für Sardinen! Von gestern!“
   - Zu [Ryxxar](../18-SC-Ryxxar.md): „Sag mal, Kleiner, ist das Pulver, was ich da rieche? Kannst du damit umgehen? So richtig, mein ich? Uns ist der letzte nämlich, na ja. Wir suchen wieder einen.“
 - **Gruppe (Stand 22.12.2026):** Nym (Persuasion und Deception +7) verhandelt am besten. Alia kommt mit Reliable Talent auf Insight mindestens 17 und bemerkt immer, dass ihm Leute fehlen. *Zone of Truth* (Faith, vorbereitet) würde wirken, macht aber mitten am Kai Aufsehen.
@@ -581,7 +581,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Schnipsel:**
   - Erster Wächter: „Ist da wer? Wir haben hier nix, was sich lohnt, ehrlich, das ist alles Tran und … was ist DAS denn?!“
   - Zweiter Wächter: „Die Kiste sollte zubleiben! Das stand drauf! Ich hab's dir gesagt!“
-  - Abholer: „Uns ist egal, wer ihr seid. Die Kisten gehen mit, und das Vieh auch, wenn's noch lebt.“
+  - Abholer: „Wir holen hier nur die Kisten ab. Geht mal zur Seite, dann gibt's auch keinen Ärger. Lebt das Vieh noch? Das muss auch mit.“
 - **Gruppe (Stand 22.12.2026):** Faiths *Toll the Dead* und *Spirit Guardians* richten bis zum dritten Stich nichts aus, *Hold Person* wirkt auf die Bestie nie. Der Check zum Auftrennen liegt bei Faith bei +7 (Wisdom) oder +4 (Medicine). *Healing Word* und *Cure Wounds* in 30 ft lösen *Reversal* aus, solange Stich 1 hält. *Silence* (Faith, vorbereitet) schützt vor der Clock, verhindert darin aber alle Zauber mit Verbal-Komponente. *Vortex Warp* (Teclis und Ryxxar) holt die Wächter aus dem Weg. Liora spricht Draconic (Persuasion +6). *Fireball* und Lioras Feuerzauber entzünden Stroh und Tran.
 - **Fail Forward:** Muss die Gruppe fliehen, behält Faith die Nadel, und die zeigt ab jetzt zum Faden. Die Bestie bricht in den Hafen aus oder wird abgeholt.
 - **Anknüpfung:**
