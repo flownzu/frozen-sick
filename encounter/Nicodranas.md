@@ -154,7 +154,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Hängt an:** Modul „Hafen / das Schiff“ ([`CURRENT_WORK.md`](../CURRENT_WORK.md); geplant: Es liegt umbenannt in einem Dock Ostrianis): Das Register zeigt, wann Schiffe des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) ein- und ausgelaufen sind, auch das Schiff, das den Beacon abtransportiert hat.
   - **Führt zu:** Ostrianis Lieferwege; Lücken im Register führen zu „Die Grotte bei Ebbe“. Wer zu offen fragt, wird über den Hafenmeister dem [Haus Uludan](../fraktionen/Uludan-Family.md) gemeldet.
   - **Clock:** wenn nach Ostriani gefragt wird.
-  - **Nicht gesetzt:** Lisandro Esposti, Leandro Castellane und das zweite Heft; was das Register tatsächlich zeigt. Unten an der Wachstube ist Izzys erstes Treffen geplant ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Modul Izzy); beides kann am selben Nachmittag spielen.
+  - **Nicht gesetzt:** Lisandro Esposti, Leandro Castellane und das zweite Heft; was das Register tatsächlich zeigt. Unten an der Wachstube hängt Izzys Zettel ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Modul Izzy); beides kann am selben Nachmittag spielen.
 - **Herkunft:** Brainstorming (DM, 19.12.2026). Ausbau am 22.12.2026: Vorschlag, vom DM noch nicht durchgesehen.
 
 ### Ein Abend im Lavish Chateau
