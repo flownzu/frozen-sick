@@ -63,7 +63,7 @@ Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostr
   - **Erstes Treffen und Einführung:** im Active Build (Szenen 1 bis 3). Hier bleibt nur, was über die Session hinausgeht.
     - **Entscheidungen (DM, 21.12.2026, Planung):**
       - Izzy ist Cleric der **Matron of Ravens** (Grave Domain). Beide sind an dieselbe Göttin gebunden und erleben sie verschieden; daher auch „keine Gräber“.
-      - **Sendesteine, Variante C (IDEA, Kult-Faden):** Faith ließ ihren Stein beim Kollektiv zurück. Izzy: „Vor ein paar Monaten hat mich dein Stein gerufen. Das warst nicht du.“ Was das Kollektiv sagte, ist offen. Rückfall, falls der Kult noch nicht ins Spiel soll: Variante A, Izzys Stein ging bei der Überfahrt verloren, jede hielt die andere für verstummt.
+      - **Sendesteine (Kult-Faden; vom DM am 23.12.2026 für „Die rote Naht“ gewählt, nicht gespielt):** Faith ließ ihren Stein beim Kollektiv zurück (vorher mit Faiths Spieler klären). Vor ein paar Monaten meldete sich darüber jemand bei Izzy, den sie nicht kennt. Der Kult wird nur angedeutet. Was das Kollektiv sagte, ist offen. Izzys Text steht im Session-Dokument, Szene 3.
       - **Izzys Rückkehr nach Graukiel:** Sie war im Frühjahr sieben Wochen dort, ging weiter und kam zurück, als das Dorf schon leer war; sie bemerkte als Erste den Abbruch (passt zum Intervall von fünf bis acht Wochen in Fragment V B).
       - **Ewald und Friedl** aus „Der Mann aus Graukiel“ werden für Izzys Liste übernommen.
     - **OPEN QUESTION:** Was das Kollektiv über Faiths Stein zu Izzy sagte; Izzys Aussehen, Stufe und Spielwerte (im Active Build kämpft sie nicht); die übrigen Namen der acht; wo die 39 Toten geblieben sind (in Graukiel fand die Gruppe keine).

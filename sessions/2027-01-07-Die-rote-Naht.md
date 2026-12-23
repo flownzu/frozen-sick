@@ -553,11 +553,15 @@ Izzy:
 
 > „Komisch. So kenn ich sie gar nicht. Bei mir ist sie ganz still, meistens merk ich sie nur, wenn jemand stirbt.“
 
-**Wenn die Sendesteine zur Sprache kommen** (Kult-Faden, nur wenn du ihn heute aufmachen willst)
+**In einer ruhigen Minute mit Faith, von sich aus** (Kult-Faden)
 
-> „Vor ein paar Monaten hat mich dein Stein gerufen. Das warst nicht du.“
+> „Vor ein paar Monaten hat sich dein Stein gemeldet. Ich hab mich so gefreut, und dann war da irgendwer dran, den ich gar nicht kenne.“
 
-*Regie:* Was die Stimme gesagt hat, ist offen. Soll der Kult noch nicht ins Spiel, hat Izzy ihren Stein auf der Überfahrt verloren: „Der liegt irgendwo im Meer. Ich dachte, du redest nicht mehr mit mir.“
+**Wenn Faith wissen will, was gesagt wurde**
+
+> „Das erzähl ich dir heute Abend, ja? In Ruhe. Nicht hier zwischen Tür und Angel.“
+
+*Regie:* Es war jemand aus dem Kollektiv. Izzy weiß das nicht, Faith darf es sich denken. Was die Stimme gesagt hat, ist offen; vor Szene 6 schläft Izzy ein, und das Gespräch bleibt für die nächste Session. Voraussetzung ist, dass Faith ihren Stein beim Kollektiv zurückließ. Das steht nicht in ihrer Backstory, also vor der Session kurz am Tisch fragen: „Wo ist eigentlich dein Sendestein geblieben?“ Hat Faith ihn noch, entfällt der Beat.
 
 **Wenn jemand VESTRIS oder die Assembly erklärt**
 
