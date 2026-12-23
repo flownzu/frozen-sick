@@ -147,8 +147,8 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Insight 13: Sie hat Angst vor dem Berg, und sie bleibt trotzdem, weil sie Schulden hat. Bei wem, legt der DM fest.
   - Sie fragt, ob die Gruppe ihr eine Ladung nach Brokenbank mitnimmt. Wer es tut, transportiert Kriegsware für eine Seite, die er nicht kennt.
 - **Schnipsel:**
-  - Tibba: „Halt, nicht einatmen! … So, jetzt wieder. Das zischt nur, das macht nichts. Neulich hat einer hier geraucht. Also, bis neulich.“
-  - Tibba: „Wer kauft, wer kauft … der mit dem Hut, die zwei aus Port Damali, einer, der nie was sagt. Ich hab früher immer gefragt, wofür. Da sind sie zu Benno gegangen. Benno fragt nicht. Benno hat jetzt ein Haus.“
+  - Tibba: „Halt, nicht einatmen! … So, jetzt wieder. Das zischt nur, das macht nichts. Und bitte nicht rauchen hier drin, neulich hat das einer gemacht, da hinten fehlt immer noch das Fenster.“
+  - Tibba: „Wer kauft, wer kauft … der mit dem Hut, die zwei aus Port Damali, einer, der nie was sagt. Ich hab früher immer gefragt, wofür. Da sind sie dann alle zu Benno gegangen, und ich konnt die Miete nicht zahlen. Jetzt frag ich halt nicht mehr.“
   - Tibba, zu Ryxxar, sobald er etwas Kluges sagt: „Du kennst dich ja aus! Endlich! Weißt du, wie lang ich hier mit keinem mehr über Salpeter geredet hab? Bleib zum Essen. Ihr anderen meinetwegen auch, ich hab aber nur zwei Schüsseln.“
 - **Gruppe (Stand 19.12.2026):** Ryxxar (Arcana/Nature +6, Tool Expertise Alchemist’s Supplies) hat hier einen natürlichen Platz, ohne dass die Begegnung ihn braucht. Kann direkt in „Der Berg atmet“ übergehen.
 - **Anknüpfung:**

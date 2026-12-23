@@ -45,9 +45,9 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
 - **Schnipsel:**
   - Gulrim: „Zwanzig Jahre hab ich nach den Wegen da rein gesucht. Zwanzig! Und wie ich sie endlich hab, steht so ein Rotzlöffel im Mantel hinter mir und sagt: weiter. Und ich Depp bin weiter.“
   - Gulrim, wenn die Gruppe Syrinlya erwähnt: „Ihr wart da? Steht mein Kran noch? Der blaue, am Hang. Den hab ich selber gebaut, den darf man nicht über acht Zentner … ach, die machen den kaputt. Die machen den bestimmt kaputt.“
-  - Gulrim, über die Arbeiter: „Einfache Leute, vom Dorf. Der eine hat die Schaufel verkehrt rum gehalten. Ich hab ihm gezeigt, wie's geht. Hätt ich ihm mal lieber gezeigt, wo's rausgeht.“
+  - Gulrim, über die Arbeiter: „Einfache Leute, vom Dorf. Der eine hat die Schaufel verkehrt rum gehalten. Ich hab ihm gezeigt, wie's geht. Netter Kerl. Ich weiß nicht mal, wie der geheißen hat.“
   - Gulrim, über den Buyer: „Der ist dageblieben. Ob er wollte oder musste, weiß ich nicht, und das lässt mich nachts nicht schlafen. Schenk mir nach.“
-  - Gulrim, am Ende: „Die Königin hat genickt. Eine Stunde red ich, und sie nickt. Was heißt das bei denen, wenn sie nicken? Na, ihr habt's ja selber gesehen. Tut gut, dass mal einer nicht nickt.“
+  - Gulrim, am Ende: „Die Königin hat genickt. Eine Stunde red ich, und sie nickt. Was heißt das bei denen, wenn sie nicken? Na, ihr habt's ja selber gesehen. Trinkt ihr noch einen mit?“
 - **Gruppe (Stand 19.12.2026):** [Faith](../14-SC-Faith.md) hat über Izzy und Graukiel einen Grund, nach den Arbeitern zu fragen; [Nym](../12-SC-Nym-Lueltar.md) über die Delegation und den Fund in Aeor; [Alia](../13-SC-Alia.md) über den Buyer. [Teclis](../16-SC-Teclis-Aenerion.md) (History +7, Arcana +10) kann mit Gulrim über Aeor fachsimpeln, was ihn schneller öffnet als jede Probe.
 - **Anknüpfung:**
   - **Hängt an:** [Eiselcross](../orte/Eiselcross.md) als freiwilliger Strang ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Vorschlag vom 14.12.2026): [Gulrim Shalebrow](../npcs/Gulrim-Shalebrow.md) hat nach der Übernahme Syrinlyas einen Monat für die [Assembly](../fraktionen/Cerberus-Assembly.md) gearbeitet und ihr Wege nach [Aeor](../geschichte/Aeor.md) gezeigt (DM-Wahrheit).

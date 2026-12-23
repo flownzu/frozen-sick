@@ -236,7 +236,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Ein Eintrag ohne Betrag, in einer anderen Handschrift: ein Anschlag auf den Palast des Marquis, der wie Magie der Kryn aussehen soll; „doppelt, wenn der Concord daraufhin in den Krieg zieht“. Ob der Kontrakt schon angenommen ist und wer zahlt, legt der DM fest. Das ist ein großer Faden; nur verwenden, wenn der DM einen will.
   - Erst ab 2 Segmenten der *Clock*: Gesucht wird Auskunft über Fremde, die seit dem 18. Fessuran in der Stadt sind und nach Handelshäusern fragen. 150 Gold. Eingestellt hat ihn ein Mittelsmann des Agenten des Hauses Uludan (`CURRENT_WORK.md`).
 - **Schnipsel:**
-  - Teresina: „Dunkel oder dunkler. Suppe gibt's auch. Würd ich nicht.“
+  - Teresina: „Bier gibt's dunkel oder ganz dunkel. Suppe ist auch noch da, aber die würd ich an eurer Stelle nicht nehmen.“
   - Ghorm, bei einem Kompliment, misstrauisch: „Die Suppe? Meine? Willst du mich verarschen? … Na gut. Hier lang. Vorsicht, Balken.“
   - Verity, ohne aufzusehen: „Euch kenn ich nicht, also gibt's erst mal was Kleines. Macht ihr das ordentlich, reden wir weiter. Den Stuhl bitte nicht kippeln.“
   - Verity, beim Lesen: „Hier. Zweihundertfünfzig, da soll was in ein paar Wasserfässer. Was, steht nicht dabei. Nachfragen bringt nichts, hab ich schon.“
@@ -539,7 +539,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Schnipsel:**
   - Vollstrucker, als Liora zaubert, leise: „Wartet. Da ist jemand. Drachenblut, ganz sicher, das habe ich seit Jahren nicht gehabt. Wo steht sie?“
   - Vollstrucker zum Agenten: „Um den Kaufmann könnt Ihr Euch allein kümmern. Ich brauche die Kleine da. Unverletzt, bitte.“
-  - Agent, gereizt: „Jetzt nicht! Wir sind wegen Ostriani hier.“ / Vollstrucker: „Ihr seid wegen Ostriani hier. Ich habe Order, die geht vor.“
+  - Agent, gereizt: „Jetzt nicht! Wir sind wegen Ostriani hier.“ / Vollstrucker: „Macht Ihr das, so lange brauche ich nicht. Ich habe Order für solche Fälle, die geht vor.“
   - Vollstrucker zu Liora, freundlich, wie ein Arzt: „Es passiert dir nichts, wenn du ruhig bleibst. Hör auf zu zaubern und gib mir deine Hand. Hast du heute schon etwas gegessen?“
   - Ostriani, oben hinter der Tür, mit kippender Stimme: „Wer ist da? Giada? … Ich bin bewaffnet! Ich schieße durch die Tür, bei allen Göttern, ich tue es!“
 - **Gruppe (Stand 22.12.2026):** Liora ist Draconic Sorcerer (Brass, Elemental Affinity Fire); jeder Zauber von ihr löst die Blutspur aus. Gegen den Mage helfen schnelle Angriffe vor seinem Zug, denn er hat *Counterspell* gegen Lioras größere Zauber (*Ice Storm*, *Fear*). Alia (Stealth +10, Sneak Attack, Cunning Action) und Nym sind die besten Kandidaten, den Brief zu verhindern. Das Feuer löscht man mit Eimern; *Ice Storm* löscht nichts. Ryxxars Sprengstoff ist im ölgetränkten Schreibraum gefährlich (Spielwerte offen).

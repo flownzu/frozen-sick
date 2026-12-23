@@ -127,7 +127,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Nimmt die Gruppe an, braucht sie einen Weg zu Leylas (*Sending* über Nyms Sending Stones, wenn das andere Ende in Rosohna liegt; sonst ein Bote).
 - **Schnipsel:**
   - Kardoth: „Ich hab keine Leute dabei. Ihr könnt nachsehen, ich warte. Aber beeilt euch, um Mitternacht zählen sie die Betten.“
-  - Kardoth: „Letzte Woche elf Tote. Für ein Dorf mit einer Mühle! Und die Priester sagen, die Göttin freut sich. Ich hab den Müttern zu schreiben, nicht die Göttin.“
+  - Kardoth: „Letzte Woche elf Tote. Für ein Dorf mit einer Mühle! Und die Priester sagen, die Göttin freut sich. Ich sitz seit drei Tagen an den Briefen für die Mütter und weiß nicht, was ich da reinschreiben soll.“
   - Kardoth, wenn man nach dem Zeichen fragt: „Das Netz? Hab ich vorhin abgekratzt, mit dem Löffel. Wenn die mich erwischen, brennen sie's mir neu ein, und dann weiß ich, wer geredet hat.“
 - **Gruppe (Stand 19.12.2026):** Faith hat *Zone of Truth* vorbereitet und Insight +7; Alia hat Reliable Talent auf Insight. Nym besitzt Sending Stones.
 - **Anknüpfung:**

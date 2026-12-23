@@ -16,7 +16,7 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Dass die Fremden für die Assembly arbeiteten, ist ein Vorschlag, nicht gesetzt. Gesetzt ist nur, dass die Assembly vom Ausbruch in Palebank erfuhr und danach Syrinlya übernahm (DM-Wahrheit, [Eiselcross](../orte/Eiselcross.md)); wie sie davon erfuhr, ist offen.
   - Wer im Dorf bleibt, spricht sich herum. Am Abend weiß ganz Palebank, dass die Gruppe zurück ist.
 - **Schnipsel:**
-  - Solveig: „Ihr seid das. Das Mittel ist gekommen, dass ihr's wisst. Aber nach euch sind dann welche gekommen, die haben im ganzen Dorf rumgefragt, und seitdem redet hier keiner mehr mit keinem. Also, danke. Und auch nicht.“
+  - Solveig: „Ihr seid das. Das Mittel ist gekommen, dass ihr's wisst. Aber nach euch sind dann welche gekommen, die haben im ganzen Dorf rumgefragt, und seitdem redet hier keiner mehr mit keinem. Ich weiß grad nicht, ob ich mich freuen soll, dass ihr da seid.“
   - Solveig, zu Faith: „Die hatten ein Bild von dir dabei. War ganz gut getroffen. Bloß die Flügel, die waren viel zu groß.“
   - Solveig, über die Fremden: „Freundlich waren die. Haben für jede Antwort bezahlt, bar auf die Hand. Der alte Knut hat denen drei Tage lang Unsinn erzählt.“
   - Solveig, zu Teclis oder Liora: „Und ihr zwei? Euch kenn ich nicht. Gehört ihr zu ihnen, oder seid ihr von den anderen?“

@@ -18,7 +18,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
 - **Schnipsel:**
   - Vaedrin: „Die Hausherrin lässt Euch grüßen. Sie wüsste gern, ob er gesund aussah. Ob er gegessen hat. Er vergisst das nämlich.“
   - Vaedrin, wenn die Gruppe ausweicht: „In Klausur, ja, das sagte man uns auch. Nur schreibt er sonst wenigstens. Zwei Zeilen, und die unleserlich, aber er schreibt.“
-  - Vaedrin, beim Gehen: „Falls Euch doch noch etwas einfällt, fragt im Haus Thelyss nach Vaedrin, zu jeder Stunde. Es würde Euch nicht vergessen werden. Ich meine das freundlich.“
+  - Vaedrin, beim Gehen: „Falls Euch doch noch etwas einfällt, fragt im Haus Thelyss nach Vaedrin, zu jeder Stunde. Auch nachts, das macht mir nichts aus. Die Hausherrin schläft im Moment ohnehin kaum.“
 - **Gruppe (Stand 19.12.2026):** Ryxxar hat einen persönlichen Grund, die Wahrheit zu sagen, und Faith hat Essek vor der Bright Queen bloßgestellt. Für das Ausweichen sind Nym (+7) und Liora (+6) die Stimmen der Gruppe.
 - **Anknüpfung:**
   - **Hängt an:** Esseks geheime Haft und der Einfluss von [Den Thelyss](../fraktionen/Den-Thelyss.md) ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md), Front „Essek Thelyss“). Am Hof tut man so, als sei [Essek](../npcs/Essek-Thelyss.md) auf Reisen.
@@ -52,7 +52,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Den Schläfer stellen: Er flieht. Ihn melden: Die Aurora Watch holt ihn, und Dorza wird mitverhört. Ihn verfolgen: Er führt zu einem Treffpunkt (siehe „Spinnenzeichen“).
 - **Schnipsel:**
   - Dorza: „Ihr wart doch drüben. Was sagen die über uns? Meiner hat immer gemeint, das sind auch bloß Leute, die haben auch Hunger. Und dann haben sie ihn erschossen.“
-  - Schläfer, zu Dorza: „Ein Band haben sie dir geschickt. Und wovon sollst du die Miete zahlen? Komm morgen Abend zu uns. Es gibt Eintopf, und keiner stellt Fragen.“
+  - Schläfer, zu Dorza: „Ein Band haben sie dir geschickt. Und wovon sollst du die Miete zahlen? Komm doch morgen Abend mal zu uns, es gibt Eintopf. Da sind noch zwei andere Witwen, mit denen kannst du reden.“
   - Schläfer, als er die Gruppe bemerkt: „Kann ich helfen? Die Frau hat gerade ihren Mann verloren. Vielleicht gafft ihr woanders.“
 - **Gruppe (Stand 19.12.2026):** Faith (Insight +7, Perception +7) erkennt das Zeichen am ehesten; Teclis hat Religion +7.
 - **Anknüpfung:**
@@ -70,7 +70,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Alia kann ablehnen, annehmen oder verhandeln. Jede Antwort landet in der Mappe.
 - **Schnipsel:**
   - Ondra: „Setz dich, Alia. Ich hab dir den mit Ingwer bestellt, den nimmst du doch immer. Schau nicht so, ich tu dir nichts.“
-  - Ondra, die Mappe aufschlagend: „Nasim Wisetree. Hat der sich eigentlich noch mal gemeldet? Wir haben ihn ein bisschen aus den Augen verloren, und mich würde interessieren, ob du ihn auch verloren hast.“
+  - Ondra, die Mappe aufschlagend: „Nasim Wisetree. Hat der sich eigentlich noch mal gemeldet? Wir wissen gerade nicht, wo er steckt, und ich dachte, du weißt vielleicht was.“
   - Ondra, zum Abschied: „Musst du nicht heute entscheiden. Trink aus. Ich sitze donnerstags immer hier, der Kuchen ist dann frisch.“
 - **Gruppe (Stand 19.12.2026):** Alia hat Insight +7 und Reliable Talent (mindestens 17). Deception ist bei ihr +2, CHA −1: Lügen ist hier nicht ihre Stärke, Schweigen schon.
 - **Anknüpfung:**

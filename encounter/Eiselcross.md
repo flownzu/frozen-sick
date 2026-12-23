@@ -16,7 +16,7 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Gespräch, Persuasion: bis 11 die Nomaden tauschen, erzählen aber nichts; in der Nacht geht ein Schlitten nach Osten ab, Richtung Balenpost / 12–16 sie erzählen von Schiffen, Schlitten und Ketten / 17+ Aslaug erzählt auch von der Belohnung und bietet Eskil als Führer über Foren an.
 - **Schnipsel:**
   - Aslaug: „Setzt euch, rückt zusammen. Stiefel aus und die Füße nicht ans Feuer, sonst platzt euch die Haut. Tobbe, gib ihnen Brühe.“
-  - Eskil, über die Ruinen: „Da gehen wir nicht hin. Mein Onkel ist hin, wegen Metall. Wir haben ihn im Frühjahr gesehen, er stand am Rand und hat gewinkt. Wir haben nicht zurückgewinkt.“
+  - Eskil, über die Ruinen: „Da gehen wir nicht hin. Mein Onkel ist hin, wegen Metall. Im Frühjahr stand er dann da am Rand und hat gewinkt. Ich wollte ja hin, aber Aslaug hat mich am Kragen gepackt.“
   - Tobbe, zu Faith oder Alia: „Wie weit kannst du fliegen? Bis zum Schiff von den Magiern? Bis übers Meer? Frierst du da oben nicht am Bauch?“
   - Aslaug, wenn sie die Belohnung zugibt: „Salz und Messer haben sie geboten, wenn wir euch melden. Das ist viel, das sag ich ganz offen. Aber mein Jäger da hinten hat sein Bein noch, und das wart ihr. Also esst.“
 - **Gruppe (Stand 19.12.2026):** Nym (Persuasion +7) und Liora (+6) führen das Gespräch; Faith hat Persuasion −2. Die Hunde beruhigt Faith (Animal Handling +4). Den Verwundeten versorgen Faith oder Teclis (Medicine +4), Faith oder Ryxxar mit Heilzaubern; Ryxxar kann die Wunde mit Alchemist's Supplies ausbrennen und säubern.
@@ -57,7 +57,7 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Persuasion oder ein Tausch: bis 11 Thora erzählt nur, was jeder sehen kann / 12–16 sie zeigt ihre Liste: Wachwechsel, Zahl der Gefangenen, Ankunft der Schiffe / 17+ sie zeichnet einen Lageplan und sagt, wo die Zwerge aus Syrinlya schlafen.
 - **Schnipsel:**
   - Thora: „Hundertzwölf Schlitten seit dem Erntefest. Ich lieg hier auf dem Bauch und mach Striche, mir ist schon alles eingefroren, was einfrieren kann. Aber wenn ich ‚viele‘ schreibe, lachen die mich in Uthodurn aus.“
-  - Thora, über die Gesandten: „Briefe schreiben sie. Mit Siegel und Schleife. Und derweil karren die da unten alles weg. Eine Axt hätten sie schicken sollen, keinen Brief.“
+  - Thora, über die Gesandten: „Briefe schreiben sie. Mit Siegel und Schleife. Und derweil karren die da unten alles weg. Und ich darf hier noch zwei Wochen liegen.“
   - Thora, zu Alia: „Du warst das mit den Phiolen? Über die Mauer? Mein Neffe wohnt in Palebank, der Hundskerl lebt noch. Hier, trink. Ist noch halb warm.“
   - Thora, wenn man sie um mehr bittet: „Kämpfen tu ich nicht. Ich bin zum Messen hier. Aber der Posten da links, der pennt immer nach dem Essen. Hab ich halt so gemessen.“
 - **Gruppe (Stand 19.12.2026):** Alias Manöver in Syrinlya ist hier ein Türöffner. Teclis (History +7) kennt die Diarchie; Liora und Nym verhandeln.
