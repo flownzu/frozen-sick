@@ -79,9 +79,10 @@ Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostr
       1. **Hinweis:** Paloma und die fehlende Seite im Hafenregister, Ostriani selbst oder ein Matrose, der nicht mehr an Bord geht.
       2. **An Bord:** Das Deck ist leer. Unten werden Lichter schwächer, je näher man dem Heck kommt.
       3. **Heckkammer:** Der Beacon stand hier tagelang, seine Resonanz steckt noch im Holz. Zu sehen sind Halterungen für den Beacon und Fesseln an der Wand. Nym erinnert sich in drei Bildern; nach jedem entscheidet, wer Nym spielt, ob Nym weiter hinsieht:
-         - Nym ist noch frei und versteckt nachts die Laterne hinter einer Planke.
+         - Nym ist noch frei und versteckt nachts die Laterne hinter einer Planke. Auf Nasims Liste mit den Funden fehlt sie; warum Nym sie verschwiegen hat, bleibt offen.
          - Nym ist angekettet, der Beacon summt, zwei Stimmen reden über ihn: „Keine Vorleben, keine Referenz.“
-         - Nasim kommt die Treppe herunter und schickt die anderen hinaus. Vor dem Mord bricht es ab.
+         - Nasim kommt herein, schickt die anderen hinaus, schließt Nyms Fesseln auf und führt Nym an Deck. Vor dem Mord bricht es ab.
+         - Die Vorlesetexte der drei Bilder (DM angenommen, 23.12.2026) stehen in Foundry auf der Seite S7 des Schiffs-Journals.
       4. **Dazwischen sind die anderen dran:** Schritte an Deck, ein Tau klatscht ins Wasser, der Boden bewegt sich. Das Schiff wird hinausgeschleppt.
       5. **Die Leute an Deck:** vier Hafenarbeiter, die nur ihren Lohn wollen, und ein Aufpasser des Agenten. Ihr Vorarbeiter gehörte zur alten Mannschaft und erkennt Nym: „Du bist doch über Bord gegangen. Ich hab dich doch gesehen.“ Mit ihm kann man reden, mit dem Aufpasser kaum. Vorschlag: Er ist derselbe Mann wie „Ein Überlebender“ in „Ein Name an der Wand“ ([`encounter/Nicodranas.md`](encounter/Nicodranas.md)), falls die Gruppe ihm dort begegnet.
       6. **Ausgang:** Sinkt das Schiff, hält der Agent die Sache für erledigt. Behält die Gruppe es, hat sie ein gesuchtes Schiff und vielleicht einen Rückweg aus Nicodranas. Überlebt der Vorarbeiter, kann er Ostriani sagen, dass es kein Überfall war.
