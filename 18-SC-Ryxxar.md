@@ -70,7 +70,7 @@ Christopher spielt Ryxxar seit „Der Morgen danach“ (26.11.2026) wieder als S
 
 ## Der Morgen danach: Erwachen, Aussage und Aufbruch
 
-Am Morgen des 18. Fessuran erwachte Ryxxar im Krankenflügel der Lucid Bastion. Für ihn waren es Minuten. Seine letzte Erinnerung: Er kam zum Abgleich seiner Zahlen zu Essek in die Anlage; Essek sagte „Zeig mir die Zahlen“ und legte ihm die Hand auf die Schulter. Welcher Zauber es war, weiß er nicht. Er sagte bei der [Bright Queen](npcs/Leylas-Kryn.md) aus und erhielt von ihr einen kleinen braunen Sack mit 15 bis 20 faustgroßen Beuteln voll Pulver, Sprengstoff für anstehende Missionen (Spielwerte legt der DM noch fest). Im Verhör in Esseks Zelle beleidigte er Essek eine ganze Weile. Danach reiste er mit der Gruppe per Teleport nach Nicodranas, wo die Familie des Jungen aus dem Eichhörnchen-Unfall ein Kopfgeld auf ihn ausgesetzt hat.
+Am Morgen des 18. Fessuran erwachte Ryxxar im Krankenflügel der Lucid Bastion. Für ihn waren es Minuten. Seine letzte Erinnerung: Er kam zum Abgleich seiner Zahlen zu Essek in die Anlage; Essek sagte „Zeig mir die Zahlen“ und legte ihm die Hand auf die Schulter. Welcher Zauber es war, weiß er nicht. Er sagte bei der [Bright Queen](npcs/Leylas-Kryn.md) aus und erhielt von ihr einen kleinen braunen Sack mit 15 bis 20 faustgroßen Beuteln voll Pulver, Sprengstoff für anstehende Missionen. Je Beutel: Dexterity Save DC 12, 3d6 fire in 5 ft, laut (DM, 23.12.2026). Im Verhör in Esseks Zelle beleidigte er Essek eine ganze Weile. Danach reiste er mit der Gruppe per Teleport nach Nicodranas, wo die Familie des Jungen aus dem Eichhörnchen-Unfall ein Kopfgeld auf ihn ausgesetzt hat.
 
 ---
 
@@ -187,7 +187,6 @@ Ryxxar eskaliert laut und praktisch. Unter Druck wird er nicht still, sondern fr
 # OPEN QUESTIONS – Aktuelle offene Fäden
 
 - Wie geht Ryxxar mit dem Kopfgeld in [Nicodranas](orte/Nicodranas.md) um, und trifft er Joyburst wieder? (Planung: „Modul Joyburst“ in [`CURRENT_WORK.md`](CURRENT_WORK.md).)
-- Welche Spielwerte hat der Sprengstoff, den Leylas ihm gegeben hat? (DM legt sie noch fest.)
 - Wer hat vor ihm an der Anlage Spuren beseitigt, und war das Essek? (Offen in `CURRENT_WORK.md`.)
 - Wie genau hat Essek ihn gefangen?
 - Was lässt sich aus seinen Messungen zu Phase III und dem Kristall aus dem Konstrukt noch gewinnen, jetzt, wo sein Notizbuch verbrannt ist?

@@ -902,7 +902,7 @@ Izzy:
 - Teclis: *Banishment* (Charisma Save +2, mit Advantage bis Stich 2) nimmt sie bis zu eine Minute aus dem Kampf. Solange sie weg ist, lässt sich nichts auftrennen.
 - Ryxxar: *Web*, *Grease* und *Vortex Warp*. *Web* brennt.
 - *Fireball* (Teclis) und Lioras Feuerzauber entzünden Stroh und Tran. Das ist erlaubt, macht aber Rauch, den das ganze Viertel sieht.
-- Ryxxars Pulverbeutel haben noch keine Werte. Vorschlag, falls er einen wirft: Dexterity Save DC 12, 3d6 fire in 5 ft, laut.
+- Ryxxars Pulverbeutel: Dexterity Save DC 12, 3d6 fire in 5 ft, laut. Entzündet wie *Fireball* Stroh und Tran.
 
 **Reserve: die Abholer** (nur wenn es zu leicht läuft und genug Zeit ist): In Runde 3 kommen 2 × Tough Boss und 4 × Tough durchs Flusstor. Sie wollen nur die Kisten.
 

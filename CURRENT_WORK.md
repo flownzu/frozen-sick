@@ -16,7 +16,7 @@ Izzys Einführung, der Weg in Ostrianis Speicher, „Die rote Naht“ und Malrik
 
 ## Offen aus „Der Morgen danach“
 
-- **Sprengstoff für Ryxxar:** kleiner brauner Sack mit 15 bis 20 faustgroßen Beuteln Pulver. Spielwerte legt der DM noch fest.
+- **Sprengstoff für Ryxxar:** kleiner brauner Sack mit 15 bis 20 faustgroßen Beuteln Pulver. Die Spielwerte stehen im [Ryxxar-Dossier](18-SC-Ryxxar.md).
 - **Truhe auf dem Lagerboden** (improvisierte Prep, nicht beschrieben): Zeichen der Krone am Schloss, verrottetes Leinen. Kann in der nächsten Session noch kommen oder entfallen.
 - **Liora und Quorra:** Leylas’ Angebot zur Befragung ist offen; durch die Abreise vorerst nicht einlösbar.
 ### Vorgemerkt

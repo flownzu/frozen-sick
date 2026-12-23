@@ -219,7 +219,7 @@ Kein Spielercharakter mehr (22.11.2026). [Kharne](17-SC-Kharne.md) hat Leylas’
 
 ## Ryxxar
 
-[Ryxxar](18-SC-Ryxxar.md) ist erwacht und wieder aktiver SC. Er hat Leylas ausgesagt und Essek in der Zelle zur Rede gestellt. Sein Notizbuch ist verbrannt, seine Messungen hat er im Kopf. Von Leylas erhielt er einen Sack mit 15 bis 20 faustgroßen Pulverbeuteln (Sprengstoff; Spielwerte legt der DM noch fest). In Nicodranas liegt noch das Kopfgeld der Familie des Jungen auf ihm, der beim Unfall mit dem mechanischen Eichhörnchen seinen Arm verlor.
+[Ryxxar](18-SC-Ryxxar.md) ist erwacht und wieder aktiver SC. Er hat Leylas ausgesagt und Essek in der Zelle zur Rede gestellt. Sein Notizbuch ist verbrannt, seine Messungen hat er im Kopf. Von Leylas erhielt er einen Sack mit 15 bis 20 faustgroßen Pulverbeuteln (Sprengstoff; Spielwerte im Dossier). In Nicodranas liegt noch das Kopfgeld der Familie des Jungen auf ihm, der beim Unfall mit dem mechanischen Eichhörnchen seinen Arm verlor.
 
 ---
 
