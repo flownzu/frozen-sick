@@ -103,7 +103,7 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
 - Artefaktdossiers unter [`artefakte/`](artefakte/); Übersicht in [`25-Artefakte.md`](25-Artefakte.md)
 - Namenslisten für improvisierte NPCs unter [`namen/`](namen/), eine Datei pro Kultur; Übersicht in [`26-Namen.md`](26-Namen.md). Werkzeug, kein Kanon.
 - Baukasten für NPC-Stimmen: [`27-Sprechweisen.md`](27-Sprechweisen.md). Werkzeug, kein Kanon.
-- NPC-Generator [`werkzeuge/npc-generator/`](werkzeuge/npc-generator/README.md), Aufruf über `/npc-neu`: würfelt Figuren aus Namenslisten und Sprechweisen. Ergebnisse sind `IDEA`; Werkzeug, kein Kanon.
+- NPC-Generator [`werkzeuge/npc-generator/`](werkzeuge/npc-generator/README.md), Aufruf über `/npc-neu`: würfelt grobe Figuren ohne Namen und Kampagnenbezug, das Einpassen folgt danach. Ergebnisse sind `IDEA`; Werkzeug, kein Kanon.
 - Encounter-Sammlung [`encounter/`](encounter/README.md): Begegnungen ohne festen Termin, eine Datei je Region, nach Typ (sozial, physisch), ohne feste Spielwerte. Alles darin ist `IDEA`; Werkzeug, kein Kanon.
 
 Die Übersichten `20`–`26` sind reine Navigation. Sie listen die Dateien ihres Ordners und tragen selbst keine fachliche Wahrheit.

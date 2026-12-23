@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // MCP-Server (stdio) für den NPC-Generator, ohne Abhängigkeiten.
-// Ohne MCP: node server.mjs --cli '{"ort":"Nicodranas","anzahl":3}'
+// Ohne MCP: node server.mjs --cli '{"umgebung":"hafen","anzahl":3}'
 import { createInterface } from 'node:readline'
 import { wuerfeln, alsText, optionen, FELDER, ALTER } from './generator.mjs'
 
@@ -9,19 +9,20 @@ const TOOLS = [
   {
     name: 'npc_wuerfeln',
     description:
-      'Würfelt NPCs für die Frozen-Sick-Kampagne: Name aus den Namenslisten, Aussehen, Beruf, Wesen, Kontakte, Anliegen, Geheimnis und Sprechweise. Alle Angaben sind freiwillig, was fehlt, wird passend zum Ort gewürfelt. ' +
-      'Das Ergebnis ist ein Rohentwurf und immer IDEA, nie Kanon. Danach: Unstimmiges glätten, die Zitate nach der gewürfelten Sprechweise schreiben (27-Sprechweisen.md, CAMPAIGN_MEMORY.md) und nur auf Ansage des DM in die Wissensbasis übernehmen. ' +
+      'Würfelt grobe D&D-Figuren: Volk, Alter, Beruf, Aussehen, Wesen, Kontakte, Anliegen, Geheimnis, Glaube und Sprechweise. Alle Angaben sind freiwillig. ' +
+      'Der Generator kennt die Kampagne nicht: kein Name, kein Ort, keine Bezüge. Das ergänzt Claude danach (Ablauf in /npc-neu), der Status bleibt IDEA, bis der DM die Figur übernimmt. ' +
+      'Volk und glaubensraum hängen vom Ort ab und sollten vorgegeben werden, wenn der Ort feststeht. ' +
       'Gefällt nur ein Teil nicht: mit demselben seed und denselben Angaben noch einmal aufrufen und unter „neu“ das Feld hochzählen, z. B. {"geheimnis": 1}.',
     inputSchema: {
       type: 'object',
       properties: {
-        ort: { type: 'string', description: `Ort oder Region, z. B. „Nicodranas“ oder „Fischmarkt in Nicodranas“. Regionen: ${Object.keys(o.regionen).join(', ')}` },
+        umgebung: { type: 'string', enum: Object.keys(o.umgebungen), description: 'grobe Umgebung, lenkt den Beruf' },
+        glaubensraum: { type: 'string', enum: o.glaubensraum, description: 'empire: nur die sechs im Dwendalian Empire erlaubten Gottheiten; dynastie: der Luxon; frei (Standard): alle übrigen, nie der Luxon' },
         beruf: { type: 'string', description: 'z. B. „Seiler“, „Wirtin“; auch freie Angaben wie „Leuchtturmwärter“ (dann möglichst stand dazu)' },
         volk: { type: 'string', enum: o.voelker },
         geschlecht: { type: 'string', enum: ['männlich', 'weiblich'] },
         alter: { type: 'string', enum: ALTER },
         stand: { type: 'string', enum: o.stand },
-        name: { type: 'string', description: 'fester Name statt eines gewürfelten' },
         grundart: { type: 'string', enum: o.grundarten, description: 'Sprechweise vorgeben' },
         vermeide_grundarten: { type: 'array', items: { type: 'string', enum: o.grundarten }, description: 'Sprechweisen der NPCs, die in der Szene schon vorkommen' },
         anzahl: { type: 'integer', minimum: 1, maximum: 8, description: 'mehrere auf einmal; jede Figur klingt anders' },
@@ -34,7 +35,7 @@ const TOOLS = [
     },
     annotations: { readOnlyHint: true },
   },
-  { name: 'npc_optionen', description: 'Zeigt, welche Orte, Völker, Berufe, Stände und Sprechweisen der NPC-Generator kennt.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, annotations: { readOnlyHint: true } },
+  { name: 'npc_optionen', description: 'Zeigt, welche Umgebungen, Völker, Berufe, Stände und Sprechweisen der NPC-Generator kennt.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, annotations: { readOnlyHint: true } },
 ]
 
 function rufe(name, args = {}) {

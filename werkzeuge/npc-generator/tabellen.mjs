@@ -3,59 +3,32 @@
 // Platzhalter in Texten, je nach Geschlecht der Figur:
 //   {er} er/sie · {ihn} ihn/sie · {ihm} ihm/ihr · {sein} sein/ihr (Endung anhängen: {sein}e, {sein}en)
 //   {Er}, {Sein} am Satzanfang · {a|b} männliche|weibliche Form
-//   {K} Name eines Kontakts
+//   {K} ein Kontakt im Nominativ („die Netzflickerin“), {K3} Dativ, {K4} Akkusativ
+//
+// Bewusst ohne Orte, Namen und Ereignisse der Kampagne: Das ergänzt /npc-neu.
 
-/** Regionen: welche Völker dort leben (Gewicht) und woran man glaubt (Gewicht). */
-export const REGIONEN = {
-  kueste: {
-    name: 'Menagerie Coast',
-    orte: ['nicodranas', 'port damali', 'port zoon', 'palma flora', 'feolinn', 'gwardan', 'tussoa', 'othe', 'brokenbank', 'darktow', 'menagerie coast', 'clovis concord', 'küste', 'auf see', 'schiff', 'hafen'],
-    menschen: 'kueste',
-    voelker: { mensch: 45, halbelf: 9, halbling: 8, tiefling: 7, zwerg: 5, gnom: 5, elf: 4, halbork: 5, tabaxi: 5, drachenbluetig: 3, kenku: 2, aarakocra: 1, goblin: 1 },
-    glaube: { 'die Wildmother': 6, 'den Stormlord': 4, 'die Changebringer': 3, 'die Moonweaver': 2, 'die Lawbearer': 2, 'die Everlight': 2, 'die Raven Queen': 1 },
-  },
-  empire: {
-    name: 'Dwendalian Empire',
-    orte: ['rexxentrum', 'zadash', 'alfield', 'berleben', 'bladegarden', 'blumenthal', 'deastok', 'druvenlode', 'felderwin', 'grimgolir', 'hupperdook', 'icehaven', 'kamordah', 'nogvurot', 'pride\'s call', 'talonstadt', 'trostenwald', 'yrrosa', 'zemni fields', 'marrow valley', 'empire', 'dwendalian empire'],
-    menschen: 'empire',
-    voelker: { mensch: 62, zwerg: 10, halbling: 10, gnom: 7, halbelf: 5, elf: 2, halbork: 2, tiefling: 1, drachenbluetig: 1 },
-    glaube: { 'den Dawnfather': 6, 'die Lawbearer': 4, 'den All-Hammer': 3, 'die Knowing Mentor': 2, 'den Platinum Dragon': 3, 'die Raven Queen': 2 },
-  },
-  norden: {
-    name: 'Greying Wildlands und Eiselcross',
-    orte: ['palebank', 'palebank village', 'greying wildlands', 'shadycreek run', 'boroftkrah', 'eiselcross', 'syrinlya', 'graukiel', 'vashlow', 'bysaes tyl', 'molaesmyr', 'norden'],
-    menschen: 'norden',
-    voelker: { mensch: 58, zwerg: 14, halbelf: 6, elf: 5, halbork: 5, goliath: 5, firbolg: 3, halbling: 2, orkisch: 2 },
-    glaube: { 'die Wildmother': 4, 'den Stormlord': 4, 'die Raven Queen': 3, 'den All-Hammer': 2, 'den Dawnfather': 2 },
-  },
-  uthodurn: {
-    name: 'Uthodurn',
-    orte: ['uthodurn'],
-    menschen: 'norden',
-    voelker: { zwerg: 50, elf: 34, halbelf: 7, gnom: 5, mensch: 3, goliath: 1 },
-    glaube: { 'den All-Hammer': 7, 'den Arch Heart': 6, 'die Wildmother': 2, 'die Lawbearer': 1 },
-  },
-  dynastie: {
-    name: 'Kryn Dynasty und Xhorhas',
-    orte: ['rosohna', 'asarius', 'bazzoxan', 'jigow', 'urzin', 'charis', 'new haxon', 'xhorhas', 'kryn dynasty', 'dynasty', 'dynastie'],
-    menschen: 'empire',
-    voelker: { drow: 34, goblin: 14, hobgoblin: 9, bugbear: 7, orkisch: 12, echsenmensch: 5, kobold: 4, tiefling: 6, drachenbluetig: 3, mensch: 3, goliath: 2 },
-    glaube: { 'den Luxon': 12, 'die Moonweaver': 1, 'die Raven Queen': 1 },
-  },
-  blightshore: {
-    name: 'Blightshore',
-    orte: ['blightshore', 'rotthold', 'ghor veles'],
-    menschen: 'empire',
-    voelker: { mensch: 22, goblin: 14, orkisch: 14, kobold: 10, hobgoblin: 8, bugbear: 6, tiefling: 8, halbork: 6, zwerg: 4, drow: 5, echsenmensch: 3 },
-    glaube: { 'die Changebringer': 3, 'die Raven Queen': 3, 'den Stormlord': 2 },
-  },
-  marquet: {
-    name: 'Marquet',
-    orte: ['marquet', 'ank\'harel'],
-    menschen: 'marquet',
-    voelker: { mensch: 62, tabaxi: 10, halbelf: 6, tiefling: 5, gnom: 4, halbling: 4, zwerg: 4, drachenbluetig: 3, elf: 2 },
-    glaube: { 'die Knowing Mentor': 3, 'die Changebringer': 3, 'den Dawnfather': 2, 'die Raven Queen': 1 },
-  },
+/** Grobe Umgebung statt eines Ortes. */
+export const UMGEBUNGEN = { hafen: 'Hafen', stadt: 'Stadt', dorf: 'Dorf', wildnis: 'Wildnis', bergwerk: 'Bergwerk oder Stadt unter der Erde', unterwelt: 'Unterwelt', hof: 'Hof oder Amt' }
+
+/** Wie häufig ein Volk ohne Vorgabe vorkommt. */
+export const VOLK_GEWICHT = { mensch: 40, zwerg: 9, halbling: 8, halbelf: 7, elf: 6, gnom: 6, tiefling: 6, halbork: 5, orkisch: 4, goblin: 4, drachenbluetig: 4, tabaxi: 3, goliath: 2, drow: 2, hobgoblin: 2, bugbear: 1, firbolg: 1, echsenmensch: 1, kobold: 1, aarakocra: 1, kenku: 1 }
+
+/** Gottheiten, die zur Berufsgruppe passen (Gewicht). */
+export const GLAUBE = {
+  allgemein: { 'den Dawnfather': 3, 'die Wildmother': 2, 'die Lawbearer': 2, 'die Changebringer': 2, 'die Raven Queen': 1 },
+  hafen: { 'den Stormlord': 4, 'die Wildmother': 4, 'die Changebringer': 2 }, handwerk: { 'den All-Hammer': 6, 'die Lawbearer': 1, 'den Dawnfather': 1 },
+  handel: { 'die Changebringer': 4, 'die Lawbearer': 3, 'den Dawnfather': 1 }, wirtschaft: { 'den Dawnfather': 3, 'die Changebringer': 2, 'die Everlight': 2 },
+  land: { 'den Dawnfather': 5, 'die Wildmother': 5 }, amt: { 'die Lawbearer': 5, 'die Knowing Mentor': 2 }, wache: { 'die Lawbearer': 3, 'den Platinum Dragon': 4 },
+  krieg: { 'den Stormlord': 4, 'den Platinum Dragon': 2, 'die Raven Queen': 3 }, gelehrt: { 'die Knowing Mentor': 7, 'den Arch Heart': 1 },
+  tempel: { 'den Dawnfather': 2, 'die Everlight': 2, 'die Raven Queen': 2, 'die Wildmother': 2, 'die Lawbearer': 1, 'den Platinum Dragon': 1, 'die Knowing Mentor': 1, 'die Moonweaver': 1, 'den Stormlord': 1, 'den All-Hammer': 1 },
+  heil: { 'die Everlight': 5, 'die Wildmother': 3, 'die Raven Queen': 1 }, kunst: { 'den Arch Heart': 4, 'die Moonweaver': 4 }, reise: { 'die Changebringer': 5, 'die Wildmother': 2 },
+  unterwelt: { 'die Moonweaver': 3, 'die Changebringer': 3, 'die Raven Queen': 1 }, adel: { 'die Lawbearer': 3, 'den Platinum Dragon': 2, 'den Dawnfather': 2, 'den Arch Heart': 1 },
+}
+/** Wo der Glaube vom Ort abhängt. frei: alle aus GLAUBE; den Luxon gibt es nur unter „dynastie“. */
+export const GLAUBENSRAUM = {
+  frei: null,
+  empire: ['den All-Hammer', 'den Dawnfather', 'die Knowing Mentor', 'die Lawbearer', 'den Platinum Dragon', 'die Raven Queen'],
+  dynastie: ['den Luxon'],
 }
 
 /**
@@ -69,7 +42,7 @@ export const VOELKER = {
   drow: { m: 'Drow', w: 'Drow', alter: [100, 250, 500, 700], huelle: 'haut', haut: ['tiefgraue Haut', 'blaugraue Haut', 'fast schwarze Haut', 'dunkle Haut mit einem Stich ins Violette'], haare: ['weiße', 'silbergraue', 'hellgraue', 'fast farblose'], augen: ['blasslila', 'hellgraue', 'rötliche', 'silbrige'], extra: ['spitze Ohren mit schmalen Silberringen', 'lange, spitze Ohren'] },
   zwerg: { m: 'Zwerg', w: 'Zwergin', alter: [40, 90, 210, 330], huelle: 'haut', bart: true, statur: 'zwerg', extra: ['eine kräftige Nase', 'breite Hände', 'buschige Augenbrauen'] },
   halbling: { m: 'Halbling', w: 'Halblingsfrau', alter: [20, 45, 95, 140], huelle: 'haut', statur: 'klein', extra: ['ein rundes Gesicht', 'Grübchen in den Wangen', 'Sommersprossen bis zu den Ohren'] },
-  gnom: { m: 'Gnom', w: 'Gnomin', alter: [40, 100, 250, 400], huelle: 'haut', bart: true, statur: 'klein', extra: ['eine große Nase', 'große, helle Augen', 'abstehende Ohren'] },
+  gnom: { m: 'Gnom', w: 'Gnomin', alter: [40, 100, 250, 400], huelle: 'haut', bart: true, statur: 'klein', extra: ['eine große Nase', 'ein spitzes Kinn', 'abstehende Ohren'] },
   halbork: { m: 'Halbork', w: 'Halborkin', alter: [16, 28, 50, 72], huelle: 'haut', bart: true, statur: 'gross', haut: ['graugrüne Haut', 'olivfarbene Haut', 'graue Haut'], extra: ['kurze Hauer', 'ein kräftiger Unterkiefer mit zwei kleinen Hauern'] },
   orkisch: { m: 'Ork', w: 'Orkin', alter: [14, 24, 40, 55], huelle: 'haut', statur: 'gross', haut: ['graue Haut', 'graugrüne Haut', 'dunkelgrüne Haut'], extra: ['lange Hauer, einer davon mit einem Kupferring', 'ein abgebrochener Hauer', 'breite, gelbliche Hauer'] },
   tiefling: { m: 'Tiefling', w: 'Tieflingsfrau', alter: [17, 30, 58, 88], huelle: 'haut', bart: true, haut: ['dunkelrote Haut', 'blassblaue Haut', 'violette Haut', 'braune Haut mit rötlichem Schimmer', 'graue Haut'], augen: ['einfarbig goldene', 'einfarbig schwarze', 'einfarbig weiße', 'bernsteinfarbene'], extra: ['nach hinten gebogene Hörner', 'kurze, gerade Hörner', 'eingerollte Hörner wie ein Widder', 'ungleich lange Hörner, das linke ist abgebrochen'] },
@@ -88,7 +61,7 @@ export const VOELKER = {
 
 /** Andere Schreibweisen für den Parameter „volk“. */
 export const VOLK_ALIAS = {
-  human: 'mensch', halfelf: 'halbelf', 'half-elf': 'halbelf', elfe: 'elf', dwarf: 'zwerg', halfling: 'halbling', gnome: 'gnom', 'half-orc': 'halbork', 'halb-ork': 'halbork', ork: 'orkisch', orc: 'orkisch', orkin: 'orkisch', dragonborn: 'drachenbluetig', drachenblütig: 'drachenbluetig', drachenblütiger: 'drachenbluetig', drachenblütige: 'drachenbluetig', lizardfolk: 'echsenmensch', kryn: 'drow',
+  human: 'mensch', halfelf: 'halbelf', 'half-elf': 'halbelf', elfe: 'elf', dwarf: 'zwerg', halfling: 'halbling', gnome: 'gnom', 'half-orc': 'halbork', 'halb-ork': 'halbork', ork: 'orkisch', orc: 'orkisch', orkin: 'orkisch', dragonborn: 'drachenbluetig', drachenblütig: 'drachenbluetig', drachenblütiger: 'drachenbluetig', drachenblütige: 'drachenbluetig', lizardfolk: 'echsenmensch',
 }
 
 export const STATUR = {
@@ -100,19 +73,9 @@ export const STATUR = {
   schmal: ['leicht und schmal gebaut', 'hager', 'drahtig'],
 }
 
-export const HAUT = {
-  kueste: ['sonnengebräunte Haut', 'olivfarbene Haut', 'braune Haut', 'dunkelbraune Haut', 'wettergegerbte Haut'],
-  empire: ['helle Haut', 'blasse Haut', 'rötliche Haut', 'leicht gebräunte Haut', 'braune Haut'],
-  norden: ['helle, windrote Haut', 'blasse Haut', 'raue, gerötete Haut', 'wettergegerbte Haut'],
-  marquet: ['braune Haut', 'dunkelbraune Haut', 'goldbraune Haut', 'olivfarbene Haut'],
-}
+export const HAUT = ['helle Haut', 'blasse Haut', 'rötliche Haut', 'sonnengebräunte Haut', 'olivfarbene Haut', 'braune Haut', 'dunkelbraune Haut', 'fast schwarze Haut', 'wettergegerbte Haut']
 
-export const HAARFARBEN = {
-  kueste: ['schwarze', 'dunkelbraune', 'braune', 'kastanienbraune', 'von der Sonne gebleichte'],
-  empire: ['braune', 'dunkelblonde', 'aschblonde', 'hellbraune', 'rötliche', 'schwarze'],
-  norden: ['blonde', 'rotblonde', 'hellbraune', 'rote', 'dunkelblonde'],
-  marquet: ['schwarze', 'dunkelbraune', 'blauschwarze'],
-}
+export const HAARFARBEN = ['schwarze', 'dunkelbraune', 'braune', 'kastanienbraune', 'dunkelblonde', 'aschblonde', 'hellbraune', 'rötliche', 'rote', 'blonde']
 export const HAARFARBEN_ALT = ['graue', 'weiße', 'eisengraue', 'dünne graue']
 
 export const FRISUR = {
@@ -166,8 +129,8 @@ export const GRUPPEN = {
   allgemein: {
     kleidung: ['einfache, saubere Arbeitskleidung', 'ein geflickter Mantel', 'ein Wollhemd mit hochgekrempelten Ärmeln', 'ordentliche Kleidung, an den Ellbogen dünn'],
     tut: ['macht gerade Pause', 'sucht etwas und findet es nicht', 'unterhält sich mit jemandem', 'arbeitet weiter, während {er} redet', 'isst im Stehen'],
-    anliegen: ['will eine offene Rechnung eintreiben', 'braucht bis morgen eine helfende Hand', 'will Neuigkeiten aus dem Krieg', 'will heute früher fertig werden'],
-    geheimnis: ['nimmt Geld dafür, bei einer bestimmten Sache wegzusehen', 'hat bei der Arbeit etwas gefunden und behalten', 'macht die Arbeit schon lange nicht mehr richtig und hofft, dass es keiner merkt', 'deckt einen Fehler von {K}'],
+    anliegen: ['will eine offene Rechnung eintreiben', 'braucht bis morgen eine helfende Hand', 'will den neuesten Klatsch hören', 'will heute früher fertig werden'],
+    geheimnis: ['nimmt Geld dafür, bei einer bestimmten Sache wegzusehen', 'hat bei der Arbeit etwas gefunden und behalten', 'macht die Arbeit schon lange nicht mehr richtig und hofft, dass es keiner merkt', 'deckt einen Fehler von {K3}'],
     kontakte: ['Nachbar|Nachbarin', 'Gehilfe|Gehilfin', 'Wirt|Wirtin', 'Geldverleiher|Geldverleiherin', 'Vorgänger|Vorgängerin'],
   },
   hafen: {
@@ -180,169 +143,169 @@ export const GRUPPEN = {
   handwerk: {
     kleidung: ['eine Lederschürze über einem alten Hemd', 'Arbeitskleidung mit Flicken an den Knien', 'ein gutes Wams, das bei der Arbeit offen steht', 'eine Schürze mit zu vielen Taschen'],
     tut: ['prüft ein fertiges Stück gegen das Licht', 'sucht ein Werkzeug, das am eigenen Gürtel hängt', 'schimpft leise über schlechtes Material', 'arbeitet weiter, während {er} redet', 'fegt die Werkstatt'],
-    anliegen: ['wartet auf Material, das wegen des Krieges nicht ankommt', 'muss einen Auftrag bis morgen fertig haben', 'sucht einen Lehrling, der länger bleibt als der letzte', 'will eine offene Rechnung eintreiben'],
-    geheimnis: ['streckt das Material und hofft, dass es keiner merkt', 'hat ein Stück für einen Kunden gebaut, das nie jemand sehen sollte', 'hat die Meisterprüfung nie abgelegt, die Urkunde ist gefälscht', 'gibt die Arbeit von {K} als eigene aus'],
+    anliegen: ['wartet auf Material, das seit Wochen überfällig ist', 'muss einen Auftrag bis morgen fertig haben', 'sucht einen Lehrling, der länger bleibt als der letzte', 'will eine offene Rechnung eintreiben'],
+    geheimnis: ['streckt das Material und hofft, dass es keiner merkt', 'hat ein Stück für einen Kunden gebaut, das nie jemand sehen sollte', 'hat die Meisterprüfung nie abgelegt, die Urkunde ist gefälscht', 'gibt die Arbeit von {K3} als eigene aus'],
     kontakte: ['Lehrling|Lehrmädchen', 'Holzhändler|Holzhändlerin', 'Zunftmeister|Zunftmeisterin', 'Fuhrmann|Fuhrfrau', 'Schmied|Schmiedin'],
   },
   handel: {
     kleidung: ['ein sauberer Mantel mit abgewetztem Kragen', 'eine bestickte Weste', 'bunte Tücher und ein breiter Gürtel mit Geldbeutel', 'ordentliche, etwas altmodische Kleidung'],
     tut: ['zählt Münzen in kleine Stapel', 'räumt die Auslage zum dritten Mal um', 'feilscht nebenbei mit jemand anderem', 'schreibt etwas in ein schmales Heft', 'prüft eine Waage'],
     anliegen: ['will Ware loswerden, bevor der Preis fällt', 'sucht sicheres Geleit für eine Lieferung', 'braucht jemanden, der bei einem säumigen Kunden vorbeischaut', 'will wissen, welche Straßen noch frei sind'],
-    geheimnis: ['verkauft an beide Kriegsparteien und führt zwei Bücher', 'ist so gut wie bankrott und lässt sich nichts anmerken', 'hat Diebesgut im Lager und kennt den Besitzer', 'zahlt {K} jeden Monat Schweigegeld'],
+    geheimnis: ['führt zwei Bücher, und nur eines davon stimmt', 'ist so gut wie bankrott und lässt sich nichts anmerken', 'hat Diebesgut im Lager und kennt den Besitzer', 'zahlt {K3} jeden Monat Schweigegeld'],
     kontakte: ['Geldverleiher|Geldverleiherin', 'Karawanenführer|Karawanenführerin', 'Buchhalter|Buchhalterin', 'Stammkunde|Stammkundin', 'Konkurrent|Konkurrentin'],
   },
   wirtschaft: {
     kleidung: ['eine fleckige Schürze', 'ein helles Hemd und ein Geschirrtuch über der Schulter', 'eine frische Schürze über einfacher Kleidung', 'aufgekrempelte Ärmel und eine Schürze mit Mehl daran'],
     tut: ['wischt einen Tisch, der schon sauber ist', 'rührt in einem Topf und probiert', 'trägt vier Krüge auf einmal', 'schreibt Schulden mit Kreide an ein Brett', 'schaut immer wieder zur Tür'],
     anliegen: ['will, dass der Gast am Ecktisch endlich geht', 'braucht Bier oder Mehl, die Lieferung ist ausgeblieben', 'sucht eine Aushilfe für den Abend', 'will Ruhe im Haus, weil oben jemand krank ist'],
-    geheimnis: ['vermietet ein Hinterzimmer an Leute, nach denen keiner fragen soll', 'hört an den Tischen mit und verkauft, was {er} aufschnappt', 'versteckt {K} seit einer Woche im Keller', 'hat das Haus beim Kartenspiel gewonnen, und zwar nicht ehrlich'],
+    geheimnis: ['vermietet ein Hinterzimmer an Leute, nach denen keiner fragen soll', 'hört an den Tischen mit und verkauft, was {er} aufschnappt', 'versteckt {K4} seit einer Woche im Keller', 'hat das Haus beim Kartenspiel gewonnen, und zwar nicht ehrlich'],
     kontakte: ['Brauer|Brauerin', 'Stammgast|Stammgast', 'Küchenhilfe|Küchenhilfe', 'Marktfrau|Marktfrau', 'Nachtwächter|Nachtwächterin'],
   },
   land: {
     kleidung: ['grobe Wolle und ein breiter Hut', 'eine geflickte Jacke mit Stroh daran', 'einfache Arbeitskleidung, an den Säumen voller Erde', 'ein schwerer Umhang aus Filz'],
     tut: ['schaut zum Himmel und schüttelt den Kopf', 'trägt zwei volle Eimer', 'redet mit einem Tier', 'schärft eine Sichel oder ein Messer', 'macht an einem Zaun Pause'],
-    anliegen: ['sucht ein Tier, das seit gestern weg ist', 'braucht Hände, weil die jungen Leute im Krieg sind', 'will einen Streit um eine Grundstücksgrenze geklärt haben', 'will vor dem Wetter fertig werden'],
-    geheimnis: ['hat beim Pflügen etwas Altes gefunden und wieder vergraben', 'versteckt einen Teil der Ernte vor den Steuereintreibern', 'füttert nachts etwas im Wald und sagt keinem, was es ist', 'hat die Scheune von {K} angezündet, es war ein Versehen'],
+    anliegen: ['sucht ein Tier, das seit gestern weg ist', 'braucht Hände, weil die Hälfte der Leute krank ist', 'will einen Streit um eine Grundstücksgrenze geklärt haben', 'will vor dem Wetter fertig werden'],
+    geheimnis: ['hat beim Pflügen etwas Altes gefunden und wieder vergraben', 'versteckt einen Teil der Ernte vor den Steuereintreibern', 'füttert nachts etwas im Wald und sagt keinem, was es ist', 'hat die Scheune von {K3} angezündet, es war ein Versehen'],
     kontakte: ['Nachbar|Nachbarin', 'Müller|Müllerin', 'Viehhändler|Viehhändlerin', 'Dorfältester|Dorfälteste', 'Knecht|Magd'],
   },
   amt: {
     kleidung: ['ein dunkler Rock mit Amtszeichen', 'ein geschlossener Kragen und Ärmelschoner', 'ordentliche Kleidung, zu warm für das Wetter', 'ein Amtsmantel mit einem Fettfleck'],
     tut: ['sucht ein Formular', 'siegelt ein Schriftstück', 'vergleicht zwei Listen, die nicht zusammenpassen', 'spitzt eine Feder', 'isst heimlich hinter einem Aktenstapel'],
     anliegen: ['will eine Unterschrift, die seit Tagen fehlt', 'will pünktlich Feierabend machen', 'sucht einen Fehler in den Büchern, bevor ihn jemand anders findet', 'will einen lästigen Vorgang an jemand anderen abgeben'],
-    geheimnis: ['hat gegen Geld einen Namen aus einer Liste gestrichen', 'hat eine wichtige Akte verloren und nichts gemeldet', 'schreibt für jemanden von außerhalb Dienstpost ab', 'hat {K} zu dem Posten verholfen und wird jetzt damit erpresst'],
+    geheimnis: ['hat gegen Geld einen Namen aus einer Liste gestrichen', 'hat eine wichtige Akte verloren und nichts gemeldet', 'schreibt für jemanden von außerhalb Dienstpost ab', 'hat {K3} zu dem Posten verholfen und wird jetzt damit erpresst'],
     kontakte: ['Vorgesetzter|Vorgesetzte', 'Kopist|Kopistin', 'Bote|Botin', 'Archivar|Archivarin', 'Anwalt|Anwältin'],
   },
   wache: {
     kleidung: ['eine Uniform, an der ein Knopf fehlt', 'ein Waffenrock über einem Kettenhemd', 'eine tadellos gepflegte Uniform', 'eine Rüstung mit einer frisch ausgebeulten Delle'],
     tut: ['lehnt am Speer und gähnt', 'reibt sich die kalten Hände', 'mustert jeden, der vorbeikommt', 'isst einen Apfel mit dem Messer', 'diskutiert mit der Ablösung'],
-    anliegen: ['will die Schicht ohne Ärger hinter sich bringen', 'sucht jemanden nach einer sehr ungenauen Beschreibung', 'will befördert werden und braucht dafür eine Festnahme', 'will wissen, was an der Front wirklich los ist'],
-    geheimnis: ['schaut für einen festen Betrag im Monat an einer bestimmten Tür vorbei', 'hat bei einem Einsatz den Falschen erschlagen, im Bericht steht etwas anderes', 'hat einen Gefangenen laufen lassen', 'deckt {K} bei einem Diebstahl aus der Waffenkammer'],
+    anliegen: ['will die Schicht ohne Ärger hinter sich bringen', 'sucht jemanden nach einer sehr ungenauen Beschreibung', 'will befördert werden und braucht dafür eine Festnahme', 'will wissen, wer hinter den Gerüchten über die Wache steckt'],
+    geheimnis: ['schaut für einen festen Betrag im Monat an einer bestimmten Tür vorbei', 'hat bei einem Einsatz den Falschen erschlagen, im Bericht steht etwas anderes', 'hat einen Gefangenen laufen lassen', 'deckt {K4} bei einem Diebstahl aus der Waffenkammer'],
     kontakte: ['Hauptmann|Hauptfrau', 'Kamerad|Kameradin', 'Gefängniswärter|Gefängniswärterin', 'Spitzel|Informantin', 'Waffenmeister|Waffenmeisterin'],
   },
   krieg: {
     kleidung: ['Reste einer Uniform, die Abzeichen sind abgetrennt', 'ein gepolsterter Rock und ein abgenutzter Schwertgurt', 'ein Lederpanzer mit fremden Flicken', 'ein langer Mantel, darunter Waffen'],
     tut: ['putzt eine Waffe, die schon sauber ist', 'sitzt mit dem Rücken zur Wand', 'würfelt gegen sich selbst', 'näht einen Riss im Mantel', 'trinkt langsam und beobachtet den Eingang'],
-    anliegen: ['sucht Arbeit, am liebsten weit weg von der Front', 'will erfahren, ob jemand aus der alten Einheit noch lebt', 'will ausstehenden Sold eintreiben', 'braucht für eine Sache noch zwei zuverlässige Leute'],
-    geheimnis: ['ist desertiert und hofft, dass niemand fragt', 'hat Beute behalten, die der Einheit gehörte', 'hat unter falschem Namen gedient', 'hat {K} an der Front zurückgelassen und allen erzählt, da sei nichts mehr zu machen gewesen'],
+    anliegen: ['sucht Arbeit, am liebsten nichts mit Kämpfen', 'will erfahren, ob jemand aus der alten Einheit noch lebt', 'will ausstehenden Sold eintreiben', 'braucht für eine Sache noch zwei zuverlässige Leute'],
+    geheimnis: ['ist desertiert und hofft, dass niemand fragt', 'hat Beute behalten, die der Einheit gehörte', 'hat unter falschem Namen gedient', 'hat {K4} auf einem Rückzug zurückgelassen und allen erzählt, da sei nichts mehr zu machen gewesen'],
     kontakte: ['Feldscher|Feldscherin', 'alter Kamerad|alte Kameradin', 'Werber|Werberin', 'Waffenhändler|Waffenhändlerin', 'Quartiermeister|Quartiermeisterin'],
   },
   gelehrt: {
     kleidung: ['eine lange Robe mit Wachsflecken', 'ein Rock mit ausgebeulten Taschen voller Zettel', 'gute, zerknitterte Kleidung', 'ein Wollschal, auch wenn es warm ist'],
     tut: ['liest im Gehen', 'sucht die Brille', 'streitet mit einer Randnotiz', 'kritzelt etwas auf einen Zettel', 'trägt einen zu hohen Bücherstapel'],
     anliegen: ['sucht ein bestimmtes Buch, das jemand nicht zurückgibt', 'braucht eine Probe von etwas Gefährlichem', 'will, dass endlich jemand {sein}e Arbeit liest', 'sucht Geld für eine Reise'],
-    geheimnis: ['hat eine berühmte Arbeit zum Teil erfunden', 'besitzt ein verbotenes Buch und kann es nicht lesen', 'forscht für einen Geldgeber, dessen Namen {er} nicht kennt', 'hat {K} um eine Entdeckung gebracht'],
+    geheimnis: ['hat eine berühmte Arbeit zum Teil erfunden', 'besitzt ein verbotenes Buch und kann es nicht lesen', 'forscht für einen Geldgeber, dessen Namen {er} nicht kennt', 'hat {K4} um eine Entdeckung gebracht'],
     kontakte: ['Schüler|Schülerin', 'Buchhändler|Buchhändlerin', 'Gönner|Gönnerin', 'Rivale|Rivalin', 'Bibliothekar|Bibliothekarin'],
   },
   tempel: {
     kleidung: ['ein schlichtes Gewand mit heiligem Symbol', 'eine Robe, am Saum nass vom Putzen', 'einfache Kleidung und ein Symbol an einer Schnur', 'ein altes Festgewand'],
     tut: ['füllt Öl in die Lampen', 'tröstet jemanden und sieht dabei müde aus', 'zählt die Spenden', 'fegt die Stufen', 'sortiert Kerzenstummel'],
-    anliegen: ['sucht Betten und Decken für Flüchtlinge', 'braucht jemanden, der einen Toten nach Hause bringt', 'will das Dach vor dem Winter dicht haben', 'macht sich Sorgen um jemanden, der nicht mehr zum Gebet kommt'],
-    geheimnis: ['hat seit Monaten nicht mehr gebetet', 'hat Spendengeld verliehen und bekommt es nicht zurück', 'versteckt Deserteure', 'kennt aus einem vertraulichen Gespräch ein Verbrechen von {K} und schweigt'],
+    anliegen: ['sucht Betten und Decken für Obdachlose', 'braucht jemanden, der einen Toten nach Hause bringt', 'will das Dach vor dem Winter dicht haben', 'macht sich Sorgen um jemanden, der nicht mehr zum Gebet kommt'],
+    geheimnis: ['hat seit Monaten nicht mehr gebetet', 'hat Spendengeld verliehen und bekommt es nicht zurück', 'versteckt Deserteure', 'kennt aus einem vertraulichen Gespräch ein Verbrechen von {K3} und schweigt'],
     kontakte: ['Novize|Novizin', 'Küster|Küsterin', 'Totengräber|Totengräberin', 'reicher Spender|reiche Spenderin', 'Oberpriester|Oberpriesterin'],
   },
   heil: {
     kleidung: ['eine Schürze mit bunten Flecken', 'aufgekrempelte Ärmel und eine Umhängetasche voller Fläschchen', 'dunkle, saubere Kleidung', 'ein Kittel, der nach Kräutern riecht'],
     tut: ['zerstößt etwas im Mörser', 'wäscht sich gründlich die Hände', 'beschriftet Fläschchen', 'schaut den Leuten zuerst auf die Hände', 'kocht Tücher aus'],
     anliegen: ['braucht eine Zutat, die gerade nicht zu bekommen ist', 'will einen Kranken besuchen, den die Familie versteckt', 'sucht Hilfe beim Tragen eines Verletzten', 'will wissen, woher ein neues Mittel auf dem Markt kommt'],
-    geheimnis: ['hat jemanden durch einen Irrtum vergiftet', 'nimmt selbst zu viel vom eigenen Schlafmittel', 'behandelt Leute, die von der Wache gesucht werden', 'verkauft {K} etwas, das kein Heilmittel ist'],
+    geheimnis: ['hat jemanden durch einen Irrtum vergiftet', 'nimmt selbst zu viel vom eigenen Schlafmittel', 'behandelt Leute, die von der Wache gesucht werden', 'verkauft {K3} etwas, das kein Heilmittel ist'],
     kontakte: ['Hebamme|Hebamme', 'Kräutersammler|Kräutersammlerin', 'Stammpatient|Stammpatientin', 'Priester|Priesterin', 'Gehilfe|Gehilfin'],
   },
   kunst: {
     kleidung: ['ein auffälliger Rock, der bessere Zeiten gesehen hat', 'bunte Kleidung mit vielen Bändern', 'schwarze Kleidung und ein teurer Hut', 'ein Kostüm unter dem Reisemantel'],
     tut: ['stimmt ein Instrument', 'übt halblaut einen Text', 'zählt das Geld im Hut', 'zeichnet die Leute am Nebentisch', 'erzählt jemandem eine Geschichte zum zweiten Mal'],
     anliegen: ['braucht für heute Abend einen Ersatz', 'sucht jemanden, der die nächste Aufführung bezahlt', 'will eine Geschichte hören, die noch keiner kennt', 'will ein gestohlenes Instrument zurück'],
-    geheimnis: ['trägt mit Liedern Nachrichten von Stadt zu Stadt', 'hat {sein} bekanntestes Stück gestohlen', 'ist in einer anderen Stadt zur Fahndung ausgeschrieben', 'schreibt anonym Spottverse über {K}'],
+    geheimnis: ['trägt mit Liedern Nachrichten von Stadt zu Stadt', 'hat {sein} bekanntestes Stück gestohlen', 'ist in einer anderen Stadt zur Fahndung ausgeschrieben', 'schreibt anonym Spottverse über {K4}'],
     kontakte: ['Theaterleiter|Theaterleiterin', 'Verehrer|Verehrerin', 'Musiker|Musikerin', 'Wirt|Wirtin', 'Instrumentenbauer|Instrumentenbauerin'],
   },
   reise: {
     kleidung: ['ein staubiger Reisemantel', 'Lederkleidung und ein breiter Gürtel mit Taschen', 'ein Umhang mit vielen Flicken', 'feste Kleidung, darüber ein nasser Mantel'],
     tut: ['reibt ein Pferd oder Maultier trocken', 'studiert eine abgegriffene Karte', 'isst, als wäre es die erste Mahlzeit heute', 'flickt einen Riemen', 'schläft im Sitzen und wacht beim kleinsten Geräusch auf'],
     anliegen: ['sucht Mitreisende, allein ist die Strecke zu gefährlich', 'muss einen Brief abliefern und findet den Empfänger nicht', 'will Neuigkeiten über eine gesperrte Straße', 'braucht ein neues Tier oder ein Rad'],
-    geheimnis: ['schmuggelt Briefe über die Front', 'hat einen Brief geöffnet, den {er} nur überbringen sollte', 'führt Leute auf Wegen, die mit Räubern abgesprochen sind', 'soll {K} im Auftrag eines Fremden beobachten'],
+    geheimnis: ['schmuggelt Briefe an den Wachen vorbei', 'hat einen Brief geöffnet, den {er} nur überbringen sollte', 'führt Leute auf Wegen, die mit Räubern abgesprochen sind', 'soll {K4} im Auftrag eines Fremden beobachten'],
     kontakte: ['Stallmeister|Stallmeisterin', 'Kartenzeichner|Kartenzeichnerin', 'Herbergswirt|Herbergswirtin', 'Kundschafter|Kundschafterin', 'Brückenwärter|Brückenwärterin'],
   },
   unterwelt: {
     kleidung: ['unauffällige graue Kleidung', 'ein guter Mantel, der eindeutig nicht für {ihn} geschneidert wurde', 'dunkle Kleidung mit weichen Sohlen', 'einfache Arbeitskleidung ohne einen einzigen Fleck'],
     tut: ['lässt eine Münze über die Finger wandern', 'liest einen Zettel und verbrennt ihn', 'steht an einer Ecke und tut, als würde {er} warten', 'beobachtet einen Hauseingang', 'mischt Karten'],
     anliegen: ['will eine Ware loswerden, bevor jemand danach fragt', 'sucht ein unbekanntes Gesicht für einen kleinen Auftrag', 'braucht für ein paar Tage ein Versteck', 'will wissen, wer die Neuen in der Gegend sind'],
-    geheimnis: ['gibt der Wache Hinweise und lebt davon ganz gut', 'hat den eigenen Auftraggeber bestohlen', 'will aussteigen und spart heimlich', 'schützt {K}, ohne dass {K} davon weiß'],
+    geheimnis: ['gibt der Wache Hinweise und lebt davon ganz gut', 'hat den eigenen Auftraggeber bestohlen', 'will aussteigen und spart heimlich', 'schützt {K4}, ohne dass {K} davon weiß'],
     kontakte: ['Hehler|Hehlerin', 'bestechlicher Wachmann|bestechliche Wachfrau', 'Pfandleiher|Pfandleiherin', 'Geldeintreiber|Geldeintreiberin', 'Wirt|Wirtin'],
   },
   adel: {
     kleidung: ['Kleidung aus schwerem Stoff mit feiner Stickerei', 'ein teurer Mantel, bewusst schlicht gehalten', 'Kleidung nach der Mode von vor zehn Jahren, sehr gepflegt', 'ein heller Rock, der bei jedem Schmutz auffällt'],
     tut: ['lässt jemanden warten', 'riecht an einem Glas und trinkt nicht', 'diktiert einen Brief', 'betrachtet ein Bild und hört dabei zu', 'schickt gerade einen Diener weg'],
     anliegen: ['will eine peinliche Sache ohne Aufsehen erledigt haben', 'sucht einen Verbündeten in einem Familienstreit', 'will zu einem Empfang eingeladen werden', 'will wissen, was über das eigene Haus geredet wird'],
-    geheimnis: ['lebt auf Kredit, das Silber ist schon verpfändet', 'hat ein Kind, von dem die Familie nichts weiß', 'schreibt sich mit jemandem auf der anderen Seite der Front', 'hat {K} um das Erbe gebracht'],
+    geheimnis: ['lebt auf Kredit, das Silber ist schon verpfändet', 'hat ein Kind, von dem die Familie nichts weiß', 'schreibt sich heimlich mit dem ärgsten Feind der Familie', 'hat {K4} um das Erbe gebracht'],
     kontakte: ['Leibdiener|Zofe', 'Verwalter|Verwalterin', 'Hauslehrer|Hauslehrerin', 'Bankier|Bankierin', 'Rivale|Rivalin'],
   },
 }
 
-/** Berufe: [id, männlich, weiblich, Gruppe, Stand, Geld 1–5, Regionen (leer = überall), Gewicht] */
+/** Berufe: [id, männlich, weiblich, Gruppe, Stand, Geld 1–5, Umgebungen, Gewicht] */
 export const BERUFE = [
-  ['matrose', 'Matrose', 'Matrosin', 'hafen', 'arbeiter', 2, ['kueste', 'marquet'], 4],
-  ['hafenarbeiter', 'Hafenarbeiter', 'Hafenarbeiterin', 'hafen', 'arbeiter', 1, ['kueste', 'marquet'], 4],
-  ['fischer', 'Fischer', 'Fischerin', 'hafen', 'arbeiter', 2, ['kueste', 'norden', 'dynastie', 'blightshore'], 3],
-  ['kapitaen', 'Kapitän', 'Kapitänin', 'hafen', 'handwerk', 4, ['kueste', 'marquet'], 1],
-  ['faehrmann', 'Fährmann', 'Fährfrau', 'hafen', 'arbeiter', 2, ['kueste', 'empire', 'dynastie'], 1],
-  ['schiffsbauer', 'Schiffsbauer', 'Schiffsbauerin', 'handwerk', 'handwerk', 3, ['kueste'], 2],
-  ['seiler', 'Seiler', 'Seilerin', 'handwerk', 'handwerk', 2, [], 1],
-  ['schmied', 'Schmied', 'Schmiedin', 'handwerk', 'handwerk', 3, [], 3],
-  ['zimmermann', 'Zimmermann', 'Zimmerin', 'handwerk', 'handwerk', 3, [], 2],
-  ['schneider', 'Schneider', 'Schneiderin', 'handwerk', 'handwerk', 3, [], 2],
-  ['toepfer', 'Töpfer', 'Töpferin', 'handwerk', 'handwerk', 2, [], 1],
-  ['gerber', 'Gerber', 'Gerberin', 'handwerk', 'arbeiter', 2, [], 1],
-  ['steinmetz', 'Steinmetz', 'Steinmetzin', 'handwerk', 'handwerk', 3, [], 2],
-  ['bergmann', 'Bergmann', 'Bergfrau', 'handwerk', 'arbeiter', 2, ['empire', 'uthodurn', 'norden'], 3],
-  ['mechaniker', 'Mechaniker', 'Mechanikerin', 'handwerk', 'handwerk', 3, ['empire', 'uthodurn', 'kueste'], 1],
-  ['goldschmied', 'Goldschmied', 'Goldschmiedin', 'handwerk', 'handwerk', 4, [], 1],
-  ['kraemer', 'Krämer', 'Krämerin', 'handel', 'handwerk', 3, [], 4],
-  ['marktverkaeufer', 'Marktverkäufer', 'Marktverkäuferin', 'handel', 'handwerk', 2, [], 4],
-  ['tuchhaendler', 'Tuchhändler', 'Tuchhändlerin', 'handel', 'handwerk', 4, [], 1],
-  ['gewuerzhaendler', 'Gewürzhändler', 'Gewürzhändlerin', 'handel', 'handwerk', 4, ['kueste', 'marquet', 'empire'], 1],
-  ['pelzhaendler', 'Pelzhändler', 'Pelzhändlerin', 'handel', 'handwerk', 3, ['norden', 'uthodurn', 'empire'], 1],
-  ['antiquar', 'Antiquitätenhändler', 'Antiquitätenhändlerin', 'handel', 'handwerk', 3, [], 1],
-  ['wirt', 'Wirt', 'Wirtin', 'wirtschaft', 'handwerk', 3, [], 4],
-  ['schankkraft', 'Schankknecht', 'Schankmagd', 'wirtschaft', 'arbeiter', 1, [], 3],
-  ['koch', 'Koch', 'Köchin', 'wirtschaft', 'arbeiter', 2, [], 2],
-  ['baecker', 'Bäcker', 'Bäckerin', 'wirtschaft', 'handwerk', 3, [], 2],
-  ['brauer', 'Brauer', 'Brauerin', 'wirtschaft', 'handwerk', 3, ['empire', 'uthodurn', 'norden', 'kueste'], 1],
-  ['bauer', 'Bauer', 'Bäuerin', 'land', 'arbeiter', 2, ['empire', 'dynastie', 'kueste', 'marquet', 'norden'], 4],
-  ['hirte', 'Hirte', 'Hirtin', 'land', 'arbeiter', 1, ['empire', 'dynastie', 'marquet', 'norden'], 2],
-  ['jaeger', 'Jäger', 'Jägerin', 'land', 'arbeiter', 2, ['norden', 'empire', 'dynastie', 'blightshore'], 2],
-  ['pilzzuechter', 'Pilzzüchter', 'Pilzzüchterin', 'land', 'arbeiter', 2, ['uthodurn', 'dynastie'], 2],
-  ['schreiber', 'Schreiber', 'Schreiberin', 'amt', 'gelehrt', 2, [], 3],
-  ['zoellner', 'Zöllner', 'Zöllnerin', 'amt', 'gelehrt', 3, ['kueste', 'empire', 'uthodurn', 'dynastie', 'marquet'], 2],
-  ['steuereinnehmer', 'Steuereinnehmer', 'Steuereinnehmerin', 'amt', 'gelehrt', 3, ['empire', 'kueste', 'dynastie', 'marquet'], 1],
-  ['anwalt', 'Anwalt', 'Anwältin', 'amt', 'gelehrt', 4, ['kueste', 'empire', 'uthodurn', 'marquet'], 1],
-  ['ratsmitglied', 'Ratsherr', 'Ratsfrau', 'amt', 'adel', 4, ['kueste', 'empire', 'uthodurn', 'marquet'], 1],
-  ['wache', 'Wachmann', 'Wachfrau', 'wache', 'wache', 2, [], 4],
-  ['offizier', 'Offizier', 'Offizierin', 'wache', 'wache', 4, [], 1],
-  ['kerkermeister', 'Kerkermeister', 'Kerkermeisterin', 'wache', 'wache', 2, ['kueste', 'empire', 'uthodurn', 'dynastie', 'marquet'], 1],
-  ['soeldner', 'Söldner', 'Söldnerin', 'krieg', 'wache', 2, [], 3],
-  ['veteran', 'Kriegsveteran', 'Kriegsveteranin', 'krieg', 'wache', 1, [], 2],
-  ['gelehrter', 'Gelehrter', 'Gelehrte', 'gelehrt', 'gelehrt', 3, [], 2],
-  ['lehrer', 'Lehrer', 'Lehrerin', 'gelehrt', 'gelehrt', 2, [], 1],
-  ['magier', 'Magier', 'Magierin', 'gelehrt', 'gelehrt', 4, [], 1],
-  ['kartograf', 'Kartograf', 'Kartografin', 'gelehrt', 'gelehrt', 3, [], 1],
-  ['priester', 'Priester', 'Priesterin', 'tempel', 'gelehrt', 2, [], 2],
-  ['tempeldiener', 'Tempeldiener', 'Tempeldienerin', 'tempel', 'arbeiter', 1, [], 1],
-  ['heiler', 'Heiler', 'Heilerin', 'heil', 'gelehrt', 2, [], 2],
-  ['apotheker', 'Apotheker', 'Apothekerin', 'heil', 'gelehrt', 3, [], 2],
-  ['kraeuterkundiger', 'Kräuterkundiger', 'Kräuterkundige', 'heil', 'handwerk', 2, [], 1],
-  ['musiker', 'Musiker', 'Musikerin', 'kunst', 'handwerk', 2, [], 2],
-  ['schauspieler', 'Schauspieler', 'Schauspielerin', 'kunst', 'handwerk', 2, ['kueste', 'empire', 'marquet'], 1],
-  ['maler', 'Maler', 'Malerin', 'kunst', 'handwerk', 2, [], 1],
-  ['bote', 'Bote', 'Botin', 'reise', 'arbeiter', 2, [], 2],
-  ['fuhrmann', 'Fuhrmann', 'Fuhrfrau', 'reise', 'arbeiter', 2, [], 2],
-  ['karawanenfuehrer', 'Karawanenführer', 'Karawanenführerin', 'reise', 'handwerk', 3, ['empire', 'marquet', 'dynastie', 'kueste'], 1],
-  ['kundschafter', 'Kundschafter', 'Kundschafterin', 'reise', 'arbeiter', 2, ['norden', 'blightshore', 'dynastie', 'marquet'], 2],
-  ['schmuggler', 'Schmuggler', 'Schmugglerin', 'unterwelt', 'unterwelt', 3, [], 1],
-  ['hehler', 'Hehler', 'Hehlerin', 'unterwelt', 'unterwelt', 3, [], 1],
-  ['taschendieb', 'Taschendieb', 'Taschendiebin', 'unterwelt', 'unterwelt', 1, [], 1],
-  ['geldeintreiber', 'Geldeintreiber', 'Geldeintreiberin', 'unterwelt', 'unterwelt', 2, [], 1],
-  ['adeliger', 'Adeliger', 'Adelige', 'adel', 'adel', 5, ['kueste', 'empire', 'uthodurn', 'dynastie', 'marquet'], 1],
-  ['diplomat', 'Diplomat', 'Diplomatin', 'adel', 'adel', 5, ['kueste', 'empire', 'uthodurn', 'dynastie', 'marquet'], 1],
-].map(([id, m, w, gruppe, stand, geld, regionen, gewicht]) => ({ id, m, w, gruppe, stand, geld, regionen, gewicht }))
+  ['matrose', 'Matrose', 'Matrosin', 'hafen', 'arbeiter', 2, ['hafen'], 4],
+  ['hafenarbeiter', 'Hafenarbeiter', 'Hafenarbeiterin', 'hafen', 'arbeiter', 1, ['hafen'], 4],
+  ['fischer', 'Fischer', 'Fischerin', 'hafen', 'arbeiter', 2, ['hafen', 'dorf', 'wildnis'], 3],
+  ['kapitaen', 'Kapitän', 'Kapitänin', 'hafen', 'handwerk', 4, ['hafen'], 1],
+  ['faehrmann', 'Fährmann', 'Fährfrau', 'hafen', 'arbeiter', 2, ['hafen', 'dorf'], 1],
+  ['schiffsbauer', 'Schiffsbauer', 'Schiffsbauerin', 'handwerk', 'handwerk', 3, ['hafen'], 2],
+  ['seiler', 'Seiler', 'Seilerin', 'handwerk', 'handwerk', 2, ['hafen', 'stadt'], 1],
+  ['schmied', 'Schmied', 'Schmiedin', 'handwerk', 'handwerk', 3, ['stadt', 'dorf', 'bergwerk'], 3],
+  ['zimmermann', 'Zimmermann', 'Zimmerin', 'handwerk', 'handwerk', 3, ['stadt', 'dorf', 'bergwerk'], 2],
+  ['schneider', 'Schneider', 'Schneiderin', 'handwerk', 'handwerk', 3, ['stadt', 'hof'], 2],
+  ['toepfer', 'Töpfer', 'Töpferin', 'handwerk', 'handwerk', 2, ['stadt', 'dorf'], 1],
+  ['gerber', 'Gerber', 'Gerberin', 'handwerk', 'arbeiter', 2, ['stadt', 'dorf'], 1],
+  ['steinmetz', 'Steinmetz', 'Steinmetzin', 'handwerk', 'handwerk', 3, ['stadt', 'bergwerk'], 2],
+  ['bergmann', 'Bergmann', 'Bergfrau', 'handwerk', 'arbeiter', 2, ['bergwerk'], 3],
+  ['mechaniker', 'Mechaniker', 'Mechanikerin', 'handwerk', 'handwerk', 3, ['stadt', 'bergwerk'], 1],
+  ['goldschmied', 'Goldschmied', 'Goldschmiedin', 'handwerk', 'handwerk', 4, ['stadt', 'bergwerk'], 1],
+  ['kraemer', 'Krämer', 'Krämerin', 'handel', 'handwerk', 3, ['hafen', 'stadt', 'dorf', 'bergwerk'], 4],
+  ['marktverkaeufer', 'Marktverkäufer', 'Marktverkäuferin', 'handel', 'handwerk', 2, ['hafen', 'stadt'], 4],
+  ['tuchhaendler', 'Tuchhändler', 'Tuchhändlerin', 'handel', 'handwerk', 4, ['stadt'], 1],
+  ['gewuerzhaendler', 'Gewürzhändler', 'Gewürzhändlerin', 'handel', 'handwerk', 4, ['stadt'], 1],
+  ['pelzhaendler', 'Pelzhändler', 'Pelzhändlerin', 'handel', 'handwerk', 3, ['stadt', 'wildnis'], 1],
+  ['antiquar', 'Antiquitätenhändler', 'Antiquitätenhändlerin', 'handel', 'handwerk', 3, ['stadt'], 1],
+  ['wirt', 'Wirt', 'Wirtin', 'wirtschaft', 'handwerk', 3, ['hafen', 'stadt', 'dorf', 'bergwerk'], 4],
+  ['schankkraft', 'Schankknecht', 'Schankmagd', 'wirtschaft', 'arbeiter', 1, ['hafen', 'stadt', 'dorf', 'unterwelt'], 3],
+  ['koch', 'Koch', 'Köchin', 'wirtschaft', 'arbeiter', 2, ['hafen', 'stadt', 'bergwerk', 'hof'], 2],
+  ['baecker', 'Bäcker', 'Bäckerin', 'wirtschaft', 'handwerk', 3, ['stadt', 'dorf'], 2],
+  ['brauer', 'Brauer', 'Brauerin', 'wirtschaft', 'handwerk', 3, ['stadt', 'dorf', 'bergwerk'], 1],
+  ['bauer', 'Bauer', 'Bäuerin', 'land', 'arbeiter', 2, ['dorf'], 4],
+  ['hirte', 'Hirte', 'Hirtin', 'land', 'arbeiter', 1, ['dorf', 'wildnis'], 2],
+  ['jaeger', 'Jäger', 'Jägerin', 'land', 'arbeiter', 2, ['dorf', 'wildnis'], 2],
+  ['pilzzuechter', 'Pilzzüchter', 'Pilzzüchterin', 'land', 'arbeiter', 2, ['bergwerk'], 2],
+  ['schreiber', 'Schreiber', 'Schreiberin', 'amt', 'gelehrt', 2, ['hafen', 'stadt', 'hof'], 3],
+  ['zoellner', 'Zöllner', 'Zöllnerin', 'amt', 'gelehrt', 3, ['hafen', 'hof'], 2],
+  ['steuereinnehmer', 'Steuereinnehmer', 'Steuereinnehmerin', 'amt', 'gelehrt', 3, ['hof'], 1],
+  ['anwalt', 'Anwalt', 'Anwältin', 'amt', 'gelehrt', 4, ['stadt', 'hof'], 1],
+  ['ratsmitglied', 'Ratsherr', 'Ratsfrau', 'amt', 'adel', 4, ['hof'], 1],
+  ['wache', 'Wachmann', 'Wachfrau', 'wache', 'wache', 2, ['hafen', 'stadt', 'dorf', 'bergwerk', 'hof'], 4],
+  ['offizier', 'Offizier', 'Offizierin', 'wache', 'wache', 4, ['stadt', 'hof'], 1],
+  ['kerkermeister', 'Kerkermeister', 'Kerkermeisterin', 'wache', 'wache', 2, ['stadt'], 1],
+  ['soeldner', 'Söldner', 'Söldnerin', 'krieg', 'wache', 2, ['stadt', 'wildnis', 'unterwelt'], 3],
+  ['veteran', 'Kriegsveteran', 'Kriegsveteranin', 'krieg', 'wache', 1, ['stadt', 'dorf', 'wildnis'], 2],
+  ['gelehrter', 'Gelehrter', 'Gelehrte', 'gelehrt', 'gelehrt', 3, ['stadt', 'hof'], 2],
+  ['lehrer', 'Lehrer', 'Lehrerin', 'gelehrt', 'gelehrt', 2, ['stadt', 'dorf'], 1],
+  ['magier', 'Magier', 'Magierin', 'gelehrt', 'gelehrt', 4, ['stadt', 'hof'], 1],
+  ['kartograf', 'Kartograf', 'Kartografin', 'gelehrt', 'gelehrt', 3, ['stadt', 'wildnis'], 1],
+  ['priester', 'Priester', 'Priesterin', 'tempel', 'gelehrt', 2, ['stadt', 'dorf', 'bergwerk'], 2],
+  ['tempeldiener', 'Tempeldiener', 'Tempeldienerin', 'tempel', 'arbeiter', 1, ['stadt'], 1],
+  ['heiler', 'Heiler', 'Heilerin', 'heil', 'gelehrt', 2, ['stadt', 'dorf', 'bergwerk'], 2],
+  ['apotheker', 'Apotheker', 'Apothekerin', 'heil', 'gelehrt', 3, ['hafen', 'stadt', 'unterwelt'], 2],
+  ['kraeuterkundiger', 'Kräuterkundiger', 'Kräuterkundige', 'heil', 'handwerk', 2, ['dorf', 'wildnis'], 1],
+  ['musiker', 'Musiker', 'Musikerin', 'kunst', 'handwerk', 2, ['stadt', 'dorf', 'hof'], 2],
+  ['schauspieler', 'Schauspieler', 'Schauspielerin', 'kunst', 'handwerk', 2, ['stadt'], 1],
+  ['maler', 'Maler', 'Malerin', 'kunst', 'handwerk', 2, ['stadt', 'hof'], 1],
+  ['bote', 'Bote', 'Botin', 'reise', 'arbeiter', 2, ['stadt', 'wildnis', 'hof'], 2],
+  ['fuhrmann', 'Fuhrmann', 'Fuhrfrau', 'reise', 'arbeiter', 2, ['stadt', 'dorf'], 2],
+  ['karawanenfuehrer', 'Karawanenführer', 'Karawanenführerin', 'reise', 'handwerk', 3, ['wildnis'], 1],
+  ['kundschafter', 'Kundschafter', 'Kundschafterin', 'reise', 'arbeiter', 2, ['wildnis'], 2],
+  ['schmuggler', 'Schmuggler', 'Schmugglerin', 'unterwelt', 'unterwelt', 3, ['hafen', 'wildnis', 'unterwelt'], 1],
+  ['hehler', 'Hehler', 'Hehlerin', 'unterwelt', 'unterwelt', 3, ['hafen', 'unterwelt'], 1],
+  ['taschendieb', 'Taschendieb', 'Taschendiebin', 'unterwelt', 'unterwelt', 1, ['hafen', 'unterwelt'], 1],
+  ['geldeintreiber', 'Geldeintreiber', 'Geldeintreiberin', 'unterwelt', 'unterwelt', 2, ['hafen', 'unterwelt'], 1],
+  ['adeliger', 'Adeliger', 'Adelige', 'adel', 'adel', 5, ['hof'], 1],
+  ['diplomat', 'Diplomat', 'Diplomatin', 'adel', 'adel', 5, ['hof'], 1],
+].map(([id, m, w, gruppe, stand, geld, umgebungen, gewicht]) => ({ id, m, w, gruppe, stand, geld, umgebungen, gewicht }))
 
 /** Geldbeutel nach Stufe. */
 export const GELD = {
@@ -375,7 +338,7 @@ export const SCHWAECHE = [
 
 /** Wichtig ist der Figur … */
 export const WICHTIG = [
-  'die eigene Familie', 'ein ruhiges Leben', 'gute Arbeit', 'das Ansehen in der Nachbarschaft', 'das eigene Geld', 'dass der Krieg aufhört',
+  'die eigene Familie', 'ein ruhiges Leben', 'gute Arbeit', 'das Ansehen in der Nachbarschaft', 'das eigene Geld', 'dass alles bleibt, wie es ist',
   'ein altes Versprechen', 'die eigene Freiheit', 'Gerechtigkeit, auch im Kleinen', 'dass die Kinder es einmal besser haben', 'die Leute, mit denen {er} arbeitet', 'ein Haustier, über das {er} gern redet',
 ]
 
@@ -383,7 +346,7 @@ export const HERKUNFT = [
   'hat den Beruf von den Eltern übernommen', 'ist sehr jung von zu Hause weg und hat sich hochgearbeitet', 'ist vor zwei Jahren hergezogen und gilt immer noch als neu',
   'wollte eigentlich etwas ganz anderes werden', 'hat früher bei der Armee gedient', 'hat den Ort nie länger als eine Woche verlassen',
   'ist wegen einer Heirat hergekommen und nach der Trennung geblieben', 'ist bei Verwandten aufgewachsen', 'hat nach einem Brand noch einmal von vorn angefangen',
-  'ist in den letzten Wochen vor dem Krieg hierher geflohen', 'war früher deutlich wohlhabender', 'macht die Arbeit schon so lange, dass keiner mehr weiß, wer es vorher war',
+  'ist vor etwas geflohen und spricht nicht darüber', 'war früher deutlich wohlhabender', 'macht die Arbeit schon so lange, dass keiner mehr weiß, wer es vorher war',
 ]
 
 export const HERKUNFT_ADEL = [
@@ -398,7 +361,7 @@ export const FAMILIE = {
 }
 export const WEIBLICHE_VERWANDTE = ['Mutter', 'Schwester', 'Cousine', 'Tante', 'Ehefrau', 'Tochter', 'Enkelin']
 export const FAMILIENLAGE = [
-  'sie sehen sich fast jeden Tag', 'redet seit einem Streit ums Geld nicht mehr mit {ihm}', 'ist krank und braucht Pflege', 'ist an der Front, der letzte Brief ist einen Monat alt',
+  'sie sehen sich fast jeden Tag', 'redet seit einem Streit ums Geld nicht mehr mit {ihm}', 'ist krank und braucht Pflege', 'ist weit weg, der letzte Brief ist einen Monat alt',
   'wohnt im selben Haus', 'hält von {sein}er Arbeit nicht viel', 'hilft manchmal aus', 'ist vor Kurzem weggezogen',
 ]
 /** Verhältnis zu einem Kontakt aus dem Berufsumfeld. art: freund | last | neutral */
@@ -420,21 +383,18 @@ export const GRUPPENBEZIEHUNG = [
   ['streitet mit {K} um einen Gefallen, den keiner mehr richtig erklären kann', 'streitet mit {K} und würde sich gern vertragen'],
 ]
 
-/** Geheimnisse, die zu jedem Beruf passen. empire: nur im Empire. */
+/** Geheimnisse, die zu jedem Beruf passen. */
 export const GEHEIMNISSE = [
-  { t: 'hat einen Bruder, der auf der anderen Seite der Front kämpft' },
+  { t: 'hat einen Bruder, der im Gefängnis sitzt, und sagt, er sei auf Reisen' },
   { t: 'lebt unter einem anderen Namen, der alte steht auf einem Haftbefehl' },
   { t: 'hat Spielschulden bei Leuten, die nicht lange warten' },
   { t: 'bekommt regelmäßig Briefe ohne Absender und verbrennt sie ungelesen' },
   { t: 'hat vor Jahren einen Unfall verschuldet, für den {K} gebüßt hat' },
   { t: 'kann nicht lesen und tut alles, damit es niemand merkt', nicht: ['gelehrt', 'adel'] },
-  { t: 'ist schwer krank und hat es nur {K} erzählt' },
+  { t: 'ist schwer krank und hat es nur {K3} erzählt' },
   { t: 'will in den nächsten Tagen heimlich verschwinden' },
   { t: 'hat gesehen, wer einen Einbruch in der Nachbarschaft begangen hat, und schweigt, weil es {K} war' },
   { t: 'ist noch mit jemand anderem verheiratet' },
-  { t: 'betet zu einer Gottheit, die im Empire verboten ist', empire: true },
-  { t: 'hat ein verstecktes Kind im Haus, das zaubern kann, und fürchtet die Assembly', empire: true },
-  { t: 'versteckt im Haus jemanden, der eingezogen werden sollte', empire: true },
 ]
 /** Wer davon weiß. */
 export const MITWISSER = ['niemand', 'niemand', 'niemand sonst, aber einige wundern sich schon', 'jemand aus der Familie', 'jemand, der es bei Gelegenheit ausnutzen wird']
