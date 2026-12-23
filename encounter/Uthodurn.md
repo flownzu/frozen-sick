@@ -19,10 +19,11 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - [Ryxxars](../18-SC-Ryxxar.md) Pulverbeutel sind in Uthodurn nicht verboten, Sprengpulver braucht jeder Stollen. Sie werden eingetragen, und Hulda fragt, ob er welches verkauft (siehe „Durchbruch in den Tiefen“).
   - Das Buch ist eine undichte Stelle: Wer einen Schreiber besticht, kann es lesen (siehe „Uraliss“).
 - **Schnipsel:**
+  - *Stimmen:* Hulda: amtlich, schroff · Elf: förmlich
   - Hulda: „Name, Herkunft, was wollt Ihr hier. Wart Ihr in den letzten zwei Monaten auf Foren? Und runter vom Kreis, da kommt gleich der Nächste, sonst habt Ihr den auf den Füßen.“
   - Hulda, wenn die Gruppe Syrinlya nennt: „Syrinlya. So.“ Sie drückt die Feder so fest auf, dass sie spritzt. „Mist. Ihr seid die Fünften, die das melden. Oben lesen sie's nicht. Ich schreib's trotzdem rein.“
   - Der Elf, als jemand zu lange überlegt: „Es war nur nach dem Namen gefragt. Aber bitte, ich habe bis Sonnenuntergang Dienst.“
-  - Hulda, zu [Faith](../14-SC-Faith.md) oder [Alia](../13-SC-Alia.md), ohne aufzusehen: „Flügel, zwei Stück. Über den Schmieden wird nicht geflogen, da reißt's Euch rauf bis an die Decke. Letztes Jahr hatten wir da einen mit einem Greif. Schöne Sauerei.“
+  - Hulda, zu [Faith](../14-SC-Faith.md) oder [Alia](../13-SC-Alia.md), ohne aufzusehen: „Flügel, zwei Stück. Über den Schmieden wird nicht geflogen, da reißt's Euch rauf bis an die Decke.“
 - **Gruppe (Stand 19.12.2026):** [Nym](../12-SC-Nym-Lueltar.md) (Deception +7) und [Liora](../15-SC-Liora.md) (Persuasion +6) sind die Stimmen der Gruppe; Faith (Persuasion −2) und Ryxxar (Persuasion 0) besser nicht. Faith kann die Flügel mit dem Hat of Disguise verbergen, wenn sie es vor dem Sprung tut; Alia kann es nicht. Die Assembly sucht ein „Subjekt mit Flügeln“; in Uthodurn kümmert das niemanden, im Buch steht es trotzdem.
 - **Anknüpfung:**
   - **Hängt an:** Der Kreis zwischen Vellum Steeple und [Palebank](../orte/Palebank-Village.md) ([Uthodurn](../orte/Uthodurn.md)); seit dem Fall von Syrinlya ist Uthodurn vorsichtig.
@@ -43,8 +44,9 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
     - Was die Assembly aus den Ruinen holte: keine Schätze, sondern Teile von etwas Großem, Stück für Stück verpackt.
   - Über [The Buyer](../npcs/The-Buyer.md) weiß er nur, dass er in Syrinlya geblieben ist. Wie es ihm geht, ist offen.
 - **Schnipsel:**
-  - Gulrim: „Zwanzig Jahre hab ich nach den Wegen da rein gesucht. Zwanzig! Und wie ich sie endlich hab, steht so ein Rotzlöffel im Mantel hinter mir und sagt: weiter. Und ich Depp bin weiter.“
-  - Gulrim, wenn die Gruppe Syrinlya erwähnt: „Ihr wart da? Steht mein Kran noch? Der blaue, am Hang. Den hab ich selber gebaut, den darf man nicht über acht Zentner … ach, die machen den kaputt. Die machen den bestimmt kaputt.“
+  - *Stimmen:* Gulrim: umständlich, betrunken
+  - Gulrim: „Zwanzig Jahre hab ich nach den Wegen da rein gesucht. Und wie ich sie endlich hab, steht so ein Rotzlöffel im Mantel hinter mir und sagt: weiter. Und ich Depp bin weiter.“
+  - Gulrim, wenn die Gruppe Syrinlya erwähnt: „Ihr wart da? Steht mein Kran noch? Der blaue, am Hang. Den hab ich selber gebaut, den darf man nicht über acht Zentner … ach, die machen den bestimmt kaputt.“
   - Gulrim, über die Arbeiter: „Einfache Leute, vom Dorf. Der eine hat die Schaufel verkehrt rum gehalten. Ich hab ihm gezeigt, wie's geht. Netter Kerl. Ich weiß nicht mal, wie der geheißen hat.“
   - Gulrim, über den Buyer: „Der ist dageblieben. Ob er wollte oder musste, weiß ich nicht, und das lässt mich nachts nicht schlafen. Schenk mir nach.“
   - Gulrim, am Ende: „Die Königin hat genickt. Eine Stunde red ich, und sie nickt. Was heißt das bei denen, wenn sie nicken? Na, ihr habt's ja selber gesehen. Trinkt ihr noch einen mit?“
@@ -64,10 +66,11 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Was nach der Seuche kam (Vorschlag): Leute in Reisekleidung, die nach „den Fremden“ fragten, die zuerst da waren, und nach dem, der „mit der Kiste“ zu tun hatte. Palebank hat nichts gesagt, weil niemand etwas wusste.
   - Medicine 13 an ihren Fingern: keine aktive Krankheit mehr, ein Rest wie nach Frostbrand. [Teclis](../16-SC-Teclis-Aenerion.md) hat noch eine Probe des Heilmittels; ob er sie hier zeigt, ist seine Sache.
 - **Schnipsel:**
+  - *Stimmen:* Sigrun: grob, herzlich dabei
   - Sigrun: „Der Grüne! Du lagst doch bei uns im Netzschuppen und hast Eis gespuckt! Ich hab gewettet, dass du die Woche nicht überstehst. Zwei Kupfer hat mich das gekostet. Komm her, lass dich drücken.“
-  - Sigrun: „Angekommen sind sie, ja. Vier Stück. Vier! Wir sind ja nun mal ein paar mehr. Die Ragna hat's entscheiden müssen, die arme Sau.“
+  - Sigrun: „Angekommen sind sie, ja. Vier Stück. Wir sind ja nun mal ein paar mehr. Die Ragna hat's entscheiden müssen, die arme Sau.“
   - Sigrun, über ihre Finger: „Die drei hier merken nix mehr. Kannst reinstechen, da, probier. Beim Netzeflicken blut ich manchmal alles voll und seh's erst hinterher. Für meinen Bruder war keine mehr übrig. Warum waren's denn bloß vier?“
-  - Sigrun, leiser: „Da waren welche nach euch da. Feine Mäntel, saubere Stiefel. Wer euch gesehen hat, wollten sie wissen. Ich hab gesagt, ich hatte Fieber, ich hab nur rosa Fische gesehen.“
+  - Sigrun, leiser: „Da waren welche nach euch da. Feine Mäntel, saubere Stiefel. Wer euch gesehen hat, wollten sie wissen. Ich hab gesagt, ich hatte Fieber und weiß von nix.“
 - **Anknüpfung:**
   - **Hängt an:** Der Kampagnenbeginn in [Palebank](../orte/Palebank-Village.md): Die Gruppe weiß nicht sicher, ob die Heilung angekommen ist; [Teclis](../16-SC-Teclis-Aenerion.md) schrieb an [Desaund](../npcs/Desaund.md), die Präsenz der Assembly verhindere die Bestätigung. Sigrun weiß es. [Ryxxar](../18-SC-Ryxxar.md) hat in Palebank gelebt.
   - **Führt zu:** Die Lage in Palebank und die Präsenz der Assembly dort; „Lawine am Pass“ mit Arznei für Palebank.
@@ -83,6 +86,7 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Die Gruppe kann Talyth helfen (Persuasion 15 bei Fennik; mit dem Argument, dass die Assembly Syrinlya mit dem Geld des Empire besetzt, Persuasion 12): Leylas erfährt davon, und Kaltenloch auch. Sie kann Kaltenloch schaden (Sleight of Hand 15 an seiner Mappe, darin Abschriften aus dem Buch der Vellum Steeple). Oder sie hält sich heraus.
   - Fennik gibt keinem den Vertrag. Was die Gruppe ihm sagt, trägt er zur Kanzlei.
 - **Schnipsel:**
+  - *Stimmen:* Fennik: grob · Kaltenloch: förmlich, horcht aus · Talyth: knapp
   - Fennik: „Ich hau den Stahl, und die Throne sagen, wer ihn kriegt. Die sagen aber nix. Jetzt liegt das ganze Zeug hier rum, und ich stolper drüber, und die zwei da gehen mir auf den Sack.“
   - Kaltenloch, freundlich, zur Gruppe: „Wie angenehm, einmal andere Gesichter! Ihr kommt von weit her, nehme ich an? Ich komme aus Rexxentrum, schrecklich, die Straßen im Moment. Welche Strecke habt Ihr genommen?“
   - Talyth, auf Undercommon, leise, im Vorbeigehen: „Schaut mich nicht an. Ich kenne Euch vom Hof. Der mit dem Kragen fragt jeden aus, sagt ihm nichts.“
@@ -104,6 +108,7 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Insight 13: Er fragt nicht aus Neugier nach Ludinus. Er hat ihm nie getraut.
   - Spricht Faith über das Verstummen der Götter oder über Divine Echo, hört er lange zu und fragt dann nur, ob die Assembly in Aeor nach etwas sucht, das Götter verletzen kann.
 - **Schnipsel:**
+  - *Stimmen:* Priester: plaudernd, alt, Hochsprache
   - Priester: „Da’leth sitzt immer noch im Rat? Ach je. Ja, das sieht ihm ähnlich. Er ist auch bei uns beim Essen immer als Letzter aufgestanden.“
   - Priester: „Er kam jeden dritten Tag in den Tempel, um mit uns zu streiten. Über die Götter, bis spät in die Nacht. Mein Lehrer hat sich irgendwann krankgemeldet, wenn er ihn auf der Treppe hörte.“
   - Priester, über Aeor: „Damals hieß es auch, es sei nur ein Fundstück. Ich war ein Junge, wir haben am Waldrand gespielt. Eines Morgens waren die Blätter grau, und sie fühlten sich an wie nasses Papier. Verzeiht. Ich rede nicht gern davon.“
@@ -125,6 +130,7 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Ergebnis: bis 11 die Kanzlei nimmt die Aussage zu Protokoll und verspricht nichts / 12–16 eine Seite überzeugt: Eisenmantel gibt Gulrims Karten und einen Platz auf einem Boot aus Palebank, oder die Kanzlerin eine Bescheinigung, die am Kreis Türen öffnet / 17+ beide Siegel: Uthodurn hilft der Gruppe auf dem Weg nach Eiselcross, ohne dass es nach außen sichtbar wird.
   - Offen bleibt ein Bündnis mit der Dynasty. Die Kanzlei sagt es deutlich: Uthodurn hilft gegen die Assembly, nicht im Krieg (Vorschlag).
 - **Schnipsel:**
+  - *Stimmen:* Eisenmantel: grob, will Zahlen · Kanzlerin: förmlich
   - Eisenmantel: „Syrinlya. Wie viele Wachen am Steg? … ‚Ein paar‘ ist keine Zahl. Denkt nach. Wer stand wo, was hatten die in der Hand?“
   - Die Kanzlerin: „Ich zweifle nicht an Euch. Aber wenn ich das nach Rexxentrum schreibe, antwortet man mir, es handle sich um ein Missverständnis. Das dritte in diesem Jahr. Habt Ihr irgendetwas, das ich beilegen kann?“
   - Eisenmantel, zur Kanzlerin: „Sechs Tage haben die unsere Leute in Nicodranas hocken lassen! In einer Kneipe! Und Ihr wollt noch einen Brief schreiben?“
@@ -144,7 +150,8 @@ Grundlage: Die [Assembly](../fraktionen/Cerberus-Assembly.md) hat Syrinlya beset
   - Vorschlag, nicht gesetzt: Das Fractured Eye of Ioun reagiert auf das Stück, ein Druck hinter dem Auge, wie bei den Phasenfeldern (IDEA in `CURRENT_WORK.md`). Keine Richtung, kein „Kompass“.
   - Was Kelda im Tausch bietet: Einsicht in das Verzeichnis. Darin die Grabungsstellen, aus denen der Buyer kaufte, und die Stellen, an denen andere gruben. Vorschlag: ein Eintrag aus dem Sommer, „Lager einer Kryn-Expedition, verlassen aufgefunden, Spuren von Kampf, nichts Verwertbares“. Das wäre die Delegation, mit der [Nym](../12-SC-Nym-Lueltar.md) nach Eiselcross kam; ob es diesen Eintrag gibt, legt der DM fest (offene Frage in `CURRENT_WORK.md`, ob ein Wrack oder Spuren der Expedition gefunden wurden).
 - **Schnipsel:**
-  - Kelda: „Nicht anfassen! Entschuldigung. Es ist nur, der Letzte, der es angefasst hat, war ich, und mir war zwei Tage lang übel. Kann auch der Fisch gewesen sein.“
+  - *Stimmen:* Kelda: unsicher, bei Fachfragen schnell
+  - Kelda: „Nicht anfassen! Entschuldigung. Es ist nur, der Letzte, der es angefasst hat, war ich, und mir war zwei Tage lang übel.“
   - Kelda: „Früher lag immer ein Zettel dabei: wo gefunden, wie tief, was bezahlt. Eine Sauklaue hatte der Mann, aber es stand alles drauf. Seit zwei Monaten: nichts. Und das hier ist das Letzte, was kam.“
   - Kelda, wenn Teclis etwas erkennt: „Moment, Moment, langsam, ich schreib mit! Wie schreibt man das? Und soll Euer Name dazu? Ich würd ihn ja weglassen, wenn ich Ihr wär. Es lesen neuerdings so viele mit.“
 - **Gruppe (Stand 19.12.2026):** Teclis hat Arcana +10 und *Identify* über das Fractured Eye; *Detect Magic*° kann er als Ritual wirken. Ryxxar hat *Identify* vorbereitet und Tinker's Tools mit Expertise für die Mechanik.

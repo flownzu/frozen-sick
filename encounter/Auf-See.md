@@ -11,6 +11,7 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](../orte/Eise
 - **Bild:** Ein klarer Morgen, guter Wind, das Schiff läuft ordentlich. Der Ausguck meldet ein Segel, Backbord achtern, und kurz darauf ein zweites. Der Kapitän holt das Fernrohr und schaut so lange hindurch, dass die Mannschaft um ihn herum aufhört zu arbeiten. Beide Schiffe sind schlank und schnell, und keines zeigt eine Flagge. Den ganzen Vormittag holen sie auf, bis ihr die Leute an der Reling erkennen könnt. Auf dem vorderen klettert einer in die Wanten und zieht ein schwarzes Tuch mit einem goldenen Kelch hoch. Ein Schuss kracht, vor eurem Bug spritzt das Wasser auf, und über die Wellen ruft eine Frau: „Segel runter, und keiner wird nass!“
 - **Ablauf:** Schiffe der [Revelry](../fraktionen/The-Revelry.md) stellen das Schiff der Gruppe. Sie wollen nicht versenken, sondern kassieren: einen Anteil der Ladung oder Gold. Verhandlung mit der Kapitänin an Deck. Wege: zahlen, handeln (Persuasion 15), bluffen (Deception 16; etwa, man sei im Auftrag eines Revelry-Captains unterwegs), kämpfen. Kennt die Gruppe den Werber aus Nicodranas, hilft der Name Sturmlicht.
 - **Schnipsel:**
+  - *Stimmen:* Kapitänin: plaudernd, routiniert
   - Kapitänin: „Morgen allerseits! Ihr wisst, wie das läuft? Ihr macht den Laderaum auf, wir nehmen unseren Teil, und zum Frühstück seid ihr uns wieder los.“
   - „Ein Zehntel. Jetzt guckt nicht so, der alte Brask nimmt ein Drittel und eure Stiefel noch dazu.“
   - Wenn man Sturmlicht erwähnt: „Paloma? Ihr kennt Paloma? Die schuldet mir noch ein Fass Rum, das Miststück! Na gut, ein Zwanzigstel. Und sagt ihr das mit dem Rum.“
@@ -26,6 +27,7 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](../orte/Eise
 - **Bild:** Am Nachmittag treibt Holz am Schiff vorbei, erst ein paar Planken, später ein Fass und eine Kiste mit eingeschlagenem Deckel. An einem gebrochenen Mast hängt noch ein Rest Segel in Rot und Gold, den Farben des Empire. Ein Stück weiter schaukelt eine Ladeluke in den Wellen, und darauf liegen zwei Leute, ein Mann und eine Frau, knallrot verbrannt und mit aufgesprungenen Lippen. Der Mann will winken, bekommt den Arm aber kaum hoch. Die Frau rührt sich nicht und behält euer Schiff im Auge. Der Kapitän neben euch spuckt über die Reling. „Das sind Imperiale. Halten wir an? Sagt ihr mal, ich will nachher keinen Ärger.“
 - **Ablauf:** Überlebende eines Frachters des Empire, der vor drei Tagen versenkt wurde. Sie erzählen unterschiedlich, wer es war: der eine sagt Piraten, die andere schwört, sie habe Kryn-Uniformen gesehen. Insight 15: Er lügt, um nicht als Deserteur zu gelten; sie hat wirklich etwas gesehen, aber es war dunkel. Was sie geladen hatten, verschweigen beide.
 - **Schnipsel:**
+  - *Stimmen:* Mann: ausweichend · Frau: aufbrausend
   - Mann: „Piraten waren das. Ganz normale Piraten. Können wir jetzt was zu trinken haben?“
   - Frau: „Das waren keine Piraten. Die hatten weiße Haare. Dunkle Haut und weiße Haare, ich hab's gesehen, da war Feuer hinter ihnen. Sag's ihnen doch, Karl!“
   - Beide, zur Ladung: „Fässer.“ – „Kisten.“ – „Fässer und Kisten. Was halt so drin ist in Kisten.“
@@ -40,7 +42,8 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](../orte/Eise
 - **Bild:** Seit drei Tagen geht kein Wind. Die Segel hängen durch wie nasse Wäsche, das Meer ist grau und glatt bis zum Horizont, und in der Sonne wird das Pech zwischen den Planken so weich, dass die Stiefel daran kleben. Gearbeitet wird kaum noch. Die Männer hocken im Schatten der Aufbauten und würfeln, und wenn ihr vorbeigeht, reden sie erst weiter, wenn ihr weg seid. Am Abend kommt der Bootsmann zu euch herüber, ein breiter Kerl mit einem Muschelamulett um den Hals, und drei andere laufen hinter ihm her. Er räuspert sich, schaut auf eure Flügel und wieder weg. „Kommt ihr mal? Die Männer sind unruhig. Es geht um euch.“
 - **Ablauf:** Die Seeleute glauben, jemand an Bord bringe Unglück, und Flügel sind für sie ein schlechtes Zeichen. Ein Bootsmann schlägt vor, „dem Meer etwas zu geben“: Erst ein Opfer an [Uk'otoa](../religion/Ukotoa.md) über Bord, später, wenn das nicht hilft, eine Person. Wege: den Aberglauben bedienen (Performance oder Religion 13 für ein überzeugendes Ritual), ein „Zeichen“ liefern, den Bootsmann bloßstellen (Insight 14: Er will das Schiff übernehmen). Wind lässt sich mit den Mitteln der Gruppe nicht machen (Stand 19.12.2026), Zeichen aber schon: *Minor Illusion* (Teclis, Liora, Nym), *Skywrite*° und *Pyrotechnics*° (Ryxxar), *Ceremony*° oder *Augury*° (Faith) für ein Ritual, das echt aussieht.
 - **Schnipsel:**
-  - Bootsmann: „Vier Tage Flaute. Vier! Und wann hat's angefangen? Genau, als die an Bord sind. Ich fahr seit dreißig Jahren, mir braucht keiner was erzählen.“
+  - *Stimmen:* Bootsmann: grob · Junger Matrose: unsicher · Kapitän: sachlich, genervt
+  - Bootsmann: „Vier Tage Flaute, und angefangen hat das, als die an Bord gekommen sind. Ich fahr seit dreißig Jahren, mir braucht keiner was erzählen.“
   - Junger Matrose: „Ich hab ja nix gegen euch. Echt nicht. Aber könnt ihr die Flügel nicht irgendwie … kann man die abdecken? Mit einem Tuch oder so?“
   - Kapitän, unentschlossen: „Hört zu, ich glaub den Quatsch auch nicht. Aber ich brauch die Männer, verdammt, ich kann das Schiff nicht allein segeln. Könnt ihr nicht irgendwas machen, damit die Ruhe geben?“
 - **Anknüpfung:**
@@ -54,9 +57,10 @@ Lucidian Ocean, Swavain Islands und die Route Richtung [Eiselcross](../orte/Eise
 - **Bild:** Ihr seid in den Laderaum hinuntergestiegen, weil ihr etwas aus eurem Gepäck braucht. Hier unten ist es stickig und fast dunkel, es riecht nach Teer, Mehl und nassem Tauwerk, und bei jeder Welle ächzt das Holz. Zwischen den Säcken an der Bordwand raschelt es. Eine Ratte vermutlich, davon gibt es genug. Nur trägt diese hier Stiefel: Aus einem der Mehlsäcke schauen zwei Füße heraus, und als euer Licht darauf fällt, werden sie ganz vorsichtig eingezogen. Eine Weile passiert nichts. Aus dem Sack kommt ein Niesen, und eine Mehlwolke steigt auf.
 - **Ablauf:** Ein Jugendlicher hat sich an Bord geschlichen. Er flieht vor einer Zwangsheirat, einer Schuld oder einem Kopfgeld, je nach Wahl. Der Kapitän würde ihn beim nächsten Hafen ausliefern oder über Bord werfen lassen. Die Gruppe kann ihn decken, freikaufen (Arbeit oder Gold) oder ausliefern. Wer ihn hilft, hat einen treuen, aber anstrengenden Begleiter bis zum nächsten Hafen.
 - **Schnipsel:**
-  - „Nicht schreien! Bitte! Ich hab nur einen Zwieback genommen. Zwei. Den Käse auch.“
+  - *Stimmen:* Passagierin: unsicher, redet zu schnell
+  - „Nicht schreien! Bitte! Ich hab nur ein bisschen Zwieback genommen, den bezahl ich auch!“
   - „Meine Eltern wollen, dass ich den alten Brandt heirate. Der hat keine Zähne mehr! Der ist fünfundsechzig! Ich spring lieber über Bord.“
-  - Später, dankbar: „Wenn ihr was braucht, sagt's mir, ja? Ich kann kochen. Also, Eier. Eier kann ich.“
+  - Später, dankbar: „Wenn ihr was braucht, sagt's mir, ja? Ich kann nicht viel, aber ich lern schnell.“
 - **Anknüpfung:**
   - **Hängt an:** Kein Faden, Stimmungsbegegnung. Taugt für eine ruhige Überfahrt und als Figur, die die Gruppe bis zum nächsten Hafen begleitet.
   - **Führt zu:** Je nach gewählter Flucht: eine Familie, ein Gläubiger oder ein Kopfgeldjäger im nächsten Hafen.

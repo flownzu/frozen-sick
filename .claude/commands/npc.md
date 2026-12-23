@@ -11,7 +11,7 @@ NPC: $ARGUMENTS
 
 **Dann sprich.** Zwei bis vier kurze Schnipsel statt eines Monologs, je nachdem, wie ich die Situation zuspitze, am Tisch direkt verwendbar.
 
-**Stimme.** Nur die im Dossier festgehaltene Sprechweise; gibt es im aktiven Session-Dokument einen NPC-Block mit Stimme, gilt der zusätzlich. Ist keine Stimme festgehalten, sag das und frag, wie ich die Figur anlege, statt eine zu erfinden.
+**Stimme.** Nur die im Dossier festgehaltene Sprechweise; gibt es im aktiven Session-Dokument einen NPC-Block mit Stimme, gilt der zusätzlich. Ist keine Stimme festgehalten, sag das und schlag zwei passende Muster aus `27-Sprechweisen.md` vor (Grundart, Stand und Beruf), statt selbst eines festzulegen. Ich wähle.
 
 **Grenzen.**
 

@@ -13,8 +13,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
 - **Bild:** Der Weg führt durch offenes Grasland, und der Wind drückt das Gras in langen Wellen nieder. Auf der Anhöhe über euch stehen Zentauren, sechs oder sieben, und wie lange sie euch schon zuschauen, kann keiner von euch sagen. Die Speere halten sie locker, mit der Spitze nach unten. Ein älterer mit grauen Flanken und Federn im Haar trabt den Hang herunter, bleibt zwanzig Schritte vor euch stehen und hebt die offene Hand. Er versucht es auf Sylvan. Als keine Antwort kommt, seufzt er und wechselt in ein holpriges Common. „Halt! Ihr seid auf unserem Gras. Das kostet was. Was habt ihr dabei?“
 - **Ablauf:** Kein Kampf, solange die Gruppe verhandelt. Der Clan verlangt Wegzoll für die Durchquerung seines Gebiets. Gold nimmt er, aber er schätzt eine gut erzählte Geschichte höher. Wer zahlt, darf am nächsten Tag weiterziehen. Performance oder Persuasion für die Geschichte: bis 11 der Clan will zusätzlich Gold oder Vorräte / 12–16 der Zoll gilt als bezahlt / 17+ der Clan bietet einen Lagerplatz oder einen Hinweis auf den Weg an. Wer Sylvan spricht, hat Advantage.
 - **Schnipsel:**
+  - *Stimmen:* Zentaur: sachlich, bis die Geschichte gefällt
   - „Ihr steht auf unserem Gras. Eure Karren machen Spuren, die sieht man noch in einem Jahr. Also, was gebt ihr dafür?“
-  - „Gold? Was sollen wir damit, das frisst ja nicht mal die Ziege. Erzählt was. Aber keine mit Göttern, davon hatten wir drei diese Woche.“
+  - „Gold? Was sollen wir damit, das frisst ja nicht mal die Ziege. Erzählt was. Aber keine mit Göttern.“
   - Nach einer guten Geschichte: „Ha! Und der ist da wirklich reingefallen? Die muss mein Bruder hören. Schlaft hier, morgen zeigt euch einer den Weg.“
 - **Skalierung:** Kampf nur, wenn die Gruppe angreift; dann Centaurs, Anzahl nach Gruppenstärke.
 - **Anknüpfung:**
@@ -31,10 +32,11 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Vermitteln: Persuasion 14 (Advantage, wer die Quote kennt). bis 11 das Dorf jagt Ressik vom Platz, er meldet Charis als „unzuverlässig“ / 12–16 Kompromiss: Charis liefert Vorräte statt Leute, zwei Freiwillige gehen trotzdem / 17+ Ressik nimmt nur, wer gehen will, und gibt dem Dorf eine schriftliche Zusicherung, dass es nicht als Feind geführt wird.
   - Am Abend bittet eine junge Drachenblütige die Gruppe heimlich, ihr den Weg nach Rosohna zu beschreiben, falls Korrash es verbietet.
 - **Schnipsel:**
+  - *Stimmen:* Ressik: unsicher, Beamter · Betta: aufbrausend · Korrash: knapp
   - Ressik: „Ich zwinge hier keinen. Es gibt Sold, es gibt Stiefel, und wer nicht will, der will eben nicht. Ich notier mir das nur. Für die Vollständigkeit.“
   - Betta Rübsam: „Und ich notier dir gleich was auf die Nase, Bürschchen! Das sind Kinder! Der Kleine da hinten kann noch nicht mal alleine den Ofen anmachen!“
   - Korrash, zur Gruppe: „Meine Enkelin will mitgehen. Ihr kommt doch aus der Richtung. Wie schlimm ist es? Sagt es mir so, wie es ist.“
-  - Ressik, wenn er die Gruppe als Leylas’ Leute erkennt: „Ihr seid das! Den Göttern sei Dank. Könnt Ihr mal mit der Frau reden? Ich soll zehn Leute bringen, und bisher habe ich einen, und der hinkt.“
+  - Ressik, wenn er die Gruppe als Leylas’ Leute erkennt: „Ihr seid das! Den Göttern sei Dank. Könnt Ihr mal mit der Frau reden? Ich soll zehn Leute bringen, und bisher habe ich einen.“
 - **Gruppe (Stand 19.12.2026):** Nym (Persuasion +7) und Liora (+6) vermitteln; Alia und Faith (Insight +7) lesen Ressik. Faith (Persuasion −2) und Ryxxar (0) sollten nicht die Wortführer sein.
 - **Anknüpfung:**
   - **Hängt an:** Der Krieg mit dem Empire aus Sicht der Grenzdörfer, die nicht zur [Dynasty](../fraktionen/Kryn-Dynasty.md) gehören.
@@ -51,10 +53,11 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Ghazra fragt die Gruppe, was sie tun soll: Sie traut der Dynasty nicht, und sie traut der Händlerin nicht. Persuasion 15, Ghazra vom Überfall abzubringen: bis 11 sie hört zu und sagt Ja zu Iscra / 12–16 sie wartet ab, Iscra zieht weiter zu den Dolorav / 17+ sie wirft Iscra vom Feuer und verlangt von der Gruppe, dass jemand in Rosohna von ihrem Weideland erfährt.
   - Angebot an [Ryxxar](../18-SC-Ryxxar.md), nicht erzwingen: Ghazra erfährt, dass er aus Broonbobah stammt und gehen musste. Bei Koshtask, sagt sie, sitzen viele, die aus den Hosts geworfen wurden. Er hätte hier einen Platz am Feuer.
 - **Schnipsel:**
+  - *Stimmen:* Ghazra: grob · Iscra: geschäftig
   - Ghazra: „Hinsetzen. Essen. Bis die Sonne da ist, tut euch keiner was. Wer sein Messer zieht, fliegt ins Moor, das gilt auch für meine Leute.“
   - Iscra, freundlich: „Eisen halt. Töpfe, Nägel, Klingen, was gebraucht wird. Ich frag doch keinen, ob er mit dem Messer Brot schneidet. Schaut mal, die hier ist hübsch.“
-  - Ghazra, über die Dynasty: „Die Dolorav haben sie gefragt, uns nicht. Jetzt stehen da Ziegen. Auf UNSERER Weide! Eine hab ich gegessen. Eigentlich vier.“
-  - Ghazra, zu Ryxxar: „Broonbobah? Und die haben dich rausgeworfen? Pah. Die haben auch meinen Onkel rausgeworfen, und der war ein Arschloch, aber ein guter Koch. Iss.“
+  - Ghazra, über die Dynasty: „Die Dolorav haben sie gefragt, uns nicht. Jetzt stehen da Ziegen. Auf UNSERER Weide! Ein paar hab ich schon gegessen.“
+  - Ghazra, zu Ryxxar: „Broonbobah? Und die haben dich rausgeworfen? Pah. Die haben auch meinen Onkel rausgeworfen. Iss.“
 - **Gruppe (Stand 19.12.2026):** Faith (Insight und Perception +7) und Alia (Reliable Talent) durchschauen Iscra am ehesten; Teclis (Religion +7) erkennt die Seide. Faith kann Iscra unter *Zone of Truth* setzen, das bricht aber das Gastrecht. Nym (Persuasion +7) spricht mit Ghazra.
 - **Anknüpfung:**
   - **Hängt an:** Die [Children of Malice](../fraktionen/Children-of-Malice.md) nutzen den Krieg und die Außenseiter von Xhorhas; der [Koshtask-Clan](../fraktionen/Koshtask-Clan.md) steht außerhalb der [Many Hosts](../fraktionen/Many-Hosts-of-Igrathad.md).
@@ -71,6 +74,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Insight 13 an Ashkarra: Sie benutzt ihren Bruder für ihre Rede, und sie hat Angst um ihn. Beides stimmt.
   - Ashkarra will einen Weg nach New Haxon oder jemanden, der dort fragen kann. Sie bietet dafür Unterkunft, eine Gondelfahrt ohne Fragen und ihr Wort im Rat.
 - **Schnipsel:**
+  - *Stimmen:* Ashkarra: vor der Menge aufbrausend, sonst förmlich
   - Ashkarra, zur Menge: „Mein Bruder hat jede Woche geschrieben! Dann jeden Monat! Seit dem Sommer kommt nichts mehr! Und bei wem ist es genauso? Hände hoch! Seht euch um!“
   - Ashkarra, zur Gruppe: „Ihr kommt aus dem Norden, Ihr kennt solche Magier vielleicht. In seinem letzten Brief stand, sie messen ihn jeden Tag. Wozu misst man einen Söldner?“
   - Ashkarra, wenn die Gruppe ausweicht: „Ihr wisst doch was. Ich frage Euch nicht als Rätin, die Kette habe ich in der Tasche, seht Ihr? Es geht um meinen Bruder.“
@@ -90,6 +94,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Heilen: Ryxxar mit Herbalism Kit und Alchemist’s Supplies (vier Stunden, Probe 15 mit Tool Expertise), oder Faith mit *Lesser Restoration*° gegen die Vergiftung. Danach braucht das Tier einen Tag, bevor es läuft.
   - Den Rat überzeugen, einen Tag zu warten: Persuasion 15 beim Ratsboten, der zurückkommt, um das Viertel zu holen. Wer das Tier geheilt hat, hat Advantage.
 - **Schnipsel:**
+  - *Stimmen:* Saska: grob · Fipp: aufbrausend, ratlos · Ratsbote: sachlich
   - Saska: „Mein Großvater ist hier oben geboren! Und meine Mutter, und ich, da vorne, wo jetzt der Hühnerstall ist! Der Rat kann mich mal!“
   - Fipp: „Fressen tut sie nicht, saufen auch nicht. Hinten kommt auch nichts, ich hab nachgeschaut. Ich mach sonst Hustensaft! Ich weiß doch nicht, was man einer Schildkröte gibt!“
   - Ratsbote: „Saska, ich hab das nicht beschlossen, ich soll's nur ausrichten. Morgen früh zieht die Stadt weiter. Macht es mir doch nicht so schwer.“
@@ -107,6 +112,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Investigation 13 an der Wand: bis 11 Reiter und Würmer / 12–16 die Reiter tragen keine Zeichen, der Wagen trägt eines, das der Dynasty / 17+ die Gestalt im Mantel trägt etwas auf der Brust, das der Riese besonders tief gemeißelt hat; was, legt der DM fest.
   - Grauhang erzählt nur, wenn man ihm etwas für die Wand gibt: eine Geschichte, die er meißeln kann, oder einen Traum. Performance oder Persuasion 14; wer ihm einen echten eigenen Traum erzählt, hat Advantage. bis 11 er meißelt weiter und schweigt / 12–16 er sagt, aus welcher Richtung die Reiter kamen und wann / 17+ er sagt, dass die Gestalt im Mantel zweimal kam und das zweite Mal Gold dabeihatte.
 - **Schnipsel:**
+  - *Stimmen:* Grauhang: knapp, sehr langsam
   - Grauhang, ohne aufzusehen: „Hmm. Sprecht leiser. Ich bin gerade an einer Nase.“
   - Grauhang: „Ihr seid nur geträumt, das ist nicht schlimm. Ich schlage euch trotzdem ein. Meine Schwester unten glaubt mir sonst wieder nicht, was hier alles herumläuft.“
   - Grauhang, wenn ihm die Geschichte gefällt: „Das ist gut. Das kommt neben die Würmer, da ist noch Platz. Wie viele Beine hatte es?“
@@ -126,6 +132,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem [Empire
   - Insight 15: bis 11 man kann ihn nicht lesen / 12–16 er hasst die Priester / 17+ er hat Angst, dass sie es schon wissen. Ob das Angebot ehrlich ist oder eine Falle der Priester, legt der DM fest; Faiths *Zone of Truth* klärt es.
   - Nimmt die Gruppe an, braucht sie einen Weg zu Leylas (*Sending* über Nyms Sending Stones, wenn das andere Ende in Rosohna liegt; sonst ein Bote).
 - **Schnipsel:**
+  - *Stimmen:* Kardoth: sachlich, müde
   - Kardoth: „Ich hab keine Leute dabei. Ihr könnt nachsehen, ich warte. Aber beeilt euch, um Mitternacht zählen sie die Betten.“
   - Kardoth: „Letzte Woche elf Tote. Für ein Dorf mit einer Mühle! Und die Priester sagen, die Göttin freut sich. Ich sitz seit drei Tagen an den Briefen für die Mütter und weiß nicht, was ich da reinschreiben soll.“
   - Kardoth, wenn man nach dem Zeichen fragt: „Das Netz? Hab ich vorhin abgekratzt, mit dem Löffel. Wenn die mich erwischen, brennen sie's mir neu ein, und dann weiß ich, wer geredet hat.“

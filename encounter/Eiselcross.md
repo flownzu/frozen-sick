@@ -15,6 +15,7 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Vorschlag, nicht gesetzt: Ein Mann aus Balenpost hat dem Stamm Salz und Messer versprochen, wenn sie melden, wo „Fremde mit Flügeln“ auftauchen. Aslaug hat noch nicht entschieden, ob sie das tut.
   - Gespräch, Persuasion: bis 11 die Nomaden tauschen, erzählen aber nichts; in der Nacht geht ein Schlitten nach Osten ab, Richtung Balenpost / 12–16 sie erzählen von Schiffen, Schlitten und Ketten / 17+ Aslaug erzählt auch von der Belohnung und bietet Eskil als Führer über Foren an.
 - **Schnipsel:**
+  - *Stimmen:* Aslaug: sachlich · Eskil: knapp · Tobbe: Kind, fragt ständig
   - Aslaug: „Setzt euch, rückt zusammen. Stiefel aus und die Füße nicht ans Feuer, sonst platzt euch die Haut. Tobbe, gib ihnen Brühe.“
   - Eskil, über die Ruinen: „Da gehen wir nicht hin. Mein Onkel ist hin, wegen Metall. Im Frühjahr stand er dann da am Rand und hat gewinkt. Ich wollte ja hin, aber Aslaug hat mich am Kragen gepackt.“
   - Tobbe, zu Faith oder Alia: „Wie weit kannst du fliegen? Bis zum Schiff von den Magiern? Bis übers Meer? Frierst du da oben nicht am Bauch?“
@@ -36,6 +37,7 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Vorschlag für Faith: Ewald erinnert sich an eine Tieflingspriesterin, die im Frühjahr in Graukiel war und mit allen am Tisch saß. Ob er Izzy meint, legt der DM fest.
   - Nach einigen Stunden kommt ein Suchtrupp aus Balenpost mit Hunden (siehe „Jagd auf das Subjekt mit Flügeln“ für Gegner); ihn zu verstecken verlangt Stealth oder Magie.
 - **Schnipsel:**
+  - *Stimmen:* Ewald: unsicher, Bauer, lässt Sätze unfertig
   - Ewald: „Bringt mich nicht zurück. Bitte. Ich kann arbeiten, ich kann graben, ich brauch auch nicht viel zu essen. Nur nicht zurück.“
   - Ewald, über die Arbeit: „Da steht immer einer mit einem Brett und schreibt. Wenn du hustest, schreibt er. Wenn der neben dir umfällt, schreibt er auch, und dann musst du weitergraben.“
   - Ewald, über die Überfahrt: „Begnadigt sind wir, haben sie gesagt. Ich hab gefragt, wofür denn. Ich hab doch bloß Rüben. Ich hatte Rüben.“
@@ -56,6 +58,7 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Was aus [The Buyer](../npcs/The-Buyer.md) geworden ist, legt der DM fest (Vorschläge: nach Uthodurn entkommen, in Syrinlya unter Zwang, verschwunden). Thora weiß nur, dass die Steinkiste seit der Übernahme nichts mehr nach Palebank geschickt hat.
   - Persuasion oder ein Tausch: bis 11 Thora erzählt nur, was jeder sehen kann / 12–16 sie zeigt ihre Liste: Wachwechsel, Zahl der Gefangenen, Ankunft der Schiffe / 17+ sie zeichnet einen Lageplan und sagt, wo die Zwerge aus Syrinlya schlafen.
 - **Schnipsel:**
+  - *Stimmen:* Thora: trocken, Zwergin, duzt
   - Thora: „Hundertzwölf Schlitten seit dem Erntefest. Ich lieg hier auf dem Bauch und mach Striche, mir ist schon alles eingefroren, was einfrieren kann. Aber wenn ich ‚viele‘ schreibe, lachen die mich in Uthodurn aus.“
   - Thora, über die Gesandten: „Briefe schreiben sie. Mit Siegel und Schleife. Und derweil karren die da unten alles weg. Und ich darf hier noch zwei Wochen liegen.“
   - Thora, zu Alia: „Du warst das mit den Phiolen? Über die Mauer? Mein Neffe wohnt in Palebank, der Hundskerl lebt noch. Hier, trink. Ist noch halb warm.“
@@ -77,9 +80,10 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Die Gruppe kommt als Leylas’ Leute; Ilyrra hat sie von Rosohna aus geschickt. Insight auf Tyrsa: bis 11 sie wirkt einfach müde / 12–16 sie verschweigt etwas über das Lager / 17+ sie hat Angst, dass die Assembly ihr Lager längst kennt und nur wartet.
   - Tyrsa bittet: eine Nachricht nach Rosohna, Vorräte, oder die Expedition aus dem Eis holen.
 - **Schnipsel:**
+  - *Stimmen:* Kolm: grob · Tyrsa: förmlich · Wezzle: aufbrausend
   - Kolm: „Wer schickt euch? Den Namen, und zwar den von eurem Offizier. Mit ‚die Königin‘ brauchst du mir nicht kommen, das hat der letzte Händler auch gesagt.“
-  - Tyrsa: „Ein Sending haben wir bekommen, eins! Krieg, bleibt, keine Schiffe. Ich hab es mir aufgeschrieben, weil ich dachte, ich hätte etwas überhört. Wie lange geht das denn noch?“
-  - Tyrsa, über das verlassene Lager: „Die Kocher waren noch an. Da stand Suppe drauf. Wir haben gerufen, eine Stunde lang. Ich gebe es ungern zu, aber wir haben die Suppe dann gegessen.“
+  - Tyrsa: „Wir haben ein einziges Sending bekommen: Krieg, bleibt, keine Schiffe. Ich hab es mir aufgeschrieben, weil ich dachte, ich hätte etwas überhört. Wie lange geht das denn noch?“
+  - Tyrsa, über das verlassene Lager: „Die Kocher waren noch an. Da stand Suppe drauf. Wir haben gerufen, eine Stunde lang. Es hat niemand geantwortet.“
   - Wezzle, zu Ryxxar: „Du! Sag denen mal, dass Zwieback kein Essen ist! Seit neun Tagen Zwieback! Auf mich hört ja keiner. Hast du Wurst?“
 - **Gruppe (Stand 19.12.2026):** Nym kann über die Sending Stones keine Verbindung nach Rosohna herstellen, nur zum Gegenstück seines Steins. Teclis (Arcana +10) ist Tyrsas Gesprächspartner in Fachfragen; Nym (Persuasion +7) als Drow-Halbelf ihr nächster Landsmann.
 - **Anknüpfung:**
@@ -97,10 +101,11 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
   - Mathildes Abschriften sind aeorische Edikte gegen den Götterdienst (History oder Arcana 13). Mit VESTRIS haben sie nichts zu tun.
   - Ihre Bitte: die Abschriften aus dem Eis bringen, bevor die Assembly sie holt. Wohin, wenn nicht nach Rexxentrum, weiß sie nicht.
 - **Schnipsel:**
-  - Mathilde: „‚Zur Sicherung‘, schreiben sie. Ich habe jede Scherbe einzeln in Wolle gewickelt! In meine eigene Wolle, ich habe seither keine Handschuhe mehr! Was wollen die denn da noch sichern?“
+  - *Stimmen:* Mathilde: aufbrausend, Gelehrte · Gregor: unsicher, Soldat
+  - Mathilde: „‚Zur Sicherung‘, schreiben sie. Ich habe jede Scherbe einzeln in Wolle gewickelt und beschriftet! Was wollen die denn da noch sichern?“
   - Gregor: „Ich soll auf die Archivarin aufpassen. Steht so im Befehl. Wenn da jetzt welche von der Assembly kommen, dann … ja, keine Ahnung. Das steht da nicht.“
   - Mathilde, wenn Teclis von der Lage der Cobalt Soul erzählt: „Wie, Verräter? Wer sagt das? Aber doch nicht Zadash. Geht es Desaund gut? Ich … entschuldigt, ich muss mich mal setzen.“
-  - Gregor, über den Krieg: „Mein Bruder liegt bei Ashguard, wenn er noch liegt. Und ich steh hier und pass auf Töpfe auf. Sagt der Archivarin nicht, dass ich Töpfe gesagt hab.“
+  - Gregor, über den Krieg: „Mein Bruder liegt bei Ashguard, wenn er noch liegt. Und ich steh hier und bewach Scherben.“
 - **Gruppe (Stand 19.12.2026):** Teclis ist Cobalt Scholar und hat einen Kontakt zu [Desaund](../npcs/Desaund.md); er ist der naheliegende Gesprächspartner, das ist ein Angebot. Persuasion bei Gregor übernehmen Nym oder Liora; mit Hat of Disguise kann Faith ihre Flügel verbergen.
 - **Anknüpfung:**
   - **Hängt an:** Die [Cobalt Soul](../fraktionen/Cobalt-Soul.md) unter Druck ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md), Politischer Weltzustand); der Krieg zieht Soldaten aus dem Eis ab, und die [Assembly](../fraktionen/Cerberus-Assembly.md) übernimmt die Funde anderer.

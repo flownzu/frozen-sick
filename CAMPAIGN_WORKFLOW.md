@@ -102,6 +102,7 @@ Die Commands müssen nicht benutzt werden. Derselbe Ablauf funktioniert auch, we
 - Geschichtsdossiers unter [`geschichte/`](geschichte/), eine Datei pro Zeitalter oder Schlüsselthema; Übersicht in [`24-Geschichte.md`](24-Geschichte.md)
 - Artefaktdossiers unter [`artefakte/`](artefakte/); Übersicht in [`25-Artefakte.md`](25-Artefakte.md)
 - Namenslisten für improvisierte NPCs unter [`namen/`](namen/), eine Datei pro Kultur; Übersicht in [`26-Namen.md`](26-Namen.md). Werkzeug, kein Kanon.
+- Baukasten für NPC-Stimmen: [`27-Sprechweisen.md`](27-Sprechweisen.md). Werkzeug, kein Kanon.
 - Encounter-Sammlung [`encounter/`](encounter/README.md): Begegnungen ohne festen Termin, eine Datei je Region, nach Typ (sozial, physisch), ohne feste Spielwerte. Alles darin ist `IDEA`; Werkzeug, kein Kanon.
 
 Die Übersichten `20`–`26` sind reine Navigation. Sie listen die Dateien ihres Ordners und tragen selbst keine fachliche Wahrheit.
@@ -152,7 +153,7 @@ Außerhalb einer Planungssession wird nicht bei jeder Anfrage der volle Bootstra
 | Aufgabe | Mindestens laden |
 |---|---|
 | Frage, Brainstorming, Ideen ohne Persistenz | was die Frage berührt; `00` sobald der aktuelle Stand eine Rolle spielt |
-| Kreativer Text (Szenen, Vorlesetext, NPC-Stimmen) | `CAMPAIGN_MEMORY.md` + zuständige Fachquelle |
+| Kreativer Text (Szenen, Vorlesetext, NPC-Stimmen) | `CAMPAIGN_MEMORY.md` + zuständige Fachquelle; für neue NPCs `27-Sprechweisen.md` |
 | Idee ablegen oder suchen (`/idee`, `/ideen`) | Abschnitt 16; zuständige Dossiers nur für Bezüge und Voraussetzungen |
 | Schreiben in eine Datei der Wissensbasis | zuständigen Workflow-Abschnitt (Commit: 8, Session-Commit: 9, Build: 7, `CURRENT_WORK`: 5), Abschnitt 4 und Zielrouting |
 | Planung, Session-Prep | voller Bootstrap wie oben |
@@ -182,6 +183,7 @@ Die Kurzregeln in `CLAUDE.md` gelten immer, auch ohne Lektüre dieses Dokuments.
 | Was ist über die Weltgeschichte vor dem Divergenzpunkt wahr? | Dossier unter `geschichte/` (gespielte Ereignisse: `02`) |
 | Was ist über ein bedeutendes Artefakt wahr? | Dossier unter `artefakte/` (SC-eigene Gegenstände: SC-Dossier) |
 | Welche Namen passen für einen improvisierten NPC einer Kultur? | Liste unter `namen/` (Werkzeug, kein Kanon) |
+| Wie redet ein neuer NPC ohne festgehaltene Stimme? | `27-Sprechweisen.md` (Werkzeug, kein Kanon) |
 | Welche Begegnungen ohne Termin passen in eine Region? | `encounter/` (Werkzeug, kein Kanon) |
 | Welche Spielwerte hat ein SC (Stats, Zauber, Inventar, HP)? | Foundry-Actor, live abgerufen über `foundry-mcp` (`README.md`, „Spielwerte der SC“) |
 | Was brauche ich für den heutigen Spielabend? | aktuelles Dokument unter `sessions/` |

@@ -18,8 +18,9 @@ Stand im HEAD: Es ist Herbst und Erntezeit, seit dem 3. Fessuran herrscht Krieg 
   - Geld gibt ihm einen Grund zu schweigen und der Familie einen Grund aufzufallen: Wer im Ort plötzlich Münzen hat, wird gefragt, woher. Intimidation wirkt bis zum nächsten Tag; danach redet er aus Angst schneller.
   - Der Mann mit dem Pendel ist ein Gelehrter der [Assembly](../fraktionen/Cerberus-Assembly.md), ein Herr von Aldenmark, der den Hang vermisst. Ob er den Ausgang schon gefunden hat, legt der DM fest (siehe „Aus dem Stollen“ und „Zeichen am Ausgang“).
 - **Schnipsel:**
+  - *Stimmen:* Jockel: Kind, plaudernd · Dornacker: amtlich, droht freundlich
   - Jockel: „Der eine hatte was um den Hals, so ein Eisending. Wie bei unserm Hund. War der gefangen? Habt ihr den gefangen?“
-  - Jockel: „Die zahlen zwanzig Gold, wenn einer was gesehen hat. Zwanzig! Vater sagt, davon könnten wir zwei Kühe kaufen. Ich hab ihm aber nix gesagt. Bis jetzt.“
+  - Jockel: „Die zahlen zwanzig Gold, wenn einer was gesehen hat. Vater sagt, davon könnten wir zwei Kühe kaufen. Ich hab ihm aber nix gesagt.“
   - Jockel, zu Faith oder Alia: „Der Veit sagt, die Kryn haben Hörner. Du hast ja auch, also … bist du eine? Du kannst's mir ruhig sagen.“
   - Dornacker, zu den Bauern am Brunnen: „Hat jemand etwas gesehen? Lichter, Fremde, irgendwas? Wer jetzt noch was meldet, kriegt keinen Ärger, versprochen. Aber wenn ich's nächste Woche von wem anders höre, dann schon.“
 - **Gruppe (Stand 19.12.2026):** Faith und Alia sind geflügelte Tieflinge, also genau das, woran Jockel sich erinnert; Faiths Hat of Disguise hilft nur, wenn sie ihn vor der Begegnung schon aufgesetzt hat. Die Stimmen für das Gespräch sind Liora (Persuasion +6) und Nym (+7). Ryxxar als Goblin bestätigt für Jockel das Bild vom Kryn-Verbündeten. Alia und Faith sehen über Insight (+7) sofort, dass er noch nichts gesagt hat.
@@ -38,8 +39,9 @@ Stand im HEAD: Es ist Herbst und Erntezeit, seit dem 3. Fessuran herrscht Krieg 
   - Der junge Grützmacher, Sohn der Konkurrenz, kommt „wegen geliehener Fässer“ vorbei und sieht einen Goblin in der Brauerei. Goblins gelten im Empire als Verbündete der Kryn ([Many Hosts of Igrathad](../fraktionen/Many-Hosts-of-Igrathad.md)). Meldet er es, verliert Adelheid die Zuteilung und bekommt Besuch von der Crownsguard. Wege: ihn täuschen (Deception 14, Ryxxar sei ein Kesselflicker aus [Hupperdook](../orte/Hupperdook.md)), einschüchtern (Intimidation 13, hält bis zum Morgen), oder ihm zeigen, dass auch die Grützmachers in diesem Herbst Gerste am Quartiermeister vorbei verkauft haben (Investigation 15 im Lieferbuch am Wagen).
   - Was Adelheid bieten kann: Ihre Fasswagen fahren mit Passierschein der Armee über die Amber Road nach [Zadash](../orte/Zadash.md). Zwei Leute passen zwischen die Fässer, durch die nächste Kontrolle ([`Empire.md`](Empire.md), „Kontrolle an der Amber Road“).
 - **Schnipsel:**
+  - *Stimmen:* Adelheid: aufbrausend · Grützmacher: ausweichend, stichelt
   - Adelheid: „Vierzig Fässer! Bis zum Ende der Woche! Saufen die da vorne eigentlich nur? Und das mit dem Kessel hier, schaut euch das an!“
-  - Adelheid, wenn sie Ryxxar erkennt: „Dich kenn ich doch! Du hast mir den Kessel geflickt, mit dem komischen Kitt! Der hat bis gestern gehalten, Junge. Bis gestern! Komm her, zeig mir, wie du das gemacht hast.“
+  - Adelheid, wenn sie Ryxxar erkennt: „Dich kenn ich doch! Du hast mir den Kessel geflickt, mit dem komischen Kitt! Der hat bis gestern gehalten, Junge! Komm her, zeig mir, wie du das gemacht hast.“
   - Adelheid, über ihren Mann: „Das Essen sei gut, schreibt er. Der Mann mäkelt an jeder Suppe herum, dreißig Jahre schon. Da stimmt doch was nicht.“
   - Grützmacher: „Ein Goblin in der Braustube, Adelheid? Im Ernst? Na, wenn das mal nicht die Wache interessiert. Ich sag ja nur.“
 - **Gruppe (Stand 19.12.2026):** Ryxxar hat Tool Expertise mit Tinker's Tools. Gegenüber Grützmacher ist Nym (Deception +7, Intimidation +7) die bessere Stimme als Ryxxar (Deception +3). Ryxxar kann sich mit *Disguise Self*° oder *Alter Self*° tarnen, wenn er es vorbereitet hat; Teclis und Nym haben *Minor Illusion* für ein Versteck hinter Fässern.
@@ -58,6 +60,7 @@ Stand im HEAD: Es ist Herbst und Erntezeit, seit dem 3. Fessuran herrscht Krieg 
   - Nachts verlassen Maultiere mit Weinschläuchen Hannerls Keller Richtung Berge. Perception 14 (Alias passive Perception reicht): Hannerl verkauft über das [Myriad](../fraktionen/Myriad.md) an der Krone vorbei. Bastl, der Mann mit den Maultieren, gehört zu dessen Zelle in [Deastok](../orte/Deastok.md). Was zurückkommt, legt der DM fest; Vorschläge: Salz, Arznei, Briefe von Leuten, die an die Küste geflohen sind.
   - Die Gruppe kann wegsehen, mitgehen oder es melden. Mitgehen führt über den Schmugglerpfad, siehe „Der Pass über die Cyrios“.
 - **Schnipsel:**
+  - *Stimmen:* Hannerl: grob, gibt Anweisungen · Bastl: ausweichend · Lesehelfer: plaudernd
   - Hannerl: „Schneiden, nicht reißen! Den Stiel dranlassen! Und die angefressenen in den anderen Korb. Nein, den anderen! Passt auf die Wespen auf.“
   - Hannerl: „Der alte König hat jeden Herbst zehn Kisten bestellt, und bezahlt hat er auch anständig. Und jetzt schicken sie mir so ein Bürschlein mit einer Liste, das zahlt mir einen Preis, dafür krieg ich nicht mal die Flaschen.“
   - Bastl, wenn er die Gruppe am Keller ertappt: „Wo wollt ihr denn hin? Das ist … Wein ist das. Wein runter, Salz rauf. Die Hannerl weiß Bescheid. Und ihr wisst jetzt nix, gell?“
@@ -78,10 +81,11 @@ Stand im HEAD: Es ist Herbst und Erntezeit, seit dem 3. Fessuran herrscht Krieg 
   - Das Buch stehlen: Sleight of Hand 15, oder Ablenkung und Stealth. Das Myriad merkt es und weiß dann, wer es war.
   - Zahlen: Die Summe legt der DM fest; Vorschlag 150 gp. Das Myriad nimmt Geld und stellt keine Fragen.
 - **Schnipsel:**
-  - Kurbelwick: „Frau Krautwiese, ich habe Euch schon zweimal Aufschub gegeben. Zweimal! Schaut, hier steht es, hier ist Eure Unterschrift. Was soll ich denn meinen Leuten sagen?“
+  - *Stimmen:* Kurbelwick: umständlich · Trudi: aufbrausend · Brunhild: sachlich
+  - Kurbelwick: „Frau Krautwiese, ich habe Euch schon zweimal Aufschub gegeben. Schaut, hier steht es, hier ist Eure Unterschrift. Was soll ich denn meinen Leuten sagen?“
   - Trudi: „Das Saatgut hab ich bei dem gekauft, und die Ernte hat die Krone mitgenommen, alles, bis auf den Kohl. Womit soll ich den denn bezahlen? Mit Kohl?“
   - Brunhild: „Früher sind die Leute zu uns gekommen, wenn was war. Jetzt wechseln sie die Straßenseite. Haben ja recht. Das Siegel da am Schild, das hab ich selber angeschraubt.“
-  - Kurbelwick, wenn man ihm droht: „Bitte nicht ins Gesicht, ich trage eine Brille! Und es nützt Euch auch nichts, die Abschrift liegt woanders. Es gibt immer eine Abschrift, da bin ich eigen.“
+  - Kurbelwick, wenn man ihm droht: „Bitte nicht ins Gesicht, ich trage eine Brille! Und es nützt Euch auch nichts, die Abschrift liegt woanders.“
 - **Gruppe (Stand 19.12.2026):** Liora (Investigation +6, Hintergrund Scribe) und Teclis (+7) lesen das Buch. Alia hat Stealth +10, aber Sleight of Hand nur +4. Faith kann Kurbelwick unter *Zone of Truth* befragen; er weicht aus, statt zu lügen, und kennt die Regeln.
 - **Anknüpfung:**
   - **Hängt an:** Die Ernte, die die Krone zum Festpreis einzieht, treibt Höfe in die Schulden der [Myriad](../fraktionen/Myriad.md)-Zelle in [Deastok](../orte/Deastok.md).
@@ -98,6 +102,7 @@ Stand im HEAD: Es ist Herbst und Erntezeit, seit dem 3. Fessuran herrscht Krieg 
   - Die Hütte: Die Pächter wissen nichts und sind freundlich, solange niemand Fragen stellt. Mit Erlaubnis oder heimlich, Investigation 15: die lose Diele, unter der Liora lag, ist noch lose; darunter Kratzspuren in Kinderhöhe. Mehr nur, wenn der DM es will.
   - Reitet ein Aufseher vorbei, verstummt Margarethe mitten im Satz.
 - **Schnipsel:**
+  - *Stimmen:* Margarethe: herzlich, wird bei der Wache leise
   - Margarethe: „Du bist die Kleine von den Gelehrten. Ja, freilich bist du das. Du hast mir immer die Stachelbeeren weggegessen. Kind, wir haben gedacht, die haben dich auch.“
   - Margarethe: „Fortgezogen, hat die Wache gesagt. In der Nacht! Und die Hühner standen noch da und haben geschrien, die hatte keiner gefüttert. Ich hab sie dann genommen. Ich hoffe, das war recht.“
   - Margarethe, leise: „Wir sollten da nicht drüber reden, haben sie gesagt. Ich hab's nicht mal meiner Schwester erzählt.“
@@ -118,6 +123,7 @@ Stand im HEAD: Es ist Herbst und Erntezeit, seit dem 3. Fessuran herrscht Krieg 
   - Wer die Passagiere sind, legt der DM fest. Ingrun weiß es nicht und will es nicht wissen.
   - Ihr Bruder fuhr mit der Expedition nach Frostbogen, die spurlos verschwand ([Eiselcross](../orte/Eiselcross.md)). Die Assembly schickt trotzdem weiter.
 - **Schnipsel:**
+  - *Stimmen:* Ingrun: grob · Fischer: sachlich
   - Ingrun: „Für den Krieg brauchen sie sie, haben sie gesagt. Den Eisbrecher! Wo ist denn an der Front Eis, frag ich euch? Nach Norden fahren sie mit ihr, jeder Trottel am Kai hat's gesehen.“
   - Ingrun: „Kisten, die nicht gestapelt werden dürfen. Und Leute unter Deck, die nicht raufdürfen, nicht mal zum Pinkeln. Neunzehn Jahre fahr ich, so was hab ich noch nie geladen. Gibst du noch einen aus?“
   - Ingrun, über ihren Bruder: „Der Jorn ist mit nach Frostbogen, mit der Expedition. Ist keiner von zurückgekommen, kein einziger. Mutter deckt sonntags immer noch für ihn mit.“
@@ -256,6 +262,7 @@ Stand im HEAD: Es ist Herbst und Erntezeit, seit dem 3. Fessuran herrscht Krieg 
   - **Was die Gruppe vorfindet (1d6):** 1 die Verschwörer bei der Planung; 2 einen Stoßtrupp der Dynasty, der mit Hilfe der Verschwörer von hinten kommen will; 3 die Hauptfrau, die die Gruppe bittet, die Verwundeten in die nächste Stadt zu bringen, für 3d10 × 10 Gold aus der Regimentskasse (auf dem Weg ein Hinterhalt); 4 einen Angriff von allen Seiten, und die Hauptfrau drückt einem SC ein Päckchen in die Hand, das „nicht in ihre Hände fallen darf“; 5 eine Kryn-Wurfmaschine auf dem Nachbarhügel (Reichweite 200/400 Fuß, 3d6 bludgeoning im Umkreis, Dexterity Save halbiert); 6 einen Angriff, den die Verschwörer nutzen, um zu verschwinden.
   - **Das Dilemma:** Die Gruppe arbeitet für Leylas. Wer den Leuten hier hilft, kämpft gegen die Dynasty. Ein dritter Weg ist eine Übergabe. Wer mit den Kryn verhandelt (Persuasion 15 mit Leylas' Siegel, 20 ohne), kann vierzig Leben als Gefangene retten. Rauchfuß nimmt das nur an, wenn ihre Leute es wollen, und ihre Leute wollen es.
 - **Schnipsel:**
+  - *Stimmen:* Rauchfuß: knapp · Pfeilschifter: ausweichend, deutet nur an · Verwundeter: unsicher
   - Rauchfuß: „Halten, steht in dem Befehl. Bis wann, steht da nicht. Ich hab zurückgefragt, zweimal. Kommt nichts. Habt ihr zufällig Verbandszeug?“
   - Pfeilschifter, leise am Feuer: „Die Rauchfuß geht hier nicht weg, das könnt ihr vergessen. Aber ich hab da drüben Burschen liegen, die sind achtzehn. Versteht ihr, was ich sagen will?“
   - Ein Verwundeter, zu Nym: „Du bist doch einer von denen. Kannst du mit denen reden? Sag ihnen, wir gehen. Wir gehen einfach heim, ja? Sagst du ihnen das?“

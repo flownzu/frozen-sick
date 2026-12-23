@@ -17,10 +17,11 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg zwischen [Empir
   - Insight 12 bei Ackermann: Er weiß nicht, wofür gesucht wird, und will es nicht wissen. Er zahlt aus, was geliefert wird, und bekommt dafür einen Anteil.
   - Die Hauptfrau der Söldner (Drachenblütige aus dem früheren [Draconia](../orte/Draconia.md); Name legt der DM fest, es gibt keine Namensliste für Drachenblütige) erzählt, wenn man ihr ein Getränk ausgibt: Seit Kriegsbeginn ist die Hälfte der imperialen Garnison an die Front abgezogen worden. Die Expeditionen laufen trotzdem weiter, die Assembly zahlt jetzt das Doppelte. Ihr Trupp hat am Vortag zwei Leute in einer Schwerkraftsenke verloren (siehe „Die Senke, in der Wagen schweben“).
 - **Schnipsel:**
+  - *Stimmen:* Ackermann: amtlich · Hauptfrau: sachlich
   - Ackermann: „Name, Herkunft, Volk. Und bitte den richtigen Namen, ja? Ich hab hier eine Kiste mit Sachen, die ich keinem mehr zustellen kann. Und wen soll ich benachrichtigen, falls was ist?“
-  - Ackermann, auf die Frage, was gesucht wird: „Es soll summen. Mehr steht da auch nicht. Neulich hat mir einer einen Bienenstock gebracht. Den hab ich nicht bezahlt.“
+  - Ackermann, auf die Frage, was gesucht wird: „Es soll summen, mehr steht im Auftrag nicht. Bringt her, was Ihr findet, ich lasse es dann prüfen.“
   - Hauptfrau: „Doppelter Sold, klar. Gestern hab ich zwei Leute verloren, in so einer Senke. Die sind einfach nach oben weg. Überlegt euch das, bevor ihr da unterschreibt.“
-  - Hauptfrau, über die Garnison: „Die halbe Garnison ist weg, an die Front, über Nacht. Haben nicht mal die Küche sauber gemacht. Jetzt stehen halt wir auf der Mauer. Wer uns nächsten Monat bezahlt, weiß ich nicht.“
+  - Hauptfrau, über die Garnison: „Die halbe Garnison ist weg, an die Front, über Nacht. Jetzt stehen halt wir auf der Mauer. Wer uns nächsten Monat bezahlt, weiß ich nicht.“
 - **Gruppe (Stand 19.12.2026):** Liora (Investigation +6, früher Schreiberin in den Halls) und Teclis (+7) lesen das Formular am besten. Liora sollte sich nicht unter eigenem Namen eintragen; Nym (Deception +7) ist die Stimme für falsche Namen. Faith verbirgt ihre Flügel mit dem Hat of Disguise, bevor sie das Kontor betritt; Alia hat diese Möglichkeit nicht.
 - **Anknüpfung:**
   - **Hängt an:** Front „VESTRIS / Cerberus Assembly“, Druck „Beschleunigung anderer Projektstränge“ ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md)), und der Kryn-Beacon von 136 PD (Soft Canon, [Luxon Beacons](../artefakte/Luxon-Beacons.md)).
@@ -37,7 +38,8 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg zwischen [Empir
   - Religion oder Arcana 14: bis 11 keine Einordnung / 12–16 Hollow Ones sind lebendig, nicht untot; [Faith](../14-SC-Faith.md)s Destroy Undead würde bei ihr nichts bewirken / 17+ Hollow Ones entstehen durch die wilde Magie Blightshores; nichts spricht dafür, dass dasselbe außerhalb des Blights geschieht. Was mit Nym geschah, lag auf See und in [Eiselcross](../orte/Eiselcross.md), nicht hier.
   - Sie bittet um nichts. Wer ihr etwas Gutes tun will: Sie hat seit elf Jahren keinen Brief an ihre Schwester in Trostenwald geschrieben, weil sie nicht weiß, was sie hineinschreiben soll.
 - **Schnipsel:**
-  - Roswitha: „Du trittst so vorsichtig auf. Hab ich auch gemacht, das ganze erste Jahr, als ob der Boden nachgibt. Gibt er nicht. Also, hier schon manchmal, aber das liegt am Blight.“
+  - *Stimmen:* Roswitha: herzlich, langsam
+  - Roswitha: „Du trittst so vorsichtig auf. Hab ich auch gemacht, das ganze erste Jahr, als ob der Boden nachgibt. Das legt sich mit der Zeit.“
   - Roswitha, wenn Nym nachfragt: „Ich bin im Winter gestorben, und seitdem frier ich nicht mehr. Kein bisschen. Und du? Bei dir ist doch auch irgendwas anders als vorher.“
   - Roswitha, über das Träumen: „Von meiner Mutter hab ich früher geträumt, wie sie Pflaumen einkocht. Jetzt leg ich mich hin, und dann ist halt Morgen. Pflaumen schmeck ich auch nicht mehr. Nur Salz noch, ein bisschen.“
   - Roswitha, wenn Faith sie mustert: „Du guckst wie der Priester damals. Der wollte mich gleich wieder eingraben. Hast du das auch vor? Dann sag's bitte, bevor ich mir noch was bestelle.“
@@ -57,6 +59,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg zwischen [Empir
   - Kaspars jüngere Schwester Klara soll am nächsten Neumond „dem Herrn versprochen“ werden; was das bedeutet, weiß Kaspar selbst nicht genau. Klara will weg, traut sich aber nicht, es zu sagen. Insight 12 bei ihr zeigt es. Klara herausholen: Persuasion 14 bei ihr (sie hat Angst vor Lothar und vor dem Blight), dann Stealth 13 aus dem Keller oder ein offener Streit mit Lothar, dessen Leibwache aus zwei bezahlten Söldnern besteht.
   - Spielt Faith den Herold, um an Lothar heranzukommen, spricht sich das in New Haxon herum; eine geflügelte Tieflingin ist dann Stadtgespräch, und das Kontor der Assembly hört mit.
 - **Schnipsel:**
+  - *Stimmen:* Kaspar: aufbrausend vor Begeisterung · Lothar: großspurig · Klara: knapp, leise
   - Kaspar, kniend: „Ihr seid gekommen! Er hat's gesagt! Alle haben gelacht, die Klara auch, aber ich hab's gewusst! Darf ich … darf ich mal anfassen?“
   - Lothar, das Glas erhebend: „Freunde! Man hat uns die Titel genommen, die Häuser und in meinem Fall einen ganz ausgezeichneten Weinkeller. Und nun seht, wer da heute Abend an unserem Tisch sitzt! Auf unsere Botin!“
   - Lothar, unter vier Augen, wenn Faith ihn durchschaut: „Schön, Ihr seid also nicht so leicht zu beeindrucken. Hört zu: Die Leute kommen hierher und haben nichts. Bei mir kriegen sie Suppe und jemanden, der ihnen zuhört. Muss das denn auch noch wahr sein?“
@@ -77,6 +80,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg zwischen [Empir
   - Der Werber: Insight 13 zeigt, dass er nervös ist und auf eine Zahl kommen muss. Seine Liste (Investigation 12, Sleight of Hand 14 zum Stehlen) führt Namen, Alter, Volk und eine Spalte „Auffälligkeiten“.
   - Die Gruppe arbeitet für [Leylas](../npcs/Leylas-Kryn.md). Taruk fürchtet, dass sie ihn meldet; Bertold fürchtet dasselbe vom Empire. Was die Gruppe über die Deserteure weitergibt, entscheidet über deren Leben.
 - **Schnipsel:**
+  - *Stimmen:* Taruk: herzlich · Bertold: sachlich · Werber: geschäftig
   - Taruk: „Welche Seite, das fragt hier keiner. Der da war beim Empire, ich bei den anderen, und jetzt streiten wir, wer das Wasser holt. Setzt euch, der Topf ist voll.“
   - Bertold: „Drei Dörfer hab ich brennen sehen. Bei zweien war ich dabei. Eins davon war eins von unseren, da hatte sich einer in der Karte vertan.“
   - Taruk, über die Verschwundenen: „Weitergezogen, sagt der Werber, mit einem Haufen Gold. Der Merrik hat aber seine Stiefel dagelassen. Wer zieht denn ohne Stiefel weiter?“
@@ -97,7 +101,8 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg zwischen [Empir
   - Ein zweiter Käufer bietet mit: ein Mann in gutem Reisemantel, der die Laterne nicht will, nur den Fundort. Insight 14: Er arbeitet für das Kontor in New Haxon. Wer den Fundort zuerst bekommt, legt die Reihenfolge fest, in der die Gruppe und die Assembly dort ankommen.
   - Preis: hoch. Persuasion 15 senkt ihn um ein Drittel; Ryxxar kann mit Tränken oder Alchemist's Fire bezahlen, Mokra nimmt alles, was sich weiterverkaufen lässt.
 - **Schnipsel:**
-  - Mokra: „Kryn-Arbeit, ganz alt, und das Glas ist noch ganz! Leuchten tut sie nicht. Dafür geh ich mit dem Preis runter. Ein bisschen.“
+  - *Stimmen:* Mokra: geschäftig · Käufer: förmlich
+  - Mokra: „Kryn-Arbeit, ganz alt, und das Glas ist noch ganz! Leuchten tut sie nicht. Dafür geh ich mit dem Preis ein bisschen runter.“
   - Mokra, zum zweiten Käufer: „Wo der Junge die herhat? Das kostet noch mal extra, Schatz. Ich muss auch leben.“
   - Käufer, zur Gruppe: „Ihr sammelt nicht, oder? Ihr habt noch nicht einmal gefragt, was sie kostet. Darf man erfahren, wofür Ihr sie braucht?“
 - **Gruppe (Stand 19.12.2026):** Nym ist mit dem Luxon aufgewachsen und erkennt die Laterne ohne Probe. Liora (History +6) und Teclis (+7) datieren sie. Für Leylas oder die Gläubigen in Rosohna ist das Stück etwas wert, für den Hof vielleicht mehr als Gold.

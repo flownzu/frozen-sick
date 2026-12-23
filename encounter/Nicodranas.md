@@ -11,6 +11,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
 - **Bild:** Auf dem Kai geht es heute nur schrittweise voran. Träger mit Säcken auf den Schultern stauen sich, Händler schimpfen, irgendwo blökt ein Schaf. Weiter vorn seht ihr, woran es liegt: Quer über den Weg ist ein Seil gespannt, und dahinter stehen drei Wachen in gestärkten blauen Uniformen mit Hellebarden. Daneben sitzt ein Schreiber an einem Klapptisch. Vor euch muss eine Fischersfrau ihren ganzen Korb ausleeren, Stück für Stück, und sie sagt den Wachen sehr deutlich, was sie davon hält. Schließlich darf sie durch. Der Schreiber tunkt die Feder ein und schaut euch an. „Die Nächsten.“
 - **Ablauf:** Stichproben nach Schmuggelware, seit Kriegsbeginn verschärft. Gefährlich sind Leylas’ Siegel und [Ryxxars](../18-SC-Ryxxar.md) Pulverbeutel. Wege: verstecken (Sleight of Hand 14), umgehen (Stealth oder ein anderer Weg, Zeitverlust), erklären (Deception oder Persuasion 15; Pulver als „Bergbaupulver für Uthodurn“), bestechen (10–25 Gold, Insight 12 zeigt, welcher Wachmann nimmt). Wird das Siegel gefunden: Festnahme oder sehr teure Bestechung.
 - **Schnipsel:**
+  - *Stimmen:* Schreiber: amtlich, gelangweilt · Wachmann: grob · Bestechlicher: ausweichend
   - Schreiber, leiert es herunter: „Name, woher, was wollt ihr in der Stadt. Taschen auf den Tisch. Ja, die auch.“
   - Wachmann, bei den Pulverbeuteln: „Moment. Was ist das für Zeug? Das stinkt doch nach Schwefel. Rico, komm mal her und riech da dran.“
   - Bestechlicher Wachmann, leise: „Also … das kann jetzt hier ewig dauern. Oder ihr gebt was in die Kaffeekasse, dann hab ich nichts gesehen.“
@@ -32,6 +33,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Dvalins Liste** (zeigt er, wenn man sich für die Abfuhren interessiert): Am dritten Tag wurde ein Bote aus Rexxentrum an ihnen vorbei zum Marquis geführt, ohne zu warten. Er trug denselben grauen Umschlag, in dem ihre eigene Beschwerde zurückkam.
   - **Wenn die Gruppe hilft:** Wer den dreien zu einer Audienz verhilft, etwa über Celestine Delmonte („Ein Abend im Lavish Chateau“), hat drei dankbare Zeugen dafür, dass der Marquis Post aus Rexxentrum anders behandelt als alle andere.
 - **Schnipsel:**
+  - *Stimmen:* Ragnvald: aufbrausend · Eydis: grob · Dvalin: umständlich
   - Ragnvald: „Sechs Tage hock ich hier! Der Kerl soll einen verdammten Brief annehmen. Annehmen! Lesen kann er ihn meinetwegen auf dem Abort.“
   - Ragnvald: „Die Assembly sitzt in unserem Lager und buddelt in unserem Eis. Und der Schnösel im Palast fragt mich, wo das überhaupt liegt.“
   - Wenn die Gruppe fragt, Ragnvald: „Eiselcross, ja. Was geht euch das an?“ Dann schiebt er mit dem Stiefel einen Hocker vor: „Hinsetzen. Ihr steht mir im Licht.“
@@ -57,6 +59,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Unterbrechung:** Während des Gesprächs kommen zwei Zhelezo den Kai herunter. Corrado hakt sich beim Nächstbesten unter und redet laut über Fischpreise. Spielt die Gruppe mit (Deception 12), gehen die Wachen vorbei, und er schuldet ihr eine Auskunft. Lässt sie ihn stehen, springt er in ein Boot und ist weg. Liefert sie ihn aus, muss sie eine Aussage mit Namen machen.
   - **Eine Passage:** Wer nur ein Schiff nach Norden sucht, dem nennt er einen Preis (40 Gold pro Kopf) und eine Bedingung: Paloma will die Leute vorher sehen. Das führt zu „Die Hafenregatta“.
 - **Schnipsel:**
+  - *Stimmen:* Werber: geschäftig, wird bei Ostriani knapp
   - „Arbeit hätt ich, gute sogar. Bisschen Seeluft, bisschen Risiko, und gezahlt wird bar. Was sagt ihr?“
   - „Dem Empire seine Pötte liegen hier rum, voll bis obenhin, und die Bewachung ist ein Witz. Da wär man doch blöd, oder?“
   - Wenn man ablehnt: „Na gut, na gut, war nur eine Frage. Falls doch noch was ist: Kapitänin Sturmlicht, Paloma Sturmlicht. Aber fragt bitte nicht ausgerechnet die Wache nach ihr.“
@@ -82,6 +85,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Religion:** bis 11 Seefahreraberglaube / 12–14 ein alter Kult der Küste / 15–18 [Uk'otoa](../religion/Ukotoa.md), der gefangene Leviathan / 19+ die Worte, die er murmelt, sind keine Bitte, sondern eine Antwort: „Noch nicht. Noch nicht. Noch nicht.“
   - **Ein brauchbarer Hinweis:** Vom Steg aus sieht Evaristo jede Nacht, was ausläuft. Fragt man ihn nach Booten statt nach der Stimme, erzählt er von Booten ohne Laternen, die bei Ebbe nach Osten rudern und tief im Wasser liegend zurückkommen („Die Grotte bei Ebbe“).
 - **Schnipsel:**
+  - *Stimmen:* Seemann: knapp, meint alles ernst
   - „Die letzten Wochen ist es schlimmer geworden mit ihr. Fragt die anderen, die hören's auch. Die sagen's euch bloß nicht.“
   - „Ich hab ihr mal geantwortet. Dumm war ich, zwanzig vielleicht. Seitdem schlaf ich schlecht.“
   - „Fahrt außen rum, wenn ihr rausmüsst. Nicht übers Riff. Und wenn einer von euch anfängt zu summen, haut ihm eine runter. Ich mein das ernst.“
@@ -110,6 +114,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Insight:** bis 11 er ist genau so nett, wie er wirkt / 12–16 er prüft, wer in der Gruppe die Entscheidungen trifft / 17+ er ist beunruhigt, weil noch jemand anderes nach neuen Gesichtern fragt und dafür bezahlt. Das ist der Agent des [Hauses Uludan](../fraktionen/Uludan-Family.md), sofern die Clock schon mindestens ein Segment hat.
   - **Bei Ablehnung** lässt er ein Kärtchen mit einer gemalten Zitrone liegen. Wer es später im Laden abgibt, bekommt dasselbe Angebot, dann aber für zwei Gefallen.
 - **Schnipsel:**
+  - *Stimmen:* Halbling: herzlich, sagt „halt“ und „geh“
   - „Greift zu, greift zu, die sind grad erst aus dem Ofen. Mit Orangenblüten. Das Rezept kriegt ihr nicht, da braucht ihr gar nicht fragen.“
   - „Ihr gebt euch ja recht viel Müh, dass euch keiner sieht. Mir ist's halt trotzdem aufgefallen. Ist nicht bös gemeint.“
   - „Geld will ich keins, geh. Ihr tut's mir halt irgendwann einen Gefallen. Was Kleines. Eine Besorgung oder so was.“
@@ -136,13 +141,14 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Wenn er Vertrauen fasst** (die 17 beim Insight ansprechen, ihm eine Stunde Arbeit abnehmen oder Persuasion 16): Er führt heimlich ein zweites Heft mit allem, was im Register nachträglich geändert wurde, aus Ordnungsliebe. Er gibt es nicht her, lässt aber jemanden abschreiben.
   - **Zeitdruck:** Zehn Minuten nach Beginn knarrt die Treppe: Castellane kommt heute früher. Wege: das Fenster zum Kran der Waage (Acrobatics 13), sich als Bittsteller ausgeben (Deception 14) oder zwischen den Frachtbriefen verschwinden (Stealth 13).
 - **Schnipsel:**
+  - *Stimmen:* Lisandro: unsicher · Castellane: förmlich, scharf
   - „Ja, das Register kann jeder einsehen. Also, könnte. Es liegt da drunter, glaub ich. Nein, unter dem anderen Stapel.“
   - Bei Bestechung, steckt es hastig ein: „Ich, äh. Ich geh mal Tee holen. Das dauert bei mir immer ein bisschen.“
   - Bei Ostriani: „Ostriani? Oh. Da muss ich erst den Hafenmeister fragen, das ist … da gibt es eine Anweisung. Könnt Ihr kurz warten?“
   - Lisandro, wenn jemand einen Stapel richtig einsortiert: „Halt, nicht anfassen, das ist nach … oh. Doch, das stimmt so. Habt Ihr das gelernt?“
   - Lisandro, leise: „Da fehlt eine Seite. Ich hab dreimal nachgezählt, auch die Heftung. Ich war das nicht. Das glaubt mir nur keiner, wenn's rauskommt.“
   - Castellane, in der Tür: „Was machen die Leute hier oben? Esposti? Das Register ist für Kapitäne. Oder hat hier jemand ein Schiff, von dem ich nichts weiß?“
-  - Castellane, nachdem die Gruppe gegangen ist: „So. Wer war das, was wollten sie, und welche Seite war aufgeschlagen? Und hör auf zu zittern, du machst Kleckse.“
+  - Castellane, nachdem die Gruppe gegangen ist: „So. Wer war das, was wollten sie, und welche Seite war aufgeschlagen? Und hör auf zu zittern.“
 - **Gruppe (Stand 22.12.2026):** Investigation: Teclis +7, Liora +6. Lioras Hintergrund als Scribe und ihre Calligrapher's Supplies passen hierher; sie kann in kurzer Zeit abschreiben und erkennt die zweite Tinte. Alia ist mit Stealth +10 und Reliable Talent sicher aus dem Raum. Nym kann mit *Invisibility* bleiben, wenn Castellane kommt, und hört seinen letzten Satz.
 - **Anknüpfung:**
   - **Hängt an:** Modul „Hafen / das Schiff“ ([`CURRENT_WORK.md`](../CURRENT_WORK.md); geplant: Es liegt umbenannt in einem Dock Ostrianis): Das Register zeigt, wann Schiffe des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) ein- und ausgelaufen sind, auch das Schiff, das den Beacon abtransportiert hat.
@@ -161,6 +167,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Insight 15: Sie ist nicht naiv, sie sucht jemanden, dem sie erzählen kann, was ihr Angst macht.
   - Wer sie zu offen nach Ostriani oder Athesias fragt, ist ihr am nächsten Morgen nicht mehr zu sprechen; dann *Clock*.
 - **Schnipsel:**
+  - *Stimmen:* Celestine: trocken · Kellner: knapp
   - Celestine: „Ich kenne das Programm inzwischen auswendig. Gleich kommt das mit dem Leuchtturm, da heult der Zollrat immer. Seht hin, dritte Loge links.“
   - Celestine, über den Marquis: „Ich lege ihm morgens die Mappe hin, und mittags ist alles unterschrieben. Alles. Neulich war aus Versehen meine Weinrechnung dabei.“
   - Celestine, wenn man zu direkt wird: „Ich dachte, Ihr handelt mit Tuch. Das sind aber merkwürdige Fragen für jemanden, der mit Tuch handelt.“ Sie winkt nach ihrem Mantel.
@@ -181,6 +188,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Insight 13 am Gesandten: Er will das Urteil nicht wegen Torvek, sondern weil es zeigt, dass der Concord dem Empire gehorcht.
   - Aussagen vor Gericht sind öffentlich (*Clock*). Torvek bei der Flucht helfen ist ein Weg ohne Publikum, macht ihn aber wirklich zum Flüchtling.
 - **Schnipsel:**
+  - *Stimmen:* Gesandter: förmlich · Torvek: knapp · Konkurrent: aufbrausend · Richterin: amtlich
   - Gesandter: „Mit Verlaub, wir führen Krieg gegen diese Leute. Die Krone hat dem Concord ein Ersuchen gestellt und wartet auf eine Antwort. Mit Geduld, bisher.“
   - Torvek, halblaut auf Undercommon, als er Nym sieht: „Junge, zieh die Kapuze hoch und verschwinde. Du hilfst mir nicht, wenn du auch hier oben stehst.“
   - Konkurrent, zu laut: „Zwanzig Jahre steht der mit seinem Stand neben mir! Und immer billiger als ich! Ich hab gleich gesagt, da stimmt was nicht!“
@@ -204,6 +212,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Hineinkommen:** als Dienerschaft einer Jacht (Deception 14 und passende Kleidung), über einen Empfang an Bord, wie ihn die Familien abends geben (Einladung nötig; ein Kellner verkauft eine für 25 Gold, oder Persuasion 15), unsichtbar oder über die Mauer.
   - Wer erwischt wird, wird höflich von vier Wachen hinausbegleitet, und eine Beschreibung seines Gesichts geht herum: *Clock* (auffälliger Einbruch).
 - **Schnipsel:**
+  - *Stimmen:* Mafalda: plaudernd, sagt „meine Lieben“ · Wache: amtlich · Duarte: grob
   - Mafalda, ohne aufzustehen: „Falls ihr die Lieferung seid, die Küche ist hinten rum. Falls nicht, müsst ihr leider wieder gehen, meine Lieben. Das hier ist privat.“
   - Mafalda, beim Anblick der Flasche: „Ist das ein Marquesianer? Zeigt mal her. Oh. Oh, der ist gut. Kann mal jemand Gläser bringen. Nun setzt euch doch, ihr macht mich ganz nervös.“
   - Mafalda, über die Gäste: „Ich trage ein, wann ein Schiff festmacht und wann es ablegt. Wer da aussteigt, frage ich nicht, Schätzchen. Die Stelle ist mir viel zu angenehm.“
@@ -236,6 +245,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Ein Eintrag ohne Betrag, in einer anderen Handschrift: ein Anschlag auf den Palast des Marquis, der wie Magie der Kryn aussehen soll; „doppelt, wenn der Concord daraufhin in den Krieg zieht“. Ob der Kontrakt schon angenommen ist und wer zahlt, legt der DM fest. Das ist ein großer Faden; nur verwenden, wenn der DM einen will.
   - Erst ab 2 Segmenten der *Clock*: Gesucht wird Auskunft über Fremde, die seit dem 18. Fessuran in der Stadt sind und nach Handelshäusern fragen. 150 Gold. Eingestellt hat ihn ein Mittelsmann des Agenten des Hauses Uludan (`CURRENT_WORK.md`).
 - **Schnipsel:**
+  - *Stimmen:* Teresina: knapp · Ghorm: grob · Verity: sachlich
   - Teresina: „Bier gibt's dunkel oder ganz dunkel. Suppe ist auch noch da, aber die würd ich an eurer Stelle nicht nehmen.“
   - Ghorm, bei einem Kompliment, misstrauisch: „Die Suppe? Meine? Willst du mich verarschen? … Na gut. Hier lang. Vorsicht, Balken.“
   - Verity, ohne aufzusehen: „Euch kenn ich nicht, also gibt's erst mal was Kleines. Macht ihr das ordentlich, reden wir weiter. Den Stuhl bitte nicht kippeln.“
@@ -264,6 +274,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Danach:** Die Arbeiter wollen ihre Retter auf ein Bier einladen und fragen nach Namen. Ugo setzt sich auf den Boden und lacht, bis er weint. Ein Mann mit einer Frachtliste interessiert sich nur für die Fässer. Wer ihn danach fragt (Insight 13), merkt, dass er erschrickt, als vom Schnitt die Rede ist.
 - **Skalierung:** Mehr Arbeiter darunter, ein Fass mit Lampenöl, das beim Aufprall brennt.
 - **Schnipsel:**
+  - *Stimmen:* Ugo: aufbrausend · Arbeiter: unsicher · Jaume: sachlich · Mann mit der Frachtliste: amtlich
   - Ugo, von oben: „Ich halt's nicht mehr lang! Haut ab da unten! Haut doch ab, verdammt!“
   - Arbeiter, erstarrt: „Ich kann nicht. Meine Beine … ich kann nicht, ich kann nicht.“
   - Jaume, danach: „Gestern Abend war einer oben am Kran. Ich hab gedacht, der prüft den. Hätt ich was sagen müssen?“
@@ -289,6 +300,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Im Kampf:** Die Schmuggler schießen von den Kistenstapeln (10 ft hoch, Half Cover). Ein Stapel lässt sich umstoßen (Athletics 14: Dexterity Save 13 für alle in 10 ft, 2d6 bludgeoning und prone). Das Stroh in den Kisten brennt sofort. Fällt Séverine, fliehen die übrigen. Fällt Tancredi, ergibt sie sich.
 - **Skalierung:** Bandits und Thugs, ein Bandit Captain; für eine stärkere Gruppe ein angeheuerter Mage oder ein Gladiator als Leibwache.
 - **Schnipsel:**
+  - *Stimmen:* Séverine: sachlich · Tancredi: aufbrausend
   - Séverine: „Tancredi, nimm das Ding runter. Wenn die von der Wache wären, stünden wir schon an der Wand. Also, was wollt ihr hier?“
   - Tancredi: „Die haben uns gesehen! Alle! Und du willst mit denen quatschen, Sév?“
   - Séverine, auf den Vorwurf, beide Seiten zu beliefern: „Ja. Und? Wenn ich's nicht mache, macht's der Nächste, und der bezahlt seine Leute schlechter. Spart euch das.“
@@ -316,6 +328,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Von außen:** Der Wirt sagt nach etwas Druck (Intimidation 12 oder 5 Gold), dass Vasco für die „Späte Einsicht“ sammelt und an welchem Kai sie liegt.
 - **Skalierung:** Thugs als Pressgang, Sailors (Bandits) an Bord, der Kapitän als Bandit Captain oder Veteran; für eine stärkere Gruppe ein Bootsmann mit Zaubern.
 - **Schnipsel:**
+  - *Stimmen:* Vasco: herzlich, gespielt · Horácio: unsicher · Perpetua: grob
   - Vasco: „Trinkt, trinkt, geht auf mich! Mein Bruder hat heut geheiratet! Na, Schwager. Fast Bruder. Prost!“
   - Vasco, ertappt: „Bitter? Echt? Meins ist gut. Das wird ein neues Fass sein. Du, ich muss mal kurz raus, pinkeln.“
   - Horácio, im Dunkeln: „Hallo? Ist da wer? Wo sind wir denn hier? Ich muss um vier in der Backstube sein, der Meister bringt mich um.“
@@ -342,6 +355,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Danach:** Am Morgen fehlen an zwei weiteren Booten die Besitzer. Damião will nie wieder aufs Wasser und weiß nicht, wohin. Wer ihm hilft, die Kerben zu verbrennen, hat einen Freund am Kai, der alle Fischer kennt.
 - **Skalierung:** Merrow oder Sahuagin, Anzahl nach Gruppenstärke; für eine stärkere Gruppe eine Sahuagin Priestess oder ein Hunter Shark im Hafenbecken.
 - **Schnipsel:**
+  - *Stimmen:* Damião: unsicher · Fischer: sachlich
   - Damião, im Wasser: „Hilfe! Mein Bein! Die haben mein –“
   - Damião, unter der Decke: „Das war so ein Sturm, das könnt ihr euch nicht vorstellen. Ich hab gesagt, du kriegst, was du willst, bring mich bloß heim. Da war ich zweiundzwanzig. Ich hab da nie wieder dran gedacht, ehrlich.“
   - Fischer am Morgen: „Der alte Nuno ist auch weg. Und Isidoro vom Südsteg, das Boot treibt leer rum. Die sind früher alle zusammen gefahren, die drei.“
@@ -371,6 +385,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
     - *Der Eigner:* Das Korn war verschimmelt, das Schiff versichert. Er steht auf dem Kai und fragt als Erstes, ob alles verbrannt ist.
 - **Skalierung:** Ohne Kampf, oder mit Saboteuren, die sich absetzen wollen (Spies, Scouts) und die man jagen kann.
 - **Schnipsel:**
+  - *Stimmen:* Matrose: aufbrausend · Vittoria: amtlich, freundlich · Eigner: ausweichend
   - Matrose, im Wasser: „Nino! Wo ist Nino? Der war noch unten! Der Kleine ist noch unten!“
   - Vittoria Montesal: „Gute Arbeit, wirklich. Ihr könnt euch gleich hinsetzen, da gibt's Decken. Vorher brauche ich eure Namen, und ich muss in die Taschen schauen. Muss ich bei jedem.“
   - Vittoria, bei Ryxxars Beuteln: „Ach, komm. Das ist jetzt nicht wahr. Ihr zwei, stellt euch mal neben den Goblin. Und du fasst bitte nichts an.“
@@ -396,6 +411,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Die Pfähle untersuchen** (unter Wasser, Investigation 13): saubere Schnitte von einer Bootsbauersäge, alle in gleicher Tiefe. Der Täter hat bei Ebbe gearbeitet und gewusst, dass heute das große Schiff kommt.
 - **Skalierung:** Ohne Kampf. Für mehr Druck: kaltes Wasser und Strömung (Athletics 14), oder etwas aus „Etwas aus dem Wasser“ ist durch die Unruhe angelockt.
 - **Schnipsel:**
+  - *Stimmen:* Bellandi: sachlich, unter Schock · Vater: knapp
   - Bellandi, zählend: „Vierzehn, fünfzehn, der da, sechzehn … da war noch eine Frau! Rotes Kopftuch! Hat die jemand gesehen?“
   - Vater, im Wasser: „Nimm die Kleine! Nimm sie, ich kann schwimmen!“ (Kann er nicht.)
   - Bellandi, später: „Dreißig Gold wollten die haben. Ich hab sie ausgelacht. Ich hab denen noch gesagt, sie sollen sich eine anständige Arbeit suchen.“
@@ -420,6 +436,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Palomas Antwort:** Ein Schiff Ostrianis fuhr nach Norden und kam mit halber Mannschaft zurück. Geplant ist, dass es umbenannt in einem Dock Ostrianis liegt ([`CURRENT_WORK.md`](../CURRENT_WORK.md), „Modul Hafen / das Schiff“); ob Paloma das weiß, legt der DM fest.
 - **Skalierung:** Ohne Kampf. Höhere DCs oder ein Unwetter für eine stärkere Gruppe.
 - **Schnipsel:**
+  - *Stimmen:* Paloma: plaudernd · Schwestern: großspurig · Gaspard: ausweichend
   - Paloma: „Raus zur Boje, rum und wieder rein. Rammen ist erlaubt, Zaubern nicht. Also lasst euch nicht erwischen, sonst muss ich so tun, als wär ich empört.“
   - Die Schwestern, beim Überholen: „Na, ihr Schnecken? Sollen wir euch ein Seil rüberwerfen?“ Dann singen sie weiter, dreistimmig und schmutzig.
   - Gaspard, ertappt: „Welches Seil? … Ach, das Seil. Das ist gar nicht meins.“
@@ -498,6 +515,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Zwischenboden: 10 ft hoch, Leiter an der Seeseite. Von oben aus Advantage auf Fernangriffe gegen Ziele zwischen den Gestellen.
 - **Skalierung:** Für eine stärkere Gruppe ein zweiter Tough Boss an der Landtür (+1,100 XP, 6,500 XP). Schwächer: die Späher weglassen.
 - **Schnipsel:**
+  - *Stimmen:* Agent: förmlich, ruhig
   - Agent, als er die Falle erkennt, ruhig: „Das hier hat Ostriani nicht geschrieben. Kommt bitte raus, ich habe keine Lust, im Dunkeln zu raten.“
   - Agent, wenn man ihm den Weg verstellt und redet statt angreift: „Gut, ich höre zu. Aber macht es kurz, ja? Auf dem Dach sitzen zwei Leute von mir, und wenn ich zu lange brauche, kommen die nachsehen.“
   - Agent zum Leibwächter: „Mach die Tür zu.“
@@ -537,6 +555,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Wasser: Am Kai liegen Löscheimer und eine Pumpe für die Lager. Zwei Actions mit Eimern löschen ein 10-ft-Feld.
 - **Skalierung:** Für High einen zweiten Tough Boss am Lagertor (+1,100 XP, 8,800 XP). Schwächer: zwei Toughs weniger.
 - **Schnipsel:**
+  - *Stimmen:* Vollstrucker: herzlich wie ein Arzt · Agent: knapp, gereizt · Ostriani: unsicher
   - Vollstrucker, als Liora zaubert, leise: „Wartet. Da ist jemand. Drachenblut, ganz sicher, das habe ich seit Jahren nicht gehabt. Wo steht sie?“
   - Vollstrucker zum Agenten: „Um den Kaufmann könnt Ihr Euch allein kümmern. Ich brauche die Kleine da. Unverletzt, bitte.“
   - Agent, gereizt: „Jetzt nicht! Wir sind wegen Ostriani hier.“ / Vollstrucker: „Macht Ihr das, so lange brauche ich nicht. Ich habe Order für solche Fälle, die geht vor.“
@@ -579,6 +598,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - Tor zur Flusstreppe: 10 ft breit. Dorthin will die Bestie, sobald sie Bloodied ist.
 - **Skalierung:** Läuft es trotzdem zu leicht, kommen in Runde 3 die Abholer des Agenten durch das Tor: 2 × Tough Boss (je 1,100 XP) und 4 × Tough (je 100 XP). Summe 6,500 XP ohne die Verstärkung der Bestie, zwischen Low und Moderate. Sie wollen nur die Kisten.
 - **Schnipsel:**
+  - *Stimmen:* Erster Wächter: plaudernd · Zweiter Wächter: aufbrausend · Abholer: sachlich
   - Erster Wächter: „Ist da wer? Wir haben hier nix, was sich lohnt, ehrlich, das ist alles Tran und … was ist DAS denn?!“
   - Zweiter Wächter: „Die Kiste sollte zubleiben! Das stand drauf! Ich hab's dir gesagt!“
   - Abholer: „Wir holen hier nur die Kisten ab. Geht mal zur Seite, dann gibt's auch keinen Ärger. Lebt das Vieh noch? Das muss auch mit.“
@@ -606,6 +626,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Auflösung nach Norden:** Die Gefäße enthalten Eisproben aus Eiselcross, auf jedem steht eine Nummer in der Schrift eines Labors. Ein Bote holt die Kiste noch am selben Abend und zählt nach. Ihm zu folgen führt zum Empfänger, den der DM festlegt. Eine ansteckende Seuche wird daraus nur, wenn der DM einen Ausbruch in Nicodranas will.
   - **Henrique helfen:** Wärme und Medicine 13 über eine Stunde lösen die Steifheit; *Cure Wounds* lindert sie sofort, bis zum nächsten Morgen kehrt sie abgeschwächt zurück.
 - **Schnipsel:**
+  - *Stimmen:* Henrique: unsicher · Marktfrau: aufbrausend · Händler: umständlich
   - Henrique: „Ich hab gedacht, da ist Fisch drin. Die stand da halt so rum. Ich wollt sie ja wieder zumachen.“
   - Henrique, auf die Möwen deutend: „Die sind da dran, und dann sind sie umgefallen, alle drei. Ich hab sie da rübergelegt. Ich wollt nicht, dass wer drauftritt.“
   - Eine Marktfrau, einen Schritt zurück: „Was hat der? Hat der was? Ich hab Kinder daheim, sagt mir jetzt, ob der was hat!“
@@ -629,6 +650,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
   - **Ryxxar ist im Raum:** Verkleidet oder mit Kapuze fällt er nicht auf (Stealth oder Deception 12). Sonst sieht ein Hafenarbeiter vom Zettel zu ihm und wieder zurück und trinkt sehr langsam aus. Einholen, ansprechen, bezahlen (3 Gold reichen) oder gehen lassen: Geht er, wissen die Jäger am nächsten Morgen, wo sie suchen müssen („Der Möwenpfad“).
   - **Was danach möglich ist:** Fulvio weiß, wo man sich melden soll: bei Einbruch der Dunkelheit am Brunnen in der Oberstadt, wo der Diener jeden zweiten Abend wartet. So kann die Gruppe zuerst mit dem Haushalt reden, bevor die Jäger Ryxxar finden. Der weitere Verlauf gehört ins Modul Joyburst.
 - **Schnipsel:**
+  - *Stimmen:* Fulvio: plaudernd · Hafenarbeiter: grob
   - Fulvio: „Zettel hinhängen kostet zwei Kupfer. Abreißen macht hier keiner außer mir, sonst hab ich die ganze Wand voller Fetzen.“
   - Fulvio, über den ersten Mann: „So ein älterer, feine Schuhe. Wollte wissen, ob der Goblin gesund ausgesehen hat. Ich sag, woher soll ich das wissen, bin ich Arzt? Da hat er sich bedankt und ist gegangen.“
   - Fulvio, zu Ryxxar, leise: „Setz dich da hinter den Pfeiler, da zieht's zwar, aber da sieht dich keiner. Und die Brille ab, Junge, Herrgott noch mal.“
@@ -655,6 +677,7 @@ Spezifisch für Nicodranas und den Hafen. Die [allgemeinen Stadtbegegnungen](Sta
     - *Der Agent des Hauses Uludan:* Er will, dass alle Welt weiß, dass Ostriani Feinde hat, bevor diesem etwas zustößt. Dann ist der Mann mit dem Pinsel nur bezahlt worden und weiß nicht, von wem.
   - **Die Männer mit den Knüppeln** halten jeden an, der länger als einen Blick stehen bleibt. Persuasion oder Deception 13 genügt zum Weitergehen. Wer hilft, die Wand zu schrubben, darf bleiben und zuhören: Ostriani war heute früh selbst hier, hat das Wort lange angesehen und nur gesagt, man solle nachsehen, ob es seiner Tochter gut gehe.
 - **Schnipsel:**
+  - *Stimmen:* Noemi: knapp · Orfeo: plaudernd · Wächter: grob · Farbmeister: aufbrausend
   - Noemi, ohne aufzusehen: „Fragt mich nicht, ich krieg sonst mein Geld nicht. Könnt ihr bitte weitergehen? Der da vorne guckt schon.“
   - Orfeo: „Der Alte war heut früh da. Hat keinen angeschrien, gar nichts. Stand bloß da. Ich fand das unheimlich, ehrlich gesagt.“
   - Wächter: „Weitergehen. … Hast du was an den Ohren?“

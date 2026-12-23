@@ -16,6 +16,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Was die Gruppe sagt, geht an Den Thelyss und damit an den Hof. Leylas hält Esseks Haft geheim; wer sie verrät, bringt Leylas in Bedrängnis. Wer gar nichts sagt, macht Den Thelyss misstrauisch gegen die Gruppe.
   - Ausweichen ohne zu lügen: Persuasion oder Deception 15 gegen seine Insight. bis 11 Vaedrin geht mit der Gewissheit, dass etwas verschwiegen wird / 12–16 er geht ohne Ergebnis und kommt wieder / 17+ er glaubt, die Gruppe weiß selbst nichts.
 - **Schnipsel:**
+  - *Stimmen:* Vaedrin: förmlich
   - Vaedrin: „Die Hausherrin lässt Euch grüßen. Sie wüsste gern, ob er gesund aussah. Ob er gegessen hat. Er vergisst das nämlich.“
   - Vaedrin, wenn die Gruppe ausweicht: „In Klausur, ja, das sagte man uns auch. Nur schreibt er sonst wenigstens. Zwei Zeilen, und die unleserlich, aber er schreibt.“
   - Vaedrin, beim Gehen: „Falls Euch doch noch etwas einfällt, fragt im Haus Thelyss nach Vaedrin, zu jeder Stunde. Auch nachts, das macht mir nichts aus. Die Hausherrin schläft im Moment ohnehin kaum.“
@@ -33,6 +34,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Insight 13: Sie glaubt, was sie sagt. Religion 14 (oder Faith, Teclis): Wiedergekehrte erkennen einander manchmal an Kleinigkeiten, an einer Geste, einem Lied; meist irren sie sich.
   - Mirelle nennt ein Lied und eine Straße in Rosohna. Wer der Spur folgt, findet ein Haus, in dem jemand wohnt, der nichts damit zu tun haben will, oder ein leeres Haus.
 - **Schnipsel:**
+  - *Stimmen:* Mirelle: herzlich, lässt Sätze unfertig
   - Mirelle: „Das machst du immer noch, das mit der Hand, wenn du nachdenkst! Ich hab dich an der Hand erkannt. Ich hab so lange mit dem Essen gewartet.“
   - Mirelle, wenn Nym verneint: „Nicht? Aber … ach so. Ja. Das kommt am Anfang vor, das hatte ich auch. Bei mir war es der Name von meinem Hund, der ist nie wiedergekommen.“
   - Mirelle, zum Abschied: „Komm halt vorbei, wenn es dir wieder einfällt. Die grüne Tür. Sie klemmt, du musst unten dagegentreten. Das weißt du ja.“
@@ -51,6 +53,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Dorza fragt die Gruppe, die aus dem Empire kommt, warum man dort ihr Volk hasst.
   - Den Schläfer stellen: Er flieht. Ihn melden: Die Aurora Watch holt ihn, und Dorza wird mitverhört. Ihn verfolgen: Er führt zu einem Treffpunkt (siehe „Spinnenzeichen“).
 - **Schnipsel:**
+  - *Stimmen:* Dorza: sachlich, erschöpft · Schläfer: herzlich, zu Fremden knapp
   - Dorza: „Ihr wart doch drüben. Was sagen die über uns? Meiner hat immer gemeint, das sind auch bloß Leute, die haben auch Hunger. Und dann haben sie ihn erschossen.“
   - Schläfer, zu Dorza: „Ein Band haben sie dir geschickt. Und wovon sollst du die Miete zahlen? Komm doch morgen Abend mal zu uns, es gibt Eintopf. Da sind noch zwei andere Witwen, mit denen kannst du reden.“
   - Schläfer, als er die Gruppe bemerkt: „Kann ich helfen? Die Frau hat gerade ihren Mann verloren. Vielleicht gafft ihr woanders.“
@@ -69,6 +72,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Insight 14: Ondra weiß mehr, als sie zeigt, und weniger, als sie andeutet.
   - Alia kann ablehnen, annehmen oder verhandeln. Jede Antwort landet in der Mappe.
 - **Schnipsel:**
+  - *Stimmen:* Ondra: förmlich im Ton, duzt
   - Ondra: „Setz dich, Alia. Ich hab dir den mit Ingwer bestellt, den nimmst du doch immer. Schau nicht so, ich tu dir nichts.“
   - Ondra, die Mappe aufschlagend: „Nasim Wisetree. Hat der sich eigentlich noch mal gemeldet? Wir wissen gerade nicht, wo er steckt, und ich dachte, du weißt vielleicht was.“
   - Ondra, zum Abschied: „Musst du nicht heute entscheiden. Trink aus. Ich sitze donnerstags immer hier, der Kuchen ist dann frisch.“
@@ -87,8 +91,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Ihn mitnehmen: Er braucht eine Erlaubnis der Aurora Watch; die Gruppe hat am Hof Gewicht und könnte sie erwirken (Persuasion 14 bei einem Offizier, mit Leylas’ Siegel leichter).
   - Er ist das Gegenstück zu Torvek in Nicodranas (siehe „Die Auslieferung“ in [`Nicodranas.md`](Nicodranas.md)).
 - **Schnipsel:**
+  - *Stimmen:* Volkmar: aufbrausend · Wache: amtlich
   - Volkmar: „Sie sind alle so höflich! Jeden Morgen fragt mich einer, ob ich gut geschlafen habe. Ich habe nicht mehr geschlafen, seit das Tor zu ist! Darf ich nach Hause? ‚Das wird geprüft.‘“
-  - Volkmar, über den Brief: „Lest ihn ruhig, da steht nichts drin. Dass ich lebe. Dass sie den Laden nicht an ihren Bruder verkaufen soll. Um Himmels willen nicht an ihren Bruder.“
+  - Volkmar, über den Brief: „Lest ihn ruhig, da steht nichts drin. Dass ich lebe. Und dass sie den Laden auf keinen Fall an ihren Bruder verkaufen soll.“
   - Wache, zur Gruppe: „Redet ruhig weiter. Ich muss nur hier stehen. Etwas lauter, wenn es geht, ich muss das nachher aufschreiben.“
 - **Gruppe (Stand 19.12.2026):** Liora (Investigation +6) und Teclis (+7) lesen den Brief richtig.
 - **Anknüpfung:**
@@ -105,6 +110,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Widersprechen ohne preiszugeben: Religion 14 oder Persuasion 15. bis 11 die Menge wendet sich gegen die Gruppe / 12–16 Halveth lenkt ein, die Menge bleibt unruhig / 17+ ein Zuhörer stellt Halveth eine Frage, auf die er keine Antwort hat.
   - Die Aurora Watch löst die Versammlung nach einer Weile auf, nicht weil Halveth lügt, sondern weil er die Leute unruhig macht.
 - **Schnipsel:**
+  - *Stimmen:* Halveth: aufbrausend · Zuhörerin: unsicher
   - Halveth: „Unsere Großeltern haben Antwort bekommen! Und deren Großeltern auch! Und wir? Wir stehen hier und kriegen nichts! Da muss man doch mal fragen, was sich geändert hat!“
   - Halveth, auf die Gruppe zeigend: „Da, bitte! Da stehen sie doch! Die gehen in der Bastion ein und aus, und ich warte seit elf Jahren auf eine Audienz!“
   - Zuhörerin, leise: „Ich mag ihn nicht, er schreit so. Aber still ist es wirklich. Ich hab gedacht, das liegt an mir.“
@@ -122,6 +128,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Krieg mit dem Empire 
   - Pasteten: drei Runden Constitution Save, DC 10, 13, 16. Armdrücken: Athletics gegen Athletics (der Ork hat +5). Weitwurf: Athletics 12, oder Magie, wenn niemand hinsieht.
   - Unter den Zuschauern ist ein alter Ork, Thrakk, der Fischer aus den Meatwaters kennt, die von Schiffen erzählen, die nachts ohne Licht vorbeifahren. Er erzählt es dem Sieger.
 - **Schnipsel:**
+  - *Stimmen:* Wirt: grob · Goblin: plaudernd · Thrakk: knapp
   - Wirt: „Nicht aufstehen, nicht zaubern, und wer kotzt, kotzt in den Eimer! In den EIMER, Grub! Einsatz ist zwei Silber.“
   - Goblin am Tisch, kauend: „Du? Du bist ja nur Knochen, Langer. Nimm die mit Aal, die flutschen.“
   - Thrakk, zum Sieger: „Hrr. Gut. Elf Stück. Mein Bruder hat zwölf geschafft, der ist aber tot. Komm mit raus, ich brauch Luft, und dann erzähl ich dir was.“

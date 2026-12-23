@@ -17,10 +17,11 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Gefährlich sind die Frage nach Zadash, die nach dem Kryn-Dienst (Leylas’ Auftrag) und die nach Sprengstoff ([Ryxxars](../18-SC-Ryxxar.md) Pulverbeutel). Wer ehrlich „Ja“ sagt, wird festgenommen; das ist ein Kampf gegen eine Übermacht an einem offenen Ort oder eine Flucht.
   - Wege daran vorbei: die Straße meiden (Survival 13, einen halben Tag Umweg durch Felder, Begegnung mit einem Bauern, der Fremde meldet oder nicht), den Zauber brechen (*Counterspell* oder *Dispel Magic*° von Teclis; sichtbar, danach ist es ein Kampf), sich unter die Schlange mischen und durchwinken lassen, während ein anderer SC für Ablenkung sorgt.
 - **Schnipsel:**
+  - *Stimmen:* Kessler: amtlich, übermüdet · Frau am Tisch: knapp · Händler: aufbrausend
   - Kessler: „Gestern haben sie mir zwei Kesselflicker aus Trostenwald als Kryn-Spione gebracht. Das waren vier Seiten Bericht. Also antwortet bitte einfach, dann sind wir beide schnell fertig.“
   - Frau am Tisch, ohne aufzusehen: „Leutnant? Bei dem hat es nicht gegriffen.“
   - Kessler, wenn jemand auffällig ausweicht: „Das war nicht die Frage. Noch mal: Ja oder nein?“
-  - Händler in der Schlange, halblaut: „Seit drei Stunden steh ich hier. Mir läuft der Käse weg. Und dann fragen sie dich, ob du ein Spion bist. Ich verkauf Käse!“
+  - Händler in der Schlange, halblaut: „Seit drei Stunden steh ich hier, und mir läuft der Käse weg! Geht das da vorne auch mal weiter?“
 - **Gruppe (Stand 19.12.2026):** [Nym](../12-SC-Nym-Lueltar.md) hat durch den Mantle of Spell Resistance Advantage auf den Save, Fey Ancestry hilft hier nicht. Teclis hat *Counterspell* vorbereitet. Nym (Deception +7) und Liora (Persuasion +6) sind die Stimmen der Gruppe; Faith (CHA −2) und Ryxxar (Persuasion 0, Deception +3) sollten möglichst wenig sagen. Ryxxars Pulver gehört in einen Bag of Holding, bevor die Gruppe die Schlange erreicht.
 - **Anknüpfung:**
   - **Hängt an:** Dichte Grenzen und Wahrheitszauber im Empire ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md), Politischer Weltzustand).
@@ -37,6 +38,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Die zwei Soldaten am Hof aufhalten oder täuschen (Stealth 13 für das Verstecken, Deception 14 an der Tür).
   - Wer Gewalt anwendet, macht aus Matthis einen Deserteur und aus dem Dorf einen Ort, an dem die Crownsguard nachfragt.
 - **Schnipsel:**
+  - *Stimmen:* Mutter: aufbrausend · Feldwebel: sachlich · Matthis: unsicher
   - Mutter: „Den Großen habt ihr doch schon. Ihr habt doch schon den Großen! Wer soll mir denn das Heu reinholen?“
   - Feldwebel: „Frau Feldner, machen Sie es uns nicht so schwer. Ich hab selber zwei draußen. Ich hab seit Wochen keinen Brief mehr von ihnen.“
   - Feldwebel, wenn man ihm den Fehler in der Liste zeigt: „Zeig her. … Fünfzehn. Welcher Depp hat das geschrieben? Na gut. Streich ihn. Nächstes Jahr steh ich aber wieder da, das wisst ihr.“
@@ -55,6 +57,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Religion 13, um zu antworten wie jemand, der die Ordnung kennt: bis 11 Torbeck notiert „ungeweiht, Herkunft unklar“ und meldet es dem Tempel der Stadt / 12–16 er verlangt, dass sie sich binnen drei Tagen am Tempel der Matron vorstellt / 17+ er hält sie für eine Wanderpriesterin aus dem Grenzland und lässt sie mit einer Ermahnung gehen.
   - Insight 14: Torbeck interessiert sich weniger für ihren Glauben als für ihre Flügel. Seit dem Frühjahr gibt es eine Weisung, „Auffälligkeiten“ an die Halls of Erudition zu melden. Er weiß nicht, wozu.
 - **Schnipsel:**
+  - *Stimmen:* Torbeck: förmlich
   - Torbeck: „Die Matron, sehr schön, da haben wir in Rexxentrum ja einen ganz vorzüglichen Tempel. Dann kennt Ihr sicher Pater Alwin? Nein? An welchem Tempel seid Ihr denn geweiht?“
   - Torbeck, wenn Faith ausweicht: „Seht, ich habe hier eine Zeile, da muss ein Tempel hinein. Wenn ich die leer lasse, bekomme ich den Bogen zurück, und dann sitzen wir beide noch einmal hier.“
   - Torbeck, über die Weisung: „Es gibt da ein Rundschreiben. Besonderheiten sollen gemeldet werden, seit dem Frühjahr erst. Und Ihr müsst zugeben, die Flügel sind eine Besonderheit.“
@@ -74,8 +77,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Was in den Büchern steht, legt der DM fest. Vorschläge: Akten über Zahlungen der Krone an die Halls of Erudition, Aufzeichnungen über Gefangenentransporte ohne Prozess (wie sie Liora in Zadash gesehen hat), Abschriften zur Geschichte des Luxon.
   - Hedda kennt Laisa Torven nicht persönlich, kann aber einen Weg zur Cobalt Soul nennen, der nicht über die Hauptarchive läuft.
 - **Schnipsel:**
-  - Hedda: „Tut so, als wär ich schon den ganzen Abend hier. Bitte. Ich heiße Grete. Nein, Grete ist blöd, so heißt meine Schwester.“
-  - Hedda, wenn sie in Sicherheit ist: „Verräter nennen die uns jetzt. Ich hab achtzehn Jahre lang Ernteberichte sortiert! Die haben die Regale einfach umgeworfen. Einfach umgeworfen.“
+  - *Stimmen:* Hedda: unsicher, Schreiberin · Crownsguard: knapp
+  - Hedda: „Tut so, als wär ich schon den ganzen Abend hier. Bitte. Ich heiße Grete, falls einer fragt.“
+  - Hedda, wenn sie in Sicherheit ist: „Verräter nennen die uns jetzt. Ich hab achtzehn Jahre lang Ernteberichte sortiert! Und dann kommen die rein und werfen die Regale um, eins nach dem anderen.“
   - Crownsguard: „Wir suchen eine Frau, ungefähr so groß, hat Bücher dabei. Wer die deckt, kommt gleich mit. Also? Hat einer was gesehen?“
 - **Gruppe (Stand 19.12.2026):** [Teclis](../16-SC-Teclis-Aenerion.md) steht der Cobalt Soul nahe und kennt Desaund in Rexxentrum; ob Hedda Desaund kennt, entscheidet der DM. [Liora](../15-SC-Liora.md) hatte vor der Gruppe Kontakt zur Cobalt Soul über Laisa.
 - **Anknüpfung:**
@@ -93,6 +97,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Ihn umstimmen oder einschüchtern: Intimidation 13 wirkt bis zum Morgen, danach meldet er umso schneller. Persuasion 17 mit Geld, das mehr ist als die Prämie.
   - Gegen ihn vorgehen, öffentlich oder heimlich, ist ein Weg, aber die Crownsguard sucht dann einen Täter.
 - **Schnipsel:**
+  - *Stimmen:* Gerber: plaudernd, horcht aus · Wirtin: sachlich, leise
   - Gerber, freundlich: „Ach, Gäste! Von weiter her, ja? Ich hör das am Zungenschlag, da hab ich ein Ohr für. Lasst mich raten. Nicht aus der Gegend, oder?“
   - Gerber, wenn man ihn ertappt: „Das da? Das ist … ich führe Buch. Fürs Geschäft. Und überhaupt, man wird ja wohl noch die Augen offen halten dürfen, es ist schließlich Krieg!“
   - Wirtin, leise, beim Nachschenken: „Redet nicht so laut. Der Gerber da drüben, der hat den Weidlich gemeldet. Den haben sie geholt, und seine Frau kriegt keine Auskunft. Noch Brot?“
@@ -110,6 +115,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - Ein Zuschauer erkennt in einem SC „einen Kryn“ (Nym) und ruft es laut. Die aufgeheizte Menge: Persuasion oder Performance 14, um sie zu lenken, Intimidation 12, um Platz zu schaffen, sonst wird es ein Handgemenge mit Bürgern (keine Gegner, die man töten sollte).
   - Ottilie bietet an, einen Brief mitzunehmen oder Leute als Bühnenhelfer durch eine Kontrolle zu bringen. Sie will dafür, dass die Gruppe einmal etwas für die Knights erledigt.
 - **Schnipsel:**
+  - *Stimmen:* Ottilie: großspurig auf der Bühne, trocken dahinter · Zuschauer: aufbrausend
   - Ottilie, auf der Bühne: „Und ich schwöre bei meiner Treue zur Krone: Ich werde die Wahrheit finden, und sie wird lauten, wie ich es sage!“ Sie wartet auf den Applaus. Er kommt.
   - Ottilie, hinter dem Wagen: „Die haben geklatscht. Bei dem Satz! Jeden Abend klatschen die da, und ich denk mir, Leute, hört ihr denn nicht zu? Habt ihr was zu trinken da? Das Korsett bringt mich um.“
   - Zuschauer, auf Nym zeigend: „Da ist einer! Da steht einer von denen! Der lacht auch noch!“
@@ -127,6 +133,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - History oder Insight 13 an der Proklamation: bis 11 nur Pathos / 12–16 der Prinz spricht kein Wort selbst, alles „in seinem Namen“ / 17+ die Formulierungen stammen aus der Kanzlei des Ersten Beraters, nicht aus der des Prinzen.
   - Ein alter Mann bleibt nicht stehen, weil er nicht hört. Zwei Crownsguard gehen auf ihn zu.
 - **Schnipsel:**
+  - *Stimmen:* Herold: amtlich · Händlerin: geschäftig · Alter Mann: unsicher
   - Herold: „Im Namen seiner Hoheit, des Prinzen Eidys, der in Trauer und mit fester Hand regiert …“
   - Händlerin, zur Gruppe: „Ihr habt ja gar keine Bänder. Ihr braucht Bänder! Ein Silber, ich bind's euch auch um, schnell, die gucken schon rüber.“
   - Alter Mann, als die Crownsguard ihn packt: „Was ist denn? Ich hör so schlecht! Was hab ich denn gemacht?“
@@ -226,8 +233,9 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`, „Politischer Weltzus
   - **Der Sänger:** Fridolin Nachtigall sitzt seit drei Tagen hier, weil er auf dem Markt ein Spottlied auf Trents Fassung des Königsmords gesungen hat. Er weiß von der Rattenwand und hat sie nicht benutzt, weil er nicht weiß, wohin er danach soll. Er kann singen, bis die Wachen herüberkommen und sich beschweren, und so für Ablenkung sorgen. Dafür will er mit hinaus.
   - **Wer sonst hier sitzt (1d6, ein- bis dreimal würfeln):** 1 eine Kesselflickerin aus Trostenwald, die als Kryn-Spionin gilt, weil sie Kryn-Münzen bei sich hatte; 2 ein Deserteur der [Righteous Brand](../fraktionen/Righteous-Brand.md), der nicht mehr spricht; 3 ein Novize der [Cobalt Soul](../fraktionen/Cobalt-Soul.md), der jedem erzählt, dass er nichts weiß; 4 ein Taschendieb von zwölf Jahren, der die Schlüsselrunde der Wachen auswendig kennt; 5 ein Betrunkener, der morgen früh entlassen wird und alles weitererzählt, was er hört; 6 ein Spitzel der Crownsguard, der sich als Gefangener ausgibt (Insight 15).
 - **Schnipsel:**
+  - *Stimmen:* Fridolin: plaudernd · Wachmann: knapp
   - Fridolin, durch das Gitter: „Sagt mal, wollt ihr hier raus? Ich nämlich schon. Ich kann ziemlich laut singen, da hört der vorne nichts mehr. Kann einer von euch Schlösser?“
-  - Fridolin, über sein Lied: „Das Lied ist gar nicht schlimm! Na gut, die dritte Strophe. In der dritten kommt der Berater vor. Und das Schwein.“
+  - Fridolin, über sein Lied: „Das Lied ist gar nicht schlimm! Na gut, die dritte Strophe. Da kommt der Berater drin vor, und der kommt nicht gut weg.“
   - Wachmann, beim Rundgang: „Gebt Ruhe und schlaft. Morgen früh kommt wer aus der Stadt wegen euch. Wer, weiß ich nicht, aber der Hauptmann putzt seine Stiefel.“
 - **Gruppe (Stand 20.12.2026):** Ohne Ausrüstung bleiben die Zauber. Teclis hat *Misty Step* vorbereitet; das bringt ihn durch die Gitter, wenn er den Zielpunkt sieht. Seine Ritualzauber und alles Unvorbereitete fehlen ohne das Zauberbuch. Nym hat *Invisibility* über Shadow Touched, Liora *Alter Self* (zum Beispiel als Wachmann). Faiths Hat of Disguise und Ryxxars Bag of Holding liegen auf dem Brett. Ob jemand ohne Werkzeug ein Schloss öffnen kann, legt der DM fest; ein Dietrich muss erst hineingeschmuggelt werden. Alia spricht Thieves' Cant mit dem Taschendieb.
 - **Anknüpfung:**

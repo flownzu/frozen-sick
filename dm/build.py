@@ -514,6 +514,8 @@ def build_nav(sess, used):
             welt.append({FOLDER_TITLES[folder]: folder_nav(folder, overview if (DOCS / overview).exists() else None)})
     nav.append({"Welt": welt})
     nav.append({"Namen": folder_nav("namen", "26-Namen.md")})
+    if e("27-Sprechweisen.md"):
+        nav.append({"Sprechweisen": "27-Sprechweisen.md"})
     nav.append({"Workflow": [x for x in [e("CAMPAIGN_WORKFLOW.md"), e("CAMPAIGN_MEMORY.md"), e("Repo-README.md")] if x]})
 
     # everything not placed yet goes under "Weitere"

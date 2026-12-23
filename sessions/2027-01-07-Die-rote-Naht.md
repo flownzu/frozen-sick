@@ -361,7 +361,7 @@ Izzy:
 
 > „Es gibt einen, der redet mit mir. Pascal, der schleppt drüben am Fluss Kisten. Der hat damals ein Schiff von Ostriani beladen, und da sind Leute mit an Bord. Ohne Ketten, aber Matrosen waren das keine. Er sagt, die hatten Angst vor dem Wasser.“
 
-> „Und letzte Woche kam wieder was aus dem Norden. Kisten, für Ostrianis Speicher an der Flusstreppe. Eine davon wollte keiner tragen. Pascal schwört, da hat sich drin was bewegt. Gut, der trinkt.“
+> „Und letzte Woche kam wieder was aus dem Norden. Kisten, für Ostrianis Speicher an der Flusstreppe. Eine davon wollte keiner tragen. Pascal schwört, da hat sich drin was bewegt.“
 
 - [ ] **Izzy will los**
 

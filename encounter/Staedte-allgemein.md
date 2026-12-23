@@ -20,6 +20,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Der Markt ist voll, und ihr schiebt euch zwischen Ständen hindurch, an denen es Kohl, Messer und lebende Hühner gibt. Jemand rempelt euch an, ein Händler schreit seine Preise, und mitten im Weg steht ein Esel, der nicht weiterwill. Einer von euch spürt ein leichtes Zupfen am Gürtel. Neben ihm steht ein dünner Junge, barfuß, mit viel zu langen Ärmeln und einer frischen Schramme auf der Wange, und hält euren Beutel in der Hand. Er ist mindestens so erschrocken wie ihr. Im nächsten Moment ist er zwischen zwei Ständen verschwunden.
 - **Ablauf:** Das Kind sucht sich den unaufmerksamsten SC aus. Ein SC bemerkt den Griff (passive Perception gegen Sleight of Hand des Kindes, etwa 13). Das Kind heißt beliebig, ist acht bis zehn und stiehlt für einen Hehler, der eine Handvoll Kinder für sich arbeiten lässt und sie schlägt, wenn sie zu wenig bringen. Lässt die Gruppe es laufen oder gibt ihm etwas, führt es sie auf Nachfrage zum Hehler. Der Hehler kennt die Unterwelt der Stadt und kann Wege, Schlafplätze und Leute vermitteln, die nicht fragen.
 - **Schnipsel:**
+  - *Stimmen:* Kind: knapp · Hehler: herzlich, gespielt
   - Kind, ertappt: „Hab nix! Lass los, ich hab nix!“ (hat es doch)
   - Kind, wenn man ihm etwas gibt: „Darf ich das behalten? Echt? Sagt aber dem Dicken nix, der nimmt mir das sonst weg.“
   - Hehler: „Ach, da ist der Racker ja. Hat er was angestellt? Kommt, wir klären das drinnen, muss ja nicht die ganze Gasse zuhören.“
@@ -36,6 +37,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** An einer Straßenecke, im schmalen Schatten einer Mauer, steht ein hagerer Mann in einem Gewand, das vor langer Zeit einmal gelb war. An der Mauer hinter ihm ist ein Sonnenzeichen grau überstrichen, allerdings schlampig, die Strahlen schauen noch heraus. Sein Publikum besteht aus drei alten Frauen auf einer Bank und einem schlafenden Hund. Er reckt die Arme in die Luft und predigt in einer Lautstärke, die man dem dünnen Kerl nicht zugetraut hätte. „Die hören euch nicht mehr! Ihr könnt beten, so viel ihr wollt, da ist keiner! Merkt ihr das denn nicht?“ Eine der Frauen nickt, vielleicht ist sie auch eingeschlafen. Da entdeckt er euch und zeigt mit dem Finger. „Ihr da! Ihr habt's auch gemerkt, oder? Ja! Ich seh's euch doch an!“
 - **Ablauf:** Er deutet den Krieg als Zeichen, dass „die Götter nicht mehr zuhören“. Er hat das aufgeschnappt, nicht erfahren; seine Gemeinde besteht aus drei Alten und einem Hund. Für [Faith](../14-SC-Faith.md) und jeden Gläubigen in der Gruppe klingt es näher an Divine Echo, als ihm bewusst ist. Aufgelöst wird nichts. Religion 13: Er zitiert falsch aus Texten der Everlight und des Lawbearer. Insight 15: Er glaubt es wirklich.
 - **Schnipsel:**
+  - *Stimmen:* Prediger: aufbrausend, unter vier Augen unsicher
   - „Betet doch! Na los, betet! Und dann sagt mir, ob was zurückkommt! Bei mir kommt nämlich nichts!“
   - Zu einem Gläubigen in der Gruppe: „Du da, mit dem Symbol. Mal ehrlich. Hast du in letzter Zeit was gehört?“
   - Leise, wenn man ihm zuhört: „Meine Frau hat jeden Morgen gebetet. Jeden. Und dann war's die Lunge, in drei Wochen. Ich versteh das nicht. Verstehst du das?“
@@ -49,6 +51,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Auf der Straße packt euch jemand von hinten am Arm, so fest, dass es wehtut. Es ist ein Mensch, völlig außer Atem, er muss euch ein ganzes Stück nachgelaufen sein. Er starrt einen von euch an, macht den Mund auf und wieder zu, und die Tränen stehen ihm in den Augen. Als er endlich etwas herausbringt, ist es so laut, dass sich die Leute umdrehen: „Du! Ich hab gewusst, dass du nicht tot bist! Wo warst du?“
 - **Ablauf:** Ein Fremder hält einen SC für jemand anderen. Varianten: ein Schuldner, der seit Wochen untergetaucht ist; ein Ex-Liebhaber; der lang verschollene Erbe einer Händlerfamilie. Je nach Ton der Session lästig oder komisch. Der SC kann aufklären (Persuasion) oder die Rolle annehmen (Deception), was Türen öffnet und einen echten Gläubiger, eine eifersüchtige Ehefrau oder einen Notar auf den Plan ruft.
 - **Schnipsel:**
+  - *Stimmen:* Fremder: aufbrausend oder herzlich, nach dem Irrtum unsicher
   - Wütend: „Drei Monate! Und dann läufst du hier über den Markt, als wär nichts! Wo ist mein Geld?“
   - Gerührt: „Lass dich ansehen. Du hast ja die Nase von deinem Vater. Dass ich das noch erlebe. Hast du Hunger?“
   - Wenn der Irrtum auffliegt: „Aber … der Gang, und die Haare. Ich war mir so sicher. Entschuldigt. Ihr habt nicht zufällig jemanden gesehen, der so aussieht wie Ihr?“
@@ -63,6 +66,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Vor euch kracht es, jemand brüllt, und eine Orange fliegt über die Köpfe der Leute. Ein Stand ist umgekippt. Die Orangen kullern über das ganze Pflaster, und die Kinder der Umgebung sammeln ein, was sie tragen können, und rennen. Über den Trümmern schreien sich zwei Händler an, Nase an Nase, ein alter mit Schürze und ein junger, der seiner Kleidung nach nicht von hier ist. Daneben steht ein Wachmann, die Daumen im Gürtel. Den Alten beachtet er gar nicht. Er wendet sich an den Jungen: „Du hast hier keinen Stand gemietet. Pack zusammen.“
 - **Ablauf:** Der eine Händler hat den Wachmann bestochen, der andere ist neu in der Stadt. Die Gruppe kann schlichten (Persuasion 13), die Bestechung aufdecken (Insight 14, dann Intimidation oder ein öffentliches Wort) oder weitergehen. Jede Einmischung fällt auf. Der neue Händler erinnert sich an Hilfe und kann später ein Lager, eine Unterkunft oder einen Kontakt bieten.
 - **Schnipsel:**
+  - *Stimmen:* Wachmann: knapp · Neuer Händler: aufbrausend · Alter Händler: grob
   - Wachmann: „Ist was? Nein? Dann weitergehen, ihr steht im Weg.“
   - Neuer Händler: „Ich hab bezahlt! Beim Marktamt, und dann hat der da auch noch mal die Hand aufgehalten! Ich hab doch die Quittung, wartet, die ist hier irgendwo …“
   - Alter Händler: „Mein Vater stand schon hier, da gab's den seinen Karren noch gar nicht. Soll er sich halt hinten zu den Fischköpfen stellen.“
@@ -77,6 +81,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Zwischen zwei Häusern hat jemand ein Zelt aus geflickten Tüchern aufgestellt, rot, violett und gold, und über dem Eingang schaukelt eine Hand aus Blech an einer Schnur. Der Vorhang ist halb offen. Drinnen ist es dunkel und warm, und es riecht nach Weihrauch und Kerzenwachs. An einem niedrigen Tisch sitzt eine Frau mit vielen Ringen und legt Karten aus. Ihr habt noch keinen Laut von euch gegeben, da redet sie schon mit euch, den Blick auf der nächsten Karte. „Kommt rein, ihr lasst die Wärme raus. Und setzt euch, ihr macht mich nervös.“
 - **Ablauf:** Kalte Lesung, routiniert und meistens harmlos. Ein Satz trifft aber, und zwar einer, den der DM spontan wählt, passend zu einem offenen Faden eines SC. Ob sie wirklich etwas sieht, bleibt offen. Insight 16: Sie ist selbst erschrocken über diesen einen Satz.
 - **Schnipsel:**
+  - *Stimmen:* Wahrsagerin: geschäftig, nach dem Treffer knapp
   - „So, Hand her. Die andere. Hm. Du suchst was, stimmt's? Etwas Verlorenes. Oder jemanden.“
   - „Eine Reise, na ja, die habt ihr alle, ihr habt ja Dreck an den Stiefeln. Und hier eine Tür.“ (Pause) „Die leg ich noch mal neu.“
   - Nach dem Treffer: „Was hab ich gesagt? Nein. Nein, das … so was sag ich sonst nicht. Zwei Silber, und dann ist Schluss für heute.“
@@ -90,6 +95,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Auf der Straße schieben sich die Leute in beide Richtungen, und ihr kommt nur langsam vorwärts. Jemand drängelt sich eng an einem von euch vorbei, ihre Hände berühren sich, und plötzlich hält er einen gefalteten Brief zwischen den Fingern. Das Papier ist noch warm. Von dem, der ihn gebracht hat, seht ihr nur noch einen braunen Mantel von hinten, ein paar Schritte weiter ist auch der in der Menge verschwunden. Außen steht nichts auf dem Brief, und im Siegelwachs ist kein Zeichen.
 - **Ablauf:** Der Brief war für jemand anderen bestimmt, der ähnlich gekleidet ist oder am verabredeten Ort stand. Inhalt nach Wahl: eine heimliche Verabredung zweier Liebender aus verfeindeten Häusern; eine Liste von Lagerhäusern und Uhrzeiten (Schmuggel); eine Erpressung („Wir wissen, was in der Kiste war“). Der eigentliche Empfänger sucht den Brief, ebenso der Absender.
 - **Schnipsel:**
+  - *Stimmen:* Empfänger: unsicher, verlegen
   - Brief (Verabredung): „Heute um zehn am alten Brunnen, dem trockenen. Mein Bruder ist beim Kartenspiel. Bring bitte niemanden mit, auch nicht Deinen Vetter. Ich hab solche Angst. V.“
   - Brief (Erpressung): „Wir wissen, was in der Kiste war. Hundert Gold bis Ende der Woche, sonst erfährt es Euer Schwiegervater.“
   - Eigentlicher Empfänger, später: „Verzeihung, das ist mir jetzt unangenehm. Hat Euch heute jemand einen Brief zugesteckt? Der war für mich. Habt Ihr ihn … habt Ihr ihn etwa gelesen?“
@@ -104,6 +110,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Vor einer Apotheke stehen dreißig oder vierzig Leute an, bis hinaus auf die Straße, und die Stimmung ist gereizt. Hustet einer, rücken die anderen von ihm ab, und es hustet ständig einer. Eine Mutter trägt ein Kind mit rotem Gesicht auf dem Arm und fragt, ob man sie vorlassen könnte. Im Fenster hängt ein Schild, so frisch gemalt, dass die Farbe noch feucht ist: „Kein Mittel gegen Kältefieber vorrätig.“ Als ihr vorbeigeht, erzählt eine Frau ihrer Nachbarin: „Das kommt von oben, aus Palebank. Mein Schwager hat's vom Fuhrmann. Im Bett sind die erfroren, mitten im Sommer!“
 - **Ablauf:** Das Gerücht geht um, aus dem Norden komme eine Kältekrankheit, „die aus Palebank“. Die meisten haben eine gewöhnliche Erkältung. Der Apotheker ist überfordert und verkauft Kräutertee zu Wucherpreisen, aus Angst, nicht aus Gier. Die Gruppe kennt Frozen Sick und weiß, wie es aussieht (Medicine 12: hier ist es nicht). Faith kann es mit *Detect Poison and Disease*° sicher ausschließen; *Lesser Restoration*° (Faith, Ryxxar) heilt einen echten Kranken in der Schlange. Sie kann beruhigen oder schweigen. Wer zu viel weiß, fällt auf: Woher kennen Fremde die Seuche so genau?
 - **Schnipsel:**
+  - *Stimmen:* Apotheker: sachlich, am Ende der Geduld · Frau: plaudernd
   - Apotheker: „Bitte nicht drängeln! Kamille hab ich noch, Salbei, und da hinten ist Hustensaft vom letzten Jahr. Gegen das andere hab ich nichts. Das hab ich doch jetzt schon zwanzigmal gesagt!“
   - Frau in der Schlange: „Meine Schwägerin kennt einen, der war in Palebank. Steif wie Bretter sind die gewesen, im Bett! Und bei mir hat's gestern Nacht im Zeh gekribbelt.“
   - Apotheker, wenn die Gruppe hilft: „Ihr kennt das. Also, das richtige. Wart ihr etwa da? … Und das hier ist es bestimmt nicht? Könnt Ihr das denen da draußen sagen? Mir hören sie nicht mehr zu.“
@@ -117,6 +124,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
 - **Bild:** Im Hinterzimmer der Schenke steht der Rauch unter der Decke. Leute drängen sich um einen runden Tisch, Würfel klackern über das Holz, und bei jedem Wurf wird gestöhnt oder gejohlt. Das Johlen gilt meistens demselben Mann, der ein hübsches Lächeln hat, ein offenes Hemd und einen beachtlichen Haufen Münzen vor sich. Er hat gerade zum vierten Mal hintereinander gewonnen. Der dicke Kaufmann gegenüber wischt sich den Schweiß von der Stirn und steht auf. Der Mann mit dem Lächeln schiebt euch mit dem Fuß den leeren Stuhl hin und klappert mit den Würfeln. „Neue Gesichter. Wie schön. Spielt ihr?“
 - **Ablauf:** Er spielt mit gezinkten Würfeln (Perception oder Sleight of Hand 15, um es zu bemerken; Alia schafft das mit Reliable Talent immer, wenn sie zusieht). Als Pfand setzt er einen Schuldschein mit einem bekannten Namen der Stadt, etwa eines Ratsmitglieds oder eines Kaufmanns. Wer den Schuldschein gewinnt, hat ein Druckmittel gegen diese Person, und ihre Leute wollen ihn zurück.
 - **Schnipsel:**
+  - *Stimmen:* Spieler: großspurig, ertappt ausweichend
   - „Ich sag euch gleich, ich hab heute einen furchtbar guten Tag. Nicht, dass sich nachher einer beschwert.“
   - Wenn er verliert: „Ich bin gerade nicht flüssig. Aber hier, der Schein, der ist gut, schaut, wer da unterschrieben hat. Nur, äh, von mir habt ihr den nicht.“
   - Wenn man ihn erwischt: „Gezinkt? Zeig her. Tatsächlich! Die muss mir einer untergeschoben haben. Leute, setzt euch wieder hin, wir können doch reden!“
@@ -133,6 +141,7 @@ Dieselbe Begegnung verläuft je nach Stadt anders. Beim Einsetzen anpassen:
   - Wer freundlich zum Kind ist (keine Probe), bekommt von ihm ein Geschenk: einen glatten Stein, ein Band, eine gestohlene Rosine. Das Kind wartet am nächsten Tag an derselben Stelle.
   - Insight 12 an der Mutter: Sie hat keine Angst vor Flügeln, sondern davor, dass man ihr Kind mit Fremden sieht. In ihrer Straße wurde jemand abgeholt.
 - **Schnipsel:**
+  - *Stimmen:* Mädchen: Kind, fragt ständig · Mutter: aufbrausend
   - Mädchen: „Kannst du fliegen? Bis zum Kirchturm? Da oben ist nämlich mein Ball. Tut das weh, wenn man da zieht?“
   - Mutter: „Lisbeth! Komm da weg! Sofort! Hat sie dich angefasst? Zeig mir deine Hände!“
   - Mädchen, am nächsten Tag: „Ich darf nicht mit dir reden, hat Mama gesagt.“ Sie bleibt stehen. „Hast du meinen Ball geholt?“

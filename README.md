@@ -89,6 +89,7 @@ Frozen Sick spielt in Exandria. Bestehender Exandria- und Critical-Role-Kanon is
 | Weltgeschichte vor dem Divergenzpunkt | [`geschichte/`](geschichte/), Übersicht [`24-Geschichte.md`](24-Geschichte.md) |
 | Artefakte | [`artefakte/`](artefakte/), Übersicht [`25-Artefakte.md`](25-Artefakte.md) |
 | Namenslisten für improvisierte NPCs | [`namen/`](namen/), Übersicht [`26-Namen.md`](26-Namen.md) |
+| Baukasten für NPC-Stimmen | [`27-Sprechweisen.md`](27-Sprechweisen.md) |
 | Begegnungen ohne Termin, nach Region | [`encounter/`](encounter/README.md) |
 | Skripte für animiertes Wasser auf Foundry-Karten | [`werkzeuge/wasser-animation/`](werkzeuge/wasser-animation/README.md) |
 | Dungeondraft-Karten (bearbeitbar) | lokal unter `Dokumente/battlemap-mcp/`, Kopie auf dem Pi unter `/root/foundrydata/Data/worlds/frozen-sick/assets/maps/quellen-dungeondraft/`; nach Änderungen neu kopieren |

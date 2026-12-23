@@ -16,6 +16,7 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Dass die Fremden für die Assembly arbeiteten, ist ein Vorschlag, nicht gesetzt. Gesetzt ist nur, dass die Assembly vom Ausbruch in Palebank erfuhr und danach Syrinlya übernahm (DM-Wahrheit, [Eiselcross](../orte/Eiselcross.md)); wie sie davon erfuhr, ist offen.
   - Wer im Dorf bleibt, spricht sich herum. Am Abend weiß ganz Palebank, dass die Gruppe zurück ist.
 - **Schnipsel:**
+  - *Stimmen:* Solveig: sachlich, kühl
   - Solveig: „Ihr seid das. Das Mittel ist gekommen, dass ihr's wisst. Aber nach euch sind dann welche gekommen, die haben im ganzen Dorf rumgefragt, und seitdem redet hier keiner mehr mit keinem. Ich weiß grad nicht, ob ich mich freuen soll, dass ihr da seid.“
   - Solveig, zu Faith: „Die hatten ein Bild von dir dabei. War ganz gut getroffen. Bloß die Flügel, die waren viel zu groß.“
   - Solveig, über die Fremden: „Freundlich waren die. Haben für jede Antwort bezahlt, bar auf die Hand. Der alte Knut hat denen drei Tage lang Unsinn erzählt.“
@@ -36,6 +37,7 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Halvor gibt nicht der Vorsteherin die Schuld, sondern der Gruppe: Sie hätten ein Heilmittel versprochen und dann vier Fläschchen geschickt. Beruhigen, Persuasion oder Insight-gestütztes Zuhören: bis 11 er geht und erzählt im Dorf, die Gruppe habe den Rest für sich behalten / 12–16 er bleibt still, aber er bleibt / 17+ er erzählt von seiner Frau, und am Ende fragt er nur, ob es wenigstens schnell ging.
   - Ragna fragt Ryxxar, ob er mehr herstellen kann. Arcana 15 oder Alchemist’s Supplies (Ryxxar): Das Mittel aus Salsvault ist aeorische Alchemie; ohne Rezept oder Probe ist es nicht nachzubauen. Ob irgendwo noch eine Probe oder eine Abschrift liegt, ist offen.
 - **Schnipsel:**
+  - *Stimmen:* Halvor: aufbrausend · Ragna: sachlich
   - Halvor: „Vier waren drin. Ich stand daneben, wie die Kiste aufging. Ich hab gedacht, da kommt noch eine Lage drunter. War aber nur Stroh.“
   - Halvor, wenn jemand die Assembly erwähnt: „Komm mir nicht mit der Assembly. Du hast Flügel, verdammt! Einmal rüber, einmal zurück! Was hättet ihr denn gebraucht, zwei Tage?“
   - Ragna: „Nach dem Alter bin ich gegangen, die Kinder zuerst. Steht alles hier im Buch, jeder Name. Ihr könnt mir gern sagen, wie ihr's gemacht hättet.“
@@ -56,8 +58,9 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Das Siegel auf der Quittung des Käufers wählt der DM: ein Zeichen des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md), wenn die Spur nach Nicodranas zurückführen soll, oder ein Siegel ohne Namen. Beides ist ein Vorschlag, nicht gesetzt.
   - Insight 13: Vivela schämt sich nicht für den Verkauf, aber für das Geld. Sie hat davon das Dach neu gedeckt, während nebenan Leute starben.
 - **Schnipsel:**
+  - *Stimmen:* Vivela: plaudernd, rechtfertigt sich
   - Vivela: „Der Urgon bringt mir was, ich geb ihm Geld, ich stell's ins Fenster. So geht ein Laden! Da stand doch nicht ‚Seuche‘ drauf auf den Flaschen!“
-  - Vivela, über den Käufer: „Der hat nicht mal gehandelt. Ich sag eine Zahl, eine freche, ehrlich, und der legt das hin. Da wird mir ja ganz anders. Hier oben handelt jeder, sogar der Priester.“
+  - Vivela, über den Käufer: „Der hat nicht mal gehandelt. Ich sag eine Zahl, eine freche, ehrlich, und der legt das hin. Da wird mir ja ganz anders. Das macht hier oben keiner.“
   - Vivela, leiser: „Er hat gefragt, wer sonst noch was vom Urgon hat. Da hab ich ihm halt … zwei, drei Namen hab ich ihm gesagt. Er war so höflich. Das war blöd von mir, oder?“
 - **Gruppe (Stand 19.12.2026):** Liora (Investigation +6, Hintergrund Scribe) und Teclis (Investigation +7) lesen das Hauptbuch. Teclis kann Fundstücke mit *Identify* über das Fractured Eye prüfen, falls noch eines übrig ist.
 - **Anknüpfung:**
@@ -76,7 +79,8 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Der Strand ist kein Luxon-Resonanzort; die Spange löst bei Nym keine Erinnerung aus ([Nym](../12-SC-Nym-Lueltar.md), DM-Wahrheit zur Rückkehr der Erinnerungen).
   - Leidulf will für die Spange nichts. Er will wissen, ob der Fremde von damals „wieder ganz“ ist.
 - **Schnipsel:**
-  - Leidulf: „Du warst das, die hier drei Tage den Strand rauf und runter ist. Ich hab dir noch Tee hingestellt. Den hast du stehen lassen. War guter Tee.“
+  - *Stimmen:* Leidulf: trocken, redet langsam
+  - Leidulf: „Du warst das, die hier drei Tage den Strand rauf und runter ist. Ich hab dir noch Tee hingestellt. Den hast du stehen lassen.“
   - Leidulf, zu Nym: „Dich hab ich für ein Stück Holz gehalten. Ich wollt dich schon mitnehmen, für den Ofen. Nichts für ungut.“
   - Leidulf, über das Strandgut: „Heut Morgen ein Stiefel, links. Den rechten hab ich seit dem Frühjahr daheim. Passen tun sie mir beide nicht.“
 - **Gruppe (Stand 19.12.2026):** Teclis (History +7, Religion +7) ordnet die Spange ein. Nym weiß, dass Alia auf ihn angesetzt war (HEAD); die Szene fragt, was Alia damals tat, nicht warum.
@@ -96,8 +100,9 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Tove erwähnt nebenbei, dass jemand ihr für die Kiste Geld geboten hat. Persuasion, um mehr zu erfahren: bis 11 „Irgendwer.“ / 12–16 ein Mann aus dem Süden, derselbe Winter wie die Fremden aus „Wiedersehen in Palebank“ / 17+ sie hat abgelehnt, weil er die Kiste nicht anfassen wollte, nur das Heft, und dabei Handschuhe trug.
   - Die Miete: 15 Goldstücke, oder Ryxxar repariert ihr den Rauchabzug (Tinker’s Tools 12).
 - **Schnipsel:**
+  - *Stimmen:* Tove: grob, aber nicht nachtragend
   - Tove: „Mein Schuppen hat gebrannt! Und ich komm rüber und will dich anbrüllen, und da liegst du und bist ganz blau. Da kannst du ja einen nicht mal anbrüllen. Mach ich jetzt.“
-  - Tove, über den Käufer: „Handschriften sammelt er, hat er gesagt. Handschriften! In Palebank! Ich hab gesagt, die Einkaufsliste von meiner Mutter kann er haben.“
+  - Tove, über den Käufer: „Handschriften sammelt er, hat er gesagt. Ich hab ihm gesagt, er soll sich seine Handschriften woanders suchen.“
   - Tove, zum Abschied: „Und wenn du wieder was knallen lassen musst, dann geh runter an den Strand damit. Aber nicht zu den Booten!“
 - **Gruppe (Stand 19.12.2026):** Ryxxar hat Tool Expertise mit Alchemist’s Supplies und Tinker’s Tools. Liora und Teclis lesen die Notizen gegen die VESTRIS-Akte.
 - **Anknüpfung:**
@@ -115,6 +120,7 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Ablehnen: Sturmhag findet andere, die Wagen fahren trotzdem. Annehmen und unterwegs befreien: Die Jagentoths, die die Iron Shepherds fördern, merken sich die Gruppe. Folgen: Die Wagen fahren nachts; siehe „Hirten auf der Waldstraße“.
   - In Shadycreek gibt es kein Gesetz, bei dem man Sturmhag melden könnte. Druck auf ihn, Intimidation: bis 11 er lacht und geht / 12–16 er nennt die Bucht / 17+ er nennt auch den Tag, an dem das Schiff kommt.
 - **Schnipsel:**
+  - *Stimmen:* Sturmhag: geschäftig, ruhig
   - Sturmhag: „Ihr macht mir einen vernünftigen Eindruck. Zwei Wagen, vier Tage durch den Wald, hundert auf die Hand und der Rest an der Bucht. Die Planen bleiben zu, das ist alles.“
   - Sturmhag, wenn jemand nach der Ladung fragt: „Vieh. So was Ähnliches. Wird zweimal am Tag gefüttert, das macht mein Mann, damit habt ihr nichts zu tun.“
   - Sturmhag, beim Aufstehen: „Schlaft drüber. Morgen früh geht's los, mit euch oder mit den Brüdern da hinten, mir ist das eins. Die sind billiger, aber die saufen.“
@@ -135,8 +141,9 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Wer der Gruppe vom Krieg die Wahrheit sagt (Zadash, die Assembly), wird nicht geglaubt; die Rekruten haben nur die Aushänge gelesen.
   - Die Streife: Kommt sie an, will sie die Deserteure, nicht die Gruppe. Ob sie die Gruppe erkennt, hängt davon ab, was das Empire über sie weiß; das ist nicht gesetzt.
 - **Schnipsel:**
+  - *Stimmen:* Wendeline: sachlich, müde · Hagen: plaudernd, sehr jung
   - Wendeline: „Stehen bleiben! Wir haben nichts, klar? Kein Geld, kein Essen, und die Mäntel braucht ihr gar nicht anzugucken. Ihr seid nicht von der Brand, oder?“
-  - Hagen: „Du, stimmt das, dass die Kryn Gefangene essen? Unser Feldwebel hat das gesagt. Der Jannik sagt, das ist Quatsch. Aber der Jannik weiß auch nicht alles.“
+  - Hagen: „Du, stimmt das, dass die Kryn Gefangene essen? Unser Feldwebel hat das gesagt. Der Jannik sagt, das ist Quatsch.“
   - Wendeline, später am Feuer: „Ich hab gefragt, was wir da sollen, an der Brücke. Wusste keiner. Der Hauptmann auch nicht. Und dann stehst du da mit vier Kindern, denen der Helm nicht passt. Da bin ich halt gegangen.“
 - **Gruppe (Stand 19.12.2026):** Faith (*Healing Word*), Ryxxar (*Cure Wounds*, *Healing Word*) und Medicine +4 (Faith) helfen Hagen. Faith kann mit dem Hat of Disguise ihre Flügel verbergen. Wer die Streife abschütteln will: Nym (*Darkness*, Eversmoking Bottle).
 - **Anknüpfung:**
@@ -154,6 +161,7 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Ausgang: kein Sieg der Gruppe: das Lager nimmt Druvenhains Gold / ein Sieg: das Lager berät, und Druvenhain bekommt nur die Jungen / zwei Siege oder ein Sieg mit großer Geste: Boroftkrah bleibt neutral, und Druvenhain reist ab, mit einem Bericht über die Gruppe.
   - Insight 14 bei Druvenhain: Er glaubt an den Krieg. Er hat in Zadash die Aushänge gesehen.
 - **Schnipsel:**
+  - *Stimmen:* Urzha: grob · Druvenhain: großspurig · Ork-Champion: aufbrausend, begeistert
   - Urzha: „Den Einäugigen haben wir weggeschickt. Kämpfen tun wir immer noch gern! Aber wenn einer kommt und sagt, kämpf mal da drüben gegen die da, dann frag ich: Was haben die mir getan?“
   - Druvenhain: „Gute Frau, die Kryn haben unseren König ermordet! Im Schlaf! Und wenn sie mit uns fertig sind, was glaubt Ihr, wer dann … würdet Ihr bitte aufhören zu essen, wenn ich mit Euch rede?“
   - Urzha, zur Gruppe: „Erst Ring, dann reden. Wer von euch? Der Dünne? Ha! Ja, der Dünne!“
@@ -173,6 +181,7 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - Faith ist Klerikerin der [Matron of Ravens](../religion/Raven-Queen.md). Sie kann einen Ritus sprechen, der für beide Glauben gilt, oder Embla mit Religion überzeugen: bis 11 Embla bleibt hart / 12–16 Embla erlaubt ein Grab außerhalb des Hains / 17+ Embla öffnet das Tor und gräbt selbst.
   - Alternative: Ryxxar oder Faith bieten an, den Toten zu verbrennen. Für Hjordis ist das die schlimmste Lösung.
 - **Schnipsel:**
+  - *Stimmen:* Hjordis: knapp · Embla: herzlich
   - Hjordis: „Bei den Fingern hat's angefangen. Er hat noch Witze gemacht, dass er jetzt keine Netze mehr flicken muss. Ich lass ihn nicht unter den Steinen da oben. Er hat's nie leiden können, wenn's zieht.“
   - Embla: „Ich würd ihn ja nehmen, Mädchen. Aber da vorne liegen Kinder. Wenn da was in den Boden geht, dann hab ich das gemacht. Ich weiß es doch nicht. Weißt du's denn sicher?“
   - Embla, zu Faith: „Ihr seid von der Rabenfrau, Ihr müsst doch so was sehen können. Ist da noch was von ihm drin? Oder ist das nur noch Eis?“
@@ -283,8 +292,9 @@ Der gesetzlose Norden ohne [Uthodurn](../orte/Uthodurn.md) (eigene Datei: [`Utho
   - **Was im Grab wartet (1d6):** 1 Spuren eines jungen Remorhaz, der sich durch die Wand frisst und von den Toten lebt; 2 ein schlafender Yeti in einer Seitenkammer; 3 Ice Mephits, die aus den Wänden steigen; 4 Poltergeists, die durch die Halle wirbeln; 5 ein Wight, der an einem Körper im Eis kratzt und ihn herausholen will; 6 Winter Wolves, die einer Spur gefolgt sind.
   - **Der Abschied:** Hilft die Gruppe Vunna bis zum Ende, darf sie bei der Zeremonie dabei sein. Vunna stellt ihren Bruder an die Wand, spricht seinen Namen dreimal und dreht sich dann um. Danach soll ihn niemand mehr ansehen.
 - **Schnipsel:**
+  - *Stimmen:* Vunna: knapp
   - Vunna: „Er hat Schafe getragen, zwei auf einmal. Mich auch, als ich klein war. Heute trag ich ihn. Nein, nicht helfen.“
-  - Vunna, vor der Eiswand: „Ab hier Augen zu, Hand an die Schulter vom Vordermann. Und später erzählt ihr keinem, wo das ist. Auch nicht, wenn ihr betrunken seid.“
+  - Vunna, vor der Eiswand: „Ab hier Augen zu, Hand an die Schulter vom Vordermann. Und später erzählt ihr keinem, wo das ist.“
   - Vunna, zu Faith: „Du bist von der Göttin mit den Raben. Die kriegt ihn nicht, dass du's weißt. Der bleibt hier. Da drüben steht seine Mutter, siehst du? Neben die kommt er.“
 - **Skalierung:** nach Ergebnis der Tabelle: ein Young Remorhaz, ein Yeti, Ice Mephits, Poltergeists, ein Wight, Winter Wolves. Für eine stärkere Gruppe zwei Ergebnisse auf einmal: Der Wight hat Tote aus dem Eis geholt und sich mit ihnen Zombies oder Skelette gemacht.
 - **Gruppe (Stand 20.12.2026):** Faith ist Klerikerin der [Matron of Ravens](../religion/Raven-Queen.md), der Göttin des Todes und des Winters, die gegen den Fluch der Untoten steht. Ein Wight in einem Grab ist ihre Sache, und für Vunna ist Faith eine Antwort oder eine Beleidigung. Alia (Perception +7 mit Reliable Talent, also mindestens 17) findet den Weg nicht sicher; Faith hat dieselbe Probe mit +7. Faith und Alia fliegen am Pfad entlang, Teclis hat *Feather Fall* vorbereitet. Investigation für die Eiswand: Teclis +7, Liora +6.

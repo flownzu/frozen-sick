@@ -16,10 +16,11 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Falsche Namen: Deception gegen Ottavias Insight. bis 11 sie schreibt den falschen Namen auf und daneben ein kleines Kreuz („lügt“) / 12–16 sie schreibt ihn auf und merkt sich die Gesichter / 17+ sie schreibt ihn auf. Betrug gegenüber der Revelry wird auf Darktow nicht gern gesehen; ein entdecktes Kreuz kann in „Kopfgeld auf neutralem Boden“ oder der „Audienz beim Plank King“ wieder auftauchen.
   - Ins Buch sehen: Ottavia lässt niemanden blättern. Ein Blick über das Pult (Perception 14, Alia mit Reliable Talent) oder Ablenkung und ein schneller Griff (Sleight of Hand 15) zeigt eine Seite mit Einträgen der letzten Wochen: Revelry-Schiffe, Prisen, gezahlter Tribut. Ob dort Schiffe des Hauses [Ostriani](../npcs/Ignazio-Ostriani.md) stehen, legt der DM fest; wo das Schiff der Delegation liegt, bleibt OPEN QUESTION (`CURRENT_WORK.md`).
 - **Schnipsel:**
+  - *Stimmen:* Ottavia: amtlich, sagt „Schätzchen“
   - Ottavia: „Name vom Schiff. Eure Namen. Woher, was geladen, und welcher Captain für euch geradesteht. Und redet deutlich, ich hab heut schon drei Seiten verkleckst.“
   - Ottavia, wenn jemand zögert: „Na? Den eigenen Namen wird man ja wohl noch wissen, Schätzchen. Mir ist's ja gleich, ich schreib auch ‚zögert‘ hin.“
   - Ottavia, wenn die Gruppe kein Wort eines Captains hat: „Keiner? Gar keiner? Hm. Dann passt heut Abend auf eure Beutel auf, und auf den Rest auch. Wenn euch einer absticht, ist das hier nämlich nicht mal verboten.“
-  - Ottavia, wenn nach dem Buch gefragt wird: „Finger weg. Das gehört dem König, da müsst ihr den fragen. Der sagt Nein, aber fragen könnt ihr ja.“
+  - Ottavia, wenn nach dem Buch gefragt wird: „Finger weg. Das gehört dem König, da müsst ihr den fragen.“
 - **Gruppe (Stand 19.12.2026):** Faith kann mit der Hat of Disguise ihr Gesicht ändern, aber die Flügel bleiben ein Merkmal, das man aufschreibt (die Assembly sucht ein „Subjekt mit Flügeln“). Nym (Deception +7) ist die beste Stimme für falsche Angaben. Alia sieht mit Reliable Talent fast sicher ins Buch.
 - **Anknüpfung:**
   - **Hängt an:** Die Anonymität der Gruppe ([`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md), Informationskrieg); das Buch als Quelle zu den Schiffen von [Ostriani](../npcs/Ignazio-Ostriani.md).
@@ -37,6 +38,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Er hält die [Cobalt Soul](../fraktionen/Cobalt-Soul.md) für „die Guten“ und hat Kontakt zu ihr. Gibt sich [Teclis](../16-SC-Teclis-Aenerion.md) als Cobalt Scholar zu erkennen, wird er freundlicher und fragt, wie es der Soul im Empire geht, wo sie als Verräter unter Druck steht (HEAD). Ob er Botschaften zur Cobalt Soul weiterleitet, legt der DM fest (Vorschlag).
   - Lügt die Gruppe und er merkt es, lacht er laut und verdoppelt den Preis für alles, was sie danach von ihm will.
 - **Schnipsel:**
+  - *Stimmen:* Maranoss: großspurig, wird schlagartig ruhig
   - Maranoss: „Setzt euch, esst was! Der Fisch ist von heute. Und dann will ich alles hören. Wer gewinnt da oben? Wer ist pleite? Fangt mit den Pleiten an.“
   - Maranoss, freundlich, dann nicht mehr: „Schöne Geschichte. Wirklich schön. Gestern hat mir einer dieselbe erzählt, nur ging sie da anders aus.“ Er schneidet weiter am Apfel. „Also noch mal. Von vorn.“
   - Maranoss, über den Krieg: „Zwei Reiche, und keins hat einen anständigen Hafen! Die müssen jeden Sack Mehl übers Wasser schaffen. Über MEIN Wasser! Ich könnt die beiden küssen.“
@@ -56,7 +58,8 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Was Rosalba verschweigt: In drei der Kisten liegen keine Waffen, sondern Messinstrumente in Stroh, mit Frachtbriefen nach Norden. Investigation 14 an den Briefen: Ziel ist ein Hafen Richtung [Eiselcross](../orte/Eiselcross.md). Arcana 15 (Teclis, Ryxxar): Die Instrumente messen Kälte und etwas, das wie Magie reagiert. Ob die Ladung zur [Assembly](../fraktionen/Cerberus-Assembly.md) gehört, legt der DM fest (Vorschlag, nicht gesetzt).
   - Das Urteil hat Folgen: Der Kapitän, der verliert, nimmt es der Gruppe übel. Der, der gewinnt, schuldet ihr etwas.
 - **Schnipsel:**
-  - Teodoro: „Zwei Tage war ich an dem dran, seit Brokenbank! Zwei Tage, ohne Schlaf! Und dann kommt die da aus dem Nebel und hängt sich einfach dran!“
+  - *Stimmen:* Teodoro: aufbrausend · Rosalba: sachlich · Maranoss: großspurig
+  - Teodoro: „Seit Brokenbank war ich an dem dran, zwei Tage lang, ohne Schlaf! Und dann kommt die da aus dem Nebel und hängt sich einfach dran!“
   - Rosalba: „Er war zwei Tage hinterher, ja. Hinterher, Teo! Soll ich warten, bis du vor Altersschwäche längsseits kommst?“
   - Maranoss, zur Gruppe: „So, ihr habt sie gehört. Mir tun die Ohren weh. Wer von den beiden bescheißt mich?“
   - Rosalba, leise, wenn jemand nach den Strohkisten fragt: „Lasst die Kisten, wo sie sind. Die sind bezahlt, und der, der bezahlt hat, der ist kein Netter. Ich mach die selber nicht auf.“
@@ -75,6 +78,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Insight 12: Er glaubt jedes Wort. Fragen nach dem Handelshaus: bis 11 „irgendein Pfeffersack aus Nicodranas“ / 12–16 er weiß den Namen nicht mehr, aber das Wappen, und beschreibt es / 17+ er weiß, wer den Namen kennt: Ottavia Varenza am Hafenbuch.
   - Für Nym kann das Gespräch die Erinnerung an Deck, Salz und schwarzes Wasser anstoßen. Ob und wie, entscheidet der DM; die Begegnung beantwortet keine offene Frage.
 - **Schnipsel:**
+  - *Stimmen:* Aurelio: aufbrausend, ehrlich empört
   - Aurelio: „Klar sind wir Piraten! Ich klau dir die Ladung, ich klau dir den Anker, wenn du nicht hinguckst! Aber ich bring doch nicht ein ganzes Schiff voll Leute um. Wofür denn?“
   - Aurelio: „Das steht alles bei Ottavia im Buch! Wenn ich einem die Nase breche, steht das da drin. Geht hin, fragt sie! Und da steht nichts. Weil nämlich keiner da war!“
   - Aurelio, wenn jemand das Wappen erkennt: „Moment, ihr kennt die? Wer ist das? Wie heißt der Kerl? Dem schreib ich einen Brief. Oder du schreibst, ich sag dir, was rein muss.“
@@ -93,9 +97,10 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Die gezinkten Würfel des anderen Kapitäns liegen noch bei ihm. Sleight of Hand 14 (Liora +5) oder ein Diebstahl (Alia) bringt sie in die Halle. Wird jemand beim Stehlen erwischt, steht die Gruppe selbst vor dem Plank King.
   - Gelingt es, gilt der Gefallen als bezahlt, und Paloma ist der Gruppe zugetan. Scheitert es, verliert Cassio eine Hand, und Paloma bleibt freundlich, aber kühler.
 - **Schnipsel:**
-  - Paloma: „Ihr müsst mir helfen. Der Cassio, mein Bootsmann, hat einem Captain eine reingehauen. Also, mehrere. Und jetzt soll er dafür hängen, der Idiot.“
-  - Paloma: „Ich kann da nicht reingehen und Märchen erzählen, ich bin Mitglied, da ist mein Schiff weg. Aber ihr … ihr könntet euch ja geirrt haben. Leute irren sich dauernd.“
-  - Cassio, durch die Gitter: „Der hat fünf Sechsen gehabt! Mit zwei Würfeln! Was hätt ich denn machen sollen, klatschen? Habt ihr was zu essen dabei?“
+  - *Stimmen:* Paloma: plaudernd · Cassio: grob
+  - Paloma: „Ihr müsst mir helfen. Der Cassio, mein Bootsmann, hat einem Captain eine reingehauen. Und jetzt soll er dafür hängen, der Idiot.“
+  - Paloma: „Ich kann da nicht reingehen und Märchen erzählen, ich bin Mitglied, da ist mein Schiff weg. Aber ihr … ihr könntet euch ja geirrt haben.“
+  - Cassio, durch die Gitter: „Der hat fünf Sechsen gehabt! Mit zwei Würfeln! Was hätt ich denn machen sollen, klatschen?“
 - **Gruppe (Stand 19.12.2026):** Faiths *Zone of Truth* kann den anderen Kapitän vor dem Plank King überführen, wenn er zustimmt oder der Plank King es anordnet. Alia (Stealth +10, Thieves’ Tools) für die Würfel.
 - **Anknüpfung:**
   - **Hängt an:** Ein Gefallen, den die Gruppe Paloma schuldet („Die Hafenregatta“, Nicodranas; „Durchfahrtszoll der Revelry“, [Auf See](Auf-See.md)).
@@ -112,6 +117,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Wer heimlich an Bord fliegt, bricht die Quarantäne. Die Zollwachen haben Armbrüste und Angst.
   - Der Portcaller will das Schiff hinausschleppen lassen, „bevor die Stadt es kriegt“. Persuasion 15 (oder eine Diagnose von jemandem, der die Krankheit kennt) bringt ihn dazu, Wasser und die Ärztin an Bord zu lassen.
 - **Schnipsel:**
+  - *Stimmen:* Inês: aufbrausend, Ärztin · Zollwache: grob · Matrose: knapp, heiser
   - Inês: „Ich steh seit heut früh hier mit meiner Tasche, und dieser Mensch lässt mich nicht rudern. Ich hatte in Port Zoon das Blutfieber, vier Monate lang! Ich weiß, wie man sich die Hände wäscht!“
   - Zollwache: „Weg vom Wasser! Nein, auch nicht nur mal gucken. Der Portcaller hat gesagt, keiner, also keiner. Mein Vetter ist auf dem Kahn, glaubt ihr, mir macht das Spaß?“
   - Matrose, heiser, wenn jemand nahe genug kommt: „Im Laderaum hat's angefangen. Der Smutje hat bei den Kisten geschlafen, den hat's zuerst erwischt. Was da drin ist? Fragt den Alten. Uns sagt er's nicht. Habt ihr Wasser?“
@@ -130,6 +136,7 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Mit Gefühl kommt man nicht weiter. Persuasion mit einem nüchternen Angebot: bis 11 sie hält die Gruppe für schwach und lässt sie am Strand / 12–16 sie handelt, will aber erst einen Beweis, dass die Gruppe kämpfen kann / 17+ sie führt die Gruppe zu ihrem Lager und zeigt die Karte der Insel, in Sand gezeichnet.
   - Was sie über die Zikkurat sagt: Die Schlangen singen dort nachts zum Meer hinaus, und das Meer singt zurück. Ob das mit [Uk'otoa](../religion/Ukotoa.md) zu tun hat, legt der DM fest (Vorschlag).
 - **Schnipsel:**
+  - *Stimmen:* Jagdführerin: knapp, gebrochene Gemeinsprache
   - Jagdführerin: „Weich. Laut. Riecht nach Schiff. Was wollt ihr hier? Sprecht langsam, eure Sprache ist schlecht.“
   - Jagdführerin, über die Verschleppten: „Drei von uns. Schlangen haben sie. Einer ist mein Bruder-Sohn. Tot: wir essen, wir singen. Nicht tot: wir holen. Du kommst mit?“
   - Jagdführerin, über die Gruppe zu ihren Leuten, auf Draconic: „Die Kleine da riecht nach Drache. Sehr alt, der Geruch. Dass ihr keiner frech wird!“
@@ -147,9 +154,10 @@ Grundlage ist der Stand im HEAD (`00-Kampagnenstatus.md`): Die Gruppe ist in [Ni
   - Insight 13: Sie hat Angst vor dem Berg, und sie bleibt trotzdem, weil sie Schulden hat. Bei wem, legt der DM fest.
   - Sie fragt, ob die Gruppe ihr eine Ladung nach Brokenbank mitnimmt. Wer es tut, transportiert Kriegsware für eine Seite, die er nicht kennt.
 - **Schnipsel:**
+  - *Stimmen:* Tibba: umständlich, freut sich über Fachgespräche
   - Tibba: „Halt, nicht einatmen! … So, jetzt wieder. Das zischt nur, das macht nichts. Und bitte nicht rauchen hier drin, neulich hat das einer gemacht, da hinten fehlt immer noch das Fenster.“
   - Tibba: „Wer kauft, wer kauft … der mit dem Hut, die zwei aus Port Damali, einer, der nie was sagt. Ich hab früher immer gefragt, wofür. Da sind sie dann alle zu Benno gegangen, und ich konnt die Miete nicht zahlen. Jetzt frag ich halt nicht mehr.“
-  - Tibba, zu Ryxxar, sobald er etwas Kluges sagt: „Du kennst dich ja aus! Endlich! Weißt du, wie lang ich hier mit keinem mehr über Salpeter geredet hab? Bleib zum Essen. Ihr anderen meinetwegen auch, ich hab aber nur zwei Schüsseln.“
+  - Tibba, zu Ryxxar, sobald er etwas Kluges sagt: „Du kennst dich ja aus! Endlich! Weißt du, wie lang ich hier mit keinem mehr über Salpeter geredet hab? Bleib zum Essen, ja? Ihr anderen meinetwegen auch.“
 - **Gruppe (Stand 19.12.2026):** Ryxxar (Arcana/Nature +6, Tool Expertise Alchemist’s Supplies) hat hier einen natürlichen Platz, ohne dass die Begegnung ihn braucht. Kann direkt in „Der Berg atmet“ übergehen.
 - **Anknüpfung:**
   - **Hängt an:** [Ryxxars](../18-SC-Ryxxar.md) Pulverbeutel und seine Vergangenheit; wer im Krieg Pulver liefert, auch an das Empire über den Concord.

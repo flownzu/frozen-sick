@@ -18,6 +18,7 @@ Vorrat an Begegnungen ohne festen Termin, nach Region und Typ geordnet. Der DM s
 **Felder je Begegnung:** **Bild** · **Ablauf** (Auslöser, was passiert, Proben) · **Schnipsel** (bei sozialen Begegnungen: Sätze für den Tisch) · **Skalierung** (bei physischen) · **Gruppe** · **Anknüpfung** · **Herkunft**.
 
 - **Bild** ist Vorlesetext (DM, 20.12.2026): im Präsens, an die Gruppe gerichtet („ihr“), mit Aufbau und Übergang. Er beginnt dort, wo die Gruppe ankommt oder etwas bemerkt, gibt Ort, Licht, Geräusche und Gerüche, entwickelt die Lage und endet genau dort, wo die Gruppe handeln muss: jemand spricht sie an, etwas geschieht, eine Entscheidung steht an. Kein Satz mitten aus der Begegnung, keine DM-Information, keine Namen, die die Gruppe nicht kennen kann, keine Links (`CAMPAIGN_WORKFLOW.md` Abschnitt 13). Vorzeichen dürfen kürzer sein. Stil von **Bild** und **Schnipsel**: `CAMPAIGN_MEMORY.md`, „Vorlesetexte und NPC-Zitate“.
+- **Schnipsel** beginnt mit einer Zeile *Stimmen:*, die jeder Figur eine Sprechweise aus [`27-Sprechweisen.md`](../27-Sprechweisen.md) gibt. Damit lässt sich die Figur am Tisch weiterspielen.
 - **Anknüpfung** hat feste Unterpunkte (DM, 20.12.2026), jeweils nur, wenn es etwas dazu gibt:
   - **Hängt an:** der konkrete Faden der Kampagne, verlinkt, mit einem Satz, warum. Gibt es keinen, steht dort „Kein Faden, Stimmungsbegegnung“ und wofür sie trotzdem taugt.
   - **Führt zu:** was die Begegnung öffnen kann (NPC, Ort, Folgebegegnung), verlinkt; andere Begegnungen mit Titel in „…“, aus anderen Regionen mit Datei.
