@@ -24,7 +24,11 @@ Gilt von vornherein für jeden neuen Text am Tisch: Encounter, Session-Dokumente
   - nachgeschobene Adjektive („stirbt, langsam und ausführlich“) und dramatische Kurzsätze („Er lebt.“)
   - Rätselformeln („etwas, das kein Feuer ist“, „still, zu still für einen Wald“)
   - immer derselbe Aufbau: Geruchsliste, Figur sieht nicht auf, Blick bleibt an der Gruppe hängen, Zitat
-- **NPCs reden wie Leute, jeder auf seine Art.** Wortwahl und Ton folgen aus Herkunft, Beruf, Lage und dem, was die Figur gerade will; Zwerge am Hafen sind zum Beispiel schroffer. Umgangssprache, Abbrüche und banale Details sind willkommen. Keine Aphorismen, keine Pointe am Ende jedes Satzes, keine Dreierfiguren, kein Stakkato.
+- **NPCs reden wie Leute, jeder auf seine Art.** Wortwahl und Ton folgen aus Herkunft, Beruf, Lage und dem, was die Figur gerade will; Zwerge am Hafen sind zum Beispiel schroffer. Umgangssprache, Abbrüche und banale Details sind willkommen. Keine Aphorismen, keine Pointe am Ende jedes Satzes, keine Dreierfiguren, kein Stakkato. Ebenfalls zu vermeiden (DM, 23.12.2026):
+  - Doppelungen, die den Satz davor bestätigen oder spiegeln („…, dass ich nicht raufgehe. Und ich geh nicht rauf.“)
+  - Lebensweisheiten und Andeutungen, die tief klingen und nichts aussagen („Wer mir Geld gibt, damit ich nichts sehe, der hat mir ja schon was gezeigt.“)
+  - coole Abfuhren statt einer Antwort („Mehr weiß ich nicht, und ich würd hier auch nicht jeden fragen.“)
+  - Stattdessen antwortet die Figur auf die Frage, sagt etwas Praktisches oder fragt zurück. Probe: Würde ein Seiler das bei der Arbeit wirklich so sagen?
 
 ### Session-Planung und Szenentexte
 

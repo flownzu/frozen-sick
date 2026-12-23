@@ -119,15 +119,15 @@ Baltasar, auf Nachfrage:
 
 **Wenn die Gruppe fragt, wem der Boden gehört**
 
-> „Nicht mir. Ich krieg im Monat eine Münze dafür, dass ich nicht raufgehe. Und ich geh nicht rauf.“
+> „Keine Ahnung, ehrlich. Ich krieg jeden Monat eine Münze, damit ich den Boden in Ruhe lasse. Habt ihr da oben was umgeschmissen?“
 
 **Wenn sie ihn bezahlen will**
 
-> „Behaltet's. Wer mir Geld gibt, damit ich nichts sehe, der hat mir ja schon was gezeigt.“
+> „Nee, lasst mal stecken. Geht einfach hinten raus, ja? Vorne haben wir gerade die ganze Bahn voll.“
 
 **Wenn sie nach Ostriani fragt**
 
-> „Der zahlt pünktlich. Mehr weiß ich nicht, und ich würd hier auch nicht jeden fragen.“
+> „Der kauft bei uns Tauwerk, ja. Wieso, was wollt ihr denn von dem? … Na, geht mich nichts an. Aber fragt hier am Hafen lieber nicht so rum, das hören die nicht gern.“
 
 ### Secrets & Clues
 
@@ -180,11 +180,11 @@ Baltasar, auf Nachfrage:
 
 Izzy:
 
-> „Das sind Namen von Leuten. Nicht von Ladung. Ich will nur wissen, welche Schiffe nach Norden gefahren sind. Das steht in eurem Buch, ich hab es doch gesehen, das liegt da oben!“
+> „Die Leute hier auf dem Zettel sind weg, und ich will doch nur wissen, welche Schiffe nach Norden gefahren sind! Das steht in eurem Buch, ich hab's gesehen, das liegt da oben. Da kann doch mal einer kurz reinschauen!“
 
 Wachmann:
 
-> „Frau, das hier ist ein Zollamt, kein Vermisstenbüro. Beschwerden gegen ein Handelshaus schriftlich ans Hafengericht. Der Nächste.“
+> „Da kann ich Euch nicht helfen, wir machen hier den Zoll. Wenn Ihr Euch über ein Handelshaus beschweren wollt, dann schriftlich, beim Hafengericht. So, der Nächste, bitte.“
 
 *Regie:* Faith erkennt Izzy ohne Probe. Kurz Zeit lassen, bevor die anderen reagieren.
 
@@ -202,7 +202,7 @@ Wachmann:
 
 Izzy:
 
-> „Faith? … Du. Hier. Ausgerechnet in einem Zollamt.“
+> „Faith? … Was machst du denn hier?“
 
 *Regie:* Zuerst ist sie einfach froh. Dann fällt ihr Blick auf die anderen, und sie macht einen halben Schritt zurück. Ist Faith verkleidet, erkennt Izzy sie an der Stimme.
 
@@ -238,7 +238,7 @@ Izzy:
 
 **Wenn Faiths Flügel verborgen sind**
 
-> „Du versteckst sie. Früher konnten die gar nicht genug Leute sehen.“
+> „Wo sind denn deine Flügel? Hast du die weggezaubert?“
 
 **Wenn der Wachmann sie wegschickt**
 
@@ -335,7 +335,7 @@ Izzy:
 
 > „Neununddreißig. Das ist … das sind ja fast alle.“
 
-**a) Jemand liest aus der Akte vor.** Izzy unterbricht: „Hör auf. Sag es nicht so, wie es da steht. Sag es mir normal.“
+**a) Jemand liest aus der Akte vor.** Izzy unterbricht: „Hör auf, bitte. Kann mir das einer normal sagen?“
 
 **b) Faith sagt es mit eigenen Worten.** Izzy nimmt ihre Hand, falls Faith nah genug sitzt.
 
@@ -347,7 +347,7 @@ Izzy:
 
 Izzy:
 
-> „Und die anderen? Das waren siebenundvierzig. Ich kann rechnen.“
+> „Moment, da haben aber siebenundvierzig gewohnt. Was ist mit den anderen?“
 
 *Regie:* Die Akte führt acht Überlebende als „eingeheiratete oder später zugezogene Personen“. Izzy geht ihre Liste mit dem Finger durch.
 
@@ -399,11 +399,11 @@ Izzy:
 
 **Wenn jemand VESTRIS oder die Assembly erklärt**
 
-> „Also die Regierung. Ihr sagt mir gerade, das war die Regierung. … Und die sitzen da und schreiben das auf?“
+> „Warte mal, das war die Regierung? … Und die schreiben das auch noch alles auf?“
 
 **Wenn man sie zur Vorsicht mahnt**
 
-> „Vorsichtig war ich die ersten drei Tage. Hat keinen interessiert.“
+> „Ich hab's doch erst nett versucht. Drei Tage hab ich mich da angestellt, und jedes Mal hieß es, ich soll morgen wiederkommen.“
 
 **Wenn Faith Nähe sucht**
 
@@ -488,7 +488,7 @@ Izzy:
 
 Izzy:
 
-> „Ich bleib hier draußen. Wenn einer kommt, frag ich ihn nach Schiffen, das kann ich ja jetzt.“
+> „Ich bleib hier draußen und pass auf. Wenn einer kommt, quatsch ich den an, das hört ihr dann schon.“
 
 *Regie:* Sie steht auf dem Kai am Tor zur Flusstreppe. Sie kämpft in Szene 5 nicht mit.
 
@@ -514,7 +514,7 @@ Izzy:
 
 **Gilberto, nach der großen Kiste gefragt**
 
-> „Da geh ich nicht ran. Da steht drauf, zulassen. Also lass ich die zu.“
+> „Die sollen wir zulassen, das steht extra drauf. Ich geh da auch nicht gern hin, ehrlich gesagt. Na ja, heute Abend wird sie abgeholt.“
 
 ### Secrets & Clues
 
@@ -666,15 +666,15 @@ Izzy:
 
 **Wenn Faith den Faden nicht will**
 
-> „Du musst nicht. Ehrlich. Du darfst auch mal was liegen lassen, nur weil es dich ausgesucht hat.“
+> „Dann mach ihn wieder ab. Du musst den nicht behalten, nur weil er zu dir wollte.“
 
 **Wenn Faith fragt, ob das wieder eine Leine ist**
 
-> „Weiß ich nicht. Aber an einer Leine ist normalerweise der andere dran, der zieht.“
+> „Weiß ich nicht. Zieht der denn irgendwohin?“
 
 **Wenn die Bestie verschont wurde**
 
-> „Die hat keiner gefragt, ob sie zugenäht werden will. Gut, dass sie weg ist.“
+> „Das arme Vieh. Ich bin froh, dass ihr es nicht umgebracht habt.“
 
 ### Secrets & Clues
 
@@ -732,7 +732,7 @@ Izzy:
 
 **Reserve: die Abholer** (nur wenn es zu leicht läuft und genug Zeit ist): In Runde 3 kommen 2 × Tough Boss und 4 × Tough durchs Flusstor. Sie wollen nur die Kisten.
 
-> „Uns ist egal, wer ihr seid. Die Kisten gehen mit, und das Vieh auch, wenn's noch lebt.“
+> „Wir holen hier nur die Kisten ab. Geht mal zur Seite, dann gibt's auch keinen Ärger. Lebt das Vieh noch? Das muss auch mit.“
 
 **Der rote Faden (Dormant, Attunement)** – Vestige für Faith, [Ticket #7](https://github.com/flownzu/frozen-sick/issues/7)
 
