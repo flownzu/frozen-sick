@@ -23,8 +23,8 @@ Die Gruppe weiß nichts von ihr.
 - **Aussehen:** auffallend anmutig. In Nicodranas munkelt man, ihre Illusionsmagie sei die Quelle ihrer Schönheit. Das stimmt nicht: Es ist ihr Elfenblut (DM, 28.12.2026).
 - **Herkunft (DM, 28.12.2026):** Halbelfe, Vater Mensch, Mutter Elfe. Von außen erkennt man es nicht direkt; sie hat menschliche Ohren, keine spitzen. Olivia weiß es nicht; nur ihr Vater weiß es und verschweigt es ihr.
 - **Merkmale (DM angenommen, 28.12.2026):** keine Darkvision, sie hat auch die menschlichen Augen geerbt. Magischer Schlaf wirkt nicht bei ihr.
-- **Der Hinweis auf ihre Herkunft:** Bei einem Übungsduell an der Academy wollte ein Mitschüler sie einschläfern, ohne Erfolg. Sie hält ihn für unfähig und erzählt es als lustige Geschichte. Arcana 13: Gegen magischen Schlaf sind vor allem Leute mit Elfenblut geschützt.
-  - „Beim Übungsduell wollte mich einer einschläfern, dreimal hintereinander! Ich stand einfach da. Der war vielleicht sauer.“
+- **Der Hinweis auf ihre Herkunft:** Bei einem Übungsduell an der Academy wollte ein Mitschüler sie einschläfern, ohne Erfolg. Sie glaubt, sie sei den anderen einfach weit voraus, und schreibt es stolz ihrem Vater (Brief im Kontor, [`CURRENT_WORK.md`](../CURRENT_WORK.md)). Arcana 13: Gegen magischen Schlaf sind vor allem Leute mit Elfenblut geschützt.
+  - Im Gespräch: „Beim Übungsduell wollte mich einer einschläfern, dreimal hintereinander! Ich stand einfach da. Der war vielleicht sauer.“
 - **Wesen:** jugendlich naiv und behütet, weil ihr Vater immer die Hand über sie hielt. Das Studium ist ihr erster Ausbruch von zu Hause und für sie ein unfassbares Glück.
 - **Was sie weiß:** nichts vom Komplott. Sie schwärmt von ihrem Gönner [Athesias Uludan](Athesias-Uludan.md), der ihr das Stipendium vermittelt hat, und merkt nicht, dass sie ein Druckmittel gegen ihren Vater ist.
 - **Folge am Tisch:** Eine „Rettung“ durch die Gruppe ginge gegen ihren Willen.
