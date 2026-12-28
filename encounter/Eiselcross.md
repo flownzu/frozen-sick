@@ -243,6 +243,6 @@ Die acht vereisten Inseln jenseits der Frigid Depths: Foren mit den Ruinen von [
 - **Ablauf:** Keine Probe, keine Gefahr. Nyms Erinnerungen kehren an Luxon-Resonanzorten zurück (DM-Wahrheit, Nym-Dossier). Ob hier der Beacon Aeors lag, ist eine OPEN QUESTION ([Luxon Beacons](../artefakte/Luxon-Beacons.md), genauer Fundort); der DM entscheidet beim Einsetzen, ob das Schimmern eine Spur dorthin ist oder nur ein Rest. Teclis’ Fractured Eye of Ioun kann auf dieselbe Stelle reagieren (IDEA in `CURRENT_WORK.md`).
 - **Anknüpfung:**
   - **Hängt an:** [Nyms](../12-SC-Nym-Lueltar.md) Faden: Seine Erinnerungen kehren an Luxon-Resonanzorten zurück (DM-Wahrheit, Nym-Dossier).
-  - **Führt zu:** Ergänzt die Resonanzszene [#3](https://github.com/flownzu/frozen-sick/issues/3) (Laderaum) und ersetzt sie nicht. [Teclis'](../16-SC-Teclis-Aenerion.md) Fractured Eye of Ioun kann auf dieselbe Stelle reagieren (IDEA in [`CURRENT_WORK.md`](../CURRENT_WORK.md)).
+  - **Führt zu:** Ergänzt die Resonanzszene im Laderaum ([`CURRENT_WORK.md`](../CURRENT_WORK.md), Modul Hafen / das Schiff) und ersetzt sie nicht. [Teclis'](../16-SC-Teclis-Aenerion.md) Fractured Eye of Ioun kann auf dieselbe Stelle reagieren (IDEA in [`CURRENT_WORK.md`](../CURRENT_WORK.md)).
   - **Nicht gesetzt:** ob hier der Beacon Aeors lag (OPEN QUESTION, [Luxon Beacons](../artefakte/Luxon-Beacons.md)). Nur ein Angebot.
 - **Herkunft:** Brainstorming (DM, 19.12.2026).
