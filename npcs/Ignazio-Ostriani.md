@@ -25,12 +25,13 @@ Essek nannte ihn im Verhör unter *Zone of Truth* (18. Fessuran 835 PD): Ignazio
 
 - **Familie:** Er ist Mensch und hat eine Tochter, [Olivia](Olivia-Ostriani.md). Ihr verschweigt er, dass sie Halbelfe ist.
 - **Olivias Mutter:** eine Dunkelelfe aus der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md). Öffentlich gilt sie als bei der Geburt gestorben. In Wirklichkeit lebt sie in [Asarius](../orte/Asarius.md) und ist dort Priesterin [Sarenraes](../religion/Everlight.md).
-- **Wie er Mittelsmann wurde:** [Essek](Essek-Thelyss.md) erfuhr von der Verbindung zu Olivias Mutter, wurde so auf Ostriani aufmerksam und setzte ihn mit diesem Wissen unter Druck. Anfangs machte Ostriani widerwillig mit. Sehr schnell sah er sich selbst als Friedensstifter.
+- **Wie Essek davon erfuhr (DM angenommen, 29.12.2026):** Ostriani schickte jahrelang heimlich Briefe an Olivias Mutter nach Asarius. The Lens, das Spionagenetz der Dynasty, fing einen davon ab: Post aus dem Concord an eine Priesterin, die nicht dem Luxon dient, fiel auf. So kam der Brief zu [Essek](Essek-Thelyss.md). Er kannte damit das Geheimnis und wusste, dass Ostriani Briefe unbemerkt über die Grenze bringt.
+- **Wie er Mittelsmann wurde:** Essek setzte ihn mit diesem Wissen unter Druck. Anfangs machte Ostriani widerwillig mit. Sehr schnell sah er sich selbst als Friedensstifter.
 
 Sein Motiv, Athesias' Andeutung und der Gesprächsverlauf stehen in [`CURRENT_WORK.md`](../CURRENT_WORK.md), „Akt VI – Rahmen“.
 
 ## Offen
 
-- OPEN QUESTION: Name von Olivias Mutter; ob sie und Ostriani noch Kontakt haben; ob sie weiß, dass Olivia in Rexxentrum ist.
-- OPEN QUESTION: Wie hat Essek von der Verbindung erfahren?
+- OPEN QUESTION: Name von Olivias Mutter; ob sie und Ostriani sich noch schreiben; ob sie weiß, dass Olivia in Rexxentrum ist.
+- OPEN QUESTION: Wo ist der abgefangene Brief jetzt, und wer außer Essek hat ihn gelesen?
 - OPEN QUESTION: Wer er genau ist, ob er für die Assembly arbeitet oder nur für ihr Gold, und welcher Mittelsmann oder welches Lieferziel der nächste Schritt Richtung [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) ist. Planungsstand in `CURRENT_WORK.md`.
