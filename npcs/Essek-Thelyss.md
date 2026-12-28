@@ -33,7 +33,7 @@ Im Verhör scheiterte Essek am Rettungswurf gegen *Zone of Truth*. Dass er allei
 
 Essek kannte ein Geheimnis aus Ostrianis Familie und brachte ihn damit anfangs dazu, Mittelsmann zu werden. Einzelheiten im Dossier [Ignazio Ostriani](Ignazio-Ostriani.md).
 
-- OPEN QUESTION: Hat Essek im Verhör am Tisch gesagt, dass er sonst nichts über Ostriani weiß? Unter *Zone of Truth* hätte er dabei nicht lügen können.
+Im Verhör hat er das verschwiegen; er hat am Tisch nicht behauptet, sonst nichts über Ostriani zu wissen (DM, 29.12.2026).
 
 ## Motivation
 
