@@ -38,6 +38,7 @@ Ein neuer NPC bekommt eine eigene Datei `npcs/<Vorname-Nachname>.md` und einen E
 - [The Buyer](npcs/The-Buyer.md) – Relikthändler in Syrinlya
 - [Ignazio Ostriani](npcs/Ignazio-Ostriani.md) – Handelshaus in Nicodranas, Esseks Mittelsmann zur Assembly
 - [Olivia Ostriani](npcs/Olivia-Ostriani.md) – seine Tochter, studiert in Rexxentrum (Planung)
+- [Olyssa Sulith](npcs/Olyssa-Sulith.md) – Olivias Mutter, Priesterin Sarenraes in Asarius (Planung)
 - [Izzy](npcs/Izzy.md) – Tiefling-Cleric aus Faiths Vorgeschichte
 
 # 4. Gespielte Nebenfiguren & Begleiter

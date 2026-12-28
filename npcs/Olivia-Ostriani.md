@@ -21,7 +21,7 @@ Die Gruppe weiß nichts von ihr.
 
 - **Magie:** Illusionsmagierin in Ausbildung, darin schon geübt.
 - **Aussehen:** auffallend anmutig. In Nicodranas munkelt man, ihre Illusionsmagie sei die Quelle ihrer Schönheit. Das stimmt nicht: Es ist ihr Elfenblut (DM, 28.12.2026).
-- **Herkunft (DM, 28.12.2026):** Halbelfe, Vater Mensch, Mutter Dunkelelfe aus der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) (DM, 29.12.2026). Öffentlich gilt die Mutter als bei Olivias Geburt gestorben; die Wahrheit steht im Dossier [Ignazio Ostriani](Ignazio-Ostriani.md). Von außen erkennt man es nicht direkt; sie hat menschliche Ohren, keine spitzen. Olivia weiß es nicht; ihr Vater weiß es und verschweigt es ihr.
+- **Herkunft (DM, 28.12.2026):** Halbelfe, Vater Mensch, Mutter [Olyssa Sulith](Olyssa-Sulith.md), eine Dunkelelfe aus der Kryn Dynasty (DM, 29.12.2026). Öffentlich gilt die Mutter als bei Olivias Geburt gestorben. Von außen erkennt man es nicht direkt; sie hat menschliche Ohren, keine spitzen. Olivia weiß es nicht; ihr Vater weiß es und verschweigt es ihr.
 - **Merkmale (DM angenommen, 28.12.2026):** keine Darkvision, sie hat auch die menschlichen Augen geerbt. Magischer Schlaf wirkt nicht bei ihr.
 - **Der Hinweis auf ihre Herkunft:** Bei einem Übungsduell an der Academy wollte ein Mitschüler sie einschläfern, ohne Erfolg. Sie glaubt, sie sei den anderen einfach weit voraus, und schreibt es stolz ihrem Vater (Brief im Kontor, [`CURRENT_WORK.md`](../CURRENT_WORK.md)). Arcana 13: Gegen magischen Schlaf sind vor allem Leute mit Elfenblut geschützt.
   - Im Gespräch: „Beim Übungsduell wollte mich einer einschläfern, dreimal hintereinander! Ich stand einfach da. Der war vielleicht sauer.“
