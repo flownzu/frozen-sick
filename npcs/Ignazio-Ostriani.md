@@ -19,7 +19,18 @@ Essek nannte ihn im Verhör unter *Zone of Truth* (18. Fessuran 835 PD): Ignazio
 
 - Esseks gesamte Kommunikation mit der Assembly lief über Ostriani (am Tisch gesetzt, 26.11.2026).
 
+## Planungsstand
+
+> `DESIGN / PROPOSAL`: Angaben des DM vom 28.12. und 29.12.2026, geplant, nicht gesetzt.
+
+- **Familie:** Er ist Mensch und hat eine Tochter, [Olivia](Olivia-Ostriani.md). Ihr verschweigt er, dass sie Halbelfe ist.
+- **Olivias Mutter:** eine Dunkelelfe aus der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md). Öffentlich gilt sie als bei der Geburt gestorben. In Wirklichkeit lebt sie in [Asarius](../orte/Asarius.md) und ist dort Priesterin [Sarenraes](../religion/Everlight.md).
+- **Wie er Mittelsmann wurde:** [Essek](Essek-Thelyss.md) erfuhr von der Verbindung zu Olivias Mutter, wurde so auf Ostriani aufmerksam und setzte ihn mit diesem Wissen unter Druck. Anfangs machte Ostriani widerwillig mit. Sehr schnell sah er sich selbst als Friedensstifter.
+
+Sein Motiv, Athesias' Andeutung und der Gesprächsverlauf stehen in [`CURRENT_WORK.md`](../CURRENT_WORK.md), „Akt VI – Rahmen“.
+
 ## Offen
 
-- Planung, nicht gesetzt: Er ist Mensch (DM, 28.12.2026) und hat eine Tochter, [Olivia](Olivia-Ostriani.md); ihre Mutter ist eine Dunkelelfe aus der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) (DM, 29.12.2026). Er verschweigt Olivia, dass sie Halbelfe ist.
+- OPEN QUESTION: Name von Olivias Mutter; ob sie und Ostriani noch Kontakt haben; ob sie weiß, dass Olivia in Rexxentrum ist.
+- OPEN QUESTION: Wie hat Essek von der Verbindung erfahren?
 - OPEN QUESTION: Wer er genau ist, ob er für die Assembly arbeitet oder nur für ihr Gold, und welcher Mittelsmann oder welches Lieferziel der nächste Schritt Richtung [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) ist. Planungsstand in `CURRENT_WORK.md`.

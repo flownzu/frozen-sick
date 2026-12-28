@@ -27,6 +27,14 @@ Mit „ich hole zurück, was Euch genommen wurde“ meint er einen [Luxon Beacon
 
 Im Verhör scheiterte Essek am Rettungswurf gegen *Zone of Truth*. Dass er allein gehandelt hat, ist damit seine ehrliche Überzeugung. Ob Den Thelyss ohne sein Wissen etwas wusste, ist OPEN QUESTION.
 
+## Planungsstand
+
+> `DESIGN / PROPOSAL`: DM, 29.12.2026, geplant, nicht gesetzt.
+
+Essek kannte ein Geheimnis aus Ostrianis Familie und brachte ihn damit anfangs dazu, Mittelsmann zu werden. Einzelheiten im Dossier [Ignazio Ostriani](Ignazio-Ostriani.md).
+
+- OPEN QUESTION: Hat Essek im Verhör am Tisch gesagt, dass er sonst nichts über Ostriani weiß? Unter *Zone of Truth* hätte er dabei nicht lügen können.
+
 ## Motivation
 
 Hybris, wissenschaftliche Neugier und der Wunsch, Luxon-Resonanz zu verstehen bzw. zu entmythologisieren; nicht Loyalität zu [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md).
