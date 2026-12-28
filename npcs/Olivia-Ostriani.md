@@ -21,7 +21,7 @@ Die Gruppe weiß nichts von ihr.
 
 - **Magie:** Illusionsmagierin in Ausbildung, darin schon geübt.
 - **Aussehen:** auffallend anmutig. In Nicodranas munkelt man, ihre Illusionsmagie sei die Quelle ihrer Schönheit. Das stimmt nicht: Es ist ihr Elfenblut (DM, 28.12.2026).
-- **Herkunft (DM, 28.12.2026):** Halbelfe, Vater Mensch, Mutter Elfe. Von außen erkennt man es nicht direkt; sie hat menschliche Ohren, keine spitzen. Olivia weiß es nicht; ihr Vater weiß es und verschweigt es ihr.
+- **Herkunft (DM, 28.12.2026):** Halbelfe, Vater Mensch, Mutter Dunkelelfe aus der [Kryn Dynasty](../fraktionen/Kryn-Dynasty.md) (DM, 29.12.2026). Von außen erkennt man es nicht direkt; sie hat menschliche Ohren, keine spitzen. Olivia weiß es nicht; ihr Vater weiß es und verschweigt es ihr.
 - **Merkmale (DM angenommen, 28.12.2026):** keine Darkvision, sie hat auch die menschlichen Augen geerbt. Magischer Schlaf wirkt nicht bei ihr.
 - **Der Hinweis auf ihre Herkunft:** Bei einem Übungsduell an der Academy wollte ein Mitschüler sie einschläfern, ohne Erfolg. Sie glaubt, sie sei den anderen einfach weit voraus, und schreibt es stolz ihrem Vater (Brief im Kontor, [`CURRENT_WORK.md`](../CURRENT_WORK.md)). Arcana 13: Gegen magischen Schlaf sind vor allem Leute mit Elfenblut geschützt.
   - Im Gespräch: „Beim Übungsduell wollte mich einer einschläfern, dreimal hintereinander! Ich stand einfach da. Der war vielleicht sauer.“
@@ -34,7 +34,6 @@ Ihre Rolle im Akt, ihr Brief im Kontor und die Folgen, falls ihr Vater stirbt, s
 
 ## Offen
 
-- OPEN QUESTION: Welcher Lehrer hat es Athesias gesagt?
-- OPEN QUESTION: Warum verschweigt Ignazio ihr die Herkunft, und was hat er ihr über ihre Mutter erzählt?
-- OPEN QUESTION: Wer ist ihre Mutter, und lebt sie noch?
+- OPEN QUESTION: Welcher Lehrer hat es Athesias gesagt, und weiß Athesias nur vom Elfenblut oder auch, dass die Mutter eine Kryn ist? Der Schlafzauber verrät nur das Elfenblut.
+- OPEN QUESTION: Wer ist ihre Mutter, lebt sie noch, und was hat Ignazio Olivia über sie erzählt?
 - OPEN QUESTION: Geschwister, konkretes Aussehen, Stimme.
