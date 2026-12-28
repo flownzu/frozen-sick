@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Quelle** | Campaign original |
-| **Spezies/Geschlecht** | offen (männlich) |
+| **Spezies/Geschlecht** | Mensch (männlich) (Planung) |
 | **Ort** | [Nicodranas](../orte/Nicodranas.md), Hafen |
 | **Fraktion** | Handelshaus Ostriani |
 | **Rolle** | Kaufmann; Mittelsmann zwischen [Essek](Essek-Thelyss.md) und der [Cerberus Assembly](../fraktionen/Cerberus-Assembly.md) in Phase III von [VESTRIS](../10-Projekt-VESTRIS-Dossier.md). |
@@ -21,5 +21,5 @@ Essek nannte ihn im Verhör unter *Zone of Truth* (18. Fessuran 835 PD): Ignazio
 
 ## Offen
 
-- Planung, nicht gesetzt: Er hat eine Tochter, [Olivia](Olivia-Ostriani.md).
+- Planung, nicht gesetzt: Er ist Mensch (DM, 28.12.2026) und hat eine Tochter, [Olivia](Olivia-Ostriani.md); ihre Mutter ist Elfe.
 - OPEN QUESTION: Wer er genau ist, ob er für die Assembly arbeitet oder nur für ihr Gold, und welcher Mittelsmann oder welches Lieferziel der nächste Schritt Richtung [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) ist. Planungsstand in `CURRENT_WORK.md`.
