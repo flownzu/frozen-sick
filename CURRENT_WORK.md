@@ -31,7 +31,7 @@ Izzys Einführung, der Weg in Ostrianis Speicher, „Die rote Naht“ und Malrik
   - **OPEN QUESTION – Treffen:** Wo Malrik und Dwendal ein Treffen anbieten würden, ist offen (nicht Nicodranas, siehe unten). Treffen und Leylas’ Reaktion auf einen lebenden Dwendal erst nach Teclis’ tatsächlicher Antwort planen.
 - **Nicodranas / Menagerie Coast (DESIGN / PROPOSAL, DM 21.11.2026):** Die Gruppe verfolgt Esseks Kontakt ([Ignazio Ostriani](npcs/Ignazio-Ostriani.md), Handelshaus in [Nicodranas](orte/Nicodranas.md)) und ist dort angekommen. Ryxxar trifft dort auf seine Vergangenheit in Nicodranas (Kopfgeld der Familie des verletzten Jungen). Wer Ostriani genau ist und wie weit seine Spur Richtung [Lighttrapper](19-Folker-Lighttrapper-Backstory.md) reicht, ist offen.
 - **Izzy in Nicodranas (DESIGN / PROPOSAL, vom DM am 21.11.2026 angenommen, nicht gesetzt):**
-  - Izzy ([Faith](14-SC-Faith.md)) kam von Tal’Dorei nach Wildemount, auf der Suche nach einer Heimat, und dabei durch [Graukiel](orte/Graukiel.md). Sie knüpfte dort Kontakte zu den Bewohnern.
+  - Figur, Glaube und ihre Zeit in [Graukiel](orte/Graukiel.md) stehen im Dossier [Izzy](npcs/Izzy.md).
   - Jetzt ermittelt sie, wie das Dorf einfach ausgelöscht werden konnte. Bisher nimmt sie niemand ernst.
   - **Izzys Theorie:** Ostriani und sein Handelshaus betreiben Menschenhandel. Wegen der Lage an der Ostküste seien die Bewohner nach [Eiselcross](orte/Eiselcross.md) verschifft worden und arbeiteten dort als Sklaven für die [Assembly](fraktionen/Cerberus-Assembly.md).
   - Spielerwissen dagegen (Graukiel-Akten): 39 Tote nach chronurgisch beschleunigter Aktivierung, acht Überlebende mit abweichendem Profil abgeführt, Verbleib unbekannt. Die Gruppe weiß also mehr und anderes als Izzy.
@@ -63,11 +63,11 @@ Voraussetzung erfüllt: Die Gruppe hat in „Der Morgen danach“ den Namen Ostr
   - **Erstes Treffen und Einführung:** im Active Build (Szenen 1 bis 3). Hier bleibt nur, was über die Session hinausgeht.
     - **Izzy ist nicht leicht zu finden (DM, 23.12.2026, Planung):** Das Wiedersehen soll kein Zufall nebenbei sein. Es ersetzt das Treffen an der Zhelezo-Wache (DM, 21.12.2026). Findet die Gruppe sie nicht, kommt sie mitten im Kampf im Speicher dazu.
     - **Entscheidungen (DM, 21.12.2026, Planung):**
-      - Izzy ist Cleric der **Matron of Ravens** (Grave Domain). Beide sind an dieselbe Göttin gebunden und erleben sie verschieden; daher auch „keine Gräber“.
+      - Glaube und Domäne: Dossier [Izzy](npcs/Izzy.md); daher auch ihr „keine Gräber“.
       - **Sendesteine (Kult-Faden; vom DM am 23.12.2026 für „Die rote Naht“ gewählt, nicht gespielt):** Faith ließ ihren Stein beim Kollektiv zurück (vorher mit Faiths Spieler klären). Vor ein paar Monaten meldete sich darüber jemand bei Izzy, den sie nicht kennt. Der Kult wird nur angedeutet. Was das Kollektiv sagte, ist offen. Izzys Text steht im Session-Dokument, Szene 3.
-      - **Izzys Rückkehr nach Graukiel:** Sie war im Frühjahr sieben Wochen dort, ging weiter und kam zurück, als das Dorf schon leer war; sie bemerkte als Erste den Abbruch (passt zum Intervall von fünf bis acht Wochen in Fragment V B).
+      - **Izzys Rückkehr nach Graukiel:** Ablauf im Dossier; sie bemerkte als Erste den Abbruch (passt zum Intervall von fünf bis acht Wochen in Fragment V B).
       - **Ewald und Friedl** aus „Der Mann aus Graukiel“ werden für Izzys Liste übernommen.
-    - **OPEN QUESTION:** Was das Kollektiv über Faiths Stein zu Izzy sagte; Izzys Aussehen, Stufe und Spielwerte (im Active Build kämpft sie nicht); die übrigen Namen der acht; wo die 39 Toten geblieben sind (in Graukiel fand die Gruppe keine).
+    - **OPEN QUESTION:** Was das Kollektiv über Faiths Stein zu Izzy sagte; die übrigen Namen der acht; wo die 39 Toten geblieben sind (in Graukiel fand die Gruppe keine).
 - **Modul Handelshaus Ostriani:** Aufklärung, Kontaktaufnahme über Esseks Namen oder Zeichen oder Einbruch in Kontor und Bücher. Alia (Einbruch) und Liora (Bücher) haben hier natürliche Stärken, nicht erzwingen.
   - **Encounter (vom DM am 22.12.2026 zur Planung freigegeben, nicht gesetzt):** „Die Übergabe im Salzschuppen“ in [`encounter/Nicodranas.md`](encounter/Nicodranas.md): der tote Briefkasten zwischen Ostriani und dem Agenten des Hauses Uludan; auflauern, folgen, mitlesen, reden oder eine Falle stellen. Alia kann die Chiffre des Agenten lesen.
 - **Modul Hafen / das Schiff:** das Transportschiff der Delegation (DM). Laderaum als Auslöser für Nyms Resonanzszene und den Fund seiner Laterne ([#6](https://github.com/flownzu/frozen-sick/issues/6), dort auch Alias Moment).

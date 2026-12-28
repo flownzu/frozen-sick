@@ -13,7 +13,7 @@ Fokus: infernale Indoktrination, die selbst gewählte Bindung an die [Matron of 
 
 Faith ist eine geflügelte Tiefling-Cleric, die in einem infernal geprägten Kollektiv aufwuchs. Das Kollektiv verehrte den [Lord of the Hells](religion/Lord-of-the-Hells.md) und behandelte Faith wegen ihrer seltenen Flügel früh als besondere religiöse Figur. Ihr Wert wurde eng an Gehorsam, Funktion und die Erwartungen des Kults gebunden.
 
-Auf einer Mission an der Ostküste Tal'Doreis begegnete Faith der Tiefling-Cleric Izzy. In ihren Gesprächen stellte Izzy offen infrage, ob Faiths religiöse Erziehung tatsächlich Berufung oder vor allem Manipulation und Zweckbindung gewesen war. Damit begann Faiths Bruch mit dem Kollektiv.
+Auf einer Mission an der Ostküste Tal'Doreis begegnete Faith der Tiefling-Cleric [Izzy](npcs/Izzy.md). In ihren Gesprächen stellte Izzy offen infrage, ob Faiths religiöse Erziehung tatsächlich Berufung oder vor allem Manipulation und Zweckbindung gewesen war. Damit begann Faiths Bruch mit dem Kollektiv.
 
 Nachdem Izzy weiterzog und Faith nicht in das Kollektiv zurückkehrte, wandte sie sich an die [Matron of Ravens](religion/Raven-Queen.md). Von ihr erhielt Faith neue göttliche Macht. Seitdem steht ihre religiöse Identität zwischen einer auferlegten infernalen Herkunft und einer später selbst gewählten Bindung.
 

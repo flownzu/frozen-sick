@@ -616,7 +616,7 @@ Izzy:
 
 ### NPC – Izzy
 
-- **Dossier:** keins; Vorgeschichte im Dossier [Faith](../14-SC-Faith.md)
+- **Dossier:** [Izzy](../npcs/Izzy.md); Vorgeschichte im Dossier [Faith](../14-SC-Faith.md)
 - **Motivation in dieser Szene:** Die Überlebenden finden und holen, am liebsten sofort. Bei Faith will sie wissen, woran sie ist.
 - **Haltung / Verhalten gegenüber der Gruppe:** Misstrauisch gegen alle außer Faith, und bei Faith unsicher. Wird offener, je ehrlicher die Gruppe ist.
 - **Was weiß der NPC?** Graukiel im Frühjahr, die Namen auf der Liste, Pascals Aussagen. Sie ist Cleric der [Matron of Ravens](../religion/Raven-Queen.md) (Grave Domain).
@@ -934,7 +934,7 @@ Izzy:
 
 ### NPC – Izzy
 
-- **Dossier:** keins; Vorgeschichte im Dossier [Faith](../14-SC-Faith.md)
+- **Dossier:** [Izzy](../npcs/Izzy.md); Vorgeschichte im Dossier [Faith](../14-SC-Faith.md)
 - **Motivation in dieser Szene:** Niemand soll sterben. Danach will sie die Papiere sehen.
 - **Haltung / Verhalten gegenüber der Gruppe:** Nach dem Kampf gehört sie dazu.
 - **Was weiß der NPC?** Sie erkennt die Handschrift der Matron of Ravens. Was der Faden kann, weiß sie nicht.
