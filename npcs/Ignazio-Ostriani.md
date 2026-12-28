@@ -21,5 +21,5 @@ Essek nannte ihn im Verhör unter *Zone of Truth* (18. Fessuran 835 PD): Ignazio
 
 ## Offen
 
-- Planung, nicht gesetzt: Er ist Mensch (DM, 28.12.2026) und hat eine Tochter, [Olivia](Olivia-Ostriani.md); ihre Mutter ist Elfe.
+- Planung, nicht gesetzt: Er ist Mensch (DM, 28.12.2026) und hat eine Tochter, [Olivia](Olivia-Ostriani.md); ihre Mutter ist Elfe. Nur er weiß, dass Olivia Halbelfe ist, und er verschweigt es ihr.
 - OPEN QUESTION: Wer er genau ist, ob er für die Assembly arbeitet oder nur für ihr Gold, und welcher Mittelsmann oder welches Lieferziel der nächste Schritt Richtung [Lighttrapper](../19-Folker-Lighttrapper-Backstory.md) ist. Planungsstand in `CURRENT_WORK.md`.

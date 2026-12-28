@@ -21,7 +21,7 @@ Die Gruppe weiß nichts von ihr.
 
 - **Magie:** Illusionsmagierin in Ausbildung, darin schon geübt.
 - **Aussehen:** auffallend anmutig. In Nicodranas munkelt man, ihre Illusionsmagie sei die Quelle ihrer Schönheit. Das stimmt nicht: Es ist ihr Elfenblut (DM, 28.12.2026).
-- **Herkunft (DM, 28.12.2026):** Halbelfe, Vater Mensch, Mutter Elfe. Von außen erkennt man es nicht direkt; sie hat menschliche Ohren, keine spitzen.
+- **Herkunft (DM, 28.12.2026):** Halbelfe, Vater Mensch, Mutter Elfe. Von außen erkennt man es nicht direkt; sie hat menschliche Ohren, keine spitzen. Olivia weiß es nicht; nur ihr Vater weiß es und verschweigt es ihr.
 - **Wesen:** jugendlich naiv und behütet, weil ihr Vater immer die Hand über sie hielt. Das Studium ist ihr erster Ausbruch von zu Hause und für sie ein unfassbares Glück.
 - **Was sie weiß:** nichts vom Komplott. Sie schwärmt von ihrem Gönner [Athesias Uludan](Athesias-Uludan.md), der ihr das Stipendium vermittelt hat, und merkt nicht, dass sie ein Druckmittel gegen ihren Vater ist.
 - **Folge am Tisch:** Eine „Rettung“ durch die Gruppe ginge gegen ihren Willen.
@@ -30,6 +30,6 @@ Ihre Rolle im Akt, ihr Brief im Kontor und die Folgen, falls ihr Vater stirbt, s
 
 ## Offen
 
-- OPEN QUESTION: Weiß Olivia selbst, dass sie Halbelfe ist, und wer weiß es sonst?
+- OPEN QUESTION: Warum verschweigt Ignazio ihr die Herkunft, und was hat er ihr über ihre Mutter erzählt?
 - OPEN QUESTION: Wer ist ihre Mutter, und lebt sie noch?
 - OPEN QUESTION: Geschwister, konkretes Aussehen, Stimme.
