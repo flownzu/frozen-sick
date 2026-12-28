@@ -1,0 +1,32 @@
+# Olivia Ostriani
+
+> NPC-Dossier. Fachliche Wahrheit zu dieser Figur. Aktueller Kampagnenstand: [`00-Kampagnenstatus.md`](../00-Kampagnenstatus.md). Alle NPCs: [`20-NPCs.md`](../20-NPCs.md).
+
+| | |
+|---|---|
+| **Quelle** | Campaign original |
+| **Spezies/Geschlecht** | offen (weiblich) |
+| **Alter** | Anfang 20 |
+| **Ort** | [Rexxentrum](../orte/Rexxentrum.md), Soltryce Academy; stammt aus [Nicodranas](../orte/Nicodranas.md) |
+| **Rolle** | Tochter von [Ignazio Ostriani](Ignazio-Ostriani.md); studiert Illusionsmagie |
+| **Status** | Noch nicht aufgetreten. |
+
+## Spielerwissen
+
+Die Gruppe weiß nichts von ihr.
+
+## Planungsstand
+
+> `DESIGN / PROPOSAL`: Angaben des DM vom 14.12.2026, geplant, nicht gesetzt.
+
+- **Magie:** Illusionsmagierin in Ausbildung, darin schon geübt.
+- **Aussehen:** auffallend anmutig. In Nicodranas munkelt man, ihre Illusionsmagie sei die Quelle ihrer Schönheit.
+- **Wesen:** jugendlich naiv und behütet, weil ihr Vater immer die Hand über sie hielt. Das Studium ist ihr erster Ausbruch von zu Hause und für sie ein unfassbares Glück.
+- **Was sie weiß:** nichts vom Komplott. Sie schwärmt von ihrem Gönner [Athesias Uludan](Athesias-Uludan.md), der ihr das Stipendium vermittelt hat, und merkt nicht, dass sie ein Druckmittel gegen ihren Vater ist.
+- **Folge am Tisch:** Eine „Rettung“ durch die Gruppe ginge gegen ihren Willen.
+
+Ihre Rolle im Akt, ihr Brief im Kontor und die Folgen, falls ihr Vater stirbt, stehen in [`CURRENT_WORK.md`](../CURRENT_WORK.md), „Akt VI – Rahmen“.
+
+## Offen
+
+- OPEN QUESTION: Spezies (auch bei ihrem Vater offen), Mutter und Geschwister, konkretes Aussehen, Stimme.
