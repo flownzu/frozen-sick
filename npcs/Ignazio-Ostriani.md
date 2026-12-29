@@ -18,6 +18,7 @@ Essek nannte ihn im Verhör unter *Zone of Truth* (18. Fessuran 835 PD): Ignazio
 ## DM-Wahrheit
 
 - Esseks gesamte Kommunikation mit der Assembly lief über Ostriani (am Tisch gesetzt, 26.11.2026).
+- **Aussehen** nach dem Porträt des DM (29.12.2026): Anfang 50, mittelgroß, kräftig, mit den breiten Händen eines Hafenarbeiters. Gebräuntes Gesicht mit Lachfalten, müde braune Augen mit Schatten darunter. Dunkles, zurückgekämmtes Haar, an den Schläfen grau, kurzer grau melierter Bart. Dunkelblauer Mantel mit Goldborte, helles Hemd mit offenem Kragen. Schlichter Ehering, an dem er dreht, wenn er nervös ist. Porträt in Foundry: Journal „Ignazio Ostriani“.
 
 ## Planungsstand
 
@@ -27,7 +28,6 @@ Essek nannte ihn im Verhör unter *Zone of Truth* (18. Fessuran 835 PD): Ignazio
 - **Olivias Mutter:** [Olyssa Sulith](Olyssa-Sulith.md), eine Dunkelelfe aus der Kryn Dynasty. Öffentlich gilt sie als tot, sie lebt aber in Asarius. Beide haben das zu Olivias Schutz gemeinsam entschieden.
 - **Wie Essek davon erfuhr (DM angenommen, 29.12.2026):** Ostriani schickte jahrelang heimlich Briefe an Olyssa nach [Asarius](../orte/Asarius.md). The Lens, das Spionagenetz der Dynasty, fing einen davon ab: Post aus dem Concord an eine Priesterin, die nicht dem Luxon dient, fiel auf. So kam der Brief zu [Essek](Essek-Thelyss.md). Er kannte damit das Geheimnis und wusste, dass Ostriani Briefe unbemerkt über die Grenze bringt.
 - **Wie er Mittelsmann wurde:** Essek setzte ihn mit diesem Wissen unter Druck. Anfangs machte Ostriani widerwillig mit. Sehr schnell sah er sich selbst als Friedensstifter.
-- **Aussehen (Vorschlag, 29.12.2026):** Anfang 50, mittelgroß, früher kräftig, inzwischen etwas füllig, mit den breiten Händen eines Hafenarbeiters. Gebräuntes Gesicht mit Lachfalten, müde braune Augen mit Schatten darunter. Dunkles, zurückgekämmtes Haar, an den Schläfen grau, kurzer gepflegter Bart. Dunkelblauer Mantel mit schmaler Goldborte, helles Hemd mit offenem Kragen, Tinte an den Fingern. Schlichter Ehering, an dem er dreht, wenn er nervös ist.
 
 Sein Motiv, Athesias' Andeutung und der Gesprächsverlauf stehen in [`CURRENT_WORK.md`](../CURRENT_WORK.md), „Akt VI – Rahmen“.
 
