@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Quelle** | Campaign original |
-| **Spezies/Geschlecht** | in der aktiven Wissensbasis nicht abschließend festgelegt |
+| **Spezies/Geschlecht** | Mensch (männlich) |
 | **Ort** | zuletzt [Jigow](../orte/Jigow.md) |
 | **Fraktion** | [Arcana Pansophical](../fraktionen/Arcana-Pansophical.md) |
 | **Rolle** | Kontakt der Arcana Pansophical. |
