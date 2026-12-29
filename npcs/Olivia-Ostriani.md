@@ -15,12 +15,16 @@
 
 Die Gruppe weiß nichts von ihr.
 
+## DM-Wahrheit
+
+- **Aussehen** nach dem Porträt des DM (29.12.2026): lange, dunkelbraune Locken, halb hochgesteckt mit geflochtenem Kranz, einzelne Strähnen im Gesicht. Braune Augen, leicht gebräunte Haut, offenes, begeistertes Lächeln, menschliche Ohren. Dunkelblauer Umhang mit Goldborte, daran eine goldene Brosche in Form einer Muschel, helle geschnürte Bluse, brauner Gürtel. Porträt in Foundry: Journal „Olivia Ostriani“.
+
 ## Planungsstand
 
 > `DESIGN / PROPOSAL`: Angaben des DM vom 14.12., 28.12. und 29.12.2026, geplant, nicht gesetzt.
 
 - **Magie:** Illusionsmagierin in Ausbildung, darin schon geübt.
-- **Aussehen:** auffallend anmutig. In Nicodranas munkelt man, ihre Illusionsmagie sei die Quelle ihrer Schönheit. Das stimmt nicht: Es ist ihr Elfenblut (DM, 28.12.2026).
+- **Wirkung:** auffallend anmutig. In Nicodranas munkelt man, ihre Illusionsmagie sei die Quelle ihrer Schönheit. Das stimmt nicht: Es ist ihr Elfenblut (DM, 28.12.2026).
 - **Herkunft (DM, 28.12.2026):** Halbelfe, Vater Mensch, Mutter [Olyssa Sulith](Olyssa-Sulith.md), eine Dunkelelfe aus der Kryn Dynasty (DM, 29.12.2026). Öffentlich gilt die Mutter als bei Olivias Geburt gestorben. Von außen erkennt man es nicht direkt; sie hat menschliche Ohren, keine spitzen. Olivia weiß es nicht; ihr Vater weiß es und verschweigt es ihr.
 - **Merkmale (DM angenommen, 28.12.2026):** keine Darkvision, sie hat auch die menschlichen Augen geerbt. Magischer Schlaf wirkt nicht bei ihr.
 - **Der Hinweis auf ihre Herkunft:** Bei einem Übungsduell an der Academy wollte ein Mitschüler sie einschläfern, ohne Erfolg. Sie glaubt, sie sei den anderen einfach weit voraus, und schreibt es stolz ihrem Vater (Brief im Kontor, [`CURRENT_WORK.md`](../CURRENT_WORK.md)). Arcana 13: Gegen magischen Schlaf sind vor allem Leute mit Elfenblut geschützt.
@@ -35,4 +39,4 @@ Ihre Rolle im Akt, ihr Brief im Kontor und die Folgen, falls ihr Vater stirbt, s
 ## Offen
 
 - OPEN QUESTION: Welcher Lehrer hat es Athesias gesagt, und weiß Athesias nur vom Elfenblut oder auch, dass die Mutter eine Kryn ist? Der Schlafzauber verrät nur das Elfenblut.
-- OPEN QUESTION: Geschwister, konkretes Aussehen, Stimme.
+- OPEN QUESTION: Geschwister, Stimme.
